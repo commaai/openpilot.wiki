@@ -27,14 +27,14 @@ The comma two relay box connects to the vehicle through the _Driver Assistance S
 
 ###  If your car has LKAS & ACC
 You will integrate at the R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) with the MQB Development Harness
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) with the MQB Development Harness. The harness comes with the relay box that you will need. 
 <sub><sup>(VW Golf and MQB development car harness's are the same)</sup></sub>
 
 ### If your car only has ACC
 You will integrate at the J533 gateway since there is no R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) and a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-j533-cable) (also known as the _Dream Harness_). Comma does not make the dream harness, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-j533-cable). 
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-j533-cable) (also known as the _Dream Harness_), and a relay box. Comma does not make the dream harness, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-j533-cable).
 
-A limited batch of the Dream Harness has been made by Saber422#9277 on Discord. Currently it's a group buy, so if you are interested, ask in the Discord.
+A limited batch of the Dream Harness has been made by Saber422#9277 on Discord. Currently it's a group buy, so if you are interested, ask in the Discord. 
 
 Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS (this allows lateral control via CAN messages to the steering rack). Use VCDS to modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions.
 

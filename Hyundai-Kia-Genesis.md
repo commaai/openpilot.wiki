@@ -104,6 +104,6 @@ In the future, we will be able to control longitudinally via openpilot for any v
 
 ## Harness Cable Car and Year Compatible Chart
 
-![Connector](https://i.imgur.com/fKYkA4I.jpg)
+![Connector](https://i.imgur.com/kPXaLFF.jpg)
 
 ![Chart](https://i.imgur.com/gw0WcZG.jpg)

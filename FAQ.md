@@ -181,7 +181,7 @@ comma.ai is a very open company.  Their developers spend a lot of time on the Di
 > On the mobile app pins can be found by dragging from the right edge of the screen to the left.
 
 ### How do I read the channel description?
-> On the mobile app, the channel description is located at the top of the page.  If the description is truncated, you can click on it to read the entire contents:
+> On the desktop/web app, the channel description is located at the top of the page.  If the description is truncated, you can click on it to read the entire contents:
 
 ![image](https://user-images.githubusercontent.com/3046315/88342237-e63b8100-ccf3-11ea-823a-660dfd1e3b99.png)
 

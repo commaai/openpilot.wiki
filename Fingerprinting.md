@@ -53,7 +53,7 @@ Save the file and reboot
 
 1. Fork openpilot into your own GitHub account
 2. Clone the repo on your computer
-3. Navigate to `/selfdrive/car/<car make>/values.py` and the firmware from step #4
+3. Navigate to `/selfdrive/car/<car make>/values.py` and add the firmware from step #4
 4. After changes are made, push to your repo
 5. Create a pull request to ensure the car is supported in the next release
 

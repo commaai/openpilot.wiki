@@ -4,7 +4,7 @@
 
 **Getting `Car Unrecognized: Dashcam Mode`, but have a [supported make and model of car](https://github.com/commaai/openpilot#supported-cars)? Use the following guides to add support.**
 
-Note: [You may want to run and check if the `master` branch already has your fingerprint.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers)
+Note: [You may want to run and check if the latest, unstable, cutting edge, and developer `master` branch already has your fingerprint.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers)
 
 # Fingerprinting 2.0
 Used for all officially supported makes such as Honda, Toyota, and is also supported in Hyundai.

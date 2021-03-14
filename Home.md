@@ -32,6 +32,7 @@ Community guides that help you contribute to openpilot, or make your own modific
 
 ## Getting Started
 * [Requirements](../wiki/Requirements)
+* [API](https://api.comma.ai/)
 
 ## Common procedures
 * [SSH Into Your comma two](../wiki/SSH)

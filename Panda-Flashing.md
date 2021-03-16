@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-### SSH Into Your Device
+### SSH into your device
 
 See [SSH](../wiki/SSH) for more information.
 
@@ -10,13 +10,13 @@ See [SSH](../wiki/SSH) for more information.
 
 `cd /data/openpilot/panda/board`
 
-### Run the command
+### Flash the Panda (car should be off)
 
 `pkill -f boardd; cd /data/openpilot/panda/board; make; reboot`
 
-Note: For comma two the device must be powered by 12v. 
+Note: C2's (Comma Two) built-in black Panda requires 12V over "OBD-C" (ie. USB-C). 
 
-Doing this a few times may unstick a panda that isn't flashing properly.
+Doing this a few times may unstick a Panda that isn't flashing properly.
 
 ### Alternative command
 

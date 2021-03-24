@@ -26,6 +26,8 @@ Table of Contents
      * [Will the comma two kill my car battery?](#will-the-comma-two-kill-my-car-battery)
      * [Can I adjust the brightness calibration?](#can-i-adjust-the-brightness-calibration)
      * [My storage space is filling up, How long are drive segments kept on my device?](#my-storage-space-is-filling-up-how-long-are-drive-segments-kept-on-my-device)
+   * [comma prime](#comma-prime)
+     * [What are comma points for?](#what-are-comma-points-for)
    * [Development](#development)
      * [What is the openpilot development workflow? / What are the branches master, devel, and release?](#what-is-the-openpilot-development-workflow--what-are-the-branches-master-devel-and-release)
      * [What do the LED colors mean?](#what-do-the-led-colors-mean)
@@ -119,6 +121,12 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 
 ### My storage space is filling up, How long are drive segments kept on my device?
 > Videos are saved on your device until additional room is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the Comma 2, this results storage for  around 12 hours of segments.  The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded.
+
+# comma prime
+
+### What are comma points for?
+
+What aren't they for? Same thing as Reddit karma.
 
 # Development
 

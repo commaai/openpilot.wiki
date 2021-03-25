@@ -86,8 +86,8 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 
 **Original instructions from [Zoneos](https://zoneos.com/volt/)**
 
-# Homebuilt ODB-II to ODB-C Harness
-  Map ODB-II to [OBD-C female (at comma two) schematic](https://github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf)
+# Homebuilt OBD-II to OBD-C Harness
+  Map OBD-II to [OBD-C female (at comma two) schematic](https://github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf)
   May require the intercept relays in black and two pandas to be disabled:
   * `panda/board/main.c:`
   * Add `case SAFETY_GM:` fall-through after `case SAFETY_ELM327:`

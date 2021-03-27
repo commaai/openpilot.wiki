@@ -33,6 +33,7 @@ For vehicles without factory Lane Assist, a custom harness (Dream Harness - inte
 	- **Golf**
 	- **Golf GTE** (sport hybrid)
 	- **Golf GTI**
+	- Golf **Sportsvan** / SV
 	- **Golf R**
 - 2019-current Volkswagen **Jetta**(except GLI) and **Sagitar**(Mk7) 
 	- _The GLI variant is architecturally compatible, but factory ACC appears unavailable (thanks for nothing VW)_
@@ -64,7 +65,6 @@ These vehicle-classes should work fine with openpilot, to the best of our inform
 	- Golf **Alltrack**
 	- Golf **GTD** (sport diesel)
 	- Golf **GTI TCR**
-	- Golf **Sportsvan** / SV
 	- Golf **SportWagen**
 - 2017-current Mk2 Volkswagen **Crafter** 
 - 2015-current Mk1 Volkswagen **Lamando** 

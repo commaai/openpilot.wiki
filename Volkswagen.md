@@ -38,6 +38,8 @@ A limited batch of the Dream Harness has been made by Saber422#9277 on Discord. 
 
 Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS (this allows lateral control via CAN messages to the steering rack). Use VCDS to modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions.
 
+[step by step guide for installing openpilot in a 2016 golf](https://github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
+
 ### If your car has neither ACC nor LKAS
 
 This has not been explored very much yet. Theoretically, you could retrofit ACC ([example guide](https://mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC. It may also be possible just to do the coding of other parts for ACC (according to mqb.pl article) without the physical radar. However, this has not been tried and it is possible that an ACC fault will arise from the missing radar and other parts (engine, brakes) it would stop responding to ACC commands.

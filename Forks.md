@@ -82,15 +82,17 @@ Instead of forking multiple fork repositories based on [commaai/openpilot](/comm
 
 There's an easy way to do this which only involves using the GitHub website, and a more involved way which requires a local clone of your own fork as well as executing a few Git commands.
 
-### The Easy Way
-This way takes advantage of GitHub's edit & PR functionality. 
-- Find the branch you want to bring to your own fork from another user.
-- Click on a file that isn't important to openpilot, such as the [README.md file](commaai/openpilot/blob/master/README.md) (click to use as an example).
-- Then find the edit button above the file and click it. Make a small change and click the green "Propose changes" button.
-- The name outlined in red is the new name of the branch on your repo you copied over:
+- The Easy Way
 
-![](https://i.imgur.com/EJVURTk.png)
-- You can now go into your branches to rename it, and possibly revert the change to the file if you would like.
+  This way takes advantage of GitHub's edit & PR functionality. 
+  - Find the branch you want to bring to your own fork from another user.
+  - Click on a file that isn't important to openpilot, such as the [README.md file](commaai/openpilot/blob/master/README.md) (click to use as an 
+example). Or you can edit a file you want to change in the first place.
+  - Then find the edit button above the file and click it. Make a small change and click the green "Propose changes" button.
+  - The name outlined in red is the new name of the branch on your repo you copied over:
+
+  ![](https://i.imgur.com/EJVURTk.png)
+  - Exit the pull request screen and you can now go into your branches to rename it.
 
 ### The Git Way
-So you issue these commands, and then these and you're done!
+  So you issue these commands, and then these and you're done!

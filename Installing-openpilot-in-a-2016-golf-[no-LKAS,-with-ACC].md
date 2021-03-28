@@ -7,7 +7,7 @@
 * 1 fully capable USB-C cable.
 * 1 Car.
 
-_I use a Carista with an iPhone so that is what I will describe. ODBeleven seams a bit more user friendly, but it is slightly more expensive(60EUR). Carista is 30 EUR + 7 EUR(for an app)_
+_I use a Carista with an iPhone so that is what I will describe. ODBeleven seams a bit more user friendly, but it is slightly more expensive(99EUR for the pro version, which you need to do longcoding). Carista is 30 EUR + 7 EUR(for an app)_
 
 ## Steps
 1. Make sure your car is capable or at least potentially capable of being driven with openpilot. You don’t want to buy everything and then realise that your car won’t work with openpilot.

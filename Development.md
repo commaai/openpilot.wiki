@@ -1,5 +1,3 @@
-# openpilot Development
-
 Pages Related to Development with openpilot
 ===
 * [SSH Into Your comma two](https://github.com/commaai/openpilot/wiki/SSH)

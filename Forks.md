@@ -92,7 +92,15 @@ example). Or you can edit a file you want to change in the first place.
   - The name outlined in red is the new name of the branch on your repo you copied over:
 
   ![](https://i.imgur.com/EJVURTk.png)
-  - Exit the pull request screen and you can now go into your branches to rename it.
+  - Exit the pull request page and you can now go into your branches to rename it.
 
-### The Git Way
-  So you issue these commands, and then these and you're done!
+- The Git Way
+
+  Use this method if you know a bit of Git already and would like more control over pulling branches from other users. Prerequisites: You've cloned your fork locally and have Git set up to push and pull from your fork.
+
+  - `git remote add USERNAME https://github.com/USERNAME/openpilot` where `USERNAME` is their username. This adds `USERNAME`'s openpilot remote to your local repository so you can pull from it.
+  - `git fetch USERNAME` - This fetches all of the fork maintainer's branches and tags, which shouldn't take too long since you already have cloned most of openpilot. Re-run this every time you want to pull a new branch from this fork.
+  - `git checkout -b ANY_NAME_FOR_BRANCH USERNAME/THEIR_BRANCH` - Finally this checks out a local branch called `ANY_NAME_FOR_BRANCH` that tracks branch `THEIR_BRANCH` from `USERNAME`. The two branch names can be identical if you wish, as long as the branch name doesn't already exist in your fork!
+
+  To push to your fork:
+  - `git push -u origin` - This will push the other fork's branch you just pulled and checked out to your own fork with the name `ANY_NAME_FOR_BRANCH` by default.

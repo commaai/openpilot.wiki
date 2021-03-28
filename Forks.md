@@ -84,7 +84,7 @@ There's an easy way to do this which only involves using the GitHub website, and
 
 - The Easy Way
 
-  This way takes advantage of GitHub's edit & PR functionality. 
+  This way takes advantage of GitHub's edit & PR (pull request) functionality. 
   - Find the branch you want to bring to your own fork from another user.
   - Click on a file that isn't important to openpilot, such as the [README.md file](commaai/openpilot/blob/master/README.md) (click to use as an 
 example). Or you can edit a file you want to change in the first place.

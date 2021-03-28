@@ -4,7 +4,7 @@ Popular Pages:
 - [SSH Into Your comma two](https://github.com/commaai/openpilot/wiki/SSH)
 - [FAQ](https://github.com/commaai/openpilot/wiki/FAQ) and [General Terms](https://github.com/commaai/openpilot/wiki/General-Terms)
 - [openpilot Development](https://github.com/commaai/openpilot/wiki/Development)
-- [Custom Forks](https://github.com/commaai/openpilot/wiki/Forks)
-- [Tuning](https://github.com/commaai/openpilot/wiki/Tuning)
+  - [Custom Forks](https://github.com/commaai/openpilot/wiki/Forks)
+  - [Tuning](https://github.com/commaai/openpilot/wiki/Tuning)
 
 [Join the Discord!](https://discord.comma.ai/)

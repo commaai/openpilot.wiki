@@ -178,6 +178,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 
 **If you're connecting your comma two to an iPhone:** comma two should be 172.20.10.2
 
+
 ## When SSH is automatically enabled/disabled
 **WiFi**\
 SSH is automatically enabled with a clean comma 2 factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
@@ -193,3 +194,5 @@ The IP address to your device is wrong in some way.  Are both your computer and 
 
 ## Permission denied (publickey,keyboard-interactive)
 This is a generic authentication error and could mean many things.  Did you enable SSH on the device?  If you entered a GitHub Username, did you use a private key that matches one in your GitHub account? Did you correctly download and save the private key file?  Does the private key have the correct permissions?
+
+With the 0.8.3 update, the SSH requirements have changed. If you have previously SSH'd into your device, you may need to delete the old key from from the '/user/.ssh' folder. Remove the key from 'known_hosts' as well as the key file, especially if you have used workbench in the past.

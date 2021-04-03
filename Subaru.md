@@ -61,8 +61,8 @@ Eyesight ACC stops the car, and on supported models<sup>1</sup> will engage brak
 # Community videos
 Subaru harness install
 - [2018 Subaru Crosstrek (global)](https://www.youtube.com/watch?v=LD7qiOcPFtU)
-- [2018 Subaru Legacy (pre-global)](https://www.youtube.com/watch?v=-1Snpp3cQEg)
-
+- [2018 Subaru Legacy (pre-global, using old hardware/giraffe)](https://www.youtube.com/watch?v=-1Snpp3cQEg)
+- [Install image for cars without enough space overhead] (https://cdn.discordapp.com/attachments/525718620517564446/827604083841171476/20210402_125047.jpg)
 Drives
 - [2018 Subaru Crosstrek City Drive Timelapse](https://www.youtube.com/watch?v=1iNOc3cq8cs)
 - [2018 Subaru Impreza City Drive Timelapse](https://www.youtube.com/watch?v=LMCTiQE_Ado)

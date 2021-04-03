@@ -119,8 +119,7 @@ cd /data/params/d && rm -f *aram* && reboot
 ```
 
 ## Disabling the uploader
-
-https://github.com/commaai/openpilot/blob/master/selfdrive/manager.py#L166
+https://github.com/commaai/openpilot/blob/master/selfdrive/manager/process_config.py#L36
 
 No easy to use commands here, but comment out the `uploader` line in the aforementioned file.
 

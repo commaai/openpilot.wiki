@@ -6,19 +6,20 @@
 
 ### INDI tuning strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle
- - Vary one parameter at a time, by less than 10%.
-  - Make it easy to notice improvements. Parameters affect each other.
- - Use a road you travel often and know well, with straights and curves, and excellent lane markings on both sides.
-  - Don't confuse tuning with poor planning from poor lane markings, or unexpected behavior from unknown roads.
- - Start with moderate values for outer (error) and inner (rate error) loops,  like the Prius's outer 3, inner 4.
- - Avoid instability: over/underturning, early / late corner enter / exit, sloppy lane keeping, oscillating or jerky steering.
-  - Find the lower and upper edges of stability, use something moderate and performant.
+ - Vary one parameter at a time, by less than 10%. Parameters affect each other.
+ - Use a well known test route with excellent lane markings, long straights, varying curvature, varying speeds speeds.
+  - Don't confuse tuning with variable planning from poor lane markings, or unexpected behavior from unknown roads.
+ - Start with moderate values for outer (angle error) and inner (rate error) loops, e.g. Prius's outer 3, inner 4.
+ - Avoid instability
+  - Undertuned is sloppy, late, weave
+  - Overtuned is jerky, too early, over-correcting, oscillating
+  - Find the lower and upper edges of stability, then use a performant moderate value.
 
 1. CRITICAL: Tune actuator delay first.
-2. Tune actuator effectiveness. Lowest value without oversteering. May vary with speed.
-3. Tune time constant. Lowest value with smooth actuation. Avoid the noise of actuator gears thrashing.
-4. Tune inner loop (steer rate error gain). Highest value that still gives smooth control. Effects turning into curves.
-5. Tune outer loop (steer error gain). Highest value that still gives smooth control. Effects lane centering.
+2. Tune actuator effectiveness. Lowest value without over-saturating (feels like bang-bang control). (May vary with speed?)
+3. Tune time constant. Lowest value with smooth actuation. This is an exponential moving average of previous outputs.
+4. Tune inner loop (rate error gain). Highest value that still gives smooth control. Effects turning into curves. This multiplies the outer loop, so increasing this may need to decrease the outer loop.
+5. Tune outer loop (angle error gain). Highest value that still gives smooth control. Effects lane centering.
 
 ### Notes on INDI tuning parameters
 * steerActuatorDelay
@@ -29,16 +30,16 @@
     * If turning too late, increase steerActuatorDelay
     * On straight section, vary in small steps +/- from best guess until the plan wobbles. Use mid-point.
   * Fine
-    * Normalize steer torque and pose yaw, which should be dependent but delayed
+    * Normalize steer torque command and lateral acceleration, which should be dependent but delayed
     * Find median phase delay in frequency domain?
-    * Find maximum correlation of varying time delay?
+    * Find maximum correlation when varying time delay?
 * lateralTuning.indi.actuatorEffectiveness
   * As effectiveness increases, actuation strength decreases
   * Too high: weak, sloppy lane centering, slow oscillation, can't follow high curvature, high steering error causes snappy corrections
-  * Too low: overpower, saturation, jerky, fast oscillation
-  * Just right: Highest still able to maintain good lane centering.
+  * Too low: overpower, saturation, jerky, fast oscillation, bang-bang control
+  * Just right: Highest value able to maintain good lane centering.
 * lateralTuning.indi.timeConstant
-  * Extend exponential decay of prior output steer
+  * Exponential moving average of prior output steer
   * Too high: sloppy lane centering
   * Too low: noisy actuation, responds to every bump, maybe unable to maintain lane center due to rapid actuation
   * Just right: above noisy actuation and lane centering instability

@@ -5,9 +5,9 @@
 **This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 # Overview
-Comma AI currently has official support for a limited number of VAG Vehicles, but a community port is available, with plans to upstream more vehicles for official support in the near future. The community port is designed to support any VAG MQB vehicle with at least an ACC radar. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
+Comma AI currently has official support for a limited number of VAG Vehicles, but a community port is available with support for most VAG MQB Vehicles, with plans to upstream vehicles for official support in the near future. The community port is designed to support any VAG MQB vehicle with at least an ACC radar. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
 
-This article is about MQB platform. There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
+This article is about MQB platform (2014-2021). There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
 
 # Supported Vehicles
 
@@ -69,7 +69,7 @@ Once installed, C2/BP owners default to integrating at the R242 camera (official
 or
 `echo -n "camera" > /data/params/d/ForceNetworkLocation`  
 
-# openpilot Capabilities
+# OpenPilot Capabilities
 
 ## Lateral Control
 Control over the steering wheel is provided by OpenPilot. All VAG MQB vehicles tested to-date support steering down to 0mph.

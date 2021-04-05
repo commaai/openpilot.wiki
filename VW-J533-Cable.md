@@ -16,7 +16,7 @@ Lay on your back in the driver's footwell with a torch. Get as close to the fire
 ## J533 pinout for MQB cars 
 ![j533_vw](https://user-images.githubusercontent.com/3917213/98302702-00823c00-2011-11eb-88e8-ea326b25f0ec.png)
 
-## J533 wiring diagram for old white or grey panda
+## J533 wiring diagram for old white or grey panda [EOL only for 0.7.9 and below]
 ![J533_Ver3 1_2019 11 20](https://user-images.githubusercontent.com/61742003/87466638-a0d8ce80-c5e4-11ea-9a8d-9346a46cb4f4.png)
 ### Shopping list for white/grey panda harness
 1. [Gateway Extension Adapter](https://www.aliexpress.com/item/4000334862080.html)

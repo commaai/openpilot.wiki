@@ -10,7 +10,7 @@ Data from pins 7/17 comes into CAN2 of the Black Panda from the socket end of th
 ## Connector Gender 
 There is often confusion between whether connectors are referred to by the housing gender or the pin gender. Throughout this document connectors are referred to by pin gender, thus the *RED* J533 connector, despite being a 'plug' is a *FEMALE* connector because the individual contacts are female sockets
 
-# J533 gateway location
+# J533 Gateway location
 ![j533 cable location](https://cdn.discordapp.com/attachments/534359517836607488/667975270749306890/image0.jpg)
 Lay on your back in the driver's footwell with a torch. Get as close to the firewall as possible. Look up. You will see a (sometimes) red connector. (It's not red in this picture but it's in the red circle). This is the J533 connector. It is plugged into the J533 CAN gateway
 

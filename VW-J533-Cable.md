@@ -16,7 +16,7 @@ Lay on your back in the driver's footwell with a torch. Get as close to the fire
 ## J533 pinout for MQB cars 
 ![j533_vw](https://user-images.githubusercontent.com/3917213/98302702-00823c00-2011-11eb-88e8-ea326b25f0ec.png)
 
-## J533 wiring diagram for old white or grey panda [EOL!, only for OpenPilot 0.7.9 and below]
+## J533 wiring diagram for White or Grey Panda [*EOL*, only for OpenPilot 0.7.9 and below!]
 ![J533_Ver3 1_2019 11 20](https://user-images.githubusercontent.com/61742003/87466638-a0d8ce80-c5e4-11ea-9a8d-9346a46cb4f4.png)
 ### Shopping list for white/grey panda harness
 1. [Gateway Extension Adapter](https://www.aliexpress.com/item/4000334862080.html)
@@ -24,17 +24,16 @@ Lay on your back in the driver's footwell with a torch. Get as close to the fire
 3. 60 ohm Resistor (5w or less)
 4. Cloth electrical harness tape
 
-## J533 wiring diagram for comma 2 and black panda
+## J533 wiring diagram for Comma 2/Black Panda
 ![j533 black panda](https://user-images.githubusercontent.com/3917213/98307502-fe70ab00-2019-11eb-88ce-29a934ee675f.png)
-
-### Shopping list for black panda harness
+### Shopping list for Comma 2/black panda harness
 1. [Gateway Extension Adapter](https://www.aliexpress.com/item/4000334862080.html)
 2. [MQB Development Harness](https://comma.ai/shop/products/comma-car-harness)
 3. Cloth electrical harness tape
 4. Electrical connectors (butt splices if you're brave or DSUB pins/sockets if you are non-committal) 
 
-## J533 harness with elimination of comma power
+## Comma 2/Black Panda J533 harness with elimination of comma power
 ![J533 dream harness](https://user-images.githubusercontent.com/3917213/98303563-6622f800-2012-11eb-9080-46b0c00814b6.png)
 
-## wp/gp/bp J533 harness diagrams together
+## Combined Comma 2/Black Panda & White/Grey Panda J533 harness diagrams together
 ![j533 harness diagrams together](https://raw.githubusercontent.com/actuallylemoncurd/photo/main/BPWPGPdiagram.png)

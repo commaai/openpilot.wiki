@@ -5,48 +5,46 @@
 **This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 # Overview
-Comma AI currently has no official support for Volkswagen brands besides certain Golfs, but a community port is available, with plans to upstream for official support in the near future. The community port is designed to support any Volkswagen MQB vehicle with ACC radar. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
+Comma AI currently has official support for a limited number of VAG Vehicles, but a community port is available, with plans to upstream more vehicles for official support in the near future. The community port is designed to support any VAG MQB vehicle with at least an ACC radar. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
 
-This article is about MQB platform. There is a development going on for the PQ platform - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
+This article is about MQB platform. There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
 
 # Supported Vehicles
 
 
-The community port should be able to support most MQB vehicles. 
+The community port should be able to support most VAG MQB vehicles (2014-2021) . 
 
 
 See [Volkswagen Supported Cars](https://github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details. 
 
-Vehicles on the PQ platform should check out the [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
+Vehicles on the PQ platform (2005-2014) should check out the [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
 
-# Integration into MQB vehicles
+# Integration into VAG MQB vehicles
 Purchasing the comma two (c2) is the easiest way to get started. 
 
 
 The comma two relay box connects to the vehicle through the _Driver Assistance Systems Front Camera R242_ (the LKAS camera at the top center of the front windscreen). Vehicles without LKAS will not have an R242 and will be connected to the _Data Bus on Board Diagnostic Interface J533_ Gateway, located underneath the dash.  
 
-###  If your car has LKAS & ACC
+###  If your car has Lane Keep & Adaptive Cruise Control
 You will integrate at the R242 camera. 
 You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) with the MQB Development Harness. The harness comes with the relay box that you will need. 
 <sub><sup>(VW Golf and MQB development car harness's are the same)</sup></sub>
 
-### If your car only has ACC
+### If your car only has Adaptive Cruise Control
 You will integrate at the J533 gateway since there is no R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-j533-cable) (also known as the _Dream Harness_), and a relay box. Comma does not make the dream harness, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-j533-cable).
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-j533-cable), and a Comma Relay. Comma does not make J533 Harnesses, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-j533-cable).
 
-A limited batch of the Dream Harness has been made by Saber422#9277 on Discord. Currently it's a group buy, so if you are interested, ask in the Discord. 
+Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS using VCDS/OBDEleven or VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS).
 
-Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS (this allows lateral control via CAN messages to the steering rack). Use VCDS to modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions.
-
-[step by step guide for installing openpilot in a 2016 golf](https://github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
+[step by step guide for installing openpilot in a MK7 Golf](https://github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
 
 ### If your car has neither ACC nor LKAS
 
 This has not been explored very much yet. Theoretically, you could retrofit ACC ([example guide](https://mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC. It may also be possible just to do the coding of other parts for ACC (according to mqb.pl article) without the physical radar. However, this has not been tried and it is possible that an ACC fault will arise from the missing radar and other parts (engine, brakes) it would stop responding to ACC commands.
 
-# Installing the Community Port
+# Installing the Community Port (Release 2 - OpenPilot 0.7.9)
 
-### Black Panda / Comma Two / Grey Panda 
+### Comma 2/Black Panda, Grey Panda/White Panda
 To run the Community port, you MUST [install stock openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first. 
 
 > Newer C2 ship with NEOS 15. You must have NEOS 14 for the Community port to work. 
@@ -70,27 +68,21 @@ Once installed, C2/BP owners default to integrating at the R242 camera (official
 `echo -n "gateway" > /data/params/d/ForceNetworkLocation`
 or
 `echo -n "camera" > /data/params/d/ForceNetworkLocation`  
- 
-
-### White Panda
-If you are using a white panda, you will have to run the last compatible version of openpilot: 0.7.4. In order to do this, run the following command to install 0.7.4 with white panda support:
-
-`cd /data && mv openpilot backup-openpilot && git clone https://github.com/jyoung8607/openpilot.git -b vw-community-devel && reboot`
 
 # openpilot Capabilities
 
 ## Lateral Control
-Control over the steering wheel is provided by openpilot. All MQB vehicles tested to-date support steering down to 0mph.
+Control over the steering wheel is provided by OpenPilot. All VAG MQB vehicles tested to-date support steering down to 0mph.
 
 ### Torque
 Available steering torque is adequate for most highway driving conditions. All MQB models support the exact same amount of commanded torque, but the different steering rack and suspension geometry between models can result in different effective performance. 
 
 [Torque Demonstration video](https://www.youtube.com/watch?v=8TZAY3am8E4)
 ### Minimum Speeds
-The minimum ACC setpoint is 20mph/30kph. 
+The minimum Adaptive Cruise Control setpoint is 20mph/30kph. 
 
 ## Longitudinal Control
-Longitudinal control remains with stock ACC, although OP takes control of the engagement process for additional safety and feature needs. The exact behavior depends on whether the vehicle has "ACC High" or "ACC Low" from the factory.
+Longitudinal control remains with stock Adaptive Cruise Control, although OP takes control of the engagement process for additional safety and feature needs. The exact behavior depends on whether the vehicle has "ACC High" or "ACC Low" from the factory.
 
 [Stop & Go Demonstration video](https://www.youtube.com/watch?v=Il5zqZj2-58)
 
@@ -100,7 +92,9 @@ These vehicles support follow-to-stop and automatic resume if the stop is less t
 ### Stock ACC Low: 
 These vehicles generally support follow-to-stop (XXX review this: maybe near-stop only) but will require the driver to take over and hold the brake after a very short delay. Resume from stop is moot as "ACC low" vehicles will not hold themselves at a stop. Any vehicles with a manual parking brake, either foot or hand-operated, will fall into this category.
 
-# PQ platform
+*THERE ARE VARIATIONS TO BOTH VARIATIONS, This is only a basic overview.
+
+# PQ platform (2005-2014)
 
 See [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
 
@@ -110,7 +104,7 @@ For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-T
 
 Term | Abbreviation | Definition
 --- | --- | ---
-Modularer Querbaukasten / Modular Transverse Matrix | MQB | Strategy for shared modular design between VAG group makes and models. MQB cars with ACC work with Openpilot.
+Modularer Querbaukasten / Modular Transverse Matrix | MQB | 2014-2021 Strategy for shared modular design between VAG group makes and models. MQB cars with ACC work with Openpilot.
 Electronic Parking Brake | EPB |  A handbrake system powered by electric motors. [Wiki](https://en.wikipedia.org/wiki/Electronic_parking_brake)
 Component Protection | CP | Component Protection is required on some newer parts to unlock them in working in that vehicle.
 Adaptive cruise control | ACC| Control of the speed of the car; usually through use of radar in factory systems
@@ -118,7 +112,7 @@ Longitudinal| long | basically ACC but usually in the OP context
 Lateral | lat| Control of the steering wheel
 Lane keep assist| LKAS | Same as lat but usually in the context of the factory system
 jyoung8607 | jyoung | First to make OP work in VW
-Edgy | Edgy | First to make OP long work in VW PQ
+Edgy | Edgy | First to make OP long work in VW PQ (2005-2014)
 
 # Useful links
 

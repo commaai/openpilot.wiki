@@ -15,7 +15,7 @@ _I use a Carista with an iPhone so that is what I will describe. ODBeleven seams
     2. Install the [Car Scanner ELM OBD2 app](https://apps.apple.com/app/car-scanner-elm-obd2/id1259933623) pay for the “pro version” we need the “pro version” to do “longcoding”. It is great app and it is definitely worth it.
     3. In the App, open Settings->ECU identifiers
     4. Mark all the ECU’s and scan them, this will give you a list of all the ECU’s in the car their serial numbers and how they are coded. This is useful to be able to google part numbers and to have as a backup of coding which is good to have as we will make changes to the coding. Export the scan to a note, keep it safe.
-    5. Go in to the Diagnostic trouble codes part of the app. Scan all the ECU’s note any there is any problems, then clear all the DTC codes.
+    5. Go in to the Diagnostic trouble codes part of the app. Scan all the ECU’s, make a note of any diagnostic trouble codes that might be relevant to openpilot, then clear all the DTC codes.
     6. Now go in to Coding & Service -> Long Coding part of the app.
     7. Chose Module 17
     8. set AccesKey to 25327 on **byte 4 set bit 6** to true, on byte 11 set bit 1 to true.

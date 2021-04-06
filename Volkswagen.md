@@ -32,9 +32,9 @@ You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devk
 
 ### If your car only has Adaptive Cruise Control
 You will integrate at the J533 gateway since there is no R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-j533-cable), and a Comma Relay. Comma does not make J533 Harnesses, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-j533-cable).
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-J533-%28Gateway%29-Cable), and a Comma Relay. Comma does not make J533 Harnesses, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-J533-%28Gateway%29-Cable).
 
-Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS using VCDS/OBDEleven or VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS).
+Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS using VCDS/Carista/OBDEleven or VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS).
 
 [step by step guide for installing openpilot in a MK7 Golf](https://github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
 

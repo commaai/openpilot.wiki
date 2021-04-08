@@ -22,6 +22,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Nissan](../wiki/Nissan)
 * [Subaru](../wiki/Subaru)
 * [Volkswagen](../wiki/Volkswagen)
+* [Tesla](../wiki/Tesla)
 
 ### Dashcam Mode Only
 * [Mazda](../wiki/Mazda)

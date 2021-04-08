@@ -37,3 +37,7 @@ Depending on the model, openpilot will not support stop and go (titled "Low Spee
 ## comma pedal
 
 Allows Nidec Hondas without cruise control capable of Low Speed Follow to gain stop-and-go functionality by using openpilot with a device plugged into the accelerator pedal.
+
+# Community Projects
+
+There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported use a dedicated serial data lines for its steering control messages. These cars can with work with openpilot using additional hardware with minor software modifications. A Community Maintained upstream is planned. The current list of 'serial steering' cars is the 2016/2017 Accord, 15-20 Acura MDX, and 15-20 Acura TLX. Join the #topic-serial-steering channel on discord with questions.

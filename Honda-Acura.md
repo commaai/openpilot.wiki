@@ -38,7 +38,15 @@ Depending on the model, openpilot will not support stop and go (titled "Low Spee
 
 Allows Nidec Hondas without cruise control capable of Low Speed Follow to gain stop-and-go functionality by using openpilot with a device plugged into the accelerator pedal.
 
-# Community Support
+# Community Supported Models
+
+## Honda Clarity
+
+The Clarity has one extra CAN bus at the camera connector. Due to this, it needs custom hardware and a custom fork to run.
+
+Join the #honda-acura channel on [discord](https://discord.comma.ai) with questions.
+
+## Serial Steering
 
 There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported due to using dedicated serial data lines for its steering control messages. These cars can work with openpilot using additional hardware and minor software modifications. A Community Maintained upstream is planned.
 

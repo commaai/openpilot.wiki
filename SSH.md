@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is outdated for 0.8.3 and is in the process of being updated. 
+**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is partially outdated for 0.8.3 and is in the process of being updated. 
 
 # Before You Start
 1. Ensure SSH is on in the settings of your comma two. Found in `Settings -> Developer -> Enable SSH`

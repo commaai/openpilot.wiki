@@ -7,7 +7,7 @@
 Note: [You may want to run and check if the latest, unstable, cutting edge, and developer `master` branch already has your fingerprint.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
 
 # Fingerprinting 2.0
-Used for all officially supported makes such as Honda, Toyota, and is also supported in Hyundai.
+Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai and Volkswagen.
 ## Step 1 : Record a Drive
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 ## Step 2 : Log into [useradmin](https://my.comma.ai/useradmin)

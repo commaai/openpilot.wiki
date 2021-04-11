@@ -28,6 +28,8 @@ Switching branches is primarily the realm of developers.  However, there are two
 
 ## How to Switch to `master-ci` (Non-Developers)
 
+SSH is more traditional but Shane's Fork Installer doesn't require SSH access and may be easier.
+
 ### SSH
 
 1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH). 
@@ -37,10 +39,15 @@ This command will replace whatever version of openpilot you are currently runnin
 
 `cd /data && rm -rf openpilot && git clone -b master-ci https://github.com/commaai/openpilot && reboot`
 
-### Shane's Fork Installer (Beta)
+### Shane's Fork Installer
 
-1. Find and run "Uninstall Openpilot" in Settings or "Factory Reset" the device in recovery (C2: "Volume Up" + Power Button when plugging in cable). 
-2. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "https://smiskol.com/fork/commaai/master-ci".
+1. Ensure you can "Factory Reset" the device. 
+  * Comma Two: "Volume Up" + Power Button when plugging in cable . You should see CyanogenMod Recovery. Use the "volume" buttons to navigate the menu and the power button to select.
+2. Factory Reset the device.
+3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "https://smiskol.com/fork/commaai/master-ci".
+  * The startup time for `master-ci` can be slower.
+
+Factory Reset can also be done through "Uninstall Openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall Openpilot" button. The preferred instructions above ensure the reader has visited Recovery.
 
 ## How to Checkout a Specific Release
 1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH). 

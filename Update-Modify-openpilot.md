@@ -44,7 +44,7 @@ This command will replace whatever version of openpilot you are currently runnin
 1. Ensure you can "Factory Reset" the device. 
   * Comma Two: "Volume Up" + Power Button when plugging in cable . You should see CyanogenMod Recovery. Use the "volume" buttons to navigate the menu and the power button to select.
 2. Factory Reset the device.
-3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "https://smiskol.com/fork/commaai/master-ci".
+3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "smiskol.com/fork/commaai/master-ci".
   * The startup time for `master-ci` can be slower.
 
 Factory Reset can also be done through "Uninstall Openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall Openpilot" button. The preferred instructions above ensure the reader has visited Recovery.

@@ -148,7 +148,7 @@ Upgrades TSSP cars with a [better angle sensor](https://github.com/zorrobyte/bet
 # Common Toyota/Lexus Questions:
 
 ## How can I find out what version of Toyota Safety Sense (TSS) or other features my car has?
-> A couple of helpful links.  You can lookup you vehicle details using your VIN on the [Toyota Vehicle Information Lookup](https://www.toyota.com/owners/my-vehicle/vehicle-specification).  You can also review this handy [TSS Applicability Chart](https://cdn.discordapp.com/attachments/524327905937850394/669113172489404416/TSS_Features.pdf)
+> A couple of helpful links.  You can lookup you vehicle details using your VIN on the [Toyota Vehicle Information Lookup](https://www.toyota.com/owners/my-vehicle/vehicle-specification).  You can also review this handy [TSS Applicability Chart](https://engage.toyota.com/static/images/toyota_safety_sense/TSS_Applicability_Chart.pdf)
 
 # Links:
 

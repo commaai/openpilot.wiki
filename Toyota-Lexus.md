@@ -55,6 +55,10 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
 * 2021+ Venza
 * 2021+ Sienna
 
+Need first-hand data from Toyota Repair sites to confirm:
+
+* (EUDM/JDM?) 2021+ Yaris GR
+
 Follow the issue below for more info or visit the Discord and search "ECU Security":
 
 https://github.com/commaai/openpilot/issues/2103

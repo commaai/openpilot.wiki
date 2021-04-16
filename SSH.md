@@ -48,6 +48,8 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 
+⚠️ These instructions only work for 0.8.2 and below.
+
 Windows 10 already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
 
 1. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > WiFi > Open WiFi Settings > More Options > Three Dots in Top Right > Advanced`

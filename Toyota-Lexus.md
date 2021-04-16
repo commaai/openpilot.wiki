@@ -57,7 +57,8 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
 
 Need first-hand data from Toyota Repair sites to confirm:
 
-* (EUDM/JDM?) 2021+ Yaris GR
+* (EUDM/JDM) 2021+ Yaris GR
+  * OP will never support manuals officially, but people have hacked it to work on manual Toyotas without ECU Security. 
 
 Follow the issue below for more info or visit the Discord and search "ECU Security":
 

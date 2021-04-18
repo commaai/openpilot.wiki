@@ -35,7 +35,7 @@ Table of Contents
 
 ## Option 1 - Putty SSH Client
 
-⚠ The steps below for PuTTY have not been updated for 0.8.3
+⚠ The steps below for PuTTY have not been updated for 0.8.3 and will not work.
 
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.

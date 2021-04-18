@@ -76,7 +76,7 @@ Workbench is a user-friendly desktop application for SSH ([Secure Shell](https:/
    * Note - With NEOS16 the default SSH key has been removed from the device. This means that Workbench (which uses the default SSH key) will no longer allow SSH connections to devices running NEOS16 (openpilot version 0.8.3). To allow support for 0.8.3 please follow the following instructions provided by @user2323#8474 in the discord. This requires having already opened workbench so it can generate the openpilot_rsa file.
 
 1. Open Command Prompt (cmd.exe)
-2. type: 'ssh-keygen -t rsa -b 4096' and press enter when it asks where to save
+2. type: `ssh-keygen -t rsa -b 4096` and press enter when it asks where to save
 3. You can either create a passphrase, or just leave it blank when it asks.
 4. Create github account, if you dont have one.
 5. Open github profile/settings, look for ssh/gpg keys on the left hand side
@@ -94,7 +94,7 @@ This section assumes that you have used SSH before.  If you want to use Putty, u
 ## OpenSSH or Similar Client
 1. Download the private key [from the openpilot repo.](https://github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
 2. Open a terminal
-3. Run `$ chmod 600 key.pem` (otherwise, the system will think the text file is not safe).
+3. Run C$ chmod 600 key.pem` (otherwise, the system will think the text file is not safe).
 4. Get the IP address of your comma two from `Settings > WiFi > Open WiFi Settings > More Options > Options (top right icon) > Advanced` (please make sure your comma two and your computer connect to the same WiFi).
 5. Ping the device address from your computer to make sure it is reachable.
 6. Under a Unix/Linux, macOS terminal or Windows 10 with OpenSSH, use the command:

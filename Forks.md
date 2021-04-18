@@ -12,6 +12,8 @@ See JFrux's guide for installing forks [here](https://medium.com/@jfrux/comma-eo
 
 You can also use the fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
 
+If you desire a method of installation that doesn't require SSH, additional software, or even a computer, see https://smiskol.com/fork/ and use the installer generator after uninstalling openpilot.
+
 Or, if you just want something to help you SSH into your device, check out [Utilities for Developers](https://github.com/commaai/openpilot/wiki/Utilities-for-developers)
 
 

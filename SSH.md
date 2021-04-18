@@ -75,6 +75,30 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is ... enabled. It should be green.
 7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot".
 
+## Option 2.Mac - Pre-installed OpenSSH client on macOS
+
+macOS already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
+
+1. Open Terminal. You can find Terminal by opening spotlight in the top-right corner and typing "Terminal".
+   * You can copy and paste commands from this document by copying, and then pasting with paste from the Edit menu. Try _copying_ and running this command: `echo hello`. The Terminal window should print out "hello".
+2. Ensure you have a SSH key in this Mac that is added to GitHub:
+   * "I already have a SSH key generated on this machine with OpenSSH from my Mac added to GitHub!"
+      * That's great! Go to the `ssh -T git@github.com` check step and make sure that works. If that doesn't work, follow the "I've never setup" instructions.
+   * "I've never setup and generated a SSH key on this machine with OpenSSH on this Mac and added it to GitHub."
+      1. Run `ssh-keygen -t ed25519 -N='' -f $HOME/.ssh/id_ed25519`
+         * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
+      2. Run `cat $HOME/.ssh/id_ed25519.pub | pbcopy`
+         * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.
+      3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
+3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
+   * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
+      * If you do not get this message, do/redo "I've never setup" instructions.
+4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
+5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
+7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is ... enabled. It should be green.
+7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot".
+
 ## Option 3 - Workbench
 [Workbench for Openpilot](https://github.com/jfrux/workbench#getting-started)
 Workbench is a user-friendly desktop application for SSH ([Secure Shell](https://en.wikipedia.org/wiki/Secure_Shell)) into your android device running openpilot.

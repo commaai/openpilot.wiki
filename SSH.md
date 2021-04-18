@@ -17,6 +17,7 @@ Table of Contents
    * [Beginner](#beginner)
       * [Option 1 - Putty SSH Client](#option-1---putty-ssh-client)
       * [Option 2 - Preinstalled OpenSSH Client on Windows 10](#option-2---pre-installed-openssh-client-on-windows-10)
+      * [Option 2.Mac - Preinstalled OpenSSH Client on macOS](#option-2mac---pre-installed-openssh-client-on-macos)
       * [Option 3 - Workbench](#option-3---workbench)
    * [Advanced](#advanced)
       * [OpenSSH or Similar Client](#openssh-or-similar-client)

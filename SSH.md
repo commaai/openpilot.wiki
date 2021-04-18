@@ -64,7 +64,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
       1. Run `ssh-keygen -t ed25519 -N='' -f $HOME/.ssh/id_ed25519`
          * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
       2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
-         * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key to your clipboard.
+         * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key, to your clipboard.
       3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."

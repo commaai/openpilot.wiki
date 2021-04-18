@@ -2,13 +2,13 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is partially outdated for 0.8.3 and is in the process of being updated. 
+**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is partially outdated for 0.8.3 and is in the process of being updated.
 
 # Before You Start
 
 1. You need a GitHub account. Make one.
 2. Ensure SSH is on in the settings of your comma two. Found in `Settings -> Developer -> Enable SSH`
-3. Enter a GitHub username in `Settings -> Developer -> GitHub Username`. You must use the private key of a public key saved in your GitHub settings, see [ssh.comma.ai](https://ssh.comma.ai/) for details.  
+3. Enter a GitHub username in `Settings -> Developer -> GitHub Username`. You must use a private key of a public key saved in your GitHub settings.
 4. Follow the steps [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
 
 Table of Contents
@@ -34,6 +34,9 @@ Table of Contents
 # Beginner
 
 ## Option 1 - Putty SSH Client
+
+⚠ The steps below for PuTTY have not been updated for 0.8.3
+
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.
 2. Download and save the [Putty Private Key](https://github.com/commaai/openpilot/blob/master/tools/ssh/key/id_rsa.ppk) `Right click the 'Raw' button and Save As to download`
@@ -50,31 +53,31 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 
-
 Windows 10 already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
 
-
-
-### 0.8.3 and up
-
-WIP
-
-### 0.8.2 and below
-
-⚠️ These instructions only work for 0.8.2 and below.
-
-1. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > WiFi > Open WiFi Settings > More Options > Three Dots in Top Right > Advanced`
-   * Please make sure your EON/C2 and your computer connect to the same WiFi or network.
-2. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
-3. Run the command `Invoke-WebRequest "https://raw.githubusercontent.com/commaai/openpilot/master/tools/ssh/id_rsa" -OutFile "id_rsa"`
-   * This will save a file called `id_rsa` to the current directory, which is likely `C:\Users\<your username here>\`. 
-4. Run the command `ssh -i id_rsa -p 8022 root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier.
-   * If you get "permission denied": on the EON/C2 under tap the `Settings [⚙️ icon] > Developer > Authorized SSH Keys [edit] > Remove all` button and try again. While you're here, make sure again that "Enable SSH" option is enabled.
+1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
+   * You can copy and paste commands from this document by copying, and then "right-clicking" on the PowerShell window to "paste". Try _copying_ and running this command: `echo hello`. The PowerShell window should print out "hello".
+2. Ensure you have a SSH key on this Windows machine that is added to GitHub:
+   * "I already have a SSH key generated on this machine with OpenSSH from native Windows added to GitHub!"
+      * That's great! Go to the `ssh -T git@github.com` check step and make sure that works. If that doesn't work, follow the "I've never setup" instructions.
+   * "I've never setup and generated a SSH key on this machine with OpenSSH from native Windows and added it to GitHub."
+      1. Run `ssh-keygen -t ed25519 -N='' -f $HOME/.ssh/id_ed25519`
+         * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
+      2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
+         * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key to your clipboard.
+      3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
+3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
+   * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
+      * If you do not get this message, do/redo "I've never setup" instructions.
+4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
+5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
+7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier.
 
 ## Option 3 - Workbench
 [Workbench for Openpilot](https://github.com/jfrux/workbench#getting-started)
 Workbench is a user-friendly desktop application for SSH ([Secure Shell](https://en.wikipedia.org/wiki/Secure_Shell)) into your android device running openpilot.
-   * Note - Workbench is no longer maintained by the developer. Things may not always work as expected. It is suggested to learn how to SSH using a method above (which will help you if you want to SSH into other, non-comma, devices in the future.) 
+   * Note - Workbench is no longer maintained by the developer. Things may not always work as expected. It is suggested to learn how to SSH using a method above (which will help you if you want to SSH into other, non-comma, devices in the future.)
    * Note - With NEOS16 the default SSH key has been removed from the device. This means that Workbench (which uses the default SSH key) will no longer allow SSH connections to devices running NEOS16 (openpilot version 0.8.3). To allow support for 0.8.3 please follow the following instructions provided by @user2323#8474 in the discord. This requires having already opened workbench so it can generate the openpilot_rsa file.
 
 1. Open Command Prompt (cmd.exe)
@@ -83,7 +86,7 @@ Workbench is a user-friendly desktop application for SSH ([Secure Shell](https:/
 4. Create github account, if you dont have one.
 5. Open github profile/settings, look for ssh/gpg keys on the left hand side
 6. On your computer go to C:\Users\ [user]\ .ssh (Note that the .ssh folder will be hidden in Windows by default)
-7. Copy everything from 'id_rsa.pub' (Make sure you open this file with notepad or some other text editor and not publisher) to the github 'new ssh key' section and add key after making a unique SSH title. 
+7. Copy everything from 'id_rsa.pub' (Make sure you open this file with notepad or some other text editor and not publisher) to the github 'new ssh key' section and add key after making a unique SSH title.
 8. Open 'id_rsa' (NOT 'id_rsa.pub') and copy everything in it
 9. Open 'openpilot_rsa' and paste the copied text from id_rsa here, overwriting what's in it and then save.
 10. Go to your Eon Gold/C2 under dev settings look for enable ssh and add your github username (Might as well enable community features while you are here if you plan on using a custom fork)
@@ -91,7 +94,7 @@ Workbench is a user-friendly desktop application for SSH ([Secure Shell](https:/
 11. Now re-open workbench and you should be able to connect to your Eon Gold/C2!
 
 # Advanced
-This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](https://github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).  
+This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](https://github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).
 
 ## OpenSSH or Similar Client
 1. Download the private key [from the openpilot repo.](https://github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
@@ -193,7 +196,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
   * Termius - https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client
     - Supports Putty .ppk key.
   * JuiceSSH - https://play.google.com/store/apps/details?id=com.sonelli.juicessh
-  
+
 * iOS
   * Termius - https://apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908
 

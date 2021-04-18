@@ -80,7 +80,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 
 macOS already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
 
-1. Open Terminal. You can find Terminal by opening spotlight in the top-right corner and typing "Terminal".
+1. Open Terminal. You can find Terminal by opening Spotlight in the top-right corner and typing "Terminal".
    * You can copy and paste commands from this document by copying, and then pasting with paste from the Edit menu. Try _copying_ and running this command: `echo hello`. The Terminal window should print out "hello".
 2. Ensure you have a SSH key in this Mac that is added to GitHub:
    * "I already have a SSH key generated on this machine with OpenSSH from my Mac added to GitHub!"

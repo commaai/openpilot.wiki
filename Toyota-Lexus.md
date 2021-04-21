@@ -54,11 +54,8 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
 * 2021+ Rav4 Prime
 * 2021+ Venza
 * 2021+ Sienna
-
-Need first-hand data from Toyota Repair sites to confirm:
-
 * (EUDM/JDM) 2021+ Yaris GR
-  * While OP will never support manuals officially, users have hacked OP to work on manual Toyotas without ECU Security. 
+  * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security. 
 
 Follow the issue below for more info or visit the Discord and search "ECU Security":
 

@@ -20,7 +20,11 @@ Click the first segment (segment 0)
 ![Screen Shot 2020-06-02 at 11 20 49 AM](https://user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
 
 ## Step 3 : Find the firmware
-In the drop down box next to "log:" select "carParams. Search the page for `carFw = [`
+In the log dropdown select **carParams**
+
+<img width="216" alt="useradmin-carParams" src="https://user-images.githubusercontent.com/148686/116000203-e4427d80-a5f7-11eb-9d91-64dc6a3440d0.png">
+
+Search the page for `carFw = [`
 
 <img width="385" alt="Screen Shot 2020-06-02 at 11 21 21 AM" src="https://user-images.githubusercontent.com/37757984/83562767-fb9fe600-a4ce-11ea-9063-c5c0a509e2a2.png">
 

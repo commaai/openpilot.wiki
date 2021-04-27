@@ -105,6 +105,9 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected..
 
 ## Option 3 - Workbench
+
+(✨ Instructions are updated for 0.8.3+)
+
 [Workbench for Openpilot](https://github.com/jfrux/workbench#getting-started)
 Workbench is a user-friendly desktop application for SSH ([Secure Shell](https://en.wikipedia.org/wiki/Secure_Shell)) into your android device running openpilot.
    * Note - Workbench is no longer maintained by the developer. Things may not always work as expected. It is suggested to learn how to SSH using a method above (which will help you if you want to SSH into other, non-comma, devices in the future.)

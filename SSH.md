@@ -54,6 +54,8 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 
+(✨ Instructions are updated for 0.8.3+)
+
 Windows 10 already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
 
 1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
@@ -74,9 +76,11 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
-7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot".
+7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
 
 ## Option 2.Mac - Pre-installed OpenSSH client on macOS
+
+(✨ Instructions are updated for 0.8.3+)
 
 macOS already comes with a SSH client and has everything you need to SSH into an EON/C2. No additional software download or installation required.
 
@@ -98,7 +102,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
-7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot".
+7. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected..
 
 ## Option 3 - Workbench
 [Workbench for Openpilot](https://github.com/jfrux/workbench#getting-started)

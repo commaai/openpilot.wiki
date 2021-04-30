@@ -34,7 +34,7 @@ EEPROM of the racks can be accessed over OBD. Rack can be flashed to different R
 
 ### Gas
 
-Comma pedal is likely to be used for acceleration on cars not supporting ACC, ACC supported cars can and should be controlled trough mACC_System message on CAN.
+Comma pedal is likely to be used for acceleration on cars not supporting ACC, ACC supported cars can and should be controlled trough mACC_System message on CAN. Note: There is no known interaction of pedal CANID's causing issues on Drivetrain nor Ext Can.
 
 ### Brakes
 Braking should be supported through given ABS pump that has ACC braking capability:

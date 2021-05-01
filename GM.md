@@ -46,7 +46,7 @@ First engage must be above 18 mph.
 
 All: Below 8 mph, LKA steering is unavailable.
 
-2017: 18 mph longitudinal control (0 mph often works, sometimes cruise faults
+2017: 18 mph longitudinal control, although 0 mph often works, but sometimes cruise faults.
 
 2018+: 0 mph longitudinal control
 

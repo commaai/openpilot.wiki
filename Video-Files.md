@@ -39,5 +39,14 @@ ffmpeg -I output.hevc -qscale:v 1 output.mpg
 After which, the .hevc file could be used for YouTube or some limited purposes in VLC, else can be shared as a more recognizable .mpg file.
 
 # SSH
+Requires a Github account, making encryption keys and enabled SSH on the device.
+
+To connect to your comma two with SSH please see [SSH](https://github.com/commaai/openpilot/wiki/SSH). Once you have connected, you can view the video files at /sdcard/realdata/.
+
+To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
+
+```
+scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realdata/ ~/<desired_destination>
+```
 
 # Cabana

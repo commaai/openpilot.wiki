@@ -75,10 +75,10 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
 5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
-  * If a GitHub username is already there, press **Remove**.
+   * If a GitHub username is already there, press **Remove**.
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
-  * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
+   * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 2.Mac - Pre-installed OpenSSH client on macOS
 
@@ -103,10 +103,10 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
 5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
-  * If a GitHub username is already there, press **Remove**.
+   * If a GitHub username is already there, press **Remove**.
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
-  * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
+   * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 3 - Workbench
 

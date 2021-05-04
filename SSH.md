@@ -262,3 +262,7 @@ The IP address to your device is wrong in some way.  Are both your computer and 
 This is a generic authentication error and could mean many things.  Did you enable SSH on the device?  If you entered a GitHub Username, did you use a private key that matches one in your GitHub account? Did you correctly download and save the private key file?  Does the private key have the correct permissions?
 
 With the 0.8.3 update, the SSH requirements have changed. If you have previously SSH'd into your device, you may need to delete the old key from from the '/user/.ssh' folder. Remove the key from 'known_hosts' as well as the key file, especially if you have used workbench in the past.
+
+## `port 22: Connection refused`
+
+Older devices and OSes only listened on port 8022 in the past. Use port 8022 instead. 

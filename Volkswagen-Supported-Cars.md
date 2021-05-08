@@ -119,6 +119,8 @@ These vehicles either don't have electric power steering, or we don't have a kno
 - **Volkswagen Touareg** prior to 2018 (hydraulic power steering, lane departure warning only via steering wheel haptic)
 - **Volkswagen Phaeton** (hydraulic power steering, lane departure warning only via steering wheel haptic)
 - **NSF** (New Small Family) supermini models without factory options for ACC or LKAS.
+- **Volkswagen Crafter Mk1**(-2017) uses hydraulic power steering. 
+- **Transporter T6** and down use hydraulic power steering. T6.1 might be supportable in the future as it uses electric power steering. 
 
 
 ***

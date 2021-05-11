@@ -40,17 +40,22 @@ Table of Contents
 
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.
-2. Use PuTTYgen (part of Putty) to generate a key. Save both public (for reference) and private key. Copy the contents of the textbox (probably starts with ssh-rsa, this also in your public key file) and add it to https://github.com/settings/ssh/new
-3. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
-4. Open Putty, and enter the hostname as `root@<ip_address>` where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
+2. Use PuTTYgen (part of Putty) to generate a key. Save both public (for reference) and private key. 
+3. Copy the contents of the textbox (probably starts with ssh-rsa, this also in your public key file) and add it to https://github.com/settings/ssh/new
+4. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
+5. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
+   * If a GitHub username is already there, press **Remove**.
+   * If you change or add new SSH keys on GitHub, you should repeat this step.
+6. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
+7. Open Putty, and enter the hostname as `root@<ip_address>` where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
 
 ![Putty Main Page](https://user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
 
-5. Load the private key file in `Connection > SSH > Auth > Private key for authentication`:
+8. Load the private key file in `Connection > SSH > Auth > Private key for authentication`:
 
 ![Putty Private Key](https://user-images.githubusercontent.com/3046315/86837824-54c1e300-c054-11ea-9b61-fdbfefa8e834.png)
 
-6. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "root@localhost:/data/openpilot$"
+9. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "root@localhost:/data/openpilot$"
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 

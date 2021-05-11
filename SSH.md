@@ -36,13 +36,13 @@ Table of Contents
 
 ## Option 1 - Putty SSH Client
 
-⚠ The steps below for PuTTY have not been updated for 0.8.3 and will not work.
+(✨ Instructions are updated for 0.8.3+)
 
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.
-2. Download and save the [Putty Private Key](https://github.com/commaai/openpilot/blob/master/tools/ssh/key/id_rsa.ppk) `Right click the 'Raw' button and Save As to download`
+2. Use PuTTYgen to generate a key. Save both public (for reference) and private key. Copy the contents of the textbox (probably starts with ssh-rsa) and add it to https://github.com/settings/ssh/new
 3. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
-4. Open Putty, and enter the hostname as `root@<ip_address>` where <ip_address> is your device IP and change the port to `8022`:
+4. Open Putty, and enter the hostname as `root@<ip_address>` where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
 
 ![Putty Main Page](https://user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
 
@@ -50,7 +50,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 ![Putty Private Key](https://user-images.githubusercontent.com/3046315/86837824-54c1e300-c054-11ea-9b61-fdbfefa8e834.png)
 
-6. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created.
+6. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "root@localhost:/data/openpilot$"
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 

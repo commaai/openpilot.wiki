@@ -5,14 +5,14 @@
 **This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
 
 # Overview
-Comma AI currently has official support for a limited number of VAG Vehicles, but a community port is available with support for most VAG MQB Vehicles, with plans to upstream more vehicles for official support in the near future. The community port is designed to support any VAG MQB vehicle with at least an ACC radar. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
+Comma AI currently has official support for a number of VAG Vehicles and it's quite easy to add a new one based on the MQB platform. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.
 
 This article is about MQB platform (2014-2021). There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
 
 # Supported Vehicles
 
 
-The community port should be able to support most VAG MQB vehicles (2014-2021) . 
+Current Openpilot releases should be able to support most VAG MQB vehicles (2014-2021) . 
 
 
 See [Volkswagen Supported Cars](https://github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details. 
@@ -26,9 +26,11 @@ Purchasing the comma two (c2) is the easiest way to get started.
 The comma two relay box connects to the vehicle through the _Driver Assistance Systems Front Camera R242_ (the LKAS camera at the top center of the front windscreen). Vehicles without LKAS will not have an R242 and will be connected to the _Data Bus on Board Diagnostic Interface J533_ Gateway, located underneath the dash.  
 
 ###  If your car has Lane Keep & Adaptive Cruise Control
-You will integrate at the R242 camera. 
+You will for now integrate at the R242 camera. 
 You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) with the MQB Development Harness. The harness comes with the relay box that you will need. 
 <sub><sup>(VW Golf and MQB development car harness's are the same)</sup></sub>
+
+This will take up your OBD2 port and wont allow longitudinal control through Openpilot in the future. If either isn't to your liking, you can just use a J533 harness.
 
 ### If your car only has Adaptive Cruise Control
 You will integrate at the J533 gateway since there is no R242 camera. 
@@ -42,28 +44,34 @@ Additionally, you must recode the steering rack and instrument cluster to make t
 
 This has not been explored very much yet. Theoretically, you could retrofit ACC ([example guide](https://mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC. It may also be possible just to do the coding of other parts for ACC (according to mqb.pl article) without the physical radar. However, this has not been tried and it is possible that an ACC fault will arise from the missing radar and other parts (engine, brakes) it would stop responding to ACC commands.
 
-# Installing the Community Port (Release 2 - OpenPilot 0.7.9)
+# Software
+[To change the fork etc. you need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)
+ 
+### Comma 2/Black Panda+Leeco based Eon 
+If you are integrated at the camera, just run stock.
 
-### Comma 2/Black Panda, Grey Panda/White Panda
+> If you are integrated at the Gateway(J533) you have to usw the FPV2-temp branch for now:
+`cd /data/ && \
+mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && \
+git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && \
+reboot`
+
+If your car isn't recognized, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
+
+
+### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (Release 2 - OpenPilot 0.7.9)
 To run the Community port, you MUST [install stock openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first. 
 
-> Newer C2 ship with NEOS 15. You must have NEOS 14 for the Community port to work. 
+> Newer C2 ship with NEOS 15+. You must have NEOS 14 for the Community port to work. 
 
 > To downgrade use the following command via SSH:
 `cd /data && rm -rf openpilot && git clone -b release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
 
 
-**Automatic URL Install**
-(currently broken due to the NEOS update - use the method above until the fork is updated)  
-If you're at the EON/Comma Two installer prompt and it's asking for a download URL, then use `https://volkswagen.opcfork.org/` instead of the comma URL. Continue the install using the normal methods and instructions. 
 
-**Manual Install**  
-Alternatively, you can install the Community Port manually. Enable developer and SSH in the setting menu. Then, [connect via SSH](https://github.com/commaai/openpilot/wiki/SSH) and run the following command:  
-  
-`cd /data && mv openpilot backup-openpilot && git clone https://github.com/jyoung8607/openpilot.git -b release2 && reboot`  
 
 **Integration Location**  
-Once installed, C2/BP owners default to integrating at the R242 camera (official comma harness), grey Panda owners default to integrating at the gateway(Dream Harness/J533). If this isn't what you have, you need to SSH in and do the following as appropriate for where you are wired:  
+On the community port you may have to set your integration location manually:
   
 `echo -n "gateway" > /data/params/d/ForceNetworkLocation`
 or
@@ -124,5 +132,3 @@ Edgy | Edgy | First to make OP long work in VW PQ (2005-2014)
 -Set point creep: On cars where the RES button increases the cruise speed set point by 1, the set point will often go up, especially when the car in front is already moving but we aren't moving yet. Will probably be fixed in a future update by incorporating ["ESP_21"]['ESP_Haltebestaetigung'] as a condition for emulating RES presses when at a standstill.
 
 -Radar/Vision Fusion for OP long control: Unlike some other cars, MQB cars don't give much raw Radar data. Because of this the radar fusion won't be as easy. Once OP long control is as reliable as stock radar based ACC it can still be implemented.
-
--Fingerprinting: On VW cars we currently only use FPv1. The current V2 is WIP.

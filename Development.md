@@ -4,6 +4,7 @@ Community guides that help you contribute to openpilot, or make your own modific
 ## Getting Started
 * [Tools Setup](https://github.com/commaai/openpilot/blob/master/tools/README.md)
 * [API](https://api.comma.ai/)
+* [openpilot Tools](https://github.com/commaai/openpilot/wiki/openpilot-Tools)
 
 ## Common procedures
 * [SSH Into Your comma two](../wiki/SSH)

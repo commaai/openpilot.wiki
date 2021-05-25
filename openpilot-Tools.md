@@ -1,6 +1,8 @@
 # openpilot Tools
 
-<!-- Add link to "pre-requisites" page (ie. Ubuntu setup script) -->
+This wiki page is an aggregated list of helpful tips to make you a Tools master in no time.
+
+*Important!* Follow the set up instructions here: [Tools Setup](https://github.com/commaai/openpilot/blob/master/tools/README.md)
 
 [PlotJuggler](https://github.com/commaai/openpilot/tree/master/tools/plotjuggler)
 ---

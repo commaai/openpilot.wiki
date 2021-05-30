@@ -30,13 +30,21 @@ It is just above the glove box location once removed. The picture is taken with 
 ### Instrument Cluster
 To access the instrument cluster you can follow this video [https://youtu.be/gkA1WDu8cq0](https://youtu.be/gkA1WDu8cq0). You do NOT need to disconnect the instrument cluster itself as shown in the video. Just put it to the side. The cable is long enough. 
 
-The ADAS module is on the right side as marked by the arrow. Pay extra attention as the adapter marked with the X also fits the nissan leaf car harness provided by comma ai.
+The ADAS module is on the right side in the 40kWh Leaf as marked by the arrow. Pay extra attention as the adapters marked with the X also fit the nissan leaf car harness provided by comma ai.
 
 ![image](https://razem.io/blog/20/12/19/OpenpilotNissanLeafICPart1/assets/leaf_ic_instruction.jpg)
+
+The 62kWh Leaf may have an extra module behind the instrument cluster. If so, the ADAS module will be in the middle as shown below.
+
+![image](https://i.imgur.com/KTjMhBf.jpg)
 
 With the instrument cluster out of your way, you can also remove the screw shown below. Which should then give easy access to the adapter.
 
 ![image](https://razem.io/blog/20/12/19/OpenpilotNissanLeafICPart1/assets/leaf_ic_ads.jpg)
+
+For the 62kWh Leaf, you may have to remove the screw holding the left module to be able to access the ADAS module.
+
+![image](https://i.imgur.com/rYx9qiT.jpg)
 
 ## Rogue 2018-19
 [Here is a great guide on how to wire up a 2019 Rouge. From @NM007ACE on discord.](https://imgur.com/gallery/dDjJpuf)![image](https://user-images.githubusercontent.com/37757984/94323035-2368fd00-ff49-11ea-8b42-3fc9c40cf2cb.png)

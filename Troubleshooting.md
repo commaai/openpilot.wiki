@@ -80,7 +80,7 @@ A guide on how to do this is here for Windows, Mac, or Linux. https://github.com
 
 If that still doesn't work, or if the device continues to reboot while in 'fastboot' mode, email support@comma.ai with your troubleshooting steps.
 
-## 'No Vehicle' on comma two
+## 'No Panda' on comma two
 
 This is caused by the UNO board failing to communicate with the phone inside the comma device. `Note: this is always expected when the comma device is powered outside the car.`
 

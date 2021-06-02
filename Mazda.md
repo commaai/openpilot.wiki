@@ -4,7 +4,7 @@
 
 # Overview
 
-Mazda is community supported and available in dashcam mode only in OP due to a steer lockout if the driver does not touch the steering wheel for more than 5 seconds. Currently, the only workaround for this issue is to use a weight on the steering wheel. If you want to use OP with Mazda in non-dashcam mode you have to make changes to the source code and use it at your own risk. To do that change the line in `selfdrive/car/mazda/interface.py` [[here]](https://github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L24)
+Mazda is community supported and available in dashcam mode only in OP due to a steer lockout if the driver does not touch the steering wheel for more than 5 seconds. Currently, the only workaround for this issue is to use a weight on the steering wheel. If you want to use OP with Mazda in non-dashcam mode you have to make changes to the source code and use it at your own risk. To do that, change the line in `selfdrive/car/mazda/interface.py` [[here]](https://github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L24)
 from:
 ```
 ret.dashcamOnly = True
@@ -28,7 +28,7 @@ Mazda Radar Cruise Control  | MRCC | Mazda Adaptive Cruise Control - ACC
 Lane-Keep Assist System | LAS | Mazda LKAS
 
 # Supported models
-CX-5, CX-9, and Mazda 6 for model years 2017-2020. Depending on the country and the specific model, 2016/2017 might also work any may require a different a different connector from the one sold at the comma shop. The CX-3 most likely falls into the same 2017-2020 categoray of supported cars. Mazda 3 is supported up to 2018 model. Mazda 3 2019 and newer use a new driver assistance system and is not yet supported. 
+CX-5, CX-9, and Mazda 6 for model years 2017-2020. Depending on the country and the specific model, 2016/2017 might also work any may require a different connector from the one sold at the comma shop. The CX-3 most likely falls into the same 2017-2020 category of supported cars. Mazda 3 is supported up to 2018 model. Mazda 3 2019 and newer use a new driver assistance system and is not yet supported. 
 
 # openpilot Capabilities
 
@@ -75,7 +75,7 @@ Harness wiring:
 * Steer without lockout
 * Find cruise set speed signal
 * openpilot longitudinal control
-* Fingerprinting 2.0 ([reference](https://github.com/commaai/openpilot/pull/1540))
+* Fingerprinting 2.0 ([reference](https://github.com/commaai/openpilot/pull/1540)). (support is coming in OP 0.8.5)
 
 # See Also
 

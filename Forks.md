@@ -19,6 +19,7 @@ Or, if you just want something to help you SSH into your device, check out [Util
 
 Owner         | Link                                                                | Description
 ------------- | ------------------------------------------------------------------- | -----------------------
+@spektor55        | [spektor56](https://github.com/spektor56/openpilot)                 | For Honda vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.
 @kegman       | [kegman](https://github.com/kegman/openpilot)                       | Largely supports Honda. Has many various customization options.
 @zorrobyte        | [zorrobyte](https://github.com/zorrobyte/openpilot)                 | Close to stock, automatically learns your curvature factor for better curve handling. Also supports the highly-accurate Zorro Steering Sensor (ZSS).
 @ErichMoraga      | [ErichMoraga](https://github.com/ErichMoraga/openpilot)             | Toyota / ZSS

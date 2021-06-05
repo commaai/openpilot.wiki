@@ -2,7 +2,7 @@
 
 **Comma does not validate custom forks for safety. Install them at your own risk.**
 
-*Unsafe forks can also get you banned from Comma servers and their associated services.*
+*Unsafe forks will get you banned from Comma servers and their associated services.*
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 

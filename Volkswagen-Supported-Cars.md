@@ -19,6 +19,7 @@ For vehicles without factory Lane Assist, a custom harness (Dream Harness - inte
 
 ### SEAT
 - 2016-current Mk1 **SEAT Ateca** 
+- 2014-current Mk3/Mk4 **SEAT León**
 
 ### Škoda
 - 2013-current Mk3 **Škoda Octavia** 
@@ -50,7 +51,7 @@ These vehicle-classes should work fine with openpilot, to the best of our inform
 	- Audi **S3**
 	- Audi **RS3**
 ### SEAT
-- 2012-current Mk3 SEAT **León** 
+- 2012-2013 Mk3 SEAT **León** 
 - 2019-current Mk1 SEAT **Tarraco** 
 
 ### Škoda 

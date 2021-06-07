@@ -25,6 +25,7 @@ For vehicles without factory Lane Assist, a custom harness (Dream Harness - inte
 - 2013-current Mk3 **Škoda Octavia** 
 - 2019-current Mk1 **Škoda Scala** 
 - 2015-current B8 **Škoda Superb** 
+- 2017-current Mk1 Škoda **Kodiaq** 
 
 ### Volkswagen
 - 2018-2019 Mk1 Volkswagen **Atlas** (Teramont in some markets) 
@@ -57,7 +58,6 @@ These vehicle-classes should work fine with openpilot, to the best of our inform
 ### Škoda 
 - 2019-current Mk1 Škoda **Kamiq** 
 - 2017-current Mk1 Škoda **Karoq** 
-- 2017-current Mk1 Škoda **Kodiaq** 
 
 ### Volkswagen
 - 2018-current Mk1 Volkswagen **Arteon**

@@ -50,13 +50,16 @@ This has not been explored very much yet. Theoretically, you could retrofit ACC 
 ### Comma 2/Black Panda+Leeco based Eon 
 If you are integrated at the camera, just run stock.
 
-> If you are integrated at the Gateway(J533) you have to usw the FPV2-temp branch for now:
+> If you are integrated at the Gateway(J533) you have to use the FPV2-temp branch for now. Enter the following URL during the installation process:
+https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp
+Or do it manually after installing stock:
 `cd /data/ && \
 mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && \
 git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && \
 reboot`
 
-If your car isn't recognized, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
+If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
+Be sure to open a pull request, or share it in the discord vw channel and it will be taken care of. 
 
 
 ### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (Release 2 - OpenPilot 0.7.9)

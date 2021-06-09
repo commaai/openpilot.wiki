@@ -8,6 +8,7 @@ There is work in progress on PQ35/PQ46 (November 2020). Currently these cars are
 * Passat B6 R36 (User:Kamold with retrofits from B7, User:Redragon_101)
 * Sharan Mk2 7N2 (User:Kubsztal)
 * Golf Mk6 (EU) 1.6 TDI manual (User:carlos-ddd)
+* Caddy 1.6 TDI manual (User:grekiki)
 
 # Drive-by-wire capabilities
 

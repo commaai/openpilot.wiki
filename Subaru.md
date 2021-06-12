@@ -71,12 +71,11 @@ Drives
 # Work in progress
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
-| Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         | FPv1 same as Impreza, Requires FPv2 |
-| Subaru    | Crosstrek 2020                | EyeSight          | Stock            | 0mph               | 0mph         | Different torque limits |
-| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | New/different hybrid signals, harness pin swap |
-| Subaru    | Forester 2020                 | EyeSight          | Stock            | 0mph               | 0mph         | CruiseControl message is not used |
-| Subaru    | Impreza 2020-2021             | EyeSight          | Stock            | 0mph               | 0mph         | Different torque limits |
-| Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | New/different signals, harness pin swap |
+| Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         | FPv1 same as Impreza, requires FPv2 |
+| Subaru    | Crosstrek 2020                | EyeSight          | Stock            | 0mph               | 0mph         | PR open |
+| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new signals and panda safety |
+| Subaru    | Impreza 2020-2021             | EyeSight          | Stock            | 0mph               | 0mph         | PR open |
+| Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new can network architecture (eg Throttle on both can0 and can1). Current methods for ACC disengage on gas press do not work |
 
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-PR-test

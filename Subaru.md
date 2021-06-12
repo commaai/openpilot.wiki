@@ -73,7 +73,7 @@ Drives
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
 | Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         | FPv1 same as Impreza, requires FPv2 |
 | Subaru    | Crosstrek 2020                | EyeSight          | Stock            | 0mph               | 0mph         | PR open |
-| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new signals and panda safety |
+| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new signals and ES_Distance on can1. Needs more testing before PR |
 | Subaru    | Impreza 2020-2021             | EyeSight          | Stock            | 0mph               | 0mph         | PR open |
 | Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new can network architecture (eg Throttle on both can0 and can1). Current methods for ACC disengage on gas press do not work |
 

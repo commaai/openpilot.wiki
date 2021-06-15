@@ -7,5 +7,5 @@ Popular Pages:
   - [Custom Forks](https://github.com/commaai/openpilot/wiki/Forks)
   - [Tuning](https://github.com/commaai/openpilot/wiki/Tuning)
   - [Utilities for developers](https://github.com/commaai/openpilot/wiki/Utilities-for-developers)
-
+  - [Experienced Developer Quick Start](https://github.com/commaai/openpilot/wiki/Experienced-Developer-Quick-Start)
 [Join the Discord!](https://discord.comma.ai/)

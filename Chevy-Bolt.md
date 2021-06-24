@@ -21,7 +21,7 @@ To build this yourself you'll need the following parts:
 
 To assemble, you'll need a crimping tool and a soldering kit.  Crimp the sockets onto the wires for the female connectors and insert to the proper slots.  Solder the wires to the male connector, wire directly to exterior pins. I shrink-wrapped the solder joints and I plan to reinforce the pins / solder joints with epoxy resin once I'm sure no more solder modifications are needed.
 
-To connect the Comma Pedal we think you can tap into the ethernet run for the Comma Power using an ethernet splitter and extend it to the pedal.  (This configuration is untested on the Bolt).
+The Comma Pedal can be connected to the Comma Power and the harness using an ethernet splitter. (This configuration is tested to work on the Bolt, however, the harness provides enough power making the use of the Comma Power unnecessary).
 
 ## Pedal Interceptor ##
 * Gerber files and BOM available [here](http://www.justine-haupt.com/bolt/pedalfab/)

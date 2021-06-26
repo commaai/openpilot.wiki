@@ -18,7 +18,7 @@ Fork installation options from a subjective easiest to harder:
   * Assumes the repository name is `openpilot` on GitHub but some forks such as Dragonpilot have setup redirects to work around this hardcode. 
   * No SSH, no terminal, no software, and no computer is needed.
   * Takes a long time to recompile non-precompiled forks or branches when switching.
-  * Uninstalling as part of the installation wipes settings. The upside is you can look at this as starting with a clean slate.
+  * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
 * Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
   * Requires SSH-ing and setup.
   * Maintained

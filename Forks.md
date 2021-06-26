@@ -14,10 +14,11 @@ Fork installation options from a subjective easiest to harder:
   * Uninstall openpilot and enter a custom URL of Shane's Fork Installer to install.
     * Example
       * Target Repository: https://github.com/ErichMoraga/openpilot / Target Branch: 060
-      * At Custom Software (Advanced), enter `https://smiskol.com/fork/ErichMoraga/060` for the installer link.
+      * At Custom Software (Advanced), instead of `https://openpilot.comma.ai` enter `https://smiskol.com/fork/ErichMoraga/060` for the installer link.
   * Assumes the repository name is `openpilot` on GitHub. 
   * No SSH, no software, and no computer is needed.
-  * Takes a long time to recompile non-precompiled forks or branches.
+  * Takes a long time to recompile non-precompiled forks or branches when switching.
+  * Uninstalling as part of the installation wipes settings. The upside is you can look at this as starting with a clean slate.
 * Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
   * Requires SSH-ing and setup.
   * Maintained

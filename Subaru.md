@@ -78,8 +78,8 @@ Drives
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
 | Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         | FPv1 same as Impreza, requires FPv2 |
-| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, ACC disengage on gas press does not work |
-| Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | harness pin swap, new can network architecture (eg Throttle on both can0 and can1). ACC disengage on gas press does not work |
+| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
+| Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
 | Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         | one user with vehicle parameter identification failed error, may need tuning |
 
 WIP models support is incomplete and untested

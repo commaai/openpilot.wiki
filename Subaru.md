@@ -29,10 +29,12 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Forester 2017-18              | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Legacy 2015-18                | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         | 
 
 ## Global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
+| Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Crosstrek 2020                | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Impreza 2020-21               | EyeSight          | Stock            | 0mph               | 0mph         |
 
@@ -80,7 +82,6 @@ Drives
 | Subaru    | Ascent 2020                   | EyeSight          | Stock            | 0mph               | 0mph         | FPv1 same as Impreza, requires FPv2 |
 | Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
 | Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
-| Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         | one user with vehicle parameter identification failed error, may need tuning |
 
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-PR-test

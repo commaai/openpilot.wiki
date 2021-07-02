@@ -33,6 +33,8 @@ Table of Contents
 
 # Beginner
 
+NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](https://github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork)
+
 ## Option 1 - Putty SSH Client
 
 (✨ Instructions are updated for 0.8.3+)

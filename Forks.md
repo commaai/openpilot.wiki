@@ -11,7 +11,7 @@ openpilot [forks](https://en.wikipedia.org/wiki/Fork_(software_development)) are
 Fork installation options from a subjective easiest to harder:
 
 ### Shane's Fork Installer at https://smiskol.com/fork/
-  * Quick Usage: Uninstall openpilot in settings and enter a custom URL of Shane's Fork Installer to install.
+  * Quick Usage: "Uninstall openpilot" in ⚙️ Settings and enter a custom URL of Shane's Fork Installer to install.
     * Example
       * Target Repository: https://github.com/ErichMoraga/openpilot / Target Branch: 060
       * At installation where you choose "Custom Software (Advanced)", instead of `https://openpilot.comma.ai` enter `https://smiskol.com/fork/ErichMoraga/060` for the installer link. Do you see where `ErichMoraga` and `060` come from in making that installer link?

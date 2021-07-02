@@ -33,7 +33,7 @@ Table of Contents
 
 # Beginner
 
-NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](https://github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork)
+NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](https://github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork) especially as a beginner. Of course, deeper debugging and whatnot usually eventually requires SSH access setup which the fork installer won't help with.
 
 ## Option 1 - Putty SSH Client
 

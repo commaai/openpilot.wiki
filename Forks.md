@@ -25,6 +25,8 @@ Fork installation options from a subjective easiest to harder:
   * Maintained
 ### [JFrux's guide for installing forks](https://medium.com/@jfrux/comma-eon-installing-a-fork-of-openpilot-5c2b5c134b4b).
   * Kind of old and neglected. JFrux has been MIA from the comma.ai community for a long time.
+  * Stuff is broken like SSH now requiring GitHub accounts and keys and Workbench being broken.
+  * Currently broken but still ranks really highly on search engines beating this page down. That's not a good thing. But you're here. That's good.
   * Still a reference for those wishing to run bare Git commands.
 
 If you just want something to help you SSH into your device, check out [Utilities for Developers](https://github.com/commaai/openpilot/wiki/Utilities-for-developers)

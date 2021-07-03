@@ -19,6 +19,7 @@ Fork installation options from a subjective easiest to harder:
   * No SSH, no terminal, no software, and no computer is needed.
   * Takes a long time to recompile non-precompiled forks or branches when switching.
   * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
+  * Black screen or unbootable fork? See https://youtu.be/0MPv_hSH3hk?t=233 and reset from recovery.
   * If you're a developer, you should look at the other options below.
 ### Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
   * Requires SSH-ing and setup.

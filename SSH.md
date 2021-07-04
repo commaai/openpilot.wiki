@@ -6,7 +6,7 @@
 
 # Before You Start
 
-1. You need a GitHub account. Make one.
+1. You need a GitHub account. Make one if you don't already have one.
 2. Enable SSH on your comma two: `Settings -> Network -> Enable SSH`
 
 Once that's done, pick an entry below to follow.

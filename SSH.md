@@ -8,8 +8,7 @@
 
 1. You need a GitHub account. Make one.
 2. Enable SSH on your comma two: `Settings -> Network -> Enable SSH`
-3. Enter a GitHub username for SSH: `Settings -> Network -> SSH Keys` (hit `Remove` and then `Add` if needed).  This enables SSH to the comma two via a private key corresponding to any public key saved in your GitHub settings.
-4. Follow the steps [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
+
 
 Table of Contents
 =================
@@ -115,6 +114,14 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh root@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
+
+## Option 3 - Github's official instructions
+
+If nothing above works, perhaps instructions based more from GitHub's official documentation may work. They certainly got paid a lot more than the person(s) writing this page.
+
+1. Follow the steps [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
+4. Enter a GitHub username for SSH: `Settings -> Network -> SSH Keys` (hit `Remove` and then `Add` if needed).  This enables SSH to the comma two via a private key corresponding to any public key saved in your GitHub settings.
+
 
 # Advanced
 This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](https://github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).

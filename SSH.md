@@ -66,18 +66,15 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 
 1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
    * You can copy and paste commands from this document by copying, and then "right-clicking" on the PowerShell window to "paste". Try _copying_ and running this command: `echo hello`. The PowerShell window should print out "hello".
-2. Ensure you have a SSH key in the native Windows environment on this Windows machine that is added to GitHub. Choose the quote that best describes your situation and follow the steps:
-   * "I already have a SSH key generated on this machine with OpenSSH from native Windows added to GitHub!"
-      * That's great! Go to the `ssh -T git@github.com` check step and make sure that works. If that doesn't work, follow the "I've never setup" instructions.
-   * "I've never setup and generated a SSH key on this machine with OpenSSH from native Windows and added it to GitHub."
-      1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Enter.
+2. You'll need to have an SSH key on your Mac that is added to GitHub to proceed.  For instructions on how to create a key and upload it to GitHub, please follow these steps.  If you have already created a key and uploaded it to GitHub, skip to the next step.
+   1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Enter.
          * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
-      2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
+   2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
          * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.
-      3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
+   3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
-      * If you do not get this message, do/redo "I've never setup" instructions.
+      * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
 4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
 5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.

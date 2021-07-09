@@ -33,7 +33,7 @@ Fork installation options from a subjective easiest to harder:
 If you just want something to help you SSH into your device, check out [Utilities for Developers](https://github.com/commaai/openpilot/wiki/Utilities-for-developers)
 
 
-Owner         | Link                                                                | Description
+Owner(s)       | Link                                                                | Description
 ------------- | ------------------------------------------------------------------- | -----------------------
 @spektor56        | [spektor56](https://github.com/spektor56/openpilot)                 | For Honda vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.
 @kegman       | [kegman](https://github.com/kegman/openpilot)                       | Largely supports Honda. Has many various customization options.

@@ -47,7 +47,7 @@ Owner         | Link                                                            
 @mlp              | [martinl](https://github.com/martinl/openpilot)                     | Subaru (In progress PR supporting both Global and Pre-Global models).
 @afa              | [Afa](https://github.com/Rming/openpilot)                          | Honda fork for Chinese users who like customization
 @Ponzu       | [Ponzu07](https://github.com/ponzu07/openpilot)                       | Japanese?
-@LexusRXopenpilotUG (org) <br/> -> @nelsonchen  <br> -> @sumedhekaru | [LexusRXopenpilotUG](https://github.com/LexusRXopenpilotUG/openpilot)     | Un-upstreamable auto-generated patch of comma branches and some community forks for Lexus RX longitudinal users to allow lower highway RPMs, quieter rides, and higher mileage.
+@LexusRXopenpilotUG (org) <br/> -> @nelsonchen  <br> -> @sumedhekaru | [LexusRXopenpilotUG](https://github.com/LexusRXopenpilotUG/openpilot)     | Un-upstreamable daily auto-generated patch of comma branches and some community forks for Lexus RX longitudinal users to allow lower highway RPMs, quieter rides, and higher mileage.
 
 # Development
 

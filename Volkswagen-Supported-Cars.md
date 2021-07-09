@@ -37,8 +37,8 @@ For vehicles without factory Lane Assist, a custom harness (Dream Harness - inte
 	- **Golf GTI**
 	- Golf **Sportsvan** / SV
 	- **Golf R**
-- 2019-current Volkswagen **Jetta**(except GLI) and **Sagitar**(Mk7) 
-	- _The GLI variant is architecturally compatible, but factory ACC appears unavailable (thanks for nothing VW)_
+- 2019-current Volkswagen **Jetta** and **Sagitar**(Mk7) 
+	- _**Jetta GLI** MY 2021 is compatible, earlier years did not have factory ACC/LKA
 - 2015-current B8 Volkswagen **Passat** 
 	- _This is NOT the Passat currently available in North America, which is based on the currently unsupported NMS platform_
 - 2015-current Mk2 Volkswagen **Touran** 

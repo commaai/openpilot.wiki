@@ -22,10 +22,11 @@ Fork installation options from a subjective easiest to harder:
   * Black screen or unbootable fork? See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery.
   * If you're a developer, you should look at the other options below.
 ### Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
-  * Requires SSH-ing and setup.
+  * Requires [SSH-ing][ssh] and setup.
+  * Requires some knowledge of Linux shell behavior.
   * Maintained
 ### [JFrux's guide for installing forks](https://medium.com/@jfrux/comma-eon-installing-a-fork-of-openpilot-5c2b5c134b4b).
-  * Kind of old and neglected. JFrux has been MIA from the comma.ai community for a long time.
+  * Kind of old and neglected. JFrux has been MIA from the comma.ai and openpilot communities for a long time.
   * Stuff is broken like SSH now requiring GitHub accounts and keys and Workbench being broken.
   * Currently broken but still ranks really highly on search engines beating this page down. That's not a good thing. But you're here. That's good.
   * Still a reference for those wishing to run bare Git commands.
@@ -129,3 +130,5 @@ example). Or you can edit a file you want to change in the first place.
 
   To push to your fork:
   - `git push -u origin` - This will push the fork's branch you just pulled and checked out to your own fork with the name `ANY_NAME_FOR_BRANCH` by default.
+
+[ssh]: https://github.com/commaai/openpilot/wiki/SSH

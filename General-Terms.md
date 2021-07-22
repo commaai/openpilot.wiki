@@ -57,6 +57,7 @@ ping pong | | 	An undesired behavior where the vehicle sways from one side of th
 wobble | | Similar to ping pong, but where the vehicle drives mostly centered in the lane but sways slightly from side to side. Primarily due to improper tuning of the steering control system, influence from wind, or poor lane/path perception due to rain, dirt, and/or debris on the vehicles windshield.
 Traffic-sign recognition | TSR | A system by which a vehicle is able to recognize the traffic signs put on the road e.g. "speed limit" or "children" or "turn ahead".
 Stop and Go | SnG | The ability for the car to be brought to a standstill and then resume driving without needing to disengage or reengage OpenPilot.
+Vision Only Adaptive Cruise Control | VOACC | The exclusive use of cameras instead of radar to provide adaptive cruise control functions.
 
 # automotive terms
 

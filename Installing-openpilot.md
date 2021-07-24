@@ -31,7 +31,7 @@ If you selected the "Dashcam" software during setup you can uninstall with the f
 1. Click on the settings icon (the gear in the top left of the homescreen)
 2. Click "Developer" on the right (will say "Dashcam vX.X.X)
 3. Scroll down to "Uninstall Dashcam" 
-  * If the option is grayed out or unavailable, shut off your car. 
+   * If the option is grayed out or unavailable, shut off your car. 
 4. When prompted with a confirmation of uninstalling click, "Uninstall"
 5. The device will reboot and uninstall the dashcam software. 
 6. Once finished it will return to the device's initial state. You can now install other software through the setup. 

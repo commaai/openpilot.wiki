@@ -48,15 +48,21 @@ This has not been explored very much yet. Theoretically, you could retrofit ACC 
 [To change the fork etc. you need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)
  
 ### Comma 2/Black Panda+Leeco based Eon 
-If you are integrated at the camera, just run stock.
+#### Camera Integration ####
 
-> If you are integrated at the Gateway(J533) you have to use the FPV2-temp branch for now. Enter the following URL during the installation process:
-https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp
+If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.
+
+#### Gateway Integration ####
+
+If you are integrated at the Gateway(J533), use the `mqb-fpv2-temp` branch for now.
+
+Enter the following URL during the installation process:
+`https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp`
+
 Or do it manually after installing stock:
-`cd /data/ && \
-mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && \
-git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && \
-reboot`
+`cd /data/ && mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && reboot`
+
+#### Unrecognized Vehicle ####
 
 If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
 Be sure to open a pull request, or share it in the discord vw channel and it will be taken care of. 

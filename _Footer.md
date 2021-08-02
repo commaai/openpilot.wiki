@@ -1,1 +1,1 @@
-Make driving chill. [Buy comma two with car harness today!](https://comma.ai/shop/products/comma-two-devkit)
+Make driving chill. [Buy comma three with car harness today!](https://comma.ai/shop/products/three)

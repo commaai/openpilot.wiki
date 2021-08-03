@@ -1,4 +1,4 @@
-![Comma3 Image](https://user-images.githubusercontent.com/37757984/81886963-eaf4f380-9552-11ea-9206-164dcec6374c.jpeg)
+![Comma3 Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
 
 ## Hardware specs
 * 845 SOM from https://www.thundercomm.com/app_en/product/1529761023999618

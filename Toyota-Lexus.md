@@ -61,9 +61,9 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
   * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key. 
 * 2021+ LS500H
 
-Follow the issue below for more info or visit the Discord and search "ECU Security":
+Follow the discussion below for more info or visit the Discord and search "ECU Security":
 
-https://github.com/commaai/openpilot/issues/2103
+https://github.com/commaai/openpilot/discussions/19932
 
 There is also an open bounty for support. Please see the workbook/spreadsheet for more information:
 

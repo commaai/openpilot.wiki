@@ -2,6 +2,10 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
+
+# Using plotjuggler
+Using plotjugler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found at https://youtu.be/DgcMeTpHZnE
+
 # Lateral Tuning
 
 ### INDI tuning strategy

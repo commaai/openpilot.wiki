@@ -7,7 +7,7 @@
 * Samsung 980 Evo NVME SSD 256GB or 1TB
 * 2160x1080 OLED front display
 * New integrated panda
-* 25-30C/45-55F/25-30K cooler temperatures
+* 25-30C/45-55F/25-30K cooler temperatures than Comma 2
 * Custom hardware design
 * DisplayPort
 

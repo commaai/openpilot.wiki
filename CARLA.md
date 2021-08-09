@@ -6,7 +6,7 @@ Run openpilot in the driving simulator world [CARLA](http://carla.org/).
 
 ## Install Drivers and Software
 
-### Download and Install Ubunutu
+### Download and Install Ubuntu
 
 https://ubuntu.com/download/desktop
 

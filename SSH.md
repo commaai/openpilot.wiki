@@ -4,6 +4,8 @@
 
 **NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is partially outdated for 0.8.3 and is in the process of being updated.
 
+**NOTE**: the C3 uses a username of 'comma' and no longer uses a username of 'root'
+
 # Before You Start
 
 1. You need a GitHub account. Make one if you don't already have one.

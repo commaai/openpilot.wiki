@@ -11,6 +11,7 @@ openpilot [forks](https://en.wikipedia.org/wiki/Fork_(software_development)) are
 Fork installation options from a subjective easiest to harder:
 
 ### Shane's Fork Installer at https://smiskol.com/fork/
+  * **This does not work for the Comma 3 at the moment.** Please follow https://github.com/sshane/openpilot-installer-generator/issues/6
   * Quick Usage: "Uninstall openpilot" in ⚙️ Settings and enter a custom URL of Shane's Fork Installer to install.
     * Example
       * Target Repository: https://github.com/some_fork_maintainer_username/openpilot / Target Branch: some_git_branch_name

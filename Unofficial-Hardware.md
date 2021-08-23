@@ -44,7 +44,7 @@ Typically used for customizing an EON case or creating an EON device from scratc
 
 # Batteryless
 The Lithium batteries in Eons cannot handle the heat of being left in an un-cooled windshield. They can expand and even explode if left in the summer heat. They also, of course, wear out.
-### Problems:
+## Problems:
 1. The EON needs to know it has a battery to even try to boot.\
   The internal software of the phone needs to see that a battery exists. In the case of a OnePlus3T, it just needs to see a voltage between 4.35 and 2.9V from the battery wire. 
 1. The Eon requires large spikes of power that most USB chargers (including the white/grey panda) can't provide.\
@@ -52,7 +52,8 @@ The Lithium batteries in Eons cannot handle the heat of being left in an un-cool
   In the case of USB, the voltage is 5 Volts. The default USB specification sets the default current to only 500ma (500 miliamps, or 1/2 of an amp.)That is not nearly enough to run an Eon. Measurements show that the eon requires a pretty constant power of over 3 Watts, and it occasionally spikes to over 10 watts. So basic usb chargers that only output 2.5W won't be able to power the Eon. Even more advanced chargers that can output more current (amps) require the device to send them a special signal to ensure it's okay to use so much.\
   On top of that constant 3 Watts, the Eon occasionally requires large spikes of power that can't be provided by most all chargers (including the white/grey Panda.) The lithium batteries in cell phones solve this because they can provide a large amount of current for small periods of time. So any time there is a big spike that USB can't handle, it's easily provided by the battery.\
 When the Eon doesn't get the amount of current it needs, it simply reboots.
-## 2 Solutions:
+
+## Solutions:
 The community has come up with two ways to deal with these issues.
 1. Use a DC-to-DC converter (a.k.a. a "buck converter") to take the 5V USB provides and convert it to 4.3V at the battery terminal to fool the phone into thinking it has a battery. This solves the booting issue, but can still have problems with the power spikes, since most dc-dc converters can't handle the additional current.
 1. Supercapacitors. They can store and release huge amounts of current even quicker than a battery, but they have much smaller total storage. So you can connect supercapacitors to the battery leads, and as long as you get enough current from the USB to run the EON, the supercapacitors will have enough extra charge to handle the spikes. Conveniently, the OnePlus3T automatically charges the supercapacitors as if they were just batteries. They also provide a voltage that tells the Eon that it has a battery, so it allows it to boot.
@@ -63,7 +64,7 @@ Supercapacitors and DC-to-DC converters can also handle the extreme heat of a ca
 <details>
 <summary>Replace battery with DC-to-DC converter</summary>
 
-#### Buck Converter Installation
+### Buck Converter Installation
 
 _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting**_
 
@@ -79,9 +80,8 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 <details>
 <summary>Replace battery with Supercapacitors</summary>
 
-
-#### This method is for the OnePlus 3T EON - not tested on LeEco
-#### Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus3T seems to handle this situation well without modification.  
+**This method is for the OnePlus 3T EON - not tested on LeEco**
+Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.  
 
 1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](https://www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
     1. Part number: HV0830-2R7605-R
@@ -111,44 +111,52 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 
 ### Pre-requisites
 
-You will need **ADB and fastboot** to unlock your bootloader and flash the OS.
+You will need `platform-tools`, `eon-neos repo` and `python3` to unlock your bootloader and flash the OS.
 
-- Windows: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> . Extract to folder where you will use these programs in CMD.
-- Linux: `sudo apt-get install android-sdk-tools-platform -y` or your distro equivalent.
-
-If your Oneplus 3T is running Oxygen OS 9.0.x, you will have to rollback to OOS 5.0.x or earlier to avoid issues. You can do this by:
-
-- Using MSM Tool on windows. You have will need proper device drivers (QDLoader) to recognize phone's Qualcomm download mode. I recommend this because you can't go wrong.
-  - Install device driver's with this guide: <https://forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306>
-    - **DO NOT PERFORM STEP 1b, 2, 7, 8, AND 9**. We are using firmware in next bullet to rollback.
-    - Recent windows appears to recognize this mode and installs QDLoader driver automatically. You can check by booting phone into this Qualcomm Download mode (further down / someone do hyperlink shortcut) and see if device manager has QDLoader driver. If it's unrecognized, go ahead with instructions.
-  - Download this: <https://www.androidfilehost.com/?fid=11410963190603910547> (OOS 5.0.8) and extract.
-- Flashing package with older firmware via TWRP. Fill this in.
-
-You will need **eon-neos repo** and **python 3**, this should do the majority of your work!
-
+- platform-tools
+	- Windows: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> and extract.
+	- Linux: `sudo apt-get install android-sdk-tools-platform -y` or your distro equivalent.
 - python3
-  - Windows: <https://www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
+  - Older Version of Windows: <https://www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
+  - If you're running Windows 10 May 2019 (version 1903) of newer, type `python3` in Command Prompt and it will redirect you to Python installation page within Microsoft Store.
   - Linux: `sudo apt install python3` or distro equivalent.
 - eon-neos: <https://github.com/commaai/eon-neos/archive/master.zip> and extract it.
 
-### Device-specific
+### Preparation
 
 #### Oneplus 3T
+##### Modifying update.json
+openpilot 0.8.3 dropped the support for EON (OnePlus 3T), therefore openpilot **0.8.2** is the last supported version for OnePlus 3T. Installing the latest version of NEOS as-is will result in bootlooping into bootloader. If you're planning to use EON (OnePlus 3T), modifying the `update.json` file to fetch the older OTA file is **required**.
 
-MSM Tool Method (This will relock bootloader):
+Open `eon-neos-master` folder and find `update.json` file. Replace the contents with following:
 
-  1. Hold your power button for 40 seconds.
-  2. Once it is off, hold volume up for 10 seconds and plug phone in.
-    - You should see it recognize it as 'QDLoader' or 'Qualcomm 9008' and not 'Unknown devices' plus 'QHUSB_BULK'. Otherwise, you installed drivers wrong or havent.
-  3. Launch MSMTool executable in extracted folder and press start.
-  4. Once it finishes (goes green), it should restart. Otherwise, disconnect and boot into system.
+    {
+      "ota_url": "https://commadist.azureedge.net/neosupdate/ota-signed-827a2324b19e5ff45ec3553b8f73afa3ac8b9fafa3415df6e93926733deaa07c.zip",
+      "ota_hash": "827a2324b19e5ff45ec3553b8f73afa3ac8b9fafa3415df6e93926733deaa07c",
+      "recovery_url": "https://commadist.azureedge.net/neosupdate/recovery-db31ffe79dfd60be966fba6d1525a5081a920062b883644dc8f5734bcc6806bb.img",
+      "recovery_len": 15926572,
+      "recovery_hash": "db31ffe79dfd60be966fba6d1525a5081a920062b883644dc8f5734bcc6806bb"
+    }
 
-TWRP Method:
+##### Rollback to OxygenOS 5.0.8
+If your Oneplus 3T is running OxygenOS 9.0.x (which at this point it likely is), you will have to rollback to OxygenOS 5.0.8 or earlier to avoid issues. You can do this by:
 
-  1. Fill me in.
+- Using MSM Tool on windows
+  1. Turn your device off. If it's unresponsive, hold the power button for 40 seconds.
+  2. Once it's off, hold Volume Up while plugging the phone to computer.
+  3. If Device Manager recognizes the device as `QDLoader` or `Qualcomm 9008`, It means you're running a recent version of Windows and installed the necessary drivers automatically.
+  4.  If `Unknown devices` or `QHUSB_BULK`, you need to install drivers with [this guide](https://forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306). (Step 1-1, 5, 6)
+  6. Download [OxygenOS 5.0.8 Unbrick Image](https://www.androidfilehost.com/?fid=11410963190603910547) and extract.
+  7. Launch MSMTool executable in extracted folder and press start.
+  8. Once it finishes (goes green), it should restart. Otherwise, disconnect and boot into system.
 
-### Unlocking phone
+- Flashing package with older firmware via TWRP. 
+	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](https://forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/). 
+	- Dropbox: https://www.dropbox.com/sh/5hewkxyl1nm767h/AAD5dPL64kPB5jmGp6Id6CHQa?dl=0
+	- MEGA: https://mega.nz/folder/GvwRRAQb#TI94QsrN6nwDuWH6fKQAAw/folder/LuYDVSKL
+	- Download **OnePlus 3T 5.0.8 image** and flash it from the recovery (TWRP or other custom recovery is needed in advance)
+
+### Unlocking bootloader
 
 Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock bootloader after installing NEOS to save your precious bootloader warning seconds.
 
@@ -161,7 +169,7 @@ Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock 
   5. Enable 'OEM unlocking' and 'Advanced Reboots'.
   6. Hold power button. Press restart then bootloader.
   7. Plug your phone in and use fastboot.
-    - On windows, go to folder you extracted and open CMD. use 'fastboot.exe'
+   - On windows, go to folder you extracted and open CMD. use 'fastboot.exe'
     - On linux, fastboot is avaliable in terminal.
   8. Check if phone is properly connected by typing 'fastboot devices'. It should appear and show connection as 'fastboot'.
   9. (Warning: will clear data.) Type 'fastboot oem unlock' and say yes to prompts. Your phone will clear data and reboot.
@@ -171,19 +179,19 @@ Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock 
 - Fill me in.
 
 ### Installation
-You will use eon-neos repo to download and install NEOS OS. **DO NOT DISCONNECT THE DEVICE!**
 
 Windows:
-
-  1. Open powershell and run `python download.py`.
-  2. Put your Eon into fastboot mode by turning off your Eon, then holding volume down + power (comma two, eon gold), or volume up + power (eon).
-  3. Run flash.ps1 (right click, run with powershell).
+  1. Open powershell in the `eon-neos-master` directory.
+  3. Run `python download.py`.
+  4. Put your Eon into fastboot mode by turning off your Eon, then holding **volume down + power** (comma two, EON Gold, LePro 3), or **volume up + power** (EON, OnePlus 3T).
+  5. Run `flash.ps1` (right click, run with powershell).
   
 Linux/OS X:
   1. Open a terminal.
   2. Run `./download.py`
   3. Put your Eon into fastboot mode by turning off your Eon, then holding volume down + power (comma two, eon gold), or volume up + power (eon).
   4. Run `./flash.sh`
+  5. Alternatively, if you 
 
 Success! With NEOS OS installed, you are ready to install OpenPilot.
 
@@ -209,7 +217,7 @@ Flashing Notes from @Ari
 > Then I flashed this unbrick image
 > https://androidfilehost.com/?fid=11410963190603910547
 > Booted into android 8, enabled oem unlock and unlocked the bootloader again. After it finished booting into android, > I went back to the bootloader and flashed the system and boot images extracted from this OTA zip
-> https://commadist.azureedge.net/neosupdate/ota-signed-> c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
+> https://commadist.azureedge.net/neosupdate/ota-signed-c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
 > Then I ran fastboot format userdata (because neos doesn't support encrypted data partition from Oxygen OS) and then I rebooted into neos and wifi was working again
 
 </details>
@@ -222,3 +230,4 @@ Flashing Notes from @Ari
 
 * [Smart DSU/SDSU](https://github.com/commaai/openpilot/wiki/Smart-DSU)
 * [Zorro Steering Sensor](https://github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor)
+

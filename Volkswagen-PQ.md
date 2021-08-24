@@ -67,14 +67,15 @@ ACC was not factory fitted to Golf Mk5 and Mk6.
 
 EPB retrofit - it should be able to retrofit EPB to at least Golf Mk6. Following are the parts needed for a Golf Mk6 1.2 TSI DSG:
 
-* MK60EC1 H46 ABC pump (1K0907379BM)
-* EPB ECU (56D907801A) - from Chinese VW Magotan
-* EPB button (5GG927225)
-* Golf Mk7 rear brake calipers (8v0615423 + 8v0615424)
+* MK60EC1 H46 ABC pump (1K0 907 379BM)
+* EPB ECU (56D 907 801A) - from Chinese VW Magotan
+* EPB button (5GG 927 225)
+* EPB button for Sharan (7N0 927 225 B XSJ). Works if wired correctly. Easier to build away.
+* Golf Mk7 rear brake calipers (8v0 615 423 + 8v0 615 424)
 * following may also be needed (depends on your brake disc dimensions etc.):
-    * rear brake discs 272 mm (1K0615601AA)
-    * front calipers (8v0615124 + 8v0615123)
-    * front discs 312 mm (1K0615301AA)
+    * rear brake discs 272 mm (1K0 615 601AA)
+    * front calipers (8v0 615 124 + 8v0 615 123)
+    * front discs 312 mm (1K0 615 301AA)
       * Note: Golf Estate | Jetta Sportwagen Mk6 does not need modification to front brakes. Only rear.
 
 Here you can find the wiring schemes to make the harness required for EPB:  

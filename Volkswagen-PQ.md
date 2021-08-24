@@ -47,7 +47,9 @@ The ABS can brake if it can be coded for ACC (Byte16-Bit5 set to 0) and coding i
 
 Currently, there is no braking below 15 km/h with MK60EC1 H31+ pump. 
 
-The MK60EC1 H46 pump which supports EPB does allow braking till 0 IF a EPB system has been retrofitted and the proper coding has been done.  
+The MK60EC1 H46 pump which supports EPB does allow braking till 0 IF a EPB system has been retrofitted and the proper coding has been done.
+Aswell the pump must be flashed to BS FW.  
+  
 Coding needed:  
 Byte 16 bit 5 to 0; Allow listening to mMotor_Bremse message,  
 Byte 18 bit 2 to 1; Follow 2 Stop activation,  

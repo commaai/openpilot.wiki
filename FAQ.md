@@ -124,7 +124,7 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 > Videos are saved on your device until additional room is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the Comma 2, this results storage for  around 12 hours of segments.  The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded.
 
 ### What are the infrared emitter specifications, and are they safe?
-> The IR LEDs emit near 850 nm, and combined are rated for 3 Watts continuous but limited to 1.5 W in software. Assuming 75 degree spread at 70 cm distance, the intensity is [0.16 mW/cm^2](https://www.wolframalpha.com/input/?i=1.5W+%2F+%28pi*%28tan%2875%2F2+degrees%29*0.7m%29%5E2%29+to+mW%2Fcm%5E2). A recommended continuous exposure limit to avoid thermal injury is [< 10 mW/cm^2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3116568/)
+> The 850 nm IR LEDs are, combined, rated for 3 Watts continuous but limited to 1.5 W in software. Assuming a 75 degree spread at 70 cm distance, the intensity is [0.16 mW/cm^2](https://www.wolframalpha.com/input/?i=1.5W+%2F+%28pi*%28tan%2875%2F2+degrees%29*0.7m%29%5E2%29+to+mW%2Fcm%5E2). To avoid thermal injury, a recommended continuous exposure limit is [< 10 mW/cm^2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3116568/).
 
 # comma prime
 

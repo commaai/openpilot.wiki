@@ -22,7 +22,7 @@ TIS2Web | Techline Information System | [ACDelco site](https://www.acdelcotds.co
 
 # Vehicle Requirements
 
-Most GM 2016-2020 vehicles with ACC, LKA. The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is KSG.
+The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is `KSG`. Most GM 2016-2020 vehicles with ACC, LKA can be supported. 
  
 Radar is behind flat Chevy logo:
 

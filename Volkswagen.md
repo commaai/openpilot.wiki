@@ -20,23 +20,27 @@ See [Volkswagen Supported Cars](https://github.com/commaai/openpilot/wiki/Volksw
 Vehicles on the PQ platform (2005-2014) should check out the [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
 
 # Integration into VAG MQB vehicles
-Purchasing the comma two (c2) is the easiest way to get started. 
+Purchasing the comma two (c2) or comma three (c3) is the easiest way to get started. 
 
 
-The comma two relay box connects to the vehicle through the _Driver Assistance Systems Front Camera R242_ (the LKAS camera at the top center of the front windscreen). Vehicles without LKAS will not have an R242 and will be connected to the _Data Bus on Board Diagnostic Interface J533_ Gateway, located underneath the dash.  
+The comma relay box 'harness box' connects to the vehicle through the _Driver Assistance Systems Front Camera R242_ (the LKAS camera at the top center of the front windscreen). Vehicles without LKAS (Lane Assist) will not have an R242 and will be connected to the _Data Bus on Board Diagnostic Interface J533_ Gateway, located underneath the dash, normally above the brake pedal on MQB vehicles.  
 
 ###  If your car has Lane Keep & Adaptive Cruise Control
 You will for now integrate at the R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) with the MQB Development Harness. The harness comes with the relay box that you will need. 
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) or a [comma three DevKit](https://comma.ai/shop/products/three) with the MQB Development Harness. The harness comes with the relay box 'harness box' that you will need. 
 <sub><sup>(VW Golf and MQB development car harness's are the same)</sup></sub>
 
-This will take up your OBD2 port and wont allow longitudinal control through Openpilot in the future. If either isn't to your liking, you can just use a J533 harness.
+This will take up your OBD2 port and will not allow longitudinal control through Openpilot in the future. If either isn't to your liking, you can just use a J533 harness.
 
-### If your car only has Adaptive Cruise Control
+### If your car only has Adaptive Cruise Control (ACC)
 You will integrate at the J533 gateway since there is no R242 camera. 
-You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit), a [VAG J533 Harness](https://github.com/commaai/openpilot/wiki/VW-J533-%28Gateway%29-Cable), and a Comma Relay. Comma does not make J533 Harnesses, so you will have to [make your own](https://github.com/commaai/openpilot/wiki/VW-J533-%28Gateway%29-Cable).
+You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) or a [comma three DevKit](https://comma.ai/shop/products/three), and a VAG J533 Harness now sold by comma as the 'VW J533 Development' Car Harness. The harness comes with the relay box 'harness box' that you will need.
 
-Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS using VCDS/Carista/OBDEleven or VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS).
+You will also need a suitable 3m (10ft) long USB C 3.1 Gen 2 cable. Standard USB C cables will not work as the required [pins](https://github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf) are not present.
+
+You can also [make your own](https://github.com/commaai/openpilot/wiki/VW-J533-%28Gateway%29-Cable) J533 Harness.
+
+Additionally, you must recode the steering rack and instrument cluster to make the car believe it has LKAS using VCDS/Carista/OBDEleven or VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](https://www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS). Module 17 coding is optional.
 
 [step by step guide for installing openpilot in a MK7 Golf](https://github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
 
@@ -46,6 +50,26 @@ This has not been explored very much yet. Theoretically, you could retrofit ACC 
 
 # Software
 [To change the fork etc. you need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)
+
+### Comma 3 (Three) 
+#### Camera Integration ####
+
+If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.
+
+#### Gateway Integration ####
+
+If you are integrated at the Gateway(J533), use the `mqb-fpv2-temp` branch for now.
+
+Enter the following URL during the installation process:
+`https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp`
+
+Or do it manually via [SSH](https://github.com/commaai/openpilot/wiki/SSH) after installing stock:
+`cd /data && rm -rf openpilot && git clone https://github.com/jyoung8607/openpilot -b mqb-fpv2-temp --recurse-submodules --depth 1 && sudo reboot`
+
+#### Unrecognized Vehicle ####
+
+If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
+Be sure to open a pull request, or share it in the discord vw channel and it will be taken care of. 
  
 ### Comma 2/Black Panda+Leeco based Eon 
 #### Camera Integration ####
@@ -59,7 +83,7 @@ If you are integrated at the Gateway(J533), use the `mqb-fpv2-temp` branch for n
 Enter the following URL during the installation process:
 `https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp`
 
-Or do it manually after installing stock:
+Or do it manually via [SSH](https://github.com/commaai/openpilot/wiki/SSH) after installing stock:
 `cd /data/ && mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && reboot`
 
 #### Unrecognized Vehicle ####

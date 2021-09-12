@@ -59,6 +59,7 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
 * 2021+ Sienna
 * (EUDM/JDM/MXDM) 2021+ Yaris GR
   * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key. 
+* 2022+ Corolla Cross
 * 2021+ LS500H
 
 Follow the discussion below for more info such as a timeline of events so far or visit the Discord and search "ECU Security":

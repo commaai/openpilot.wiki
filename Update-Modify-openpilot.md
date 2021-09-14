@@ -53,7 +53,7 @@ Factory Reset can also be done through "Uninstall Openpilot" in Settings but `ma
 1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH). 
 2. Then you need to run the following command:
  
-This command will replace whatever version of openpilot you are currently running with the `master-ci` branch. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
+This command will replace whatever version of openpilot you are currently running with version `v0.7.6`. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
 
 `cd /data && rm -rf openpilot && git clone -b v0.7.6 https://github.com/commaai/openpilot && reboot`
 
@@ -82,6 +82,11 @@ If you want to test out your own modified code, create a fork of the main repo a
   * `reboot` to start build
 * `devel`
 * `devel-staging`
+* `<version_number>` - release version (tag) (e.g. `v0.8.7`, `v0.7.3`).  Use this to downgrade to an older release version, should not need to be built on the device
+  * `git checkout v0.8.7`
+    * If the checkout aborts due to overwrites, first deinitialize the modules then run `checkout`
+    * `git submodule deinit --all -f`
+  * `reboot` needed if `<version_number>` uses older version of OS (will prompt for OS update on device after reboot)
 
 ### 3. (Optional) Monitor build process after reboot
 For branches that need to be built, you can monitoring the building process by SSH'ing into your comma right after reboot and typing `tmux a`

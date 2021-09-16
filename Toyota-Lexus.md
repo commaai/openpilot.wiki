@@ -52,7 +52,7 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 There is a new `STEERING_LKA` message and more in some new Toyotas that is used that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude. 
 
-Known vehicles with Toyota ECU Security Key which OP does not currently support:
+Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
 
 * 2021+ RAV4 Prime
 * 2021+ Venza
@@ -61,7 +61,7 @@ Known vehicles with Toyota ECU Security Key which OP does not currently support:
   * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key. 
 * (USDM) 2022+ Corolla Cross
   * Not applicable to Thailand.
-* 2021+ LS500H
+* 2022+ Lexus NX
 
 Follow the discussion below for more info such as a timeline of events so far or visit the Discord and search "ECU Security":
 

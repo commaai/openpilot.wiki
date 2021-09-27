@@ -54,10 +54,12 @@ These vehicle-classes should work fine with openpilot, to the best of our inform
 ### SEAT
 - 2012-2013 Mk3 SEAT **León** 
 - 2019-current Mk1 SEAT **Tarraco** 
+- 2019-current SEAT **Mii** / **Mii electric**
 
 ### Škoda 
 - 2019-current Mk1 Škoda **Kamiq** 
 - 2017-current Mk1 Škoda **Karoq** 
+- 2019-current Škoda **Citigo** / **Citigo e iV**
 
 ### Volkswagen
 - 2018-current Mk1 Volkswagen **Arteon**
@@ -78,6 +80,7 @@ These vehicle-classes should work fine with openpilot, to the best of our inform
 	- _In North America, all 2016-2017 Tiguans and the 2018 Tiguan "Limited" are still Mk1 PQ46 Mk1 (see PQ46 below); all other 2018 and all 2019-forward are MQB Mk2_
 - 2018-current Mk1 Volkswagen **Tharu** / **Tarek** 
 	- _Made in China, limited info available, unable to fully verify_
+- 2019-current Volkswagen **Up!** / **e-Up!**
 
 # Long Term Roadmap
 
@@ -108,18 +111,12 @@ All MEB (new electric mass-market platform **ID3,ID4**,...) vehicles, big questi
 ### MQBevo
 All MQBevo vehicles (the** new Golf Mk8 **and all future refreshed MQBs), big question marks here until we see one, but we have cautious optimism.
 
-### NSF
-- All New Small Family (NSF) vehicles, supportability status totally unknown at this time. Contact us if you are interested in testing and you have a legitimate VCDS interface for diagnostics and settings changes.
-	- 2011-current **SEAT Mii** 
-	- 2011-current **Škoda Citigo** 
-	- 2011-current **Volkswagen Up!** 
-
 # Unsupportable
 
 These vehicles either don't have electric power steering, or we don't have a known control channel, or there is no factory option or ability to retrofit the necessary ACC and steering components. Support could be reexamined if new information comes to light, but at this time we have no plans to investigate further.
 - **Volkswagen Touareg** prior to 2018 (hydraulic power steering, lane departure warning only via steering wheel haptic)
 - **Volkswagen Phaeton** (hydraulic power steering, lane departure warning only via steering wheel haptic)
-- **NSF** (New Small Family) supermini models without factory options for ACC or LKAS.
+- **NSF** prior to 2019 (New Small Family) supermini models
 - **Volkswagen Crafter Mk1**(-2017) uses hydraulic power steering. 
 - **Transporter T6** and down use hydraulic power steering. T6.1 might be supportable in the future as it uses electric power steering. 
 

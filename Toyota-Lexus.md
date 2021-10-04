@@ -59,10 +59,10 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2021+ Sienna
 * (EUDM/JDM/MXDM) 2021+ Yaris GR
   * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key. 
-* (USDM) 2022+ Corolla Cross
+* (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)  
   * Not applicable to Thailand.
 * 2021+ Yaris Cross Hybrid
-* 2022+ Lexus NX
+* 2022+ Lexus NX (Speculated from TechInfo lookup)
 
 Follow the discussion below for more info such as a timeline of events so far or visit the Discord and search "ECU Security":
 

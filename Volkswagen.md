@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
+**This brand is community supported. **
 
 # Overview
 Comma AI currently has official support for a number of VAG Vehicles and it's quite easy to add a new one based on the MQB platform. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen on comma.ai Discord.

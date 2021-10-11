@@ -16,9 +16,11 @@ Used for all officially supported makes such as Honda, Toyota, and is also suppo
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 
-## Step 2 : Log into [useradmin](https://my.comma.ai/useradmin)
+## Step 2 : Log into [useradmin](https://my.comma.ai/useradmin) 
 
-Click the most recent drive
+Login to the same account you paired your comma device with.
+
+Click the most recent drive:
 
 ![Screen Shot 2020-06-02 at 11 20 22 AM](https://user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
 
@@ -27,6 +29,7 @@ Click the first segment (segment 0)
 ![Screen Shot 2020-06-02 at 11 20 49 AM](https://user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
 
 ## Step 3 : Find the firmware
+
 In the log dropdown select **carParams**
 
 <img width="216" alt="useradmin-carParams" src="https://user-images.githubusercontent.com/148686/116000203-e4427d80-a5f7-11eb-9d91-64dc6a3440d0.png">

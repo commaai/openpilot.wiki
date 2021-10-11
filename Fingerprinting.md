@@ -16,7 +16,9 @@ Used for all officially supported makes such as Honda, Toyota, and is also suppo
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 
-## Step 2 : Log into [useradmin](https://my.comma.ai/useradmin) 
+## Step 2 : Log into [comma.ai useradmin](https://my.comma.ai/useradmin) 
+
+https://my.comma.ai/useradmin
 
 Login to the same account you paired your comma device with.
 

@@ -10,7 +10,7 @@ Note: [You may want to run and check if the latest, unstable, cutting edge, and 
 
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai and Volkswagen.
 
-🙋: Hey! If you need help, consult your brand's channel at the [comma.ai community discord](discord.comma.ai). Try to at least get to Step 3 on your own though.
+🙋: Hey! If you need help, consult your brand's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though.
 
 ## Step 1 : Record a Drive
 

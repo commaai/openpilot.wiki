@@ -62,6 +62,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)  
   * Not applicable to Thailand.
 * 2021+ Yaris Cross Hybrid
+* 2020+ Yaris Hybrid (Speculated from TechInfo lookup)
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 
 Follow the discussion below for more info such as a timeline of events so far or visit the Discord and search "ECU Security":

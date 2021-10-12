@@ -50,7 +50,7 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 [![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors) 
 [![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount) 
 
-There is a new `STEERING_LKA` message and more in some new Toyotas that is used that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude. 
+There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude.
 
 Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
 
@@ -65,7 +65,12 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2020+ Yaris Hybrid (Speculated from TechInfo lookup)
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 
-Follow the discussion below for more info such as a timeline of events so far or visit the Discord and search "ECU Security":
+Known vehicles ***WITHOUT*** Toyota ECU Security Key on the Forward Recognition Camera, but aren't yet supported by OP:
+
+* 2022 Toyota Camry Hybrid
+* 2022 Toyota Camry
+
+Follow the discussion below for more info such as a timeline of events so far, or visit the Discord and search "ECU Security":
 
 https://github.com/commaai/openpilot/discussions/19932
 

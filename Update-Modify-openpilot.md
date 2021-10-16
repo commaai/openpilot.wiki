@@ -42,7 +42,7 @@ This command will replace whatever version of openpilot you are currently runnin
 ### Shane's Fork Installer
 
 1. Ensure you can "Factory Reset" the device. 
-  * Comma Two: "Volume Up" + Power Button when plugging in cable . You should see CyanogenMod Recovery. Use the "volume" buttons to navigate the menu and the power button to select.
+  * See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
 2. Factory Reset the device.
 3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "smiskol.com/fork/commaai/master-ci".
   * The startup time for `master-ci` can be slower.

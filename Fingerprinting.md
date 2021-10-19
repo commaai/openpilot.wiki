@@ -103,7 +103,10 @@ Start Car when message shows getting Vin then run `python fw_versions.py` again.
 Use information from script outputs like the main set of instructions for fingerprinting 2.0 above.
 
 # Fingerprinting 1.0
-The deprecated version of fingerprinting. Used for most community supported makes.
+
+The deprecated version of fingerprinting. Used for most other community supported makes.
+
+Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be merged into official code. Perform Fingerprint 2.0 on supported makes where possible.
 
 ## Creating Fingerprint 1.0 (deprecated)
 

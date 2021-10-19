@@ -80,7 +80,9 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
 4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
-5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+5. 
+  * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+  * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
@@ -106,7 +108,9 @@ macOS already comes with a SSH client and has everything you need to SSH into an
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
 4. Make sure your EON/C2 and your computer connect to the same WiFi or network.
-5. Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+5. 
+  * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
+  * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced
 6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.

@@ -51,7 +51,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
    * If a GitHub username is already there, press **Remove**.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
 6. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
-7. Open Putty, and enter the hostname as `root@<ip_address>` where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
+7. Open Putty, and enter the hostname as `root@<ip_address>` ((comma3 `comma@<ip_address>`)) where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
 
 ![Putty Main Page](https://user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
 

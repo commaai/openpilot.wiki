@@ -299,22 +299,6 @@ Now that we know what the `Event` struct is, let's have a look at 20ms of decomp
             "Status":3
          },
          "Source":0
-      },
-      {
-         "Version":104,
-         "Sensor":4,
-         "Type":4,
-         "Timestamp":"31132121969660",
-         "UncalibratedDEPRECATED":false,
-         "Gyro":{
-            "V":[
-               0.0020904541015625,
-               -0.00665283203125,
-               -0.0008087158203125
-            ],
-            "Status":3
-         },
-         "Source":0
       }
    ]
 },
@@ -334,12 +318,6 @@ Now that we know what the `Event` struct is, let's have a look at 20ms of decomp
          "Dat":"EQAAAAaEWJE=",
          "Src":1
       },
-      {
-         "Address":452,
-         "BusTime":47969,
-         "Dat":"BK4XCFAA/+0=",
-         "Src":0
-      },
       ...
    ]
 },
@@ -357,44 +335,7 @@ Now that we know what the `Event` struct is, let's have a look at 20ms of decomp
       "LensSag":0,
       "LensErr":0,
       "LensTruePos":400,
-      "Image":"",
-      "GainFrac":1,
-      "FocusVal":[
-         
-      ],
-      "FocusConf":[
-         
-      ],
-      "SharpnessScore":[
-         
-      ],
-      "RecoverState":0,
-      "FrameType":0,
-      "TimestampSof":"0",
-      "Transform":[
-         1,
-         0,
-         0,
-         0,
-         1,
-         0,
-         0,
-         0,
-         1
-      ],
-      "AndroidCaptureResult":{
-         "Sensitivity":0,
-         "FrameDuration":"0",
-         "ExposureTime":"0",
-         "RollingShutterSkew":"0",
-         "ColorCorrectionTransform":[
-            
-         ],
-         "ColorCorrectionGains":[
-            
-         ],
-         "DisplayRotation":0
-      }
+      ...    
    }
 },
 ```

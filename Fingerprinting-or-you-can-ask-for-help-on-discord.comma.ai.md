@@ -24,7 +24,7 @@ Right 7   8
 
  email address mlam@live.ca
 
-send a photo, which is so important?
+How to send this important photo connector ?
 
 Thank you
 

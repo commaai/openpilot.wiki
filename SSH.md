@@ -267,3 +267,7 @@ With the 0.8.3 update, the SSH requirements have changed. If you have previously
 ## `port 22: Connection refused`
 
 Older devices and OSes only listened on port 8022 in the past. Use port 8022 instead. 
+
+## Incoming packet was garbled on decryption
+
+When using putty with ssh.comma.ai for the first time, plink may not properly handle accepting the host keys. To fix this, configure a SSH session to ssh.comma.ai to manually accept the host key and then the proxy session should go through properly.

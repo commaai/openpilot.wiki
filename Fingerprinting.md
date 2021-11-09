@@ -42,6 +42,9 @@ Search the page for `carFw = [`
 
 <img width="385" alt="Screen Shot 2020-06-02 at 11 21 21 AM" src="https://user-images.githubusercontent.com/37757984/83562767-fb9fe600-a4ce-11ea-9063-c5c0a509e2a2.png">
 
+If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-2 port. If the connection looks good and it is still empty, check fuses. If that looks good but the entry is still empty, maybe ask your make's Discord channel for guidance.
+
+
 ## Step 4 : Add new firmware versions
 [SSH](../wiki/SSH/) into the comma two and navigate to `/data/openpilot/selfdrive/car/<car make>/values.py`
 

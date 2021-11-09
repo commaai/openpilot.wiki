@@ -2,8 +2,6 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
-
 # Install Locations
 
 The Nissan harness needs to be plugged into the ADAS module (NOT the lane keep assist camera). This module can be in a wide range of locations, which is why the Nissan harness ships with a 3 meter USB-C cable.

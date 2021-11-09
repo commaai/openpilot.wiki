@@ -2,8 +2,6 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
-
 # Harness Guide
 
 Before purchasing a harness for an unsupported vehicle, make sure you are purchasing the correct type. 
@@ -14,54 +12,70 @@ You can find this connector plugged into your Lane-Keep camera which is located 
 ![Wire Key](https://user-images.githubusercontent.com/37757984/85790184-a6797d80-b6e4-11ea-8a86-01b6511cd190.png)
 
 ---
-![Hyundai A](https://user-images.githubusercontent.com/37757984/85791441-ae3a2180-b6e6-11ea-8464-410c5fe6dc62.png)
+![Hyundai A](https://user-images.githubusercontent.com/37757984/141009503-a3d70383-5eb6-49bf-8507-d5c3afe5151b.png)
 
-This connector has a more square shape than the rest. It is also 6 holes across rather than 8.
+
+This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai K, L or M.
 
 ---
 ![Hyundai B](https://user-images.githubusercontent.com/37757984/85791442-aed2b800-b6e6-11ea-8d26-29b8c1b238ac.png)
 
-This connector is white, and has unique notches evenly in from the sides. It has the same connector as Hyundai C, but the wiring is different.
+This connector has unique notches evenly in from the sides. It has the same connector as Hyundai C, but the wiring is different.
 
 ---
 ![Hyundai C](https://user-images.githubusercontent.com/37757984/85791443-aed2b800-b6e6-11ea-97ed-0d3cb5bbf092.png)
 
-This connector is white, and has unique notches evenly in from the sides. It has the same connector as Hyundai B, but the wiring is different.
+This connector has unique notches evenly in from the sides. It has the same connector as Hyundai B, but the wiring is different.
 
 ---
 ![Hyundai D](https://user-images.githubusercontent.com/37757984/85791444-af6b4e80-b6e6-11ea-8ba5-0d3210a6dce1.png)
 
-This connector is light grey, and has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai I, but the wiring is different.
+This connector has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai I, but the wiring is different.
 
 ---
 ![Hyundai E](https://user-images.githubusercontent.com/37757984/85791446-af6b4e80-b6e6-11ea-8877-74177385f578.png)
 
-This connector is black with a white plug, and has unique notches being flush with the sides of the connector. It has the same connector as Hyundai F, but the wiring is different.
+This connector has unique notches being flush with the sides of the connector. It has the same connector as Hyundai F, but the wiring is different.
 
 ---
 ![Hyundai F](https://user-images.githubusercontent.com/37757984/85791448-b003e500-b6e6-11ea-893e-1da6bdec383c.png)
 
-This connector is black with a white plug, and has unique notches being flush with the sides of the connector. It has the same connector as Hyundai E, but the wiring is different.
+This connector has unique notches being flush with the sides of the connector. It has the same connector as Hyundai E, but the wiring is different.
 
 ---
 ![Hyundai G](https://user-images.githubusercontent.com/37757984/85791451-b003e500-b6e6-11ea-9e21-d5707aea2920.png)
 
-This connector is blue with a white plug, and has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai H, but the wiring is different.
+This connector has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai H, but the wiring is different.
 
 ---
 ![Hyundai H](https://user-images.githubusercontent.com/37757984/85791452-b003e500-b6e6-11ea-87b0-6ea821a1f668.png)
 
-This connector is blue with a white plug, and has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai G, but the wiring is different.
+This connector has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai G, but the wiring is different.
 
 ---
 ![Hyundai I](https://user-images.githubusercontent.com/37757984/85791454-b09c7b80-b6e6-11ea-959d-30ce905041f1.png)
 
-This connector is light grey, and has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai D, but the wiring is different.
+This connector has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai D, but the wiring is different.
 
 ---
 ![Hyundai J](https://user-images.githubusercontent.com/37757984/85791455-b09c7b80-b6e6-11ea-9507-7c8c6b3076f6.png)
 
-This connector is white, and has unique wings that protrude from the top of the connector. It is the same connector housing as a Toyota harness, although the wiring is different.
+This connector has unique wings that protrude from the top of the connector. It is the same connector housing as a Toyota harness, although the wiring is different.
+
+---
+![Hyundai K](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)
+
+This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, L or M.
+
+---
+![Hyundai L](https://user-images.githubusercontent.com/37757984/141010005-4fa6ae87-e2cf-4615-a2b5-ade09e378a52.png)
+
+This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, K or M.
+
+---
+![Hyundai M](https://user-images.githubusercontent.com/37757984/141010033-83afec10-d5cb-432f-9c95-059803be5bd9.png)
+
+This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, K or L.
 
 ---
 

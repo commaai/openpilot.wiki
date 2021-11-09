@@ -2,8 +2,6 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**This brand is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
-
 # Make-Specific Terms
 
 For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).

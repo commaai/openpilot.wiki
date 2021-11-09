@@ -13,7 +13,7 @@ Global Platform | Global | Subaru's current unified platform, allowing a consist
 Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Platform, for example 2015-2019 Outback, 2015-2019 Legacy, 2017-2019 Forester
 
 # Supported Models
-**Subaru is community supported. Enable it with the toggle in Settings->Developer->Enable Community Features.**
+
 ## Global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|

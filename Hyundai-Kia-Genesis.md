@@ -15,7 +15,7 @@ You can find this connector plugged into your Lane-Keep camera which is located 
 ![Hyundai A](https://user-images.githubusercontent.com/37757984/141009503-a3d70383-5eb6-49bf-8507-d5c3afe5151b.png)
 
 
-This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai K, L or M.
+This connector has unique notches on the top corners and is symmetrical.
 
 ---
 ![Hyundai B](https://user-images.githubusercontent.com/37757984/85791442-aed2b800-b6e6-11ea-8d26-29b8c1b238ac.png)
@@ -65,17 +65,17 @@ This connector has unique wings that protrude from the top of the connector. It 
 ---
 ![Hyundai K](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)
 
-This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, L or M.
+This connector has unique notches on the top corners and is asymmetrical. It is the mirror image of Hyundai L.
 
 ---
 ![Hyundai L](https://user-images.githubusercontent.com/37757984/141010005-4fa6ae87-e2cf-4615-a2b5-ade09e378a52.png)
 
-This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, K or M.
+This connector has unique notches on the top corners and is asymmetrical. It is the mirror image of Hyundai K.
 
 ---
 ![Hyundai M](https://user-images.githubusercontent.com/37757984/141010033-83afec10-d5cb-432f-9c95-059803be5bd9.png)
 
-This connector has unique notches on the top corners. Ensure they match your vehicle. Otherwise, they are Hyundai A, K or L.
+This connector has unique notches on the top corners and is symmetrical.
 
 ---
 

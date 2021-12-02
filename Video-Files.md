@@ -7,22 +7,51 @@ Use the following links to gain an understanding of what video segment(s) are ne
 Use the Download Camera Segment and/or Copy Current Segment buttons to identify the segment timestamp info.
 The timestamp is copied to your clipboard as text.
 
-[FTP](#FTP)  
-[SSH](#SSH)  
-[Cabana](#Cabana)  
+Direct Download
+* [FTP](#FTP)  
+* [SSH](#SSH)
+  
+[Playback and processing](#Playback)
 
-# FTP
+### FTP
 Requires a Github account, making encryption keys, enabled SSH on the device, and installing a SFTP client on your computer
 
-Software SFTP Clients (Host Name = IP Address, Port 8022, Username root)
+Software SFTP Clients (Host Name = IP Address, Port 8022, Username root) 
 * [Filezilla](https://filezilla-project.org/)
 * [WinSCP](https://sourceforge.net/projects/winscp/)
 
-Once connected, start in path
+Once connected, start in path:
+##### Comma Three
+```
+/data/media/0/realdata
+```
+##### Comma Two
 ```
 /sdcard/realdata/
 ```
 The segment timestamp identified above will match a subfolder name. Download the target .hevc file, and surrounding .hevc files as desired. Name them in some sensical manner. They can be drag-and-dropped into a VLC window to play, but each file's timestamps/tracking may be incorrect until processed.
+
+
+The output.hevc file can be uploaded to YouTube straight away for processing, or played in VLC.
+
+### SSH
+Requires a Github account, making encryption keys and enabled SSH on the device.
+
+To connect to your comma two with SSH please see [SSH](https://github.com/commaai/openpilot/wiki/SSH).
+
+To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
+#### Comma Three:
+```
+scp -r -i ~/.ssh/<your_private_key> comma@<your_commas_ip_address>:/data/media/0/realdata ~/<desired_destination>
+```
+#### Comma Two:
+```
+scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realdata/ ~/<desired_destination>
+```
+
+
+### Playback 
+Very few apps can play these files, and the ones which can, will default to a playback at 25 fps instead of 20 fps, speeding up the footage.
 
 To combine multiple segments (if needed), use this linux command:
 ```
@@ -32,21 +61,12 @@ or this Windows command
 ```
 copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 ```
-The output.hevc file can be uploaded to YouTube straight away for processing, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like 
+To fix the playback speed and put it in a usable container without re-encoding:
+#### [download ffmpeg](https://ffmpeg.org/download.html)
 ```
-ffmpeg -I output.hevc -qscale:v 1 output.mpg
-```
-After which, the .hevc file could be used for YouTube or some limited purposes in VLC, else can be shared as a more recognizable .mpg file.
-
-# SSH
-Requires a Github account, making encryption keys and enabled SSH on the device.
-
-To connect to your comma two with SSH please see [SSH](https://github.com/commaai/openpilot/wiki/SSH). Once you have connected, you can view the video files at /sdcard/realdata/.
-
-To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
-
-```
-scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realdata/ ~/<desired_destination>
+ffmpeg -r 20 -i input.hevc -c copy output.mp4
 ```
 
-# Cabana
+
+
+

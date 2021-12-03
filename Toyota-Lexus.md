@@ -65,6 +65,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2021+ Yaris Cross Hybrid
 * 2020+ Yaris Hybrid (Speculated from TechInfo lookup)
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
+* 2022+ Tundra (Speculated from TechInfo lookup)
 
 Known vehicles ***WITHOUT*** Toyota ECU Security Key on the Forward Recognition Camera, but aren't yet supported by OP:
 

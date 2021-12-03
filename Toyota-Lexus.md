@@ -55,6 +55,7 @@ There is a new `STEERING_LKA` message and more in some new Toyotas that currentl
 Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
 
 * 2021+ RAV4 Prime
+  * Known as RAV4 PHEV in non-North American markets
 * 2021+ Venza
 * 2021+ Sienna
 * (EUDM/JDM/MXDM) 2021+ Yaris GR

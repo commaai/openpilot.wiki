@@ -60,7 +60,7 @@ All: Below 8 mph, LKA steering is unavailable.
 
 ## Recommended
 
-1. [comma two devkit w/ OBD-II car harness](https://comma.ai/shop/products/comma-two-devkit)
+1. [comma three devkit w/ OBD-II car harness](https://comma.ai/shop/products/three)
 2. [ASCM wiring harness](https://leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true)
 <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/578723742100881409/Volt_Wiring_Without_Giraffe.png" width="600">
 

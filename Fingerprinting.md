@@ -71,7 +71,7 @@ Ensure that every single ecu has its firmware in this file.
 
 Save the file and reboot
 
-### To add your car to future OpenPilot release
+### To add your car to future openpilot release
 
 1. Fork openpilot into your own GitHub account
 2. Clone the repo on your computer
@@ -112,7 +112,7 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 ## Creating Fingerprint 1.0 (deprecated)
 
-1. Turn off car, connect Panda to car (normally via Giraffe or car harness) and connect Panda to comma device running OpenPilot.
+1. Turn off car, connect Panda to car (normally via Giraffe or car harness) and connect Panda to comma device running openpilot.
 
 2. If you have the car harness, disable openpilot in UI settings so that your car is using the stock system. If you have a giraffe, set the switches so that the stock system is enabled. For this procedure you want to collect the messages sent by the stock system, not openpilot.
 

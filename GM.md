@@ -4,7 +4,7 @@
 
 # GM Terms
 
-[Also see general terms](https://github.com/commaai/openpilot/wiki/General-Terms).
+[See general terms](https://github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---

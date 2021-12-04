@@ -28,7 +28,7 @@ Look for the smooth Chevy logo on the grill, which is transparent to radar.
 
 <img src="https://media.discordapp.net/attachments/524611823090008065/572962897202774029/Cf8RfUjUkAEfliS.png" width="400">
 
-ASCM in the trunk:
+Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
 <img src="https://media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
 

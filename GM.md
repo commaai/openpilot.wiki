@@ -34,9 +34,9 @@ Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
 ## Unofficial Vehicles
 
-Any GM vehicle 2016+ with front camera and LKA. These will only have ALC, not ACC. With a comma pedal, limited ACC is possible using Low gear. Find a way to control friction brakes!
+Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
-For the Chevy Bolt specifically, see the [openpilot Bolt wiki](https://github.com/commaai/openpilot/wiki/Chevy-Bolt).
+For the Chevy Bolt, see the [openpilot Bolt wiki](https://github.com/commaai/openpilot/wiki/Chevy-Bolt).
 
 # Capabilities
 

@@ -11,7 +11,7 @@ Using plotjugler helps objectively determine if you are tuning in the "right dir
 ### INDI tuning strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle
  - Vary one parameter at a time, by less than 10%. Parameters affect each other.
- - Use a well known test route with excellent lane markings, long straights, varying curvature, varying speeds speeds.
+ - Use a well known test route with excellent lane markings, long straights, varying curvature, varying speeds.
   - Don't confuse tuning with variable planning from poor lane markings, or unexpected behavior from unknown roads.
  - Start with moderate values for outer (angle error) and inner (rate error) loops, e.g. Prius's outer 3, inner 4.
  - Avoid instability

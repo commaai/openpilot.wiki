@@ -38,30 +38,6 @@ for example, the 450 version install command is show below:
 `&& sudo systemctl start docker \`  
 `&& sudo systemctl enable docker`  
 
-`sudo docker run hello-world`  
-
-### Install openpilot and carla
-
-`sudo apt install git`  
-
-`git clone https://github.com/commaai/openpilot.git`  
-
-`cd openpilot/tools/sim`  
-
-`./install_carla.sh`
-
-### Install drivers and start carla
-
-`sudo INSTALL=1 ./start_carla.sh`  
-
-### Run openpilot
-
-Open a second terminal window by pressing Ctrl + Alt + T
-
-`cd openpilot/tools/sim`  
-
-`sudo ./start_openpilot_docker.sh`
-
 # Tips and Troubleshooting
 
 `+0

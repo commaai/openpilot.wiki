@@ -40,8 +40,6 @@ for example, the 450 version install command is show below:
 
 # Tips and Troubleshooting
 
-`+0
-
 scrolling press ` and [
 
 exit scroll mode press q
@@ -53,14 +51,6 @@ ctrl+d to exit container
 ctrl+c to kill process
 
 sudo service docker restart
-
-### "communication issue between processes"
-
-see github issue - https://github.com/commaai/openpilot/issues/2501
-
-disable the issue in controllerd:212  controlsd.py
-
-everything with ctrl+c in both windows, edit file, run openpilot script in window 0 and bridge in window 1
 
 ### Carla scene is slow or fails to load in openpilot ui window
 

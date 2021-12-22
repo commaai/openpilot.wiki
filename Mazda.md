@@ -43,7 +43,7 @@ Community Supported Models with Limitations
 * 2017-2018 Mazda 3
 * * 2019 Mazda 3 / CX-30 and newer use a new driver assistance system and is not yet supported, Comma connector is not correct
 * 2017-2020 CX-3 are suspected to be Community Supported with Limitations
-* 
+
  
 
 # openpilot Capabilities

@@ -33,7 +33,6 @@ Mazda Radar Cruise Control  | MRCC | Mazda Adaptive Cruise Control - ACC
 Lane-Keep Assist System | LAS | Mazda LKAS
 
 # Supported models
-# Supported models
 Official Community Supported Models
 > * 2021 CX-9 
 Community Supported Models

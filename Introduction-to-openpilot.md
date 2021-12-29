@@ -26,7 +26,7 @@ pm.send('sendcan', can_list_to_can_capnp(can_sends))
 
 On each loop of the **controlsd** process, the car control message, `CC`, represents the desired setpoints of the car (acceleration, steering angle, etc). The  `CI.apply` method turns these setpoints into make/model specific CAN messages. 
 
-On the next line, the `pm.send` function publishes the `can_send` messages on the `sendcan` topic, in Cap'n Proto format. The next snippet of code describes what happens to the message next. Don't worry if it doesn't make sense yet. 
+On the next line, the `pm.send` function publishes the `can_sends` messages on the `sendcan` topic, in Cap'n Proto format. The next snippet of code describes what happens to the message next. Don't worry if it doesn't make sense yet. 
 
 
 ```cpp

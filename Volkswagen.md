@@ -47,7 +47,6 @@ Additionally, you must recode the steering rack and instrument cluster to make t
 This has not been explored very much yet. Theoretically, you could retrofit ACC ([example guide](https://mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC. It may also be possible just to do the coding of other parts for ACC (according to mqb.pl article) without the physical radar. However, this has not been tried and it is possible that an ACC fault will arise from the missing radar and other parts (engine, brakes) it would stop responding to ACC commands.
 
 # Software
-[To change the fork etc. you need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)
 
 ### Comma 3 (Three) 
 #### Camera Integration ####
@@ -56,38 +55,26 @@ If you are integrated at the camera, use the stock installation URL: `https://op
 
 #### Gateway Integration ####
 
-If you are integrated at the Gateway(J533), use the `mqb-fpv2-temp` branch for now.
-
-Enter the following URL during the installation process:
-`https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp`
-
-Or do it manually via [SSH](https://github.com/commaai/openpilot/wiki/SSH) after installing stock:
-`cd /data && rm -rf openpilot && git clone https://github.com/jyoung8607/openpilot -b mqb-fpv2-temp --recurse-submodules --depth 1 && sudo reboot`
+If you are integrated at the Gateway (J533), use the stock installation URL: `https://openpilot.comma.ai`.
 
 #### Unrecognized Vehicle ####
 
 If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
-Be sure to open a pull request, or share it in the discord vw channel and it will be taken care of. 
+Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
  
-### Comma 2/Black Panda+Leeco based Eon 
+### Comma 2 (Two) or Black Panda+LeEco based Eon 
 #### Camera Integration ####
 
 If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.
 
 #### Gateway Integration ####
 
-If you are integrated at the Gateway(J533), use the `mqb-fpv2-temp` branch for now.
-
-Enter the following URL during the installation process:
-`https://smiskol.com/fork/jyoung8607/mqb-fpv2-temp`
-
-Or do it manually via [SSH](https://github.com/commaai/openpilot/wiki/SSH) after installing stock:
-`cd /data/ && mv openpilot op_backup_$(date +%Y%m%d%H%M%S) && git clone -b mqb-fpv2-temp https://github.com/jyoung8607/openpilot --recurse-submodules && reboot`
+If you are integrated at the Gateway (J533), use the stock installation URL: `https://openpilot.comma.ai`.
 
 #### Unrecognized Vehicle ####
 
 If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
-Be sure to open a pull request, or share it in the discord vw channel and it will be taken care of. 
+Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
 
 
 ### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (Release 2 - OpenPilot 0.7.9)
@@ -99,10 +86,9 @@ To run the Community port, you MUST [install stock openpilot](https://github.com
 `cd /data && rm -rf openpilot && git clone -b release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
 
 
+[To change the fork etc. you may need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)
 
-
-**Integration Location**  
-On the community port you may have to set your integration location manually:
+On the community port you may have to set your **integration location** manually:
   
 `echo -n "gateway" > /data/params/d/ForceNetworkLocation`
 or
@@ -118,7 +104,7 @@ Available steering torque is adequate for most highway driving conditions. All M
 
 [Torque Demonstration video](https://www.youtube.com/watch?v=8TZAY3am8E4)
 ### Minimum Speeds
-The minimum Adaptive Cruise Control setpoint is 20mph/30kph. 
+The minimum Adaptive Cruise Control setpoint is 20mph/30kph, cars with automatic gearboxes will steer down to 0mph & cars with manual gearboxes will steer down to ~10mph. 
 
 ## Longitudinal Control
 Longitudinal control remains with stock Adaptive Cruise Control, although OP takes control of the engagement process for additional safety and feature needs. The exact behavior depends on whether the vehicle has "ACC High" or "ACC Low" from the factory.

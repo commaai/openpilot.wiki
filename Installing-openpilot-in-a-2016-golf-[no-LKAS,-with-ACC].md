@@ -30,8 +30,5 @@ _I use a Carista with an iPhone so that is what I will describe. ODBeleven seams
 5. Start up the car, drive a bit, does the car work? Did you plug everything in correctly?
 6. Time to connect your comma two but first, get wifi to you car or get your car to wifi.
 7. plug in your comma two it should start by itself when you plug it in. Install openpilot using the custom url "https://openpilot.comma.ai"
-8. On the comma two go in to settings enable SSH, copy over ssh keys from your GitHub account
-9. Figure out what IP the comma two has, use ssh over port 8022 to connect to the comma two `ssh -p 8022 root@192.168.1.2`
-10. As of writing we use openpilot 7.9 for VW, to install 7.9 execute this: `cd /data && rm -rf openpilot && git clone -b release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
-11. Turn on the cars ignition, the Comma Two should detect that and switch from the start menu to a camera view.
-12. If it does not work, your cables might be broken or your USB-C cable might only support power delivery or lower speed which is not acceptable for the comma two. Can you validate that your cables are working? Is the comma receiving CAN messages? Are there CAN messages missing? What do you see on https://my.comma.ai/useradmin/ 
+8. Turn on the cars ignition, the Comma Two should detect that and switch from the start menu to a camera view.
+9. If it does not work, your cables might be broken or your USB-C cable might only support power delivery or lower speed which is not acceptable for the comma two. Can you validate that your cables are working? Is the comma receiving CAN messages? Are there CAN messages missing? What do you see on https://my.comma.ai/useradmin/ 

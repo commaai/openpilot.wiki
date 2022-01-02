@@ -1,8 +1,7 @@
 # Installing openpilot in a 2016 golf [no LKAS, with ACC]
 ### Materials needed:
 * 1 Comma Two.
-* 1 Dream harness.
-* 1 Relay box.
+* 1 J533 harness.
 * VW coding/debug system Either, Carista, obdeleven or VCDS.
 * 1 fully capable USB-C cable.
 * 1 Car.

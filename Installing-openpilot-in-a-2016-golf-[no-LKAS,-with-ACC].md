@@ -23,9 +23,8 @@ _I use a Carista with an iPhone so that is what I will describe. ODBeleven seams
     10. Go back and chose Module 44, depending on what version of the ECU you have in your car you should change either **byte 3 bit 0** or **byte 0 bit 4**.
     11. Try **byte 0 bit 4** press apply, if it failed to apply try **byte 3 bit 0** and press apply. If neither option worked you might have a different ECU. Use the information from the earlier "ECU scan" to google for more information.
     12. That is how far we will get without more hardware. Hopefully your car shows promise :)
-    13. You can now undo the coding if you want.
-2. **Get your hardware, a Comma Two, a harness, a really box and a usb cable.**
-3. The comma two is easy just buy it. The harness is harder @Saber422 sells quality cables and relay boxes contact him (I was scammed on a cable once so be careful with who you trust on discord). comma.ai has said it might start manufacturing a dream harness at some point. But they have not started that manufacturing as of writing date 2021-03-27
+2. **Get your hardware, a Comma Two, a harness, and a usb cable.**
+3. Get the comma two, buy it with the j533 harness.
 4. Open up the panels under the steering wheel, look for the J533 connector it will be somewhere under the wheel, it might be hard to reach. Small hands are good to have. Reach in and connect your harness.
 5. Start up the car, drive a bit, does the car work? Did you plug everything in correctly?
 6. Time to connect your comma two but first, get wifi to you car or get your car to wifi.

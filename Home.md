@@ -20,13 +20,13 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Chevrolet / Buick / GMC / Cadillac](../wiki/GM)
 * [Chrysler / Jeep / Dodge](../wiki/FCA)
 * [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
+* [Mazda](../wiki/Mazda)
 * [Nissan](../wiki/Nissan)
 * [Subaru](../wiki/Subaru)
 * [Volkswagen](../wiki/Volkswagen)
 * [Tesla](../wiki/Tesla)
 
 ### Dashcam Mode Only
-* [Mazda](../wiki/Mazda)
 * [Ford](../wiki/Ford)
 
 # [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)

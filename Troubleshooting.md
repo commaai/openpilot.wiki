@@ -10,7 +10,7 @@
 * [Communication Issue between Processes](../wiki/Troubleshooting#communication-issue-between-processes)
 
 ### CAN Errors
-* [CAN Error: Check Connections]()
+* [CAN Error: Check Connections](../wiki/Troubleshooting#can-error)
 * [Radar Communication Issue](../wiki/Troubleshooting#radar-communication-issue)
 * [Harness Box Error](../wiki/Troubleshooting#harness-box-error)
 

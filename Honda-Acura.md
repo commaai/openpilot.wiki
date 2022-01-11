@@ -53,7 +53,7 @@ There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not curre
 The current list of 'serial steering' cars:
 
 * 2016/2017 Accord
-* 15-20 Acura MDX
+* 15-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
 * 15-20 Acura TLX
 
 Join the #topic-serial-steering channel on [discord](https://discord.comma.ai) with questions.

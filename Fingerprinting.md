@@ -12,8 +12,6 @@ Used for all officially supported makes such as Honda, Toyota, and is also suppo
 
 🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
 
-🌫️: If your car model is already "supported", you should try to enable the "Community Features" toggle in the ⚙️ settings of the Comma device and see if fuzzy fingerprinting will get you by. Of course, there are limits to "fuzziness" and this may not work. If it does work, telemetry reported to comma will indicate a fuzzy match and comma.ai staff may incorporate the reported fingerprint to a later release of openpilot with no further effort on your part. You can continue using the device in this configuration if fuzzy fingerprinting works.
-
 ## Step 1 : Record a Drive
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.

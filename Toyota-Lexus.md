@@ -165,6 +165,11 @@ Upgrades TSSP cars with a [better angle sensor](https://github.com/zorrobyte/bet
 ## How can I find out what version of Toyota Safety Sense (TSS) or other features my car has?
 > A couple of helpful links.  You can lookup you vehicle details using your VIN on the [Toyota Vehicle Information Lookup](https://www.toyota.com/owners/my-vehicle/vehicle-specification).  You can also review this handy [TSS Applicability Chart](https://engage.toyota.com/static/images/toyota_safety_sense/TSS_Applicability_Chart.pdf)
 
+## How do I remove the camera cover in my car?
+
+![toyota-cover-removal](https://user-images.githubusercontent.com/5363/150480081-97478ccb-ca4a-42c2-bf73-56ffde67433a.jpeg)
+
+
 # Links:
 
 * 2010-2015 [Prius wiring drawing](https://cdn.discordapp.com/attachments/524327905937850394/779136097498169364/2010-2015-Prius-schematic-v1.1.png)

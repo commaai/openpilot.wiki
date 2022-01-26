@@ -37,7 +37,7 @@ If you just want something to help you SSH into your device, check out [Utilitie
 Owner(s)       | Link                                                                | Description
 ------------- | ------------------------------------------------------------------- | -----------------------
 @spektor56        | [spektor56](https://github.com/spektor56/openpilot)                 | For Honda/Toyota and a small subset of Hyundai vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.
-@sunnyhaibin       | [sunnyhaibin](https://github.com/sunnyhaibin/openpilot)                       | Hyunida/Kia/Genesis (HKG) cars. Equipped with community-loved Modified Assistive Driving Safety (MADS) Mode for HKG cars. Optimized and enhanced openpilot driving experience with rich features.
+@sunnyhaibin       | [sunnyhaibin](https://github.com/sunnyhaibin/openpilot)                       | Hyunida/Kia/Genesis (HKG), Honda, Subaru, Toyota cars. Equipped with community-loved Modified Assistive Driving Safety (MADS) Mode for HKG cars. Optimized and enhanced openpilot driving experience with rich features.
 @kegman       | [kegman](https://github.com/kegman/openpilot)                       | Largely supports Honda. Has many various customization options.
 @zorrobyte        | [zorrobyte](https://github.com/zorrobyte/openpilot)                 | Close to stock, automatically learns your curvature factor for better curve handling. Also supports the highly-accurate Zorro Steering Sensor (ZSS).
 @ErichMoraga      | [ErichMoraga](https://github.com/ErichMoraga/openpilot)             | Toyota / ZSS

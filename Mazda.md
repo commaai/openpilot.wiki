@@ -34,7 +34,8 @@ Lane-Keep Assist System | LAS | Mazda LKAS
 
 # Supported models
 Official Community Supported Models
-* 2021 CX-9 
+* 2021 CX-9
+* 2022 CX-5
 
 Community Supported Models with Limitation
 * 2017-2020 CX-9 

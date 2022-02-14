@@ -78,6 +78,16 @@ This connector has unique notches on the top corners and is asymmetrical. It is 
 This connector has unique notches on the top corners and is symmetrical.
 
 ---
+![Hyundai N](https://user-images.githubusercontent.com/31773928/153964807-08c86a6f-a583-4b40-b378-a12d7a897ed0.png)
+
+This connector has unique notches on the top corners and is symmetrical.
+
+---
+![Hyundai O](https://user-images.githubusercontent.com/31773928/153964850-e0e650e8-8312-4cff-a0d1-4467295b67d7.png)
+
+This connector has unique notches on the top corners and is symmetrical.
+
+---
 
 # Make-Specific Terms
 

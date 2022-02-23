@@ -83,7 +83,7 @@ This connector has unique notches on the top corners and is symmetrical.
 This connector has unique notches on the top corners and is symmetrical.
 
 ---
-![Hyundai O](https://user-images.githubusercontent.com/31773928/153964850-e0e650e8-8312-4cff-a0d1-4467295b67d7.png)
+![Hyundai O](https://user-images.githubusercontent.com/31773928/155376907-71a484ac-798a-45e1-92af-818b237aa8f0.png)
 
 This connector has unique notches on the top corners and is symmetrical.
 

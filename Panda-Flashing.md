@@ -13,7 +13,10 @@ See [SSH](../wiki/SSH) for more information.
 ### Flash the Panda (car should be off)
 On newer code...
 
-`./recover.sh`
+```
+./recover_h7.sh  # for Panda Red
+./recover.sh     # for all other Pandas
+```
 
 On older code...
 

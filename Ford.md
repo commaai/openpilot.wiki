@@ -12,6 +12,8 @@ Ford currently has a steering lockout on the PSCM, and after 10 seconds, command
 
 The following members currently have Ford code. All code listed here is WIP and not expected to work 100%
 
+https://github.com/incognitojam/openpilot/tree/ford-port
+
 https://github.com/bugsy924/openpilot/tree/ford
 
 # Supported Vehicles
@@ -20,6 +22,7 @@ https://github.com/bugsy924/openpilot/tree/ford
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| -----------------|
 | Ford      | F150 2015-Present             | Lariat or Higher  | Stock            | 12mph              | 35mph        | 10mph            |
 | Ford      | Fusion 2013-Present           | SE or Higher      | Stock            | 12mph              | 35mph        | 10mph            |
+| Ford      | Focus 2018-Present (EU)       | Trend             | Stock            | 20mph              | 35mph        | 0mph             |
 
 # Make-Specific Terms
 

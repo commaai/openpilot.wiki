@@ -62,22 +62,30 @@ TCU | Telematics Control Unit | SYNC Connect LTE
 
 Control over the steering wheel.
 
-Vehicles without LKAS can use openpilot, so long as the LKAS Enable bit is changed in the PSCM with Forscan. This will throw a recurring DTC for a missing IPMA, but will not show up on the IPC. 
-Ford currently has a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. A fix has not yet been implemented. 
+### Lane Keeping Aid (LKA)
 
-### Torque
+Vehicles without LKAS can use openpilot, so long as the LKAS Enable bit is changed in the PSCM with Forscan. This will throw a recurring DTC for a missing IPMA, but will not show up on the IPC.
+Ford currently has a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. A fix has not yet been implemented.
 
-### Minimum Speeds
-Lateral Control is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph. 
-On Stop/Go vehicles, Lateral stops at 10mph. 
+#### Minimum Speeds
+
+Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph. 
+
+### Lane Centering Assist (LCA) / Traffic Jam Assist (TJA)
+
+Some vehicles (those with the option for LCA/TJA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The y eature can be enabled on supported vehicles b changing the LCA/TJA Enable bit in the PSCM as-built data using Forscan.
+
+#### Minimum Speeds
+
+Lateral Control with LCA is functional down to 0mph.
 
 ## Longitudinal Control
 
 Control over the gas and brakes.
 
-Most Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode. 
+Most Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode.
 
-Stop/Go Ford's can be intercepted, but this has not been tested. 
+Stop/Go Ford's can be intercepted, but this has not been tested.
 
 # Useful links
 

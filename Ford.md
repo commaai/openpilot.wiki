@@ -22,7 +22,7 @@ https://github.com/bugsy924/openpilot/tree/ford
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| -----------------|
 | Ford      | F150 2015-Present             | Lariat or Higher  | Stock            | 12mph              | 35mph        | 10mph            |
 | Ford      | Fusion 2013-Present           | SE or Higher      | Stock            | 12mph              | 35mph        | 10mph            |
-| Ford      | Focus 2018-Present (EU)       | Trend             | Stock            | 20mph              | 35mph        | 0mph             |
+| Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 20mph              | 35mph        | 0mph             |
 
 # Make-Specific Terms
 

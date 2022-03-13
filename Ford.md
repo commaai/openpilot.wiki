@@ -73,7 +73,7 @@ Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles,
 
 ### Lane Centering Assist (LCA) / Traffic Jam Assist (TJA)
 
-Some vehicles (those with the option for LCA/TJA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The y eature can be enabled on supported vehicles b changing the LCA/TJA Enable bit in the PSCM as-built data using Forscan.
+Some vehicles (those with the option for LCA/TJA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The feature can be enabled on supported vehicles by changing the LCA/TJA Enable bit in the PSCM as-built data using Forscan.
 
 #### Minimum Speeds
 

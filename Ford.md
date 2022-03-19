@@ -4,7 +4,7 @@
 
 # Important Information
 
-This brand currently has limited openpilot support on the F150 and Fusion only through community maintained branches. Safety code is not working properly and should **NOT** be used without fully understanding the ramifications of such. 
+This brand currently has limited openpilot support through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such.
 
 Ford currently has a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. A fix has not yet been implemented. 
 
@@ -42,9 +42,11 @@ FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Ca
 FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front. Also known as Forward Alert (FA)
 GWM | Gateway Module | Gatekeeper for all CAN networks in the vehicle
 HUD | Head Up Display | Used for the Collision Warning and Pre-Collision Assist
+iACC | Intelligent Adaptive Cruise Control | Combines TSR, ACC, and navigation data if present, to automatically adjust the cruise speed
 IPC | Instrument Panel Cluster | aka instrument cluster, speedometer...
 IPMA | Image Processing Module A | LKAS Camera
-PAM | Park Aid Module | 
+LCA | Lane Centering Assist |
+PAM | Park Aid Module |
 PCA | Pre-Collision Assist |
 POA | Parallel Park Out Assist | APA Park Out
 PSCM | Power Steering Control Module | 
@@ -54,8 +56,6 @@ SCCM | Steering Column Control Module | SWC Buttons
 SODL | Side Obstacle Detection Left | BLIS Left Module
 SODR | Side Obstacle Detection Right | BLIS Right Module
 TCU | Telematics Control Unit | SYNC Connect LTE
-
-
 
 # openpilot Capabilities
 
@@ -86,8 +86,10 @@ Control over the gas and brakes.
 
 Most Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode.
 
-Stop/Go Ford's can be intercepted, but this has not been tested.
+Stop and Go vehicles can be intercepted, but this has not been tested.
 
 # Useful links
 
-https://medium.com/@comma_ai/safer-control-of-steering-362f3526c9ab
+- [Safer Control of Steering].
+
+[Safer Control of Steering]: https://medium.com/@comma_ai/safer-control-of-steering-362f3526c9ab

@@ -39,10 +39,10 @@ CCM | Cruise Control Module | ACC Radar Module for Non Stop/Go
 CTA | Cross Traffic Alert | 
 DAS | Driver Alertness System |
 FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Cam, Hill Descent)
-FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front
+FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front. Also known as Forward Alert (FA)
 GWM | Gateway Module | Gatekeeper for all CAN networks in the vehicle
 HUD | Head Up Display | Used for the Collision Warning and Pre-Collision Assist
-IPC | Instrument Panel Cluster | 
+IPC | Instrument Panel Cluster | aka instrument cluster, speedometer...
 IPMA | Image Processing Module A | LKAS Camera
 PAM | Park Aid Module | 
 PCA | Pre-Collision Assist |

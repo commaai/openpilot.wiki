@@ -68,8 +68,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2022+ Tundra (Speculated from TechInfo lookup)
 * 2023+ Sequoia (Speculated from Being a Tundra With a SUV Body)
 
-Known vehicles ***WITHOUT*** Toyota ECU Security Key on the Forward Recognition Camera, but aren't yet supported by OP:
-
+TechInfo lookup is looking at Toyota's Techinfo site (payment required) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228 
 
 Follow the discussion below for more info such as a timeline of events so far, or visit the Discord and search "ECU Security":
 

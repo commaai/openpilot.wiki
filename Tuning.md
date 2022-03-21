@@ -8,6 +8,40 @@ Using plotjugler helps objectively determine if you are tuning in the "right dir
 
 # Lateral Tuning
 
+### PI tuning strategy
+
+PI tuning is typically set in interface.py.
+
+These are the relevant CarParams values that need adjustment:
+
+      ret.steerRatio = 16.8
+      ret.steerRateCost = 0.5
+      ret.steerActuatorDelay = 0.
+      ret.lateralTuning.pid.kpBP, ret.lateralTuning.pid.kiBP = [[10., 41.0], [10., 41.0]]
+      ret.lateralTuning.pid.kpV, ret.lateralTuning.pid.kiV = [[0.18, 0.275], [0.01, 0.021]]
+      ret.lateralTuning.pid.kf = 0.0002
+
+Note that steerRatio is part of liveParams automatically calculated, but doesn't seem to be used yet, so the value in interface.py can have a large impact.
+
+steerActuatorDelay is _vital_ and (as in INDI), should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
+
+The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. I would recommend reviewing the Wikipedia article on PID controllers to get a basic understanding of the purpose of these.
+
+kpBP and kiBP are generally identical. The breakpoint units are meters/s and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
+
+kpV and kiV are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
+
+The following is a procedure suggested by clockenessmnstr:
+
+> Tune kf and kp/ki separately. With the other set at 0. 
+Kf alone should make the steering angle close to target angle in a harder turn but will not make it through turns correctly and should not over shoot / oversteer alone
+Sometimes actuator delay can be fine tuned a little once Kf is "going through" turns. But really this should hopefully be set correctly already. Lower delay "waits to turn longer".
+Then P can be turned up (Kf=0) until it oscillates some. Then cut back so it doesn't oscillate anywhere (turns/straights/pulling the wheel for a second)
+"I" can than be introduced and raised to smooth out and hold center and hold turns.
+
+
+
+
 ### INDI tuning strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle
  - Vary one parameter at a time, by less than 10%. Parameters affect each other.

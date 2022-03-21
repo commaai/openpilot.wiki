@@ -17,8 +17,10 @@ These are the relevant CarParams values that need adjustment:
       ret.steerRatio = 16.8
       ret.steerRateCost = 0.5
       ret.steerActuatorDelay = 0.
-      ret.lateralTuning.pid.kpBP, ret.lateralTuning.pid.kiBP = [[10., 41.0], [10., 41.0]]
-      ret.lateralTuning.pid.kpV, ret.lateralTuning.pid.kiV = [[0.18, 0.275], [0.01, 0.021]]
+      ret.lateralTuning.pid.kpBP = [10., 41.0]
+      ret.lateralTuning.pid.kiBP = [10., 41.0]
+      ret.lateralTuning.pid.kpV = [0.18, 0.275]
+      ret.lateralTuning.pid.kiV = [0.01, 0.021]
       ret.lateralTuning.pid.kf = 0.0002
 
 Note that steerRatio is part of liveParams automatically calculated, but doesn't seem to be used yet, so the value in interface.py can have a large impact.

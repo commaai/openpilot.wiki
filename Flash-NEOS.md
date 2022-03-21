@@ -1,3 +1,21 @@
+## Here just because you can't get past the Custom Software screen?
+
+![20220320_191304](https://user-images.githubusercontent.com/5363/159193342-131c7a9a-31b7-4a35-99d0-9d36f9aa3df4.jpg)
+
+Maybe you:
+
+* Disabled Updates a long time ago
+* Installed a really old OP fork or version
+
+Try:
+
+1. Install Custom Software https://smiskol.com/fork/nelsonjchen/085-repair
+2. Uninstall
+3. Install Custom Software https://openpilot.comma.ai/
+
+If that doesn't work, then please continue with the rest of the content below.
+
+***
 
 ## How to install NEOS OS
 

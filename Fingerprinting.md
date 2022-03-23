@@ -43,9 +43,9 @@ Search the page for `carFw = [`
 If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
 
 ## Step 4 : Add new firmware versions
-[SSH](../wiki/SSH/) into the comma two and navigate to `/data/openpilot/selfdrive/car/<car make>/values.py`
+[SSH](../wiki/SSH/) into the comma two and navigate to `/data/openpilot/selfdrive/car/<car make>`. You want to edit the `values.py` file here.
 
-In your values.py file, add the firmware in this format. Use a [decimal to hex converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
+In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 
 ```CAR.MODEL: {
     (Ecu.type, 0xAddress-converted-to-hex, 0xSub-address-converted-to-hex-'None'-if-0): [

@@ -228,10 +228,10 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 # Mobile SSH Clients
 
 * Android
-  * ConnectBot - https://f-droid.org/en/packages/org.connectbot/
-  * Termius - https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client
+  * ConnectBot - [https://f-droid.org/en/packages/org.connectbot/](https://bit.ly/3DElACD)
+  * Termius - [https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client](https://bit.ly/3uPHXBa)
     - Supports Putty .ppk key.
-  * JuiceSSH - https://play.google.com/store/apps/details?id=com.sonelli.juicessh
+  * JuiceSSH - [https://play.google.com/store/apps/details?id=com.sonelli.juicessh](https://bit.ly/3qWx2V6)
 
 * iOS
   * Termius - https://apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908

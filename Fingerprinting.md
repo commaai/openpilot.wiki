@@ -79,13 +79,15 @@ Save the file and reboot
 4. After changes are made, push to your repo
 5. Create a pull request to ensure the car is supported in the next release
 
-## Fingerprinting 2.0 (Alternative)
+## Fingerprinting 2.0 (Alternative for banned, non-official, or non-comma.ai devices)
 
-*Wiki entry WIP* 🚧
+In general, these instructions are to get the carFw that comma.ai device users would normally get through Comma Connect.
 
-This does not require login to Comma Connect, in case it is down or you are unable to pair:
+This does not require login to Comma Connect, in case it is down, you are unable to pair, or unable to use:
 
-Open one SSH connection/session/window:
+1. Setup SSH in your device
+
+2. Open one SSH connection/session/window:
 
 ```sh
 cd /data/openpilot/selfdrive/boardd
@@ -93,16 +95,16 @@ pkill ./manager.py
 ./boardd
 ```
 
-In another connection/session/window:
+3. In another connection/session/window:
 
 ```sh
 cd /data/openpilot/selfdrive/car/
 python fw_versions.py
 ```
 
-Start Car when message shows getting Vin then run `python fw_versions.py` again.
+4. Start Car when message shows getting Vin then run `python fw_versions.py` again.
 
-Use information from script outputs like the main set of instructions for fingerprinting 2.0 above.
+5. Use information from the script outputs like the main set of instructions for fingerprinting 2.0 above as the `carFw`.
 
 # Fingerprinting 1.0
 

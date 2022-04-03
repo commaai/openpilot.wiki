@@ -8,6 +8,8 @@ Note: [You may want to run and check if the latest, unstable, cutting edge, and 
 
 # Fingerprinting 2.0
 
+Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](https://github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
+
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai and Volkswagen.
 
 🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.

@@ -39,6 +39,14 @@ This command will replace whatever version of openpilot you are currently runnin
 
 `cd /data && rm -rf openpilot && git clone -b master-ci https://github.com/commaai/openpilot && reboot`
 
+When switching between branches, if the version of cereal or some other submodule has changed between the branches, you may encounter errors including the "communication between processes" issue.  To reinitialize the submodules after you checkout a new branch run the following commands:
+
+```
+git submodule deinit --all -f 
+git submodule init
+git submodule update
+```
+
 ### Shane's Fork Installer
 
 1. Ensure you can "Factory Reset" the device. 
@@ -56,6 +64,14 @@ Factory Reset can also be done through "Uninstall Openpilot" in Settings but `ma
 This command will replace whatever version of openpilot you are currently running with version `v0.7.6`. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
 
 `cd /data && rm -rf openpilot && git clone -b v0.7.6 https://github.com/commaai/openpilot && reboot`
+
+When switching between branches, if the version of cereal or some other submodule has changed between the branches, you may encounter errors including the "communication between processes" issue.  To reinitialize the submodules after you checkout a new branch run the following commands:
+
+```
+git submodule deinit --all -f 
+git submodule init
+git submodule update
+```
 
 ## For Developers
 

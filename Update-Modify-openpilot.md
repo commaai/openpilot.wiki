@@ -53,6 +53,16 @@ git submodule init
 git submodule update
 ```
 
+Alternatively, switching to another branch can be done without pulling the entire repository, without additional submodule commands, and with one fewer reboot.
+
+For comma2/EON:
+
+`cd /data; rm -rf ./openpilot; git clone -b master-ci --depth 1 --single-branch --recurse-submodules --shallow-submodules https://github.com/commaai/openpilot.git openpilot; cd openpilot; pkill -f thermald; rm -f prebuilt && reboot`
+
+For comma3:
+
+`cd /data; rm -rf ./openpilot; git clone -b master-ci --depth 1 --single-branch --recurse-submodules --shallow-submodules https://github.com/commaai/openpilot.git openpilot; cd openpilot; pkill -f thermald; rm -f prebuilt && sudo reboot`
+
 ### Shane's Fork Installer
 
 1. Ensure you can "Factory Reset" the device. 

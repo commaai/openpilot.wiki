@@ -53,7 +53,7 @@ git submodule init
 git submodule update
 ```
 
-Alternatively, switching to another branch can be done without pulling the entire repository, without additional submodule commands, and with one fewer reboot.
+Alternatively, switching to another branch can be done without pulling the entire repository, while retaining the necessary submodules, and with one less reboot.
 
 For comma2/EON:
 

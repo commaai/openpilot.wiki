@@ -102,6 +102,6 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 | 16 | 12V | VBUS | |
 | | | B8 | SBU2 1kΩ to GND |
 
-# CAN Error, ODB-C Connector Orientation
+# CAN Error, OBD-C Connector Orientation
 
-Proper cable orientation is important for the Comma3 ODB-C connector. If you receive a CAN Error on your C3, try swapping the ODB-C connector orientation 180º at the male-to-male adapter or at the GM OBD-II car port. 
+Proper cable orientation is important for the OBD-C connector. If you receive a CAN Error, flip the OBD-C connector orientation 180º either at the male-to-male adapter or at the OBD-II car port. 

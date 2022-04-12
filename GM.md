@@ -104,4 +104,4 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 
 # CAN Error, OBD-C Connector Orientation
 
-Proper cable orientation is important for the OBD-C connector. If you receive a CAN Error, flip the OBD-C connector orientation 180º either at the male-to-male adapter or at the OBD-II car port. 
+ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C connector orientation 180º either at the male-to-male adapter or at the OBD-II car port. 

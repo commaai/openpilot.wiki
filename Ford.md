@@ -63,6 +63,11 @@ TCU | Telematics Control Unit | SYNC Connect LTE
 
 Control over the steering wheel.
 
+Method|Min Steer Speed|Lockout
+---|---|---
+LKA|35mph|Yes, 200-300ms every 10 seconds
+LCA|0mph|No
+
 ### Lane Keeping Aid (LKA)
 
 Vehicles without LKAS can use openpilot, so long as the LKAS Enable bit is changed in the PSCM with Forscan. This will throw a recurring DTC for a missing IPMA, but will not show up on the IPC.

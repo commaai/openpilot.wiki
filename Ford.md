@@ -59,6 +59,12 @@ TCU | Telematics Control Unit | SYNC Connect LTE
 
 # openpilot Capabilities
 
+Transmission|Stop and Go|Min Engage Speed|Disengage Speed
+---|---|---|---
+Manual|-|20mph|20mph
+Automatic|No|20mph|12mph
+Automatic|Yes|0mph|-
+
 ## Lateral Control
 
 Control over the steering wheel.

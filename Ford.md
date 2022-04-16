@@ -30,6 +30,7 @@ The vehicles below should theoretically be possible to support, provided they ha
 - Ford Bronco 2021+
 - Ford Bronco Sport 2021+
 - Ford F150 2021+
+- Ford Expedition 2022+
 
 #### CAN-FD Vehicles
 

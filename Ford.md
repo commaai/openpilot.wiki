@@ -6,23 +6,30 @@
 
 This brand currently has limited openpilot support through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such.
 
-Ford currently has a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. A fix has not yet been implemented. 
-
-# Community Branches
-
-The following members currently have Ford code. All code listed here is WIP and not expected to work 100%
-
-https://github.com/incognitojam/openpilot/tree/ford-port
-
-https://github.com/bugsy924/openpilot/tree/ford
+Forks using the LKA method are subject to a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. This can be avoided by using the LCA method. However, not all PSCMs support it.
 
 # Supported Vehicles
+
+## Support in openpilot
+
+Support for these vehicles is being actively developed. Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
+
+If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support. Share it with us in the #ford channel on Discord.
+
+| Make      | Model                         | Supported Package | ACC              | No ACC accel below       | No Lateral below |
+| ----------| ------------------------------| ------------------| -----------------| -------------------------| -----------------|
+| Ford      | Escape 2020-Present           | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
+| Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
+
+## Community Branches
+
+All code listed here is WIP and not expected to work 100%. These branches use the LKA method and are subject to the "10-second lockout".
+
+- https://github.com/bugsy924/openpilot/tree/ford
 
 | Make      | Model                         | Supported Package | ACC              | No ACC accel below | No LKA below | No Lateral below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| -----------------|
 | Ford      | F150 2015-Present             | Lariat or Higher  | Stock            | 12mph              | 35mph        | 10mph            |
-| Ford      | Fusion 2013-Present           | SE or Higher      | Stock            | 12mph              | 35mph        | 10mph            |
-| Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 20mph              | 35mph        | 0mph             |
 
 # Make-Specific Terms
 

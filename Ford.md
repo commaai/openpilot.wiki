@@ -16,8 +16,8 @@ Support for these vehicles is being actively developed. Lateral control is imple
 
 | Make      | Model                         | Supported Package | ACC              | No ACC accel below       | No Lateral below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------------| -----------------|
-| Ford      | Escape 2020-Present           | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
-| Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
+| Ford      | Escape 2020-Present           | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+| Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
 
 ### Potential Support
 

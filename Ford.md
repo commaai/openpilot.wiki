@@ -14,12 +14,29 @@ Forks using the LKA method are subject to a steering lockout on the PSCM, and af
 
 Support for these vehicles is being actively developed. Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
 
-If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support. Share it with us in the #ford channel on Discord.
-
 | Make      | Model                         | Supported Package | ACC              | No ACC accel below       | No Lateral below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------------| -----------------|
 | Ford      | Escape 2020-Present           | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
 | Ford      | Focus 2018-Present (EU)       | Adaptive Cruise   | Stock            | 20mph (0mph stop and go) | 0mph             |
+
+### Potential Support
+
+The vehicles below should theoretically be possible to support, provided they have the necessary hardware. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go). Share it with us in the #ford channel on Discord.
+
+- Ford Fiesta Mk8 (EU) 2017+
+- Ford Puma (EU) 2017+
+- Ford Explorer (EU) 2020+
+- Ford Kuga (EU) 2020+
+- Ford Bronco 2021+
+- Ford Bronco Sport 2021+
+- Ford F150 2021+
+
+#### CAN-FD Vehicles
+
+These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port.
+
+- Ford Mustang Mach-E 2021+
+- Ford F-150 Lightning 2022+
 
 ## Community Branches
 

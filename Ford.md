@@ -27,6 +27,7 @@ The vehicles below should theoretically be possible to support, provided they ha
 - Ford Puma (EU) 2017+
 - Ford Explorer (EU) 2020+
 - Ford Kuga (EU) 2020+
+- Ford F450 2020+
 - Ford Bronco 2021+
 - Ford Bronco Sport 2021+
 - Ford F150 2021+

@@ -14,10 +14,10 @@ Forks using the LKA method are subject to a steering lockout on the PSCM, and af
 
 Support for these vehicles is being actively developed. Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
 
-| Make      | Model                         | Supported Package | ACC              | No ACC accel below       | No Lateral below |
-| ----------| ------------------------------| ------------------| -----------------| -------------------------| -----------------|
-| Ford      | Escape 2020-Present           | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
-| Ford      | Focus Mk4 (EU) 2018-Present   | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+| Make      | Model                  | Supported Package | ACC              | No ACC accel below       | No Lateral below |
+| ----------| -----------------------| ------------------| -----------------| -------------------------| -----------------|
+| Ford      | Escape 2020+           | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+| Ford      | Focus Mk4 (EU) 2018+   | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
 
 ### Potential Support
 

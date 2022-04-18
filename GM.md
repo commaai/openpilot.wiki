@@ -106,16 +106,20 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 
 ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C connector orientation 180º either at the male-to-male adapter or at the OBD-II car port.
 
-# Troubleshooting Cruise Fault Warning on Volt
+# Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
-If you receive a cruise fault warning when trying to engage Open Pilot installed in a Chevy Volt, it could be due to the brake pedal positioning.
+If you receive a cruise fault warning when first engaging Open Pilot or after going over bumps in a Chevy Volt, it could be due to the brake pedal positioning.
 
 A technical service bulletin (TSB) was issued for 2016 and 2017 model year Chevy Volts for the Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf)
 
-The quick and easy way for troubleshooting cruise fault warnings in Open Pilot on a Volt is to pull up on the underside of the brake pedal up with the top of your foot, then engaging Open Pilot. If Open Pilot's cruise engages, brake pedal positioning is the likely cause.
+A quick and easy way for troubleshooting cruise fault warnings in Open Pilot is to pull up on the underside of the brake pedal up with the top of your foot, then engaging Open Pilot. If Open Pilot's cruise engages, brake pedal positioning is the likely cause.
 
-GM dealerships should fix this fault for free - just make sure to remove the OBD-II splitter and put the ASCM toggle switch in dealer mode before taking the Volt in for service.
+GM dealerships may fix this fault for free - just make sure to remove the OBD-II splitter and put the ASCM toggle switch in dealer mode before taking the Volt in for service.
 
-The brake pedal fault can lead to the OEM adaptive cruise control to not engage, but Open Pilot is more sensitive to brake pedal position than OEM adaptive cruise control system.
+In extreme cases, the brake pedal positioning fault can lead to the Volt's factory (OEM) adaptive cruise control to not engage. Open Pilot is more sensitive to brake pedal position than the factory adaptive cruise control system. Modifying the brake pedal sensitivity in Open Pilot is [being evaluated as of April, 2022](https://github.com/commaai/openpilot/issues/24223#issuecomment-1100958394).
 
 This condition is often mis-diagnosed by service centers - their first diagnostic step is usually to re-flash the front camera and/or radar sensor. Politely referencing TSB 16-NA-147 should help guide the service department on the right path.
+
+# Forks that Play Nice with GM Vehicles
+
+* [Twilsonco Volt GM Fork](https://github.com/twilsonco/openpilot)

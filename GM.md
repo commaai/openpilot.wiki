@@ -108,15 +108,11 @@ ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C conn
 
 # Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
-If you receive a cruise fault warning when first engaging Open Pilot or after going over bumps in a Chevy Volt, it could be due to the brake pedal positioning.
+An [issue is known]((https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps. 
 
-A technical service bulletin (TSB) was issued for 2016 and 2017 model year Chevy Volts for the Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf)
-
-A quick and easy way for troubleshooting cruise fault warnings in Open Pilot is to pull up on the underside of the brake pedal up with the top of your foot, then engaging Open Pilot. If Open Pilot's cruise engages, brake pedal positioning is the likely cause.
+The pedal failure is addressed by service bulletin for 2016-2017 Volt Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf). If using the top of your foot to pull up on the brake pedal resolves the fault, this is likely the cause.
 
 GM dealerships may fix this fault for free - just make sure to remove the OBD-II splitter and put the ASCM toggle switch in dealer mode before taking the Volt in for service.
-
-In extreme cases, the brake pedal positioning fault can lead to the Volt's factory (OEM) adaptive cruise control to not engage. Open Pilot is more sensitive to brake pedal position than the factory adaptive cruise control system. Modifying the brake pedal sensitivity in Open Pilot is [being evaluated as of April, 2022](https://github.com/commaai/openpilot/issues/24223#issuecomment-1100958394).
 
 This condition is often mis-diagnosed by service centers - their first diagnostic step is usually to re-flash the front camera and/or radar sensor. Politely referencing TSB 16-NA-147 should help guide the service department on the right path.
 

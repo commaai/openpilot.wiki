@@ -9,7 +9,9 @@
 # Before You Start
 
 1. You need a GitHub account. Make one if you don't already have one.
-2. Enable SSH on your comma two: `Settings -> Network -> Enable SSH`
+2. Enable SSH on your comma device: 
+   * Two: `Settings -> Network -> Enable SSH`
+   * Three: `Settings -> Network -> Advanced -> Enable SSH`
 
 Once that's done, pick an entry below to follow.
 
@@ -83,10 +85,10 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 5. 
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
    * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced`
-6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
+6. Go to `Settings [⚙️ icon] > Network [> Advanced] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
-7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
+7. Make sure `Settings [⚙️ icon] > Network [> Advanced] > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh root@555.555.555.555` for C2/EON or `ssh comma@555.555.555.555` for C3 after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
@@ -111,10 +113,10 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 5. 
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
    * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced`
-6. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
+6. Go to `Settings [⚙️ icon] > Network [> Advanced] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
-7. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
+7. Make sure `Settings [⚙️ icon] > Network [> Advanced] > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh root@555.555.555.555` for C2/EON or `ssh comma@555.555.555.555` for C3 after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 

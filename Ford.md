@@ -161,22 +161,18 @@ It is a Molex Mini50 Series 12-pin connector.
 
 |Pin|Function|Colour|
 |---|--------|------|
-|1  |REAR VIEW MIRROR ACTUATE - or HEATER FRONT WINDOW - (1)|BN-VT or BU-WH|
+|1  |LANE DEPARTURE WARNING HEATER FRONT WINDOW -|BU-WH|
 |2  |-       |      |
 |3  |RADAR CAN HIGH|BN-BU|
 |4  |12V     |BU-BN|
 |5  |GROUND  |BK-WH|
 |6  |-       |      |
 |7  |-       |      |
-|8  |REAR VIEW MIRROR ACTUATE + or HEATER FRONT WINDOW + (1)|VT-WH or BU-GY|
+|8  |LANE DEPARTURE WARNING HEATER FRONT WINDOW +|BU-GY|
 |9  |HS2 CAN LOW|GY-BU|
 |10 |HS2 CAN HIGH|GN-OG|
 |11 |RADAR CAN LOW|GY-BU|
 |12 |-       |      |
-
-#### Notes
-
-1. Only present on vehicles with automatic rear view mirror dimming, or heated windshield.
 
 ### Parts
 

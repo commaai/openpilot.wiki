@@ -139,9 +139,17 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
 
 The newer IPMA present in vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK), which introduced support for "Lane Centering".
 
-### Connector C9224 (IPMA)
+### Parts
 
-It uses a Molex Mini50 Series 12-pin connector. [Male](https://www.digikey.com/en/products/detail/molex/0348240124/4504597) and [Female](https://www.digikey.com/en/products/detail/molex/0348260124/4504601) connectors can be purchased from Digikey.
+|Name|Part|Manufacturer|Links|Notes|
+|----|----|------------|-----|-----|
+|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|
+|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|
+|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|
+
+### Connector C9224 (IPMA) Pinout
+
+It is a Molex Mini50 Series 12-pin connector.
 
 |Pin|Function|Colour|
 |---|--------|------|

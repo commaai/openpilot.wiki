@@ -139,7 +139,28 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
 
 The newer IPMA present in vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK), which introduced support for "Lane Centering".
 
+### Connector C9224 (IPMA)
+
 It uses a Molex Mini50 Series 12-pin connector. [Male](https://www.digikey.com/en/products/detail/molex/0348240124/4504597) and [Female](https://www.digikey.com/en/products/detail/molex/0348260124/4504601) connectors can be purchased from Digikey.
+
+|Pin|Function|Colour|
+|---|--------|------|
+|1  |REAR VIEW MIRROR ACTUATE- or HEATER FRONT WINDOW- (1)|BN-VT or BU-WH|
+|2  |-       |      |
+|3  |RADAR CAN HIGH|BN-BU|
+|4  |12V     |BU-BN|
+|5  |GROUND  |BK-WH|
+|6  |-       |      |
+|7  |-       |      |
+|8  |REAR VIEW MIRROR ACTUATE+ or HEATER FRONT WINDOW+ (1)|VT-WH or BU-GY|
+|9  |HS2 CAN LOW|GY-BU|
+|10 |HS2 CAN HIGH|GN-OG|
+|11 |RADAR CAN LOW|GY-BU|
+|12 |-       |      |
+
+#### Notes
+
+1. Only present on vehicles with automatic rear view mirror dimming, or heated windshield.
 
 ## CAN-FD
 

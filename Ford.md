@@ -165,11 +165,11 @@ It is a Molex Mini50 Series 12-pin connector.
 
 ### Parts
 
-|Name|Part|Manufacturer|Links|Notes|
+|Name|Part|Positions|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
-|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness male connector|
-|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness female connector|
-|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness male connector|
+|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness connector|
+|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
+|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 
 ## BlueCruise / MobileEye Q4 / CAN-FD
 
@@ -177,10 +177,13 @@ The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The o
 
 ### Parts
 
+These parts haven't been tested/confirmed - nobody has built one yet!
+
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
-|||Molex|[ at DigiKey]()|Harness male connector|
-|||Molex|[ at DigiKey]()|Harness male connector|
+|?|?|TE Connectivity||Need to source C4242A harness connector|
+|Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](https://www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
+|?|?|TE Connectivity||Need to source harness receptacles|
 
 ### Connector C4242A (IPMA) Pinout
 

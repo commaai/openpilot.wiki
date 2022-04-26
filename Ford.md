@@ -140,14 +140,6 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
 This IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
 It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK). All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
-### Parts
-
-|Name|Part|Manufacturer|Links|Notes|
-|----|----|------------|-----|-----|
-|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|
-|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|
-|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|
-
 ### Connector C9224 (IPMA) Pinout
 
 It is a Molex Mini50 Series 12-pin connector.
@@ -171,11 +163,53 @@ It is a Molex Mini50 Series 12-pin connector.
 
 1. Only present on vehicles with automatic rear view mirror dimming, or heated windshield.
 
+### Parts
+
+|Name|Part|Manufacturer|Links|Notes|
+|----|----|------------|-----|-----|
+|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness male connector|
+|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness female connector|
+|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness male connector|
+
 ## BlueCruise / MobileEye Q4 / CAN-FD
 
-The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform.
+The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+ and the new Ford F-150 Lightning 2022+.
 
-TODO
+### Parts
+
+|Name|Part|Manufacturer|Links|Notes|
+|----|----|------------|-----|-----|
+|||Molex|[ at DigiKey]()|Harness male connector|
+|||Molex|[ at DigiKey]()|Harness male connector|
+
+### Connector C4242A (IPMA) Pinout
+
+|Pin|Function|Colour|
+|---|--------|------|
+|1  |12V     |WH-OG |
+|2  |-       |      |
+|3  |-       |      |
+|4  |CTRL MOD PARKING AID SENSORS REAR-|GN-WH|
+|5  |SENSOR PARKING AID REAR (RIGHT INNER)|YE-VT|
+|6  |SENSOR PARKING AID REAR (RIGHT OUTER)|VT-OG|
+|7  |SENSOR PARKING AID ACTIVE PARK ASSIST (AUTOPARK) FRONT LEFT SIDE|BU|
+|8  |SENSOR PARKING AID ACTIVE PARK ASSIST (AUTOPARK) FRONT RIGHT SIDE|GY-VT|
+|9  |SENSOR PARKING AID FRONT (RIGHT INNER)|WH|
+|10 |SENSOR PARKING AID FRONT (RIGHT OUTER)|BN-WH|
+|11 |CTRL MOD PARKING AID SENSORS FRONT|YE-OG|
+|12 |-       |      |
+|13 |GROUND  |BK    |
+|14 |-       |      |
+|15 |CTRL MOD PARKING AID SENSORS REAR+|BU-WH|
+|16 |SENSORS PARKING AID REAR (LEFT INNER)|BU-GY|
+|17 |SENSORS PARKING AID REAR (LEFT OUTER)|GY-BN|
+|18 |SENSOR PARKING AID ACTIVE PARK ASSIST (AUTOPARK) REAR RIGHT SIDE|BU-BN|
+|19 |SENSOR PARKING AID ACTIVE PARK ASSIST (AUTOPARK) REAR LEFT SIDE|BU-GN|
+|20 |SENSOR PARKING AID FRONT (LEFT INNER)|VT-GN|
+|21 |SENSOR PARKING AID FRONT (LEFT OUTER)|GN-OG|
+|22 |CTRL MOD PARKING AID SENSORS FRONT+|VT-GY|
+|23 |-       |      |
+|24 |SWITCH - PARKING AID|GN-BN|
 
 # Useful links
 

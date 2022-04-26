@@ -18,7 +18,7 @@ Forks using the LKA method are subject to a steering lockout on the PSCM, and af
   * [Lateral Control](#lateral-control)
   * [Longitudinal Control](#longitudinal-control)
 - [Harnesses](#harnesses)
-  * [Old style (14-pin)](#old-style--14-pin)
+  * [Old style (14-pin)](#old-style-14-pin)
   * [Lane Centering / MobileEye Q3 (12-pin)](#lane-centering--mobileeye-q3-12-pin)
   * [BlueCruise / MobileEye Q4 / CAN-FD](#bluecruise--mobileeye-q4--can-fd)
 - [Useful links](#useful-links)

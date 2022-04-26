@@ -165,7 +165,7 @@ It is a Molex Mini50 Series 12-pin connector.
 
 ### Parts
 
-|Name|Part|Positions|Manufacturer|Links|Notes|
+|Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
 |MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness connector|
 |CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|

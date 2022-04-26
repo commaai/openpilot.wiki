@@ -169,8 +169,8 @@ It is a Molex Mini50 Series 12-pin connector.
 |6  |-       |      |
 |7  |-       |      |
 |8  |LANE DEPARTURE WARNING HEATER FRONT WINDOW +|BU-GY|
-|9  |HS2 CAN LOW|GY-BU|
-|10 |HS2 CAN HIGH|GN-OG|
+|9  |CAN BUS HIGH SPEED 2 LOW|GY-BU|
+|10 |CAN BUS HIGH SPEED 2 HIGH|GN-OG|
 |11 |RADAR CAN LOW|GY-BU|
 |12 |-       |      |
 
@@ -235,8 +235,8 @@ These parts haven't been tested/confirmed - nobody has built one yet!
 |4  |-       |      |
 |5  |LEFT REAR RADAR GROUND|VT-BN|
 |6  |LANE DEPARTURE WARNING HEATER FRONT WINDOW -|BU-WH|
-|7  |HS CAN-FD LOW|BU-OG|
-|8  |HS CAN-FD HIGH|YE-OG|
+|7  |CAN BUS HIGH SPEED FD LOW|BU-OG|
+|8  |CAN BUS HIGH SPEED FD HIGH|YE-OG|
 |9  |FRONT RADAR GROUND|GN-WH|
 |10 |-       |      |
 |11 |RIGHT REAR RADAR POWER|VT-GY|

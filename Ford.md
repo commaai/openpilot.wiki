@@ -50,7 +50,7 @@ The vehicles below should theoretically be possible to support, provided they ha
 
 #### CAN-FD Vehicles
 
-These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port.
+These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port. They also use the new IPMA with the MobileEye Q4 chip, which a [different harness](#bluecruise---mobileeye-q4---can-fd).
 
 - Ford Mustang Mach-E 2021+
 - Ford F-150 Lightning 2022+

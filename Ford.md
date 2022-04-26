@@ -38,7 +38,7 @@ Support for these vehicles is being actively developed. Lateral control is imple
 
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord.
 
-- Ford Fiesta Mk8 (EU) 2017+ (1)
+- Ford Fiesta Mk8 (EU) 2017+
 - Ford Puma (EU) 2017+
 - Ford Explorer (EU) 2020+
 - Ford Kuga (EU) 2020+

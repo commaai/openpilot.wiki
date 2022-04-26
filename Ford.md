@@ -125,6 +125,26 @@ Most Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on th
 
 Stop and Go vehicles can be intercepted, but this has not been tested.
 
+# Harnesses
+
+In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features. Currently, comma does not sell any Ford harnesses. You must buy a "Developer Harness" and build your own according to the information below.
+
+## Old style (14-pin)
+
+The original IPMA which, as far as we know, does not support "Lane Centering" feature.
+
+It uses a 14-pin connector from Western Diversified Plastics, and cannot be bought by individuals. STL files exist which can be used to 3D print the connectors.
+
+## New style (12-pin)
+
+The newer IPMA present in vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK), which introduced support for "Lane Centering".
+
+It uses a Molex Mini50 Series 12-pin connector. [Male](https://www.digikey.com/en/products/detail/molex/0348240124/4504597) and [Female](https://www.digikey.com/en/products/detail/molex/0348260124/4504601) connectors can be purchased from Digikey.
+
+## CAN-FD
+
+TODO
+
 # Useful links
 
 - [Safer Control of Steering].

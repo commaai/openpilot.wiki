@@ -137,7 +137,7 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
 
 ## New style (12-pin)
 
-The newer IPMA present in vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK), which introduced support for "Lane Centering".
+This connector is found on the newer IPMA present in vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK). Although not available on the Fiesta from the factory, this IPMA introduced support for "Adaptive Cruise Control Stop and Go with Lane Centering".
 
 ### Parts
 
@@ -171,6 +171,8 @@ It is a Molex Mini50 Series 12-pin connector.
 1. Only present on vehicles with automatic rear view mirror dimming, or heated windshield.
 
 ## CAN-FD
+
+The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform.
 
 TODO
 

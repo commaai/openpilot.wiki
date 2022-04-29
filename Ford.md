@@ -188,16 +188,6 @@ It is a Molex Mini50 Series 12-pin connector.
 
 The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+ and the new Ford F-150 Lightning 2022+.
 
-### Parts
-
-These parts haven't been tested/confirmed - nobody has built one yet!
-
-|Name|Part|Manufacturer|Links|Notes|
-|----|----|------------|-----|-----|
-|?|?|TE Connectivity||Need to source C4242A harness connector|
-|Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](https://www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
-|?|?|TE Connectivity||Need to source harness receptacles|
-
 ### Connector C4242A (IPMA) Pinout
 
 |Pin|Function|Colour|
@@ -276,6 +266,16 @@ These parts haven't been tested/confirmed - nobody has built one yet!
 |18 |-       |      |
 |19 |-       |      |
 |20 |-       |      |
+
+### Parts
+
+These parts haven't been tested/confirmed - nobody has built one yet!
+
+|Name|Part|Manufacturer|Links|Notes|
+|----|----|------------|-----|-----|
+|?|?|TE Connectivity||Need to source C4242A harness connector|
+|Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](https://www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
+|?|?|TE Connectivity||Need to source harness receptacles|
 
 # Useful links
 

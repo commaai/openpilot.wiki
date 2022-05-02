@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-# On comma to or three
+# On comma two or three
 
 ## Prerequisite
 Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures [here](https://comma.ai/setup/) or the [device installation guide](https://github.com/commaai/openpilot/wiki/Installation-Guides).

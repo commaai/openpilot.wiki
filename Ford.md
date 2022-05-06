@@ -100,6 +100,8 @@ TCU | Telematics Control Unit | SYNC Connect LTE
 
 # openpilot Capabilities
 
+Operation of openpilot is tied to the stock cruise control being engaged/disengaged. Below is a table showing the range of speeds at which cruise control can be operated. With ACC SnG, openpilot can operate at the full range of speeds.
+
 Transmission|Stop and Go|Min Engage Speed|Disengage Speed
 ---|---|---|---
 Manual|-|20mph|20mph

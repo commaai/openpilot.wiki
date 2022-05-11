@@ -95,10 +95,7 @@ IPMA | Image Processing Module A | LKAS Camera
 LCA | Lane Centering Assist |
 PAM | Park Aid Module |
 PCA | Pre-Collision Assist |
-POA | Parallel Park Out Assist | APA Park Out
 PSCM | Power Steering Control Module | 
-PPA | Perpendicular Park Assist | APA Perpendicular
-SAPP | Semi-Autonomous Parallel Park | APA Parallel
 SCCM | Steering Column Control Module | SWC Buttons
 SODL | Side Obstacle Detection Left | BLIS Left Module
 SODR | Side Obstacle Detection Right | BLIS Right Module

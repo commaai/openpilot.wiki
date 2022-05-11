@@ -115,10 +115,11 @@ Automatic|Yes|0mph|-
 
 Control over the steering wheel.
 
-Method|Min Steer Speed|Lockout
----|---|---
-LKA|35mph|Yes, 200-300ms every 10 seconds
-LCA|0mph|No
+Method|Min Steer Speed|Max Steer Speed|Notes
+---|---|---|---
+LKA|35mph|-|Lockout for 200-300ms every 10 seconds
+LCA|0mph|-|Can only be used with compatible PSCM
+APA|0mph|5mph|Must not be used over 5mph
 
 ### Lane Keeping Aid (LKA)
 
@@ -127,7 +128,7 @@ Ford currently has a steering lockout on the PSCM, and after 10 seconds, command
 
 #### Minimum Speeds
 
-Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph. 
+Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph.
 
 ### Lane Centering Assist (LCA) / Traffic Jam Assist (TJA)
 

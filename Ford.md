@@ -2,11 +2,17 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-# Important Information
+# Overview
 
-This brand currently has limited openpilot support through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such.
+Currently there is no official support for Ford/Lincoln vehicles in openpilot. Work to upstream support to openpilot is underway however support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
 
-Forks using the LKA method are subject to a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. This can be avoided by using the LCA method. However, not all PSCMs support it.
+- Vehicles with the option for "Lane Centering" functionality from the factory are potential candidates for future support.
+
+- Vehicles without this feature are not currently suitable as they are subject to a steering lockout on the PSCM, and after 10 seconds, control will drop for approximately 200-300ms.
+
+- Almost all Ford vehicles support park assist commands, however this cannot be used for speeds greater than 5mph.
+
+---
 
 **Table of Contents**
 

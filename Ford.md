@@ -107,7 +107,7 @@ Operation of openpilot is tied to the stock cruise control being engaged/disenga
 
 Transmission|Stop and Go|Min Engage Speed|Disengage Speed
 ---|---|---|---
-Manual|-|20mph|20mph
+Manual|-|20mph|12mph
 Automatic|No|20mph|12mph
 Automatic|Yes|0mph|-
 

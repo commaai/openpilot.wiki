@@ -119,7 +119,7 @@ Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
 LKA|35mph|-|Lockout for 200-300ms every 10 seconds
 LCA|0mph|-|Can only be used with compatible PSCM
-APA|0mph|5mph|Must not be used over 5mph
+APA|0mph|5mph|Cannot be used over 5mph
 
 ### Lane Keeping Aid (LKA)
 

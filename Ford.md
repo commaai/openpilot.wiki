@@ -37,19 +37,18 @@ Support for these vehicles is being actively developed. All of these vehicles ar
 
 Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported.
 
-| Make      | Model                  | Supported Package | ACC              | No ACC accel below       | No Lateral below |
-| ----------| -----------------------| ------------------| -----------------| -------------------------| -----------------|
-| Ford      | Escape 2020+           | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
-| Ford      | Focus Mk4 (EU) 2018+   | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+| Make      | Model                     | Supported Package | ACC              | No ACC accel below       | No Lateral below |
+| ----------| --------------------------| ------------------| -----------------| -------------------------| -----------------|
+| Ford      | Escape/Kuga 2020+         | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+| Ford      | Focus Mk4 2018+ (EU only) | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
 
 ### Potential Support
 
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord.
 
-- Ford Fiesta Mk8 (EU) 2017+
-- Ford Puma (EU) 2017+
-- Ford Explorer (EU) 2020+
-- Ford Kuga (EU) 2020+
+- Ford Fiesta Mk8 2017+
+- Ford Puma 2017+
+- Ford Explorer 2020+
 - Ford F450 2020+
 - Ford Bronco 2021+
 - Ford Bronco Sport 2021+

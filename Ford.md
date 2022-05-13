@@ -33,7 +33,9 @@ Currently there is no official support for Ford/Lincoln vehicles in openpilot. W
 
 ## Support in openpilot
 
-Support for these vehicles is being actively developed. Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
+Support for these vehicles is being actively developed. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
+
+Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported.
 
 | Make      | Model                  | Supported Package | ACC              | No ACC accel below       | No Lateral below |
 | ----------| -----------------------| ------------------| -----------------| -------------------------| -----------------|

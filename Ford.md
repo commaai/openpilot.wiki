@@ -150,13 +150,19 @@ Stop and Go vehicles can be intercepted, but this has not been tested.
 
 # Harnesses
 
-In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features. Currently, comma does not sell any Ford harnesses. You must buy a "Developer Harness" and build your own according to the information below.
+In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features.
+
+Currently, comma does not sell any Ford harnesses so we have to build our own. You can buy the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors) and build your own harness.
+
+Building a harness requires the dev harness, connectors (receptacle for the wire from the car, and connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
+
+The CAN bus from the car should be connected to Panda CAN0, the CAN bus from the camera should be connected to Panda CAN2, and if there is a radar present then its private CAN bus should be connected to Panda CAN1.
 
 ## Old style (14-pin)
 
-The original IPMA which, as far as we know, does not support "Lane Centering" feature.
+This connector is present on the original IPMA which, as far as we know, does not support "Lane Centering" feature.
 
-It uses a 14-pin connector from Western Diversified Plastics, and cannot be bought by individuals. STL files exist which can be used to 3D print the connectors.
+It is a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), and cannot be bought by individuals. STL files exist which can be used to 3D print the connectors.
 
 ## Lane Centering / MobileEye Q3 (12-pin)
 
@@ -167,7 +173,7 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
   <img src="https://user-images.githubusercontent.com/4038174/168285314-8c0180ff-0621-4c8a-8321-910b07cbf2c7.png" width=400>
 </details>
 
-This IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
+The newer IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
 It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK). All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
 ### Connector C9224 (IPMA) Pinout
@@ -177,7 +183,7 @@ It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in U
   <img src="https://user-images.githubusercontent.com/4038174/168283467-12cd4efb-c24e-4dfa-bcb3-b263f3d3302e.png" width=400>
 </details>
 
-It is a Molex Mini50 Series 12-pin connector.
+This is a Molex Mini50 Series 12-pin connector.
 
 |Pin|Function|Colour|
 |---|--------|------|

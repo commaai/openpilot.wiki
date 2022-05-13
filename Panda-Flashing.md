@@ -14,7 +14,7 @@ See [SSH](../wiki/SSH) for more information.
 On newer code...
 
 ```
-./recover_h7.sh  # for Panda Red
+./recover_h7.sh  # for Red Panda only
 ./recover.sh     # for all other Pandas
 ```
 

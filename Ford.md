@@ -162,7 +162,9 @@ The CAN bus from the car should be connected to Panda CAN0, the CAN bus from the
 
 This connector is present on the original IPMA which, as far as we know, does not support "Lane Centering" feature.
 
-It is a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), and cannot be bought by individuals. STL files exist which can be used to 3D print the connectors.
+It is a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals.
+
+However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
 ## Lane Centering / MobileEye Q3 (12-pin)
 

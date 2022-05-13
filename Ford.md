@@ -160,10 +160,22 @@ It uses a 14-pin connector from Western Diversified Plastics, and cannot be boug
 
 ## Lane Centering / MobileEye Q3 (12-pin)
 
+<details>
+  <summary><strong>Click here to reveal images</strong></summary>
+
+  <img src="https://user-images.githubusercontent.com/4038174/168285425-c7a49ad2-d33a-4bd4-949b-743b51b528a5.png" width=400>
+  <img src="https://user-images.githubusercontent.com/4038174/168285314-8c0180ff-0621-4c8a-8321-910b07cbf2c7.png" width=400>
+</details>
+
 This IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
 It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK). All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
 ### Connector C9224 (IPMA) Pinout
+
+<details>
+  <summary><strong>Click here to reveal image</strong></summary>
+  <img src="https://user-images.githubusercontent.com/4038174/168283467-12cd4efb-c24e-4dfa-bcb3-b263f3d3302e.png" width=400>
+</details>
 
 It is a Molex Mini50 Series 12-pin connector.
 

@@ -154,7 +154,7 @@ In order to intercept the CAN messages from the IPMA we need to use a harness. T
 
 Currently, comma does not sell any Ford harnesses so we have to build our own. You can buy the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors) and build your own harness.
 
-Building a harness requires the dev harness, connectors (receptacle for the wire from the car, and connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
+Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
 The CAN bus from the car should be connected to Panda CAN0, the CAN bus from the camera should be connected to Panda CAN2, and if there is a radar present then its private CAN bus should be connected to Panda CAN1.
 

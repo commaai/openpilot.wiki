@@ -143,9 +143,13 @@ Lateral Control with LCA is functional down to 0mph.
 
 Control over the gas and brakes.
 
-**Note from incognitojam: this information is out of date and doesn't seem to apply to newer vehicles**
+### Newer vehicles
 
-Most Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode.
+On newer vehicles, the IPMA calculates the ACC commands. It has a private CAN bus to the radar. This means we can intercept messages from the camera to the car using the same harness, and openpilot longitudinal is possible to implement.
+
+### Older vehicles
+
+Most older Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode.
 
 Stop and Go vehicles can be intercepted, but this has not been tested.
 

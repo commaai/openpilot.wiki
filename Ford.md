@@ -188,6 +188,7 @@ It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in U
 <details>
   <summary><strong>Click here to reveal image</strong></summary>
   <img src="https://user-images.githubusercontent.com/4038174/168283467-12cd4efb-c24e-4dfa-bcb3-b263f3d3302e.png" width=400>
+  <img src="https://user-images.githubusercontent.com/4038174/168447280-1711786d-6a4c-45ec-8e88-c9a25e48302e.png" width=200>
 </details>
 
 This is a Molex Mini50 Series 12-pin connector.

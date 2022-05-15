@@ -33,13 +33,29 @@ kpBP and kiBP are generally identical. The breakpoint units are meters/s and app
 
 kpV and kiV are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
 
-The following is a procedure suggested by clockenessmnstr:
+The following is a procedure based on suggestions from clockenessmnstr:
 
-> Tune kf and kp/ki separately. With the other set at 0. 
-Kf alone should make the steering angle close to target angle in a harder turn but will not make it through turns correctly and should not over shoot / oversteer alone
-Sometimes actuator delay can be fine tuned a little once Kf is "going through" turns. But really this should hopefully be set correctly already. Lower delay "waits to turn longer".
-Then P can be turned up (Kf=0) until it oscillates some. Then cut back so it doesn't oscillate anywhere (turns/straights/pulling the wheel for a second)
-"I" can than be introduced and raised to smooth out and hold center and hold turns.
+Note: Tune kf and kp/ki separately.
+1. With the kp & ki set at 0, look through the OP code for a similar vehicle's kf to use as a starting point.
+Or start with 0.00001. kf only applies to curves, so when testing don't worry about straightaway behavior.
+If you start with 0.00001, try 0.00003 and test again. Use your judgement on how much to increase each time
+kf alone should make the steering angle close to target angle in a harder turn - but will not necessarily be properly aligned. This is ok. 
+Increase kf until the car almost makes turns, but doesn't over shoot / oversteer on it's own.
+If kf is too high, it will turn too hard, pact the correct curvature, or at the end of a curve it will have trouble straightening out.
+3. Sometimes actuator delay can be fine tuned a little once Kf is "going through" turns.
+The only steering OP does at this point is for turns, so turn initiation timing should be obvious.
+Pay close attention to when OP begins turning the wheel. If it seem too early or too late, adjust the actuator delay. TINY Adjustments!
+   Lower delay "waits to turn longer", higher delay "starts the turn sooner"
+4. Set kf to zero, and start tuning kp. Again, use an initial value of a similar car.
+kp turns the wheel to get you back to center. As you increase it, the car will center better and better, then it will begin to oscillate (ie over shoot in one direction, then the other back and forth). Increase it till it centers well and starts to oscillate.
+5. Then cut back kp so it doesn't oscillate *anywhere* (turns/straights/pulling the wheel for a second)
+6. Leaving kp on, ki can then be introduced and raised to smooth out and hold center and hold turns. This is a very powerful setting, and as you add it, the car may begin to oscillate. If it does, nudge kp down a bit. ki applies to "persistent" errors - sidewinds, slanted roads, and centering in long curves. It has a smoothing impact. Increase it till it starts causing problems (too rigid maybe?)
+7. Now reintroduce kf. Watch for oscillations again. If they are only showing up in curves, lower kf (small steps) and/or kp just a tiny bit at a time. Oscillations on straight sections just reduce kp. If it is overshooting curves, or seeming to "keep turning too long", "taking too long to straighten out", you may need to reduce ki (although I have found tiny reductions in kf to resolve this as well)
+8. Once again, watch when it enters turns very closely, and if it's too early or too late adjust steer actuator delay accordingly.
+
+This process can be very time consuming - there are several options out there with live tune adjusting abilities while riding as a passenger. 
+
+
 
 
 

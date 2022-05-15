@@ -23,7 +23,7 @@ If you need to share a link to a route in Cabana, do the following:
     ![image](https://user-images.githubusercontent.com/2822945/168488185-02500496-6b6c-434f-a55a-21e1d6482e60.png)
 
 1. Open the route in [connect](https://connect.comma.ai) (there is a link to do this right next to *make public*)
-1. Follow the above instructions to [Open a Route](open_a_route)
+1. Follow the above instructions to [Open a Route](open-a-route)
 
 ## Finding New Signals
 This example details the process of finding a new message and/or signal from 

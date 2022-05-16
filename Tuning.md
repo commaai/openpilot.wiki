@@ -4,7 +4,7 @@
 
 
 # Using PlotJuggler
-Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found at [here](https://youtu.be/DgcMeTpHZnE)
+Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found [here](https://youtu.be/DgcMeTpHZnE).
 
 # Lateral Tuning
 

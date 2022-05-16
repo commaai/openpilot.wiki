@@ -11,8 +11,6 @@ Cabana is a tool developed to view raw CAN data. One use for this is creating an
 
     ![image](https://user-images.githubusercontent.com/2822945/168487944-7cc32906-288e-46f5-bc8a-61bd5328de50.png)
 
-1. 
-
 ## Sharing Cabana Links
 
 If you need to share a link to a route in Cabana, do the following:
@@ -26,6 +24,6 @@ If you need to share a link to a route in Cabana, do the following:
 1. Follow the above instructions to [Open a Route](open-a-route)
 
 ## Finding New Signals
-This example details the process of finding a new message and/or signal from 
+TODO
 
 mention can_bit_finder

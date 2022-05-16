@@ -70,6 +70,7 @@ This process can be very time consuming - there are several options out there wi
   - Undertuned is sloppy, late, weave
   - Overtuned is jerky, too early, over-correcting, oscillating
   - Find the lower and upper edges of stability, then use a performant moderate value.
+ - INDI tunes live in `selfdrive/car/<make>/tunes.py`
 
 1. CRITICAL: Tune actuator delay first.
 2. Tune actuator effectiveness. Lowest value without over-saturating (feels like bang-bang control). (May vary with speed?)

@@ -202,7 +202,7 @@ Using Putty to connect to ssh.comma.ai is a bit involved.  First, it assumes you
 
 6. You can click Close (pageant will keep running)
 7. Open Putty
-8. In the Host Name enter `root@<dongleid>` where <dongleid> is your dongle id and Port `22`
+8. In the Host Name enter `comma@<dongleid>` where <dongleid> is your dongle id and Port `22`
 
 ![image](https://user-images.githubusercontent.com/3046315/87095535-c08f8180-c1f5-11ea-9e3d-69707f93d306.png)
 

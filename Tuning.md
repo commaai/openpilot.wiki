@@ -3,14 +3,14 @@
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
 
-# Using plotjuggler
-Using plotjugler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found at https://youtu.be/DgcMeTpHZnE
+# Using PlotJuggler
+Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found at [here](https://youtu.be/DgcMeTpHZnE)
 
 # Lateral Tuning
 
 ### PI tuning strategy
 
-PI tuning is typically set in interface.py.
+PI tuning is typically set in `selfdrive/car/toyota/interface.py`
 
 These are the relevant CarParams values that need adjustment:
 
@@ -23,46 +23,41 @@ These are the relevant CarParams values that need adjustment:
       ret.lateralTuning.pid.kiV = [0.01, 0.021]
       ret.lateralTuning.pid.kf = 0.0002
 
-Note that steerRatio is part of liveParams automatically calculated, but doesn't seem to be used yet, so the value in interface.py can have a large impact.
+Note that `steerRatio` is part of `liveParams` automatically calculated, but doesn't seem to be used yet, so the value in `interface.py` can have a large impact.
 
-steerActuatorDelay is _vital_ and (as in INDI), should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
+`steerActuatorDelay` is _vital_ and (as in INDI), should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
 
-The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. I would recommend reviewing the Wikipedia article on PID controllers to get a basic understanding of the purpose of these.
+The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. I would recommend reviewing the [Wikipedia article on PID controllers](https://en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
 
-kpBP and kiBP are generally identical. The breakpoint units are meters/s and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
+`kpBP` and `kiBP` are generally identical. The breakpoint units are meters/s and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
 
-kpV and kiV are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
+`kpV` and `kiV` are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
 
-The following is a procedure based on suggestions from clockenessmnstr:
+The following is a procedure based on suggestions from `clockenessmnstr`:
 
-Note: Tune kf and kp/ki separately.
-1. With the kp & ki set at 0, look through the OP code for a similar vehicle's kf to use as a starting point.
-Or start with 0.00001. kf only applies to curves, so when testing don't worry about straightaway behavior.
-If you start with 0.00001, try 0.00003 and test again. Use your judgement on how much to increase each time
-kf alone should make the steering angle close to target angle in a harder turn - but will not necessarily be properly aligned. This is ok. 
-Increase kf until the car almost makes turns, but doesn't over shoot / oversteer on it's own.
-If kf is too high, it will turn too hard, pact the correct curvature, or at the end of a curve it will have trouble straightening out.
-3. Sometimes actuator delay can be fine tuned a little once Kf is "going through" turns.
+Note: Tune `kf` and `kp`/`ki` separately.
+1. With the `kp` & `ki` set at 0, look through the OP code for a similar vehicle's `kf` to use as a starting point.
+Or start with `0.00001`. `kf` only applies to curves, so when testing don't worry about straightaway behavior.
+If you start with `0.00001`, try `0.00003` and test again. Use your judgement on how much to increase each time
+`kf` alone should make the steering angle close to target angle in a harder turn - but will not necessarily be properly aligned. This is ok. 
+Increase `kf` until the car almost makes turns, but doesn't over shoot / oversteer on it's own.
+If `kf` is too high, it will turn too hard, pact the correct curvature, or at the end of a curve it will have trouble straightening out.
+3. Sometimes actuator delay can be fine tuned a little once `kf` is "going through" turns.
 The only steering OP does at this point is for turns, so turn initiation timing should be obvious.
 Pay close attention to when OP begins turning the wheel. If it seem too early or too late, adjust the actuator delay. TINY Adjustments!
    Lower delay "waits to turn longer", higher delay "starts the turn sooner"
-4. Set kf to zero, and start tuning kp. Again, use an initial value of a similar car.
-kp turns the wheel to get you back to center. As you increase it, the car will center better and better, then it will begin to oscillate (ie over shoot in one direction, then the other back and forth). Increase it till it centers well and starts to oscillate.
-5. Then cut back kp so it doesn't oscillate *anywhere* (turns/straights/pulling the wheel for a second)
-6. Leaving kp on, ki can then be introduced and raised to smooth out and hold center and hold turns. This is a very powerful setting, and as you add it, the car may begin to oscillate. If it does, nudge kp down a bit. ki applies to "persistent" errors - sidewinds, slanted roads, and centering in long curves. It has a smoothing impact. Increase it till it starts causing problems (too rigid maybe?)
-7. Now reintroduce kf. Watch for oscillations again. If they are only showing up in curves, lower kf (small steps) and/or kp just a tiny bit at a time. Oscillations on straight sections just reduce kp. If it is overshooting curves, or seeming to "keep turning too long", "taking too long to straighten out", you may need to reduce ki (although I have found tiny reductions in kf to resolve this as well)
+4. Set `kf` to `0`, and start tuning `kp`. Again, use an initial value of a similar car.
+`kp` turns the wheel to get you back to center. As you increase it, the car will center better and better, then it will begin to oscillate (i.e. over shoot in one direction, then the other back and forth). Increase it till it centers well and starts to oscillate.
+5. Then cut back `kp` so it doesn't oscillate *anywhere* (turns/straights/pulling the wheel for a second)
+6. Leaving `kp` on, `ki` can then be introduced and raised to smooth out and hold center and hold turns. This is a very powerful setting, and as you add it, the car may begin to oscillate. If it does, nudge `kp` down a bit. `ki` applies to "persistent" errors - sidewinds, slanted roads, and centering in long curves. It has a smoothing impact. Increase it till it starts causing problems (too rigid maybe?)
+7. Now reintroduce `kf`. Watch for oscillations again. If they are only showing up in curves, lower `kf` (small steps) and/or `kp` just a tiny bit at a time. Oscillations on straight sections just reduce `kp`. If it is overshooting curves, or seeming to "keep turning too long", "taking too long to straighten out", you may need to reduce `ki` (although I have found tiny reductions in `kf` to resolve this as well)
 8. Once again, watch when it enters turns very closely, and if it's too early or too late adjust steer actuator delay accordingly.
 
 This process can be very time consuming - there are several options out there with live tune adjusting abilities while riding as a passenger. 
 
-
-
-
-
-
 ### INDI tuning strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle
- - Vary one parameter at a time, by less than 10%. Parameters affect each other.
+ - Vary one parameter at a time, by less than `10%`. Parameters affect each other.
  - Use a well known test route with excellent lane markings, long straights, varying curvature, varying speeds.
   - Don't confuse tuning with variable planning from poor lane markings, or unexpected behavior from unknown roads.
  - Start with moderate values for outer (angle error) and inner (rate error) loops, e.g. Prius's outer 3, inner 4.
@@ -72,40 +67,40 @@ This process can be very time consuming - there are several options out there wi
   - Find the lower and upper edges of stability, then use a performant moderate value.
  - INDI tunes live in `selfdrive/car/<make>/tunes.py`
 
-1. CRITICAL: Tune actuator delay first.
+1. CRITICAL: Tune `steerActuatorDelay` first.
 2. Tune actuator effectiveness. Lowest value without over-saturating (feels like bang-bang control). (May vary with speed?)
 3. Tune time constant. Lowest value with smooth actuation. This is an exponential moving average of previous outputs.
 4. Tune inner loop (rate error gain). Highest value that still gives smooth control. Effects turning into curves. This multiplies the outer loop, so increasing this may need to decrease the outer loop.
 5. Tune outer loop (angle error gain). Highest value that still gives smooth control. Effects lane centering.
 
 ### Notes on INDI tuning parameters
-* steerActuatorDelay
-  * Plan(now + steerActuatorDelay) -> Vehicle Model -> Desired Steer Output
+* `steerActuatorDelay`
+  * Plan(`now + steerActuatorDelay`) -> Vehicle Model -> Desired Steer Output
   * Emits controls ahead on plan
   * Crude
-    * If turning too early, decrease steerActuatorDelay
-    * If turning too late, increase steerActuatorDelay
+    * If turning too early, decrease `steerActuatorDelay`
+    * If turning too late, increase `steerActuatorDelay`
     * On straight section, vary in small steps +/- from best guess until the plan wobbles. Use mid-point.
   * Fine
     * Normalize steer torque command and lateral acceleration, which should be dependent but delayed
     * Find median phase delay in frequency domain?
     * Find maximum correlation when varying time delay?
-* lateralTuning.indi.actuatorEffectiveness
+* `lateralTuning.indi.actuatorEffectiveness`
   * As effectiveness increases, actuation strength decreases
   * Too high: weak, sloppy lane centering, slow oscillation, can't follow high curvature, high steering error causes snappy corrections
   * Too low: overpower, saturation, jerky, fast oscillation, bang-bang control
   * Just right: Highest value able to maintain good lane centering.
-* lateralTuning.indi.timeConstant
+* `lateralTuning.indi.timeConstant`
   * Exponential moving average of prior output steer
   * Too high: sloppy lane centering
   * Too low: noisy actuation, responds to every bump, maybe unable to maintain lane center due to rapid actuation
   * Just right: above noisy actuation and lane centering instability
-* lateralTuning.indi.innerLoopGain
+* `lateralTuning.indi.innerLoopGain`
   * Steer rate error gain
   * Too high: jerky oscillation in high curvature
   * Too low: sloppy, cannot accomplish desired steer angle
   * Just right: brief snap on entering high curvature
-* lateralTuning.indi.outerLoopGain
+* `lateralTuning.indi.outerLoopGain`
   * Steer error gain
   * Too high: twitchy hyper lane centering, oversteering
   * Too low: sloppy, all over lane
@@ -113,6 +108,7 @@ This process can be very time consuming - there are several options out there wi
 
 # Longitudinal Tuning
 [Skip to tuning](#Tuning-the-longitudinal-PI-controller)
+
 ## Introduction
 
 ### Understanding how openpilot decides what speed to travel
@@ -132,7 +128,7 @@ When you see `xBP` and `xV`, that means that the speeds defined in the breakpoin
 
 So for example let's say `xBP = [0., 5., 35.]` (in m/s) and `xV = [1.0, 1.5, 2.0]`
 
-When you are traveling 5 m/s `1.5` is the value that openpilot uses, for 35 m/s `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are linearly interpolated, so if you're halfway between 5 and 35 m/s the output will be halfway between `1.5` and `2.0`. How this works in code: `np.interp(20, [0., 5., 35.], [1.0, 1.5, 2.0]) = 1.75`
+When you are traveling 5 m/s, `1.5` is the value that openpilot uses, for 35 m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are linearly interpolated, so if you're halfway between 5 and 35 m/s the output will be halfway between `1.5` and `2.0`. How this works in code: `np.interp(20, [0., 5., 35.], [1.0, 1.5, 2.0]) = 1.75`
 
 ## Understanding the PI controller
 * Proportional (`kpBP` and `kpV`):

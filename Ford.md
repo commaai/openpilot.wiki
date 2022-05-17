@@ -33,41 +33,41 @@ Currently there is no official support for Ford/Lincoln vehicles in openpilot. W
 
 ## Support in openpilot
 
-Support for these vehicles is being actively developed. All of these vehicles are "dashcam only" as panda safety code has not been upstreamed.
+Support for these vehicles is being _actively developed_. All of these vehicles are "dashcam only" as panda safety code has not yet been upstreamed.
 
 Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported.
 
-| Make      | Model                     | Supported Package | ACC              | No ACC accel below       | No Lateral below |
-| ----------| --------------------------| ------------------| -----------------| -------------------------| -----------------|
-| Ford      | Escape/Kuga 2020+         | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
-| Ford      | Focus Mk4 2018+ (EU only) | Adaptive Cruise   | Stock            | 12mph (0mph stop and go) | 0mph             |
+The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrofit).
+
+- Ford [Escape 2020+](https://en.wikipedia.org/wiki/Ford_Escape#Fourth_generation_(2020))/[Kuga 2019+](https://en.wikipedia.org/wiki/Ford_Kuga#Third_generation_(CX482;_2019))
+- Ford [Focus Mk4 2018+](https://en.wikipedia.org/wiki/Ford_Focus#Fourth_generation_(C519;_2018)) (EU only)
 
 ### Potential Support
 
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord.
 
-- Ford Puma 2017+
-- Ford Edge 2019+
-- Ford Transit 2019+
-- Ford Explorer 2020+
-- Ford F450 2020+
-- Ford Bronco 2021+
-- Ford Bronco Sport 2021+
-- Ford F150 2021+
-- Ford Expedition 2022+
+- [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
+- [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
+- [Ford Transit 2019+](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
+- [Ford Explorer 2020+](https://en.wikipedia.org/wiki/Ford_Explorer#Sixth_generation_(U625;_2020))
+- [Ford F450 2020+](https://en.wikipedia.org/wiki/Ford_Super_Duty#2020_refresh)
+- [Ford Bronco 2021+](https://en.wikipedia.org/wiki/Ford_Bronco#Sixth_generation_(U725;_2021))
+- [Ford Bronco Sport 2021+](https://en.wikipedia.org/wiki/Ford_Bronco_Sport)
+- [Ford F150 2021+](https://en.wikipedia.org/wiki/Ford_F-Series#Fourteenth_generation_(2021%E2%80%93present))
+- [Ford Expedition 2022+](https://en.wikipedia.org/wiki/Ford_Expedition#2022)
 
 #### Vision-only vehicles
 
 These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
 
-- Ford Fiesta Mk8 2017+
+- [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
 
 #### CAN-FD Vehicles
 
 These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port. They also use the new IPMA with the MobileEye Q4 chip, which a [different harness](#bluecruise---mobileeye-q4---can-fd).
 
-- Ford Mustang Mach-E 2021+
-- Ford F-150 Lightning 2022+
+- [Ford Mustang Mach-E 2021+](https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E)
+- [Ford F-150 Lightning 2022+](https://en.wikipedia.org/wiki/Ford_F-150_Lightning)
 
 ## Community Branches
 

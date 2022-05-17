@@ -46,7 +46,6 @@ Lateral control is implemented using the LCA/TJA method allowing for steering do
 
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord.
 
-- Ford Fiesta Mk8 2017+
 - Ford Puma 2017+
 - Ford Edge 2019+
 - Ford Transit 2019+
@@ -56,6 +55,12 @@ The vehicles below should theoretically be possible to support, provided they ha
 - Ford Bronco Sport 2021+
 - Ford F150 2021+
 - Ford Expedition 2022+
+
+#### Vision-only vehicles
+
+These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
+
+- Ford Fiesta Mk8 2017+
 
 #### CAN-FD Vehicles
 

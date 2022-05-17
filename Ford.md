@@ -48,6 +48,7 @@ The vehicles below should theoretically be possible to support, provided they ha
 
 - Ford Fiesta Mk8 2017+
 - Ford Puma 2017+
+- Ford Edge 2019+
 - Ford Transit 2019+
 - Ford Explorer 2020+
 - Ford F450 2020+

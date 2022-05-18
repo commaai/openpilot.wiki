@@ -108,7 +108,7 @@ ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C conn
 
 # Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
-An [issue is known]((https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps. 
+An [issue](https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps. 
 
 The pedal failure is addressed by service bulletin for 2016-2017 Volt Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf). If using the top of your foot to pull up on the brake pedal resolves the fault, this is likely the cause.
 

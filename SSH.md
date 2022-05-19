@@ -273,3 +273,7 @@ Older devices and OSes only listened on port 8022 in the past. Use port 8022 ins
 ## Incoming packet was garbled on decryption
 
 When using putty with ssh.comma.ai for the first time, plink may not properly handle accepting the host keys. To fix this, configure a SSH session to ssh.comma.ai to manually accept the host key and then the proxy session should go through properly.
+
+# Connecting VSCode to the Comma 3
+
+It is possible to use VSCode Remote to remotely edit on a Comma 3 device as the system is a glibc-based Linux system. There are some caveats though as the home directory is small. To make VSCode work, SSH in and do `mkdir -p /data/vscode-server && ln -s /data/vscode-server ~/.vscode-server`. After that, setup VSCode Remote to login to the comma 3 as the comma user and it will install its dependencies remotely.

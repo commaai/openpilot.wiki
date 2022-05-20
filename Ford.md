@@ -10,7 +10,11 @@ Currently there is no official support for Ford/Lincoln vehicles in openpilot. W
 
 - Vehicles without this feature are not currently suitable as they are subject to a steering lockout on the PSCM, and after 10 seconds, control will drop for approximately 200-300ms.
 
-- Almost all Ford vehicles support park assist commands, however this cannot be used for speeds greater than 5mph.
+- Almost all Ford vehicles support park assist commands, however this cannot be used for steering at speeds greater than 5mph.
+
+## Getting Started
+
+Support is still under development, but if you want to help and have a [potentially supported vehicle](#support-in-openpilot), you will need some kit. You should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness to build your own ["Ford harness"](#harnesses) for your vehicle. The extra parts required vary depending on which IPMA your car has. If you need help, ask on Discord!
 
 ---
 

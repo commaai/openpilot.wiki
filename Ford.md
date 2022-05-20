@@ -14,7 +14,7 @@ Currently there is no official support for Ford/Lincoln vehicles in openpilot. W
 
 ## Getting Started
 
-Support is still under development, but if you want to help and have a [potentially supported vehicle](#support-in-openpilot), you will need some kit. You should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness to build your own ["Ford harness"](#harnesses) for your vehicle. The extra parts required vary depending on which IPMA your car has. If you need help, ask on Discord!
+If you want to help add support for [potentially supported vehicle](#support-in-openpilot), you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. If you need help, ask on Discord!
 
 ---
 

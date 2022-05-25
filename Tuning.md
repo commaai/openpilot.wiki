@@ -44,7 +44,7 @@ Note that `steerRatio` is part of `liveParams` automatically calculated, but doe
 
 The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. Reviewing the [Wikipedia article on PID controllers](https://en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
 
-`kpBP` and `kiBP` are generally identical. The breakpoint units are meters/s and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
+`kpBP` and `kiBP` are generally identical. The [breakpoint](breakpoint-bp-and-value-v-lists) units are [meters/s](speed-conversion-table) and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
 
 `kpV` and `kiV` are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
 
@@ -149,7 +149,7 @@ tune.kiV = [.35, .23, .20, .17, .1]
 
 ## Understanding the PI controller
 * Proportional (`kpBP` and `kpV`):
-  - Again, `kpBP` is the breakpoint list and `kpV` is the values list that the PI loop uses in operation. `kpV` or `kp` stands for proportional gain, and it's the simplest part of the PI controller. If you just had a P controller the output would simply be defined as `(desired speed - current speed) * proportional gain`. The first section is also known as the *error*. In code (from `pid.py`), this would look like: `error * self.k_p`. That proportional gain we're multiplying here changes based on your speed.
+  - Again, `kpBP` is the [breakpoint list](breakpoint-bp-and-value-v-lists) and `kpV` is the values list that the PI loop uses in operation. `kpV` or `kp` stands for proportional gain, and it's the simplest part of the PI controller. If you just had a P controller the output would simply be defined as `(desired speed - current speed) * proportional gain`. The first section is also known as the *error*. In code (from `pid.py`), this would look like: `error * self.k_p`. That proportional gain we're multiplying here changes based on your speed.
 
     Once you get the output, you would simply return the value and use it as the gas/brake value to send to the car.
 

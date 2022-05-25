@@ -2,38 +2,53 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-
-# Using PlotJuggler
+## Using PlotJuggler
 Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found [here](https://youtu.be/DgcMeTpHZnE).
 
+## Breakpoint (`BP`) and Value (`V`) Lists
+When you see `xBP` and `xV`, that means that the speeds defined in the breakpoint list (`xBP`) correspond to the values in the value (`xV`) list.
+
+For example, take `xBP = [0., 5., 35.]` (in m/s) and `xV = [1.0, 1.5, 2.0]`
+
+If code is easier to read than English, `np.interp(20, [0., 5., 35.], [1.0, 1.5, 2.0]) = 1.75`
+
+When you are traveling `5` m/s, `1.5` is the value that openpilot uses, for `35` m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are **linearly interpolated**, so if you're halfway between `5` and `35` m/s the output will be halfway between `1.5` and `2.0`. 
+
+Use the [speed conversion table](speed-conversion-table) for quick conversions.
+
 # Lateral Tuning
+Tuning is done mainly in `tunes.py` OR `interface.py`. Tunes are in different places for different OEMs.
 
-### PI tuning strategy
+## PI Tuning Strategy
 
-PI tuning is typically set in `selfdrive/car/toyota/interface.py`
+PI tuning is done mainly in `tunes.py` OR `interface.py`, depends on OEM.
 
-These are the relevant CarParams values that need adjustment:
+These are the relevant `CarParams` values that need adjustment:
 
-      ret.steerRatio = 16.8
-      ret.steerRateCost = 0.5
-      ret.steerActuatorDelay = 0.
-      ret.lateralTuning.pid.kpBP = [10., 41.0]
-      ret.lateralTuning.pid.kpV = [0.18, 0.275]
-      ret.lateralTuning.pid.kiBP = [10., 41.0]
-      ret.lateralTuning.pid.kiV = [0.01, 0.021]
-      ret.lateralTuning.pid.kf = 0.0002
+```python
+# selfdrive/car/<make>/interface.py OR selfdrive/car/<make>/tunes.py
+
+ret.steerRatio = 16.8
+ret.steerRateCost = 0.5
+ret.steerActuatorDelay = 0.
+ret.lateralTuning.pid.kpBP = [10., 41.0]
+ret.lateralTuning.pid.kpV = [0.18, 0.275]
+ret.lateralTuning.pid.kiBP = [10., 41.0]
+ret.lateralTuning.pid.kiV = [0.01, 0.021]
+ret.lateralTuning.pid.kf = 0.0002
+```
 
 Note that `steerRatio` is part of `liveParams` automatically calculated, but doesn't seem to be used yet, so the value in `interface.py` can have a large impact.
 
-`steerActuatorDelay` is _vital_ and (as in INDI), should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
+`steerActuatorDelay` is _vital_ (as it is INDI), and should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
 
-The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. I would recommend reviewing the [Wikipedia article on PID controllers](https://en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
+The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. Reviewing the [Wikipedia article on PID controllers](https://en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
 
 `kpBP` and `kiBP` are generally identical. The breakpoint units are meters/s and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
 
 `kpV` and `kiV` are gain applied to the output of the I and P calculation, which is a scale of 0 to +-1, 0 being no torque, +-1 being 100% of available torque in either direction. This is a gross simplification, but should help get the rough idea.
 
-The following is a procedure based on suggestions from `clockenessmnstr`:
+The following is a procedure based on suggestions from @clockenessmnstr:
 
 Note: Tune `kf` and `kp`/`ki` separately.
 1. With the `kp` & `ki` set at 0, look through the OP code for a similar vehicle's `kf` to use as a starting point.
@@ -55,7 +70,7 @@ Pay close attention to when OP begins turning the wheel. If it seem too early or
 
 This process can be very time consuming - there are several options out there with live tune adjusting abilities while riding as a passenger. 
 
-### INDI tuning strategy
+## INDI Tuning Strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle
  - Vary one parameter at a time, by less than `10%`. Parameters affect each other.
  - Use a well known test route with excellent lane markings, long straights, varying curvature, varying speeds.
@@ -67,7 +82,7 @@ This process can be very time consuming - there are several options out there wi
   - Find the lower and upper edges of stability, then use a performant moderate value.
  - INDI tunes live in `selfdrive/car/<make>/tunes.py`
 
-1. CRITICAL: Tune `steerActuatorDelay` first.
+1. **CRITICAL**: Tune `steerActuatorDelay` first.
 2. Tune actuator effectiveness. Lowest value without over-saturating (feels like bang-bang control). (May vary with speed?)
 3. Tune time constant. Lowest value with smooth actuation. This is an exponential moving average of previous outputs.
 4. Tune inner loop (rate error gain). Highest value that still gives smooth control. Effects turning into curves. This multiplies the outer loop, so increasing this may need to decrease the outer loop.
@@ -116,19 +131,21 @@ This process can be very time consuming - there are several options out there wi
 
 openpilot uses your car's radar (which returns up to 16 to 18 detected objects) and the driving model to select a radar point using the camera. openpilot runs the selected radar point (called a lead) through a kalman filter to get a more accurate acceleration and speed of the lead. The lead's speed, acceleration, and distance is sent to a longitudinal [MPC](https://en.wikipedia.org/wiki/Model_predictive_control) which after some complex math returns a desired speed to travel (along with desired acceleration) to [long_mpc.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/long_mpc.py). This speed (which we'll mostly focus on) is then used by [longcontrol.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/longcontrol.py) and a PI loop (not PID) which controls the gas and brakes.
 
-**In short, all you need to know is the lead's speed, acceleration, and distance is the input and a desired speed to travel is the output of the longitudinal MPC (along with a few extra values like future desired speed, acceleration, etc).**
+**TL;DR**: Input the lead's **speed**, **acceleration**, and **distance** to the `LongitudinalMpc`, and a desired speed to travel is returned (along with extra values like future desired speed, acceleration, etc.).
 
 ### Your vehicle's interface file
-Now that you have some background on how openpilot's `LongitudinalMpc` works (it's not necessary to understand everything) we can move on to understanding how the PI loop controls your vehicle's gas and brakes and subsequently actually tuning your vehicle. Here are some of the parameters that `longcontrol`'s PI loop uses to output a gas signal sent to the car (from Toyota's [interface file](/commaai/openpilot/blob/master/selfdrive/car/toyota/interface.py#L288)):
+Now that you have some background on how openpilot's `LongitudinalMpc` works (it's not necessary to understand everything), we can move on to understanding how the PI loop controls your vehicle's gas and brakes and subsequently actually tuning your vehicle. Here are some of the parameters that `longcontrol`'s PI loop uses to output a gas signal sent to the car.
 
-![](https://i.imgur.com/e3w1kUM.png)
+```python
+# selfdrive/car/toyota/tunes.py
 
-### How the breakpoint and value lists work
-When you see `xBP` and `xV`, that means that the speeds defined in the breakpoint list (`xBP`) correspond to the values in the value (`xV`) list.
-
-So for example let's say `xBP = [0., 5., 35.]` (in m/s) and `xV = [1.0, 1.5, 2.0]`
-
-When you are traveling 5 m/s, `1.5` is the value that openpilot uses, for 35 m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are linearly interpolated, so if you're halfway between 5 and 35 m/s the output will be halfway between `1.5` and `2.0`. How this works in code: `np.interp(20, [0., 5., 35.], [1.0, 1.5, 2.0]) = 1.75`
+tune.deadzoneBP = [0., 8.05]
+tune.deadzoneV = [.0, .14]
+tune.kpBP = [0., 5., 20.]
+tune.kpV = [1.3, 1.0, 0.7]
+tune.kiBP = [0., 5., 12., 20., 27.]
+tune.kiV = [.35, .23, .20, .17, .1]
+```
 
 ## Understanding the PI controller
 * Proportional (`kpBP` and `kpV`):
@@ -153,17 +170,31 @@ When you are traveling 5 m/s, `1.5` is the value that openpilot uses, for 35 m/s
 ## Tuning the longitudinal PI controller
 The two main factors you can tune to get a different response out of the long PI loop are of course proportional and integral. *To make the tuning process less complex, it's said to set the integral gain to all 0's so the only thing that's interacting with the output is proportional at first.*
 
-- When to increase proportional:
+- When to **increase** proportional:
   1. If your car doesn't give enough gas or brake to reach the set cruise speed in a timely manner.
   2. If your car doesn't brake enough when you approach a stopped lead.
-- When to decrease proportional:
+- When to **decrease** proportional:
   1. If your car applies so much gas or brake trying to reach the desired speed that it doesn't feel smooth.
   2. If it doesn't feel smooth when reacting to a change in desired speed.
 
 After you have it tuned so that it feels smooth enough either cruising without a lead, or with a lead that is always changing its speed, it's time to start tuning integral.
 
-- When to increase integral:
+- When to **increase** integral:
   1. If when the lead is decelerating/accelerating over a few seconds and the car doesn't give enough gas or brake to maintain a safe/reasonable distance
   2. If you're traveling up or down a hill and the car doesn't give enough gas or brake to maintain your desired speed.
-- When to decrease integral:
+- When to **decrease** integral:
   1. If you start to experience overshoot (most easily identifiable on hills); ex. once you reach the crest of a hill and your car continues to apply gas when it should start to ease off.
+
+# Appendix
+
+## Speed Conversion Table
+| m/s | mph | kph |
+|-----|-----|-----|
+| 5   | 11  | 18  |
+| 10  | 22  | 36  |
+| 15  | 34  | 54  |
+| 20  | 45  | 72  |
+| 25  | 56  | 90  |
+| 30  | 67  | 108 |
+| 35  | 78  | 126 |
+| 40  | 89  | 144 |

@@ -212,7 +212,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |1  |LANE DEPARTURE WARNING HEATER FRONT WINDOW -|BU-WH|
 |2  |-       |      |
 |3  |RADAR CAN HIGH|BN-BU|
-|4  |12V     |BU-BN|
+|4  |12V (IGNITION/ACCESSORY)|BU-BN|
 |5  |GROUND  |BK-WH|
 |6  |-       |      |
 |7  |-       |      |
@@ -238,7 +238,7 @@ The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The o
 
 |Pin|Function|Colour|
 |---|--------|------|
-|1  |12V     |WH-OG |
+|1  |12V*    |WH-OG |
 |2  |-       |      |
 |3  |-       |      |
 |4  |PARKING AID SENSORS REAR -|GN-WH|
@@ -262,6 +262,8 @@ The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The o
 |22 |PARKING AID SENSORS FRONT +|VT-GY|
 |23 |-       |      |
 |24 |SWITCH - PARKING AID|GN-BN|
+
+* Unclear if this is battery 12V or accessory
 
 ### Connector C4242B (IPMA) Pinout
 

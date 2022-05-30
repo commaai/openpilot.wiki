@@ -77,13 +77,13 @@ If your car isn't recognized and enters dashcam mode, you probably only have to 
 Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
 
 
-### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (Release 2 - OpenPilot 0.7.9)
+### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - OpenPilot 0.7.9)
 To run the Community port, you MUST [install stock openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first. 
 
 > Newer C2 ship with NEOS 15+. You must have NEOS 14 for the Community port to work. 
 
-> To downgrade use the following command via SSH:
-`cd /data && rm -rf openpilot && git clone -b release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
+> To downgrade and install 0.7.9 use the following command via SSH:
+`cd /data && rm -rf openpilot && git clone -b x-archive-release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
 
 
 [To change the fork etc. you may need SSH access. Be sure to read this wiki and enable SSH on your device.](https://github.com/commaai/openpilot/wiki/SSH)

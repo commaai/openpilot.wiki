@@ -118,7 +118,7 @@ This process can be very time consuming - there are several options out there wi
 * `lateralTuning.indi.outerLoopGain`
   * Steer error gain
   * Too high: twitchy hyper lane centering, oversteering
-  * Too low: sloppy, long hugging in turns (not to be confused with over/understeering), all over lane (doesn’t approaches the center)
+  * Too low: sloppy, long hugging in turns (not to be confused with over/understeering), all over lane (no tendency to approach the center)
   * Just right: crisp lane centering
 
 # Longitudinal Tuning

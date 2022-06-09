@@ -60,7 +60,6 @@ The vehicles below should theoretically be possible to support, provided they ha
 - [Ford F450 2020+](https://en.wikipedia.org/wiki/Ford_Super_Duty#2020_refresh)
 - [Ford Bronco 2021+](https://en.wikipedia.org/wiki/Ford_Bronco#Sixth_generation_(U725;_2021))
 - [Ford Bronco Sport 2021+](https://en.wikipedia.org/wiki/Ford_Bronco_Sport)
-- [Ford F150 2021+](https://en.wikipedia.org/wiki/Ford_F-Series#Fourteenth_generation_(2021%E2%80%93present))
 - [Ford Expedition 2022+](https://en.wikipedia.org/wiki/Ford_Expedition#2022)
 
 #### Vision-only vehicles
@@ -73,6 +72,7 @@ These vehicles cannot be obtained with ACC (radar), however, they may be support
 
 These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port. They also use the new IPMA with the MobileEye Q4 chip, which a [different harness](#bluecruise---mobileeye-q4---can-fd).
 
+- [Ford F150 2021+](https://en.wikipedia.org/wiki/Ford_F-Series#Fourteenth_generation_(2021%E2%80%93present))
 - [Ford Mustang Mach-E 2021+](https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E)
 - [Ford F-150 Lightning 2022+](https://en.wikipedia.org/wiki/Ford_F-150_Lightning)
 

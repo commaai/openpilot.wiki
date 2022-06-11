@@ -53,6 +53,7 @@ The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrof
 
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord and read [Getting started](#getting-started).
 
+- [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
 - [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
 - [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
 - [Ford Transit 2019+](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
@@ -66,7 +67,9 @@ The vehicles below should theoretically be possible to support, provided they ha
 
 These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
 
-- [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
+- Ford Fiesta Mk8 2017+ ST
+
+    The ST variant does not have space for the radar to be installed due to the intercooler.
 
 #### CAN-FD Vehicles
 

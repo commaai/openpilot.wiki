@@ -6,9 +6,9 @@
 
 Currently there is no official support for Ford/Lincoln vehicles in openpilot. Work to upstream support to openpilot is underway however support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
 
-- Vehicles with the option for "Lane Centering" functionality from the factory are potential candidates for future support.
+- Vehicles with the option for "Lane Centering" (LCA) functionality from the factory are potential candidates for future support.
 
-- Vehicles without this feature are not currently suitable as they are subject to a steering lockout on the PSCM, and after 10 seconds, control will drop for approximately 200-300ms.
+- Vehicles without this feature are not currently suitable for use with openpilot as the alternative LKA method is subject to a steering lockout on the PSCM, and after 10 seconds, control will drop for approximately 200-300ms.
 
 - Almost all Ford vehicles support park assist commands, however this cannot be used for steering at speeds greater than 5mph.
 

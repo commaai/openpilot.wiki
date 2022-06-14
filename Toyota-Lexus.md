@@ -50,6 +50,8 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 [![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors) 
 [![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount) 
+[![Latest Comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
+
 
 There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude.
 

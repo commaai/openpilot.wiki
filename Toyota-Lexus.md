@@ -76,10 +76,6 @@ TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum 
 
 The absence of a model on this list doesn't mean that the vehicle is unaffected. It may mean it wasn't looked up yet.
 
-Vehicles that have been looked up to not have ECU Security Key, but support hasn't been added yet:
-
-* <none> 
-
 Follow the discussion below for more info such as a timeline of events so far, or visit the Discord and search "ECU Security":
 
 https://github.com/commaai/openpilot/discussions/19932

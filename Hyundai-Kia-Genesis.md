@@ -88,11 +88,6 @@ This connector has unique notches on the top corners and is symmetrical.
 This connector has unique notches on the top corners and is symmetrical.
 
 ---
-![Hyundai P](https://user-images.githubusercontent.com/37757984/141010005-4fa6ae87-e2cf-4615-a2b5-ade09e378a52.png)
-
-This harness is only used for the EV6
-
----
 
 # Make-Specific Terms
 

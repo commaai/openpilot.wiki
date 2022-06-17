@@ -80,7 +80,7 @@ Follow the discussion below for more info such as a timeline of events so far, o
 
 https://github.com/commaai/openpilot/discussions/19932
 
-There is also an open bounty for support. Comma.ai is also crowdfunding a suitable vehicle and compensation. Please see the discussion above and the linked spreadsheet in there for more information:
+There is also an open bounty for support. Comma.ai is also crowdfunding a suitable vehicle and compensation. Please see the discussion above and the linked spreadsheets in there for more information:
 
 Note: Some may also refer to this as "TSS2.1" before it was later discovered that there are vehicles with TSS2.5 that do not have ECU Security Key such as the 2021 Toyota Camry and the 2021 Toyota Highlander later. "TSS2.1" was a misnomer in retrospect. All to say, a reasonable guess is that ECU Security Key may be rolled out to more models including revisions of or future TSS2.5 models.
 

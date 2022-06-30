@@ -2,9 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22. The content below is partially outdated for 0.8.3 and is in the process of being updated.
-
-**NOTE**: the C3 uses a username of 'comma' and no longer uses a username of 'root'
+**NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22.
 
 # Before You Start
 
@@ -53,7 +51,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
    * If a GitHub username is already there, press **Remove**.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
 6. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
-7. Open Putty, and enter the hostname as `root@<ip_address>` ((comma3 `comma@<ip_address>`)) where <ip_address> is your device IP and leave the port to `22` (screenshot below showing 8022 is from an older version):
+7. Open Putty, and enter the hostname as `comma@<ip_address>`  where <ip_address> is your device IP and leave the port to `22` (screenshot below showing port 8022 and the root user is from an older version):
 
 ![Putty Main Page](https://user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
 
@@ -89,7 +87,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
 7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
-8. Run the command `ssh root@555.555.555.555` for C2/EON or `ssh comma@555.555.555.555` for C3 after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
+8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 2.Mac - Pre-installed OpenSSH client on macOS
@@ -117,7 +115,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step.
 7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
-8. Run the command `ssh root@555.555.555.555` for C2/EON or `ssh comma@555.555.555.555` for C3 after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
+8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 3 - Github's official instructions
@@ -143,12 +141,12 @@ This section assumes that you have used SSH before.  If you want to use Putty, u
 6. Under a Unix/Linux, macOS terminal or Windows 10 with OpenSSH, use the command:
 
 ```
-$ssh root@<IP address of comma two> -p 8022 -i key.pem
+$ssh comma@<IP address of comma two> -p 8022 -i key.pem
 ```
 
 Example:
 ```
-$ ssh root@192.168.1.100 -p 8022 -i key.pem
+$ ssh comma@192.168.1.100 -p 8022 -i key.pem
 ```
 
 ## Connecting to ssh.comma.ai

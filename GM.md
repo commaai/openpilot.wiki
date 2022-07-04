@@ -40,21 +40,19 @@ For the Chevy Bolt, see the [openpilot Bolt wiki](https://github.com/commaai/ope
 
 # Capabilities
 
-First engage must be above 18 mph.
+Steering is unavailable under 7mph.
 
-### Minimum Speeds
+### Model year differences
 
-All: Below 8 mph, LKA steering is unavailable.
+On Volt '17, initial engage with openpilot must be at speed above 18 mph. Sometimes cuise faults at speed below 18 mph. Auto-resume is supported, which means openpilot will resume following a stopped lead car when the lead car pulls away.
 
-2017: 18 mph longitudinal control, although 0 mph often works, but sometimes cruise faults.
+On Volt '18, initial engage starts at 1 mph. Auto-resume is not supported, so you need to either press RES button on control pad or the gas pedal to resume.
 
-2018+: 0 mph longitudinal control
+Volt '19 is not supported.
 
-### Auto-Resume
+### General experience
 
-2017: Auto-resumes from stop at 0mph.
-
-2018+: Must press RESUME to resume from stop.
+No steering under 7mph is barely noticeable unless you do a lot of gridlock traffic, since it is slow and does not take long to reach. Some curves are too tight to steer unless vision braking is enabled (see Twilsonco's fork). Highway to highway merges are generally fine. Lane changing is fine. Once on highway it's smooth sailing, interventions generally come down to other people doing the wrong thing, or if you're in the right lane and you need to slow for someone to merge.
 
 # Hardware
 

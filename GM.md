@@ -116,4 +116,5 @@ This condition is often mis-diagnosed by service centers - their first diagnosti
 
 # Forks that Play Nice with GM Vehicles
 
+* [OPGM](https://github.com/opgm/openpilot)
 * [Twilsonco Volt GM Fork](https://github.com/twilsonco/openpilot)

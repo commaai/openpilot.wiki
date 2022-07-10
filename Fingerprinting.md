@@ -4,7 +4,7 @@
 
 **Getting `Car Unrecognized: Dashcam Mode` on your Comma 2, Comma 3, or similar device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
 
-# Check `master-ci`
+### Check `master-ci`
 
 [You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle. 
 

@@ -95,22 +95,35 @@ This does not require login to Comma Connect, in case it is down, you are unable
 
 2. Open one SSH connection/session/window:
 
+3. Run tmux on the device as follows:
+
+```sh
+tmux a
+```
+4. If you are presented with a re-occurring output window, open a new tmux window to get a command prompt, by using the back-tick key plus "c"
+
+```sh
+` c
+```
+
+5. This will present a command-prompt in the new tmux window. Run the following:
+
 ```sh
 cd /data/openpilot/selfdrive/boardd
 pkill ./manager.py
 ./boardd
 ```
 
-3. In another connection/session/window:
+6. In another connection/session/window:
 
 ```sh
 cd /data/openpilot/selfdrive/car/
 python fw_versions.py
 ```
 
-4. Start Car when message shows getting Vin then run `python fw_versions.py` again.
+7. Start Car when message shows getting Vin then run `python fw_versions.py` again.
 
-5. Use information from the script outputs like the main set of instructions for fingerprinting 2.0 above as the `carFw`.
+8. Use information from the script outputs like the main set of instructions for fingerprinting 2.0 above as the `carFw`.
 
 # Fingerprinting 1.0
 

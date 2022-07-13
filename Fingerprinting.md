@@ -100,7 +100,8 @@ This does not require login to Comma Connect, in case it is down, you are unable
 ```sh
 tmux a
 ```
-4. If you are presented with a re-occurring output window, open a new tmux window to get a command prompt, by using the back-tick key plus "c"
+4. If you are presented with a re-occurring output window, open a new tmux window to get a command prompt, by using the back-tick key plus "c" 
+(NOTE: comma replaced the tmux key "Ctrl-B" with the back-tick key, "`". Ref "Tmux Cheat Sheet & Quick Reference" for other commands on tmux)
 
 ```sh
 ` c

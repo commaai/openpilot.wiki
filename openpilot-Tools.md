@@ -15,3 +15,11 @@ CI
 Make sure you run the `update_requirements.sh` script beforehand to set up your Python environment.
 
 - To run the static analysis tool offline before pushing, you can run `pre-commit run --all`.
+
+
+Openpilot Toolkit
+---
+
+Modern replacement and alternative for workbench from Spektor56:
+
+https://github.com/spektor56/openpilottoolkit

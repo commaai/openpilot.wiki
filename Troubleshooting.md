@@ -81,11 +81,21 @@ If none of this resolves the issue, it is most likely a bad harness box. Email s
 
 Very rarely, the Comma device can get corrupted during an update or by being unplugged without proper shut down.
 
+If these don't work, or if the device continues to reboot while in 'fastboot' mode, email support@comma.ai with your troubleshooting steps.
+
+### Comma Two
+
 This is usually fixed by reflashing the NEOS operating system back onto the device.
 
 A guide on how to do this is here for Windows, Mac, or Linux. https://github.com/commaai/eon-neos#restoring-on-linuxos-x
 
-If that still doesn't work, or if the device continues to reboot while in 'fastboot' mode, email support@comma.ai with your troubleshooting steps.
+### Comma Three
+
+The first thing to try is to disconnect the device from power for 30 minutes and seeing if the issue persists. Do not skimp on the 30 minutes.
+
+If not, the issue may be fixed by reflashing the AGNOS operating system back onto the device.
+
+A guide on how to do this is here for Windows, Mac, or Linux. https://github.com/commaai/agnos
 
 ## 'No Panda' on Comma two
 

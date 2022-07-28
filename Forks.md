@@ -29,7 +29,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and Comma.ai's
   * If you're a developer, you should look at the other options below.
 ### @spektor56's [OpenpilotToolkit](https://github.com/spektor56/OpenpilotToolkit)
   * Maintained
-  * You get a nice GUI and more
+  * You get a nice GUI and more to walk you through setting up SSH and so on.
   * Currently only runs on Windows and Android
 ### Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
   * Requires [SSH-ing][ssh] and setup.

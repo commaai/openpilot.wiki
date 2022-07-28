@@ -8,6 +8,8 @@
 
 openpilot [forks](https://en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 
+If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks. 
+
 Fork installation options from a subjective easiest to harder:
 
 ### URL Installers at Installation Screen

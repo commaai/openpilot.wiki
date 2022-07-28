@@ -27,12 +27,16 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and Comma.ai's
   * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
   * Black screen or unbootable fork? See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
   * If you're a developer, you should look at the other options below.
+### @spektor56's [OpenpilotToolkit](https://github.com/spektor56/OpenpilotToolkit)
+  * Maintained
+  * You get a nice GUI and more
+  * Currently only runs on Windows and Android
 ### Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](https://emu.sh/demo.gif)
   * Requires [SSH-ing][ssh] and setup.
   * Requires some knowledge of Linux shell behavior.
   * Maintained
 ### [JFrux's guide for installing forks](https://medium.com/@jfrux/comma-eon-installing-a-fork-of-openpilot-5c2b5c134b4b).
-  * Kind of old and neglected. JFrux has been MIA from the comma.ai and openpilot communities for a long time.
+  * Old and neglected. JFrux has been MIA from the comma.ai and openpilot communities for a long time.
   * Stuff is broken like SSH now requiring GitHub accounts and keys and Workbench being broken.
   * Currently broken but still ranks really highly on search engines beating this page down. That's not a good thing. But you're here. That's good.
   * Still a reference for those wishing to run bare Git commands.

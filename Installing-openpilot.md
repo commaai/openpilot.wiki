@@ -7,7 +7,7 @@
 ## Prerequisite
 Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures [here](https://comma.ai/setup/) or the [device installation guide](https://github.com/commaai/openpilot/wiki/Installation-Guides).
 
-Upon first boot of the comma device, do _not_ click "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
+Upon first boot of the comma device, do _not_ tap "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
 
 Note: The comma two is intended to be setup in your car. If you attempt to power up the comma two outside of your vehicle, you need to use a usb-A to usb-C adapter with a high output wall charger (min 2A output suggested).
 

@@ -9,16 +9,16 @@
 Term | Abbreviation | Definition
 --- | --- | ---
 Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
-Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.  
-VIP | Vehicle Intelligence Platform | A new electrical architecture with a fivefold increase in system capacity and responsiveness over the current Global A system that will, according to General Motors, “enable future connectivity and intelligent driving features.
 Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](https://www.acdelcotds.com)
 Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](https://www.acdelcotds.com)
 GDS2 | Global Diagnostic System 2 | GM system for advanced diagnostics and firmware flashing
 GMLAN | GM Local Area Network | Single wire propriety interface present on the CAN connector in GM vehicles.
 MDI | Multiple Diagnostic Interface | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
+Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.
 SPS | Service Programming System | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](https://tis2web.service.gm.com/tis2web).
 Tech2Win | Tech2 for Windows | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
 TIS2Web | Techline Information System | [ACDelco site](https://www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
+VIP | Vehicle Intelligence Platform | A new electrical architecture with a fivefold increase in system capacity and responsiveness over the current Global A system that will, according to General Motors, “enable future connectivity and intelligent driving features."
 
 # Vehicle Requirements
 

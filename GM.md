@@ -18,7 +18,7 @@ Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure
 SPS | Service Programming System | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](https://tis2web.service.gm.com/tis2web).
 Tech2Win | Tech2 for Windows | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
 TIS2Web | Techline Information System | [ACDelco site](https://www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
-VIP | Vehicle Intelligence Platform | A new electrical architecture with a fivefold increase in system capacity and responsiveness over the current Global A system that will, according to General Motors, “enable future connectivity and intelligent driving features."
+VIP | Vehicle Intelligence Platform | VIP, which has also been referred to as Global B, is a new electrical architecture with a fivefold increase in system capacity and responsiveness over the current Global A system that will, according to General Motors, “enable future connectivity and intelligent driving features."
 
 # Vehicle Requirements
 

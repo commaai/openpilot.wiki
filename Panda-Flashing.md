@@ -52,7 +52,7 @@ You can disconnect your C3 from your car and instead plug it into an appropriate
 
 (You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
 
-### Level 9000 recovery
+### Level 9000 recovery (GPIO)
 
 If you accidentally try to run `recover_h7.sh` on your red panda via SSH while it is connected to the C3, you may soft brick your internal Panda. That will result in Camera Malfunction error when you turn on your car with the RP connected. If this did indeed happen, you should also see a "No Panda" in red on OP when your RP is disconnected. 
 
@@ -69,7 +69,8 @@ echo 1 > /sys/class/gpio/gpio134/value
  
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
-echo 0 > /sys/class/gpio/gpio124/value```
+echo 0 > /sys/class/gpio/gpio124/value
+```
  
 With these done you should see "STM Device in DFU mode" or something similar when you run `lsusb`. If you do you should be able to run the recover.sh script in the panda folder. It may still be held in DFU after the flash, in which case run the following to get it out of DFU.
  
@@ -84,6 +85,7 @@ echo 0 > /sys/class/gpio/gpio134/value
  
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
-echo 0 > /sys/class/gpio/gpio124/value```
+echo 0 > /sys/class/gpio/gpio124/value
+```
 
 https://github.com/commaai/panda

@@ -26,6 +26,8 @@ Note: C2's (Comma Two) built-in Panda requires 12V over "OBD-C" (ie. USB-C).
 
 Doing this a few times may unstick a Panda that isn't flashing properly.
 
+## Advanced methods
+
 ### Alternative command
 
 This alternative command can be ran if flashing the Panda via the standard process proves unsuccessful.
@@ -49,5 +51,39 @@ In some cases, the problem with your Panda may be due to code that only runs whe
 You can disconnect your C3 from your car and instead plug it into an appropriate alternative 12V power source, so the Panda can start and none of the CAN traffic-related code will run.
 
 (You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
+
+### Level 9000 recovery
+
+If you accidentally try to run `recover_h7.sh` on your red panda via SSH while it is connected to the C3, you may soft brick your internal Panda. That will result in Camera Malfunction error when you turn on your car with the RP connected. If this did indeed happen, you should also see a "No Panda" in red on OP when your RP is disconnected. 
+
+To fix the internal black Panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
+ 
+```sh
+echo 124 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio124/direction
+echo 1 > /sys/class/gpio/gpio124/value
+ 
+echo 134 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio134/direction
+echo 1 > /sys/class/gpio/gpio134/value
+ 
+echo 124 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio124/direction
+echo 0 > /sys/class/gpio/gpio124/value```
+ 
+With these done you should see "STM Device in DFU mode" or something similar when you run `lsusb`. If you do you should be able to run the recover.sh script in the panda folder. It may still be held in DFU after the flash, in which case run the following to get it out of DFU.
+ 
+```sh
+echo 124 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio124/direction
+echo 1 > /sys/class/gpio/gpio124/value
+ 
+echo 134 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio134/direction
+echo 0 > /sys/class/gpio/gpio134/value
+ 
+echo 124 > /sys/class/gpio/export
+echo "out" > /sys/class/gpio/gpio124/direction
+echo 0 > /sys/class/gpio/gpio124/value```
 
 https://github.com/commaai/panda

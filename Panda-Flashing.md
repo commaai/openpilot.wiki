@@ -42,4 +42,12 @@ If you see that line among the five lines of output; good. Try the above recover
 
 If not, power down your c3 and wait at least 20 minutes for the power to fully drain. The Panda should start on the next boot, perhaps into DFU mode, and connect.
 
+### Try at your desk
+
+In some cases, the problem with your Panda may be due to code that only runs when CAN traffic is present. 
+
+You can disconnect your C3 from your car and instead plug it into an appropriate alternative 12V power source, so the Panda can start and none of the CAN traffic-related code will run.
+
+(You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
+
 https://github.com/commaai/panda

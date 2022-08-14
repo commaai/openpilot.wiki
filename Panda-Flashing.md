@@ -48,7 +48,7 @@ If not, power down your c3 and wait at least 20 minutes for the power to fully d
 
 In some cases, the problem with your Panda may be due to code that only runs when CAN traffic is present. 
 
-You can disconnect your C3 from your car and instead plug it into an appropriate alternative 12V power source, so the Panda can start and none of the CAN traffic-related code will run.
+You can disconnect your C2 or C3 from your car and instead plug it into an appropriate alternative 12V power source (C3 can also take 5V), so the Panda can start and none of the CAN traffic-related code will run.
 
 (You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
 

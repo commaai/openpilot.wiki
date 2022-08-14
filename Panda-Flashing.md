@@ -32,4 +32,14 @@ This alternative command can be ran if flashing the Panda via the standard proce
 
 `cd /data/openpilot/panda ; pkill -f boardd ; PYTHONPATH=.. python -c "from panda import Panda; Panda().flash()"`
 
+### Checking Panda connectivity
+
+Run the command, `lsusb` and look for a line like the following to see if the Panda shows as a connected usb device:
+
+```Bus 001 Device 005: ID bbaa:ddcc```
+
+If you see that line among the five lines of output; good. Try the above recovery steps, but try harder.
+
+If not, power down your c3 and wait at least 20 minutes for the power to fully drain. The Panda should start on the next boot, perhaps into DFU mode, and connect.
+
 https://github.com/commaai/panda

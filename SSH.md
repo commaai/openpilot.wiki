@@ -59,7 +59,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 ![Putty Private Key](https://user-images.githubusercontent.com/3046315/86837824-54c1e300-c054-11ea-9b61-fdbfefa8e834.png)
 
-9. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "root@localhost:/data/openpilot$"
+9. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "comma@localhost:/data/openpilot$"
 
 ## Option 2 - Pre-installed OpenSSH client on Windows 10
 

@@ -54,9 +54,9 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 
 ### Level 9000 recovery (GPIO)
 
-If you accidentally try to run `recover_h7.sh` on your red panda via SSH while it is connected to the C3, you may soft brick your internal Panda. That will result in Camera Malfunction error when you turn on your car with the RP connected. If this did indeed happen, you should also see a "No Panda" in red on OP when your RP is disconnected. 
+If your comma three's internal panda needs to be reflashed, and the other methods above do not work. Attempt the following
 
-To fix the internal black Panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
+To fix the internal Panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
  
 ```sh
 echo 124 > /sys/class/gpio/export

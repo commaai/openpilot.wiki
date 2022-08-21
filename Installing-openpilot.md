@@ -9,7 +9,7 @@ Your comma device must be setup in your car prior to installing openpilot. Pleas
 
 Upon first boot of the comma device, do _not_ tap "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
 
-Note: The comma two is intended to be setup in your car. If you attempt to power up the comma two outside of your vehicle, you need to use a usb-A to usb-C adapter with a high output wall charger (min 2A output suggested).
+Note: The comma device is intended to be setup in your car. If you attempt to power up the comma device outside of your vehicle, you need to use a usb-A to usb-C adapter with a high output wall charger (min 2A output suggested).
 
 ## Install openpilot
 
@@ -28,7 +28,7 @@ Note: only follow this if you have _not_ selected "Dashcam software" on the firs
 
 ### Remove Dashcam software
 
-If you selected the "Dashcam" software during setup you can uninstall with the following steps
+If you selected the "Dashcam" software during setup you should uninstall with the following steps
 
 1. Click on the settings icon (the gear in the top left of the homescreen)
 2. Click "Developer" on the right (will say "Dashcam vX.X.X)

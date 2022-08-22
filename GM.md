@@ -123,4 +123,4 @@ This condition is often mis-diagnosed by service centers - their first diagnosti
 
 # Helpful Volt install video
 
-* [WatchJRGo YouTube video (https://youtu.be/Q-_Ai-KOPtg)
+* [WatchJRGo YouTube video](https://youtu.be/Q-_Ai-KOPtg)

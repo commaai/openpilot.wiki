@@ -125,4 +125,4 @@ This condition is often mis-diagnosed by service centers - their first diagnosti
 
 * [2017 Volt Install](https://youtu.be/fCd1X99xnO00)
 * [2018 Volt Install](https://youtu.be/6QlZUncANQE)
-* [WatchJRGo YouTube video](https://youtu.be/Q-_Ai-KOPtg)
+* [WatchJRGo Install and Demo Video](https://youtu.be/Q-_Ai-KOPtg)

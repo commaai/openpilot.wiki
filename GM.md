@@ -121,6 +121,8 @@ This condition is often mis-diagnosed by service centers - their first diagnosti
 * [OPGM](https://github.com/opgm/openpilot)
 * [Twilsonco Volt GM Fork](https://github.com/twilsonco/openpilot)
 
-# Helpful Volt install video
+# Helpful Videos
 
+* [2017 Volt Install](https://youtu.be/fCd1X99xnO00)
+* [2018 Volt Install](https://youtu.be/6QlZUncANQE)
 * [WatchJRGo YouTube video](https://youtu.be/Q-_Ai-KOPtg)

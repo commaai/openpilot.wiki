@@ -235,7 +235,7 @@ This is a Molex Mini50 Series 12-pin connector.
 
 ## BlueCruise / MobileEye Q4 / CAN-FD
 
-The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+ and the new Ford F-150 Lightning 2022+.
+The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
 ### Connector C4242A (IPMA) Pinout
 

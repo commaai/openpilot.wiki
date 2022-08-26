@@ -49,7 +49,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 4. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
 5. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove**.
-   * If you change or add new SSH keys on GitHub, you should repeat this step.
+   * If you change or add new SSH keys on GitHub, you should repeat this step to refresh the authorized SSH keys data on the device from GitHub.
 6. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
 7. Open Putty, and enter the hostname as `comma@<ip_address>`  where <ip_address> is your device IP and leave the port to `22` (screenshot below showing port 8022 and the root user is from an older version):
 
@@ -85,7 +85,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced`
 6. Go to `Settings [⚙️ icon] > Network [ > Advanced, if C3] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
-   * If you change or add new SSH keys on GitHub, you should repeat this step.
+   * If you change or add new SSH keys on GitHub, you should repeat this step to refresh the authorized SSH keys data on the device from GitHub.
 7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)

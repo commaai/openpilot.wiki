@@ -81,6 +81,7 @@ The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrof
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord and read [Getting started](#getting-started).
 
 - [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
+  - Early testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
 - [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
 - [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
 - [Ford Transit 2019+](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
@@ -90,14 +91,6 @@ The vehicles below should theoretically be possible to support, provided they ha
 - [Ford Bronco Sport 2021+](https://en.wikipedia.org/wiki/Ford_Bronco_Sport)
 - [Ford Expedition 2022+](https://en.wikipedia.org/wiki/Ford_Expedition#2022)
 
-#### Vision-only vehicles
-
-These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
-
-- Ford Fiesta Mk8 2017+ ST
-
-    The ST variant does not have space for the radar to be installed due to the intercooler.
-
 #### CAN-FD Vehicles
 
 These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port. They also use the new IPMA with the MobileEye Q4 chip, which a [different harness](#bluecruise---mobileeye-q4---can-fd).
@@ -106,15 +99,13 @@ These vehicles should theoretically be possible to support, but currently no CAN
 - [Ford Mustang Mach-E 2021+](https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E)
 - [Ford F-150 Lightning 2022+](https://en.wikipedia.org/wiki/Ford_F-150_Lightning)
 
-## Community Branches
+#### Vision-only vehicles
 
-All code listed here is WIP and not expected to work 100%. These branches use the LKA method and are subject to the "10-second lockout".
+These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
 
-- https://github.com/bugsy924/openpilot/tree/ford
+- Ford Fiesta Mk8 2017+ ST
 
-| Make      | Model                         | Supported Package | ACC              | No ACC accel below | No LKA below | No Lateral below |
-| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| -----------------|
-| Ford      | F150 2015-Present             | Lariat or Higher  | Stock            | 12mph              | 35mph        | 10mph            |
+    The ST variant does not have space for the radar to be installed due to the intercooler.
 
 # Make-Specific Terms
 
@@ -123,20 +114,20 @@ For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-T
 Abbreviation | Term | Definition
 --- | --- | ---
 AHBC | Automatic High Beam Control |
-APA | Active Park Assist |
+APA | Active Park Assist | See [Safer Control of Steering](#safer-control-of-steering)
 APIM | Accessory Protocol Interface Module | SYNC Screen
 BLIS | Blind Spot Information System |
-CADS | Collision Avoidance Detection System | ACC Radar Module for Stop/Go (IPMA does longitudinal calcs)
+CADS | Collision Avoidance Detection System | ACC Radar Module
 CCM | Cruise Control Module | ACC Radar Module for Non Stop/Go
 CTA | Cross Traffic Alert | 
 DAS | Driver Alertness System |
 FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Cam, Hill Descent)
 FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front. Also known as Forward Alert (FA)
-GWM | Gateway Module | Gatekeeper for all CAN networks in the vehicle
+GWM | Gateway Module | Forwards messages between various CAN buses
 HUD | Head Up Display | Used for the Collision Warning and Pre-Collision Assist
 iACC | Intelligent Adaptive Cruise Control | Combines TSR, ACC, and navigation data if present, to automatically adjust the cruise speed
 IPC | Instrument Panel Cluster | aka instrument cluster, speedometer...
-IPMA | Image Processing Module A | LKAS Camera
+IPMA | Image Processing Module A | LKAS Camera (sends LKAS and ACC commands)
 LCA | Lane Centering Assist |
 PAM | Park Aid Module |
 PCA | Pre-Collision Assist |
@@ -162,9 +153,9 @@ Control over the steering wheel.
 
 Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
-LKA|35mph|-|Lockout for 200-300ms every 10 seconds
-LCA|0mph|-|Can only be used with compatible PSCM
-APA|0mph|5mph|Cannot be used over 5mph
+Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
+Lane Centering|0mph|-|Only some PSCMs are compatible. See flowchart.
+Active Park Assist|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering](#safer-control-of-steering).
 
 ### Lane Keeping Aid (LKA)
 

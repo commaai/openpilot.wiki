@@ -22,15 +22,26 @@ graph TD
     B & C & D & E ----->|Yes| Z["Compatible 🎉"]
 ```
 
-- Vehicles with the option for "Lane Centering" (LCA) functionality from the factory are potential candidates for future support.
+- Any vehicle with BlueCruise, CoPilot360 Assist 2.0 or Lane Centering is compatible. See [Getting Started](#getting-started) for next steps.
 
-- Vehicles without this feature are not currently suitable for use with openpilot as the alternative LKA method is subject to a steering lockout on the PSCM, and after 10 seconds, control will drop for approximately 200-300ms.
+- Vehicles without one of these packages but where the package is an option on your model year could be supported:
+  - If it has ACC, we can support it, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
 
-- Almost all Ford vehicles support park assist commands, however this cannot be used for steering at speeds greater than 5mph.
+  - If it does not have ACC, we cannot support it yet. Either [retrofit ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) or wait for vision-only ACC.
+
+- Vehicles without these features are unlikely to be compatible.
+
+- Most cars ship with "Co-Pilot360 2.0" but this is not the same as "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
+
+- Active Park Assist is not an indicator of compatibility. It cannot be used above 5mph. See [Safer Control of Steering] for more information.
+
+- Lane Keep Assist is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
 
 ## Getting Started
 
-If you want to help add support for [potentially supported vehicle](#support-in-openpilot), you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. If you need help, ask on Discord!
+The potentially supported vehicles are summarised [here](#support-in-openpilot). If you want to help add support for your vehicle then you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. It is expected that comma will release their own "Ford dev harnesses" soon.
+
+If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
 
 ---
 
@@ -58,7 +69,7 @@ If you want to help add support for [potentially supported vehicle](#support-in-
 
 Support for these vehicles is being _actively developed_. All of these vehicles are "dashcam only" as panda safety code has not yet been upstreamed.
 
-Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not supported.
+Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not yet supported.
 
 The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrofit).
 
@@ -253,6 +264,8 @@ This is a Molex Mini50 Series 12-pin connector.
 
 The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
+Not all of the connectors have been identified for this harness. 3D printed parts may be required.
+
 ### Connector C4242A (IPMA) Pinout
 
 |Pin|Function|Colour|
@@ -336,7 +349,7 @@ The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The o
 
 ### Parts
 
-These parts haven't been tested/confirmed - nobody has built one yet!
+Note: These parts haven't been tested/confirmed.
 
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|

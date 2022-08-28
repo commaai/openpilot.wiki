@@ -4,7 +4,23 @@
 
 # Overview
 
-Currently there is no official support for Ford/Lincoln vehicles in openpilot. Work to upstream support to openpilot is underway however support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
+Work is underway to provide official support for Ford/Lincoln vehicles in openpilot. Support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
+
+## Is my car compatible?
+
+```mermaid
+graph TD
+    A([Start]) --> B("Do you have BlueCruise?")
+    B -->|No| C("Do you have Co-Pilot360 Assist 2.0?")
+    C -->|No| D("Do you have Traffic Jam Assist?")
+    D -->|No| E("Do you have Lane Centering?")
+    E -->|No| U("Does your model year have any of these packages as options?")
+    U ---->|No| W["Likely not compatible 😔"]
+    U -->|Yes| V("Do you have Adaptive Cruise Control?")
+    V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
+    V --->|Yes| Y["Compatible with module programming 🪄"]
+    B & C & D & E ----->|Yes| Z["Compatible 🎉"]
+```
 
 - Vehicles with the option for "Lane Centering" (LCA) functionality from the factory are potential candidates for future support.
 

@@ -90,6 +90,7 @@ The vehicles below should theoretically be possible to support, provided they ha
 - [Ford Bronco 2021+](https://en.wikipedia.org/wiki/Ford_Bronco#Sixth_generation_(U725;_2021))
 - [Ford Bronco Sport 2021+](https://en.wikipedia.org/wiki/Ford_Bronco_Sport)
 - [Ford Expedition 2022+](https://en.wikipedia.org/wiki/Ford_Expedition#2022)
+- [Ford Maverick 2022+](https://en.wikipedia.org/wiki/Ford_Maverick_(2022))
 
 #### CAN-FD Vehicles
 

@@ -78,10 +78,10 @@ The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrof
 
 ### Potential Support
 
-The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot. If you have a vehicle with the option for "Adaptive Cruise with Stop/Go and Lane Centering", it should be possible to add support, as long as it comes with the necessary hardware (a radar, and electric brake booster ABS for stop-and-go ACC). Share it with us in the #ford channel on Discord and read [Getting started](#getting-started).
+The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot.
 
 - [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
-  - Early testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
+  - Testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
 - [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
 - [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
 - [Ford Transit 2019+](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)

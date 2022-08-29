@@ -19,7 +19,7 @@ graph TD
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
     V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
     V --->|Yes| Y["Compatible with module programming 🪄"]
-    B & C & D & E ----->|Yes| Z["Compatible 🎉"]
+    B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
 ```
 
 - Any vehicle with BlueCruise, CoPilot360 Assist 2.0 or Lane Centering is compatible. See [Getting Started](#getting-started) for next steps.

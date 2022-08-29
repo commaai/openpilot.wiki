@@ -65,6 +65,15 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
 
 # Supported Vehicles
 
+TODO: not finished
+
+[half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
+
+|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Harness|
+|---|---|---|:---:|:---:|:---:|:---:|:---:|
+|Ford|Escape 2020+|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|[![star][half-star]](##)|Ford Q3|
+|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|[![star][half-star]](##)|Ford Q4 (Red Panda)|
+
 ## Support in openpilot
 
 Support for these vehicles is being _actively developed_. All of these vehicles are "dashcam only" as panda safety code has not yet been upstreamed.

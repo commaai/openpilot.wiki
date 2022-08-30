@@ -77,6 +77,12 @@ Cables below are recommended and confirmed to work. We ship with a 1.5ft cable f
 
 If none of this resolves the issue, it is most likely a bad harness box. Email support@comma.ai for further assistance, listing the things you tried.
 
+### Comma 3 "Fan Malfunction Likely Hardware Issue"
+
+Update the software to version 0.8.16 or higher. Comma 3s made in 2022 and beyond may have a new fan control chip that requires 0.8.16+.
+
+https://blog.comma.ai/0816release/#improved-fan-control
+
 ## Rebooting Device / Stuck on Comma Logo
 
 Very rarely, the Comma device can get corrupted during an update or by being unplugged without proper shut down.

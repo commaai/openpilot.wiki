@@ -32,7 +32,7 @@ graph TD
 
 - Vehicles without these features are unlikely to be compatible.
 
-- Most cars ship with "Co-Pilot360 2.0" but this is not the same as "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
+- Most cars ship with "Co-Pilot360" but this is not the same as "Co-Pilot360 Assist+" or "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
 
 - Active Park Assist is not an indicator of compatibility. It cannot be used above 5mph. See [Safer Control of Steering] for more information.
 

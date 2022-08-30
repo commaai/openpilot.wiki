@@ -59,25 +59,25 @@ If the error persists, try flipping the OBD-C connector 180º - Sometimes the de
 
 If this doesn't fix the issue, the next step in troubleshooting is to purchase replacement cables and A/B compare.
 
-### EON discharges during use, or charges slowly
+## EON discharges during use, or charges slowly
 
 Get a better USB cable: thicker gauge and shorter length. The Panda outputs at 5 volts, but due to cable resistance, there is voltage drop to the point where the EON cannot charge effectively.
 
-### Errors Relating to CAN or Not Detecting Ignition
+## Errors Relating to CAN or Not Detecting Ignition
 
 For a cable to work, it must have all pins present. The only specs that do are **USB-C 3.1 Gen 2** or **USB-C with Thunderbolt**.
 Cables below are recommended and confirmed to work. We ship with a 1.5ft cable for most harnesses, or a 3 meter cable on Nissan and OBD-II harnesses.
 * [Anker USB-C Cable - similar length to included cable](https://www.amazon.com/gp/product/B076D76DRQ)
 * [Angled USB-C Cable - slightly shorter than included cable](https://www.amazon.com/gp/product/B07VMKRKBR)
 
-### Car Unrecognized (Issues with FW Query)
+## Car Unrecognized (Issues with FW Query)
 
 * [7ft Ethernet Cable](https://www.amazon.com/Monoprice-Cat5e-Ethernet-Patch-Cable/dp/B00ACR5P60)
 * [10ft Ethernet Cable](https://www.amazon.com/Monoprice-Cat5e-Ethernet-Patch-Cable/dp/B00ACR5JOI)
 
 If none of this resolves the issue, it is most likely a bad harness box. Email support@comma.ai for further assistance, listing the things you tried.
 
-### Comma 3 "Fan Malfunction Likely Hardware Issue"
+## Comma 3 "Fan Malfunction Likely Hardware Issue"
 
 Update the software to version 0.8.16 or higher. Comma 3s made in 2022 and beyond may have a new fan control chip that requires 0.8.16+.
 

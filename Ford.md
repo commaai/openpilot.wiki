@@ -11,15 +11,16 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 ```mermaid
 graph TD
     A([Start]) --> B("Do you have BlueCruise?")
-    B -->|No| C("Do you have Co-Pilot360 Assist+ or Assist 2.0?")
-    C -->|No| D("Do you have Traffic Jam Assist?")
-    D -->|No| E("Do you have Lane Centering?")
-    E -->|No| U("Does your model year have any of these packages as options?")
+    B -->|No| C("Do you have Co-Pilot360 Assist+?")
+    C -->|No| D("Do you have Co-Pilot360 Assist 2.0?")
+    D -->|No| E("Do you have Traffic Jam Assist?")
+    E -->|No| F("Do you have Lane Centering?")
+    F -->|No| U("Does your model year have any of these packages as options?")
     U ---->|No| W["Likely not compatible 😔"]
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
     V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
     V --->|Yes| Y["Compatible with module programming 🪄"]
-    B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
+    B & C & D & E ------>|Yes| Z["Likely compatible 🎉"]
 ```
 
 - Any vehicle with BlueCruise, Co-Pilot360 Assist+, Co-Pilot360 Assist 2.0, Traffic Jam Assist or Lane Centering is likely compatible. See [Getting Started](#getting-started) for next steps.

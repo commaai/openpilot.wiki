@@ -72,8 +72,9 @@ TODO: not finished
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Harness|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|
-|Ford|Escape 2020+|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|![star][half-star]|Ford Q3|
-|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|![star][half-star]|Ford Q4 (red panda)|
+|Ford|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q3|
+|Ford|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q3|
+|Ford|F-150 2021+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q4 (red panda)|
 
 ## Support in openpilot
 

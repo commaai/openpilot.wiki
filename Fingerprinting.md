@@ -44,7 +44,7 @@ In the log dropdown select **carParams**
 
 Search the page for `carFw = [`
 
-<img width="385" alt="Screen Shot 2020-06-02 at 11 21 21 AM" src="https://user-images.githubusercontent.com/37757984/83562767-fb9fe600-a4ce-11ea-9063-c5c0a509e2a2.png">
+<img width="693" alt="Screen Shot 2022-08-31 at 8 03 24 PM" src="https://user-images.githubusercontent.com/5363/187823201-afd4ddd3-d6d9-4544-9fe1-09715f28dc43.png">
 
 If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
 
@@ -61,17 +61,46 @@ In your `values.py` file, add the firmware in this format. Use a [decimal to hex
     ],
   },
 ```
-Here is a filled out example for the Honda Civic. Notice the eps firmware from above is already in this list.
+
+Here is a filled out example for the Toyota Corolla in the case as if we wanted to add engine firmware from the example. 1792 in hex is 0x700. Add the necessary firmware to the corresponding list under the ECU type, address in hex, and subaddress if present entry.
+
+Try to add it lexicographically and make sure the list is sorted. This isn't necessary for operation but it is necessary if you want to upstream the fingerprints to comma.
 
 ```python
-  CAR.CIVIC: {
-    (Ecu.eps, 0x18da30f1, None): [
-      b'39990-TBA,A030\x00\x00',
-      b'39990-TBA-A030\x00\x00',
-      b'39990-TBG-A030\x00\x00',
-      b'39990-TEG-A010\x00\x00',
+CAR.COROLLA_TSS2: {
+  CAR.COROLLA_TSS2: {
+    (Ecu.engine, 0x700, None): [
+      b'\x01896630ZG2000\x00\x00\x00\x00',
+      b'\x01896630ZG5000\x00\x00\x00\x00',
+      b'\x01896630ZG5100\x00\x00\x00\x00',
+      b'\x01896630ZG5200\x00\x00\x00\x00',
+      b'\x01896630ZG5300\x00\x00\x00\x00',
+      b'\x01896630ZP1000\x00\x00\x00\x00',
+      b'\x01896630ZP2000\x00\x00\x00\x00',
+      b'\x01896630ZQ5000\x00\x00\x00\x00',
+      b'\x01896630ZU9000\x00\x00\x00\x00',
+      b'\x01896630ZX4000\x00\x00\x00\x00',
+      b'\x018966312L8000\x00\x00\x00\x00', // <-- notice that the firmware from car params is added here. 
+      b'\x018966312M0000\x00\x00\x00\x00',
+      b'\x018966312M9000\x00\x00\x00\x00',
+      b'\x018966312P9000\x00\x00\x00\x00',
+      b'\x018966312P9100\x00\x00\x00\x00',
+      b'\x018966312P9200\x00\x00\x00\x00',
+      b'\x018966312P9300\x00\x00\x00\x00',
+      b'\x018966312Q2300\x00\x00\x00\x00',
+      b'\x018966312Q8000\x00\x00\x00\x00',
+      b'\x018966312R0000\x00\x00\x00\x00',
+      b'\x018966312R0100\x00\x00\x00\x00',
+      b'\x018966312R1000\x00\x00\x00\x00',
+      b'\x018966312R1100\x00\x00\x00\x00',
+      b'\x018966312R3100\x00\x00\x00\x00',
+      b'\x018966312S5000\x00\x00\x00\x00',
+      b'\x018966312S7000\x00\x00\x00\x00',
+      b'\x018966312W3000\x00\x00\x00\x00',
+      b'\x018966312W9000\x00\x00\x00\x00',
     ],
-  },
+...
+
 ```
 Ensure that every single ecu has its firmware in this file.
 

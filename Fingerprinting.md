@@ -67,7 +67,6 @@ Here is a filled out example for the Toyota Corolla in the case as if we wanted 
 Try to add it lexicographically and make sure the list is sorted. This isn't necessary for operation but it is necessary if you want to upstream the fingerprints to comma.
 
 ```python
-CAR.COROLLA_TSS2: {
   CAR.COROLLA_TSS2: {
     (Ecu.engine, 0x700, None): [
       b'\x01896630ZG2000\x00\x00\x00\x00',
@@ -80,7 +79,7 @@ CAR.COROLLA_TSS2: {
       b'\x01896630ZQ5000\x00\x00\x00\x00',
       b'\x01896630ZU9000\x00\x00\x00\x00',
       b'\x01896630ZX4000\x00\x00\x00\x00',
-      b'\x018966312L8000\x00\x00\x00\x00', // <-- notice that the firmware from car params is added here. 
+      b'\x018966312L8000\x00\x00\x00\x00', /* <-- notice that the firmware from car params is added here. */
       b'\x018966312M0000\x00\x00\x00\x00',
       b'\x018966312M9000\x00\x00\x00\x00',
       b'\x018966312P9000\x00\x00\x00\x00',

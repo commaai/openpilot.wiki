@@ -31,8 +31,6 @@ graph TD
 
     - You may find out your model already has the required hardware for ACC! If it has a brake booster designed for ACC, it may be supported with vision-only ACC in the future.
 
-- Vehicles without these features are unlikely to be compatible.
-
 - Most cars ship with "Co-Pilot360" but this is not the same as "Co-Pilot360 Assist+" or "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
 
 - Active Park Assist is not an indicator of compatibility. It cannot be used above 5mph. See [Safer Control of Steering] for more information.
@@ -41,7 +39,7 @@ graph TD
 
 ## Getting Started
 
-The potentially supported vehicles are summarised [here](#support-in-openpilot). If you want to help add support for your vehicle then you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. It is expected that comma will release their own "Ford dev harnesses" soon.
+The supported vehicles are summarised in the table below. If you want to help add support for your vehicle then you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. It is expected that comma will release their own "Ford dev harnesses" soon.
 
 If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
 
@@ -89,11 +87,19 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 
 #### CAN-FD Vehicles
 
-These vehicles should theoretically be possible to support, but they use the new IPMA with the MobileEye Q4 chip and require a [different harness (Ford Q4)][ford-q4]. CAN-FD vehicles also require the use of a red panda.
+These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN-FD bus. All of these vehicles use the [Ford Q4][ford-q4] harness.
 
 - Ford F-150 2021+
 - Ford F-150 Lightning 2022+
 - Ford Mustang Mach-E 2021+
+
+Required hardware for a CAN-FD vehicle:
+
+- comma three
+- red panda
+- Ford Q4 harness
+
+It is currently unclear whether an extra harness box is required so that the comma power can be connected to the internal black panda.
 
 ### Unsupported vehicles
 

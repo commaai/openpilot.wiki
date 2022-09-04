@@ -98,6 +98,7 @@ These vehicles should theoretically be possible to support, but they use the new
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 
 - Ford Bronco 2021
+- Ford Ecosport 2022
 - Ford Expedition 2021
 - Ford F-250/F-350/F-450 2022
 - Ford Fiesta 2019

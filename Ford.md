@@ -11,19 +11,18 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 ```mermaid
 graph TD
     A([Start]) --> B("Do you have BlueCruise?")
-    B -->|No| C("Do you have Co-Pilot360 Assist+?")
-    C -->|No| D("Do you have Co-Pilot360 Assist 2.0?")
+    B -->|No| C("Do you have Co-Pilot360 Assist+ or Assist 2.0?")
+    C -->|No| D("Do you have Lane Centering?")
     D -->|No| E("Do you have Traffic Jam Assist?")
-    E -->|No| F("Do you have Lane Centering?")
-    F -->|No| U("Does your model year have any of these packages as options?")
+    E -->|No| U("Does your model year have any of these packages as options?")
     U ---->|No| W["Likely not compatible 😔"]
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
     V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
     V --->|Yes| Y["Compatible with module programming 🪄"]
-    B & C & D & E ------>|Yes| Z["Likely compatible 🎉"]
+    B & C & D ------>|Yes| Z["Likely compatible 🎉"]
 ```
 
-- Any vehicle with BlueCruise, Co-Pilot360 Assist+, Co-Pilot360 Assist 2.0, Traffic Jam Assist or Lane Centering is likely compatible. See [Getting Started](#getting-started) for next steps.
+- Any vehicle with BlueCruise, Co-Pilot360 Assist+ or Assist 2.0, Lane Centering or Traffic Jam Assist is likely compatible. See [Getting Started](#getting-started) for next steps.
 
 - Vehicles without one of these packages but where the package is an option on your model year could be supported:
   - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
@@ -46,79 +45,66 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
 
 ---
 
+[ford-q3]: #mobileeye-q3--lane-centering-12-pin
+[ford-q4]: #mobileeye-q4--bluecruise--can-fd
+
 **Table of Contents**
 
 - [Supported Vehicles](#supported-vehicles)
-  * [Support in openpilot](#support-in-openpilot)
-    * [Potential support](#potential-support)
-      * [Vision only vehicles](#vision-only-vehicles)
-      * [CAN-FD vehicles](#can-fd-vehicles)
-  * [Community Branches](#community-branches)
+  * [CAN-FD vehicles](#can-fd-vehicles)
+  * [Unsupported vehicles](#unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   * [Lateral Control](#lateral-control)
   * [Longitudinal Control](#longitudinal-control)
 - [Harnesses](#harnesses)
   * [Old style (14-pin)](#old-style-14-pin)
-  * [Lane Centering / MobileEye Q3 (12-pin)](#lane-centering--mobileeye-q3-12-pin)
-  * [BlueCruise / MobileEye Q4 / CAN-FD](#bluecruise--mobileeye-q4--can-fd)
+  * [MobileEye Q3 / Lane Centering (12-pin)][ford-q3]
+  * [MobileEye Q4 / BlueCruise / CAN-FD][ford-q4]
 - [Useful links](#useful-links)
 
-# Supported Vehicles
-
-TODO: not finished
-
-[half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
-
-|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Harness|
-|---|---|---|:---:|:---:|:---:|:---:|:---:|
-|Ford|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q3|
-|Ford|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q3|
-|Ford|F-150 2021+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|Ford Q4 (red panda)|
-
-## Support in openpilot
+# Supported vehicles
 
 Support for these vehicles is being _actively developed_. All of these vehicles are "dashcam only" as panda safety code has not yet been upstreamed.
 
-Lateral control is implemented using the LCA/TJA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not yet supported.
+Lateral control is implemented using the TJA/LCA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not yet supported.
 
-The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrofit).
+[empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
+[half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
-- Ford [Escape 2020+](https://en.wikipedia.org/wiki/Ford_Escape#Fourth_generation_(2020))/[Kuga 2019+](https://en.wikipedia.org/wiki/Ford_Kuga#Third_generation_(CX482;_2019))
-- Ford [Focus Mk4 2018+](https://en.wikipedia.org/wiki/Ford_Focus#Fourth_generation_(C519;_2018)) (EU only)
-
-### Potential Support
-
-The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot.
-
-- [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
-  - Unlikely. Testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
-- [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
-- [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
-- [Ford Transit 2022?](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
-  - Not clear which model years are supported.
-- [Ford Explorer 2020+](https://en.wikipedia.org/wiki/Ford_Explorer#Sixth_generation_(U625;_2020))
-- [Ford F450 2020+](https://en.wikipedia.org/wiki/Ford_Super_Duty#2020_refresh)
-- [Ford Bronco 2021+](https://en.wikipedia.org/wiki/Ford_Bronco#Sixth_generation_(U725;_2021))
-- [Ford Bronco Sport 2021+](https://en.wikipedia.org/wiki/Ford_Bronco_Sport)
-- [Ford Expedition 2022+](https://en.wikipedia.org/wiki/Ford_Expedition#2022)
-- [Ford Maverick 2022+](https://en.wikipedia.org/wiki/Ford_Maverick_(2022))
+|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Harness|Support?|
+|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+|Ford|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock||||Unknown|Not started|
+|Ford|Edge 2019+|Co-Pilot360 Assist+|Stock||||[Ford Q3][ford-q3]|Not started|
+|Ford|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing||
+|Ford|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|[Port in progress](https://github.com/commaai/openpilot/pull/25614)|
+|Ford|Focus EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
+|Ford|Kuga EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock||||[Ford Q3][ford-q3]|Not started|
+|Ford|Maverick 2022+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
+|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
+|Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
+|Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0, Active 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 
 #### CAN-FD Vehicles
 
-These vehicles should theoretically be possible to support, but currently no CAN-FD vehicle is supported in openpilot, so may take longer to port. They also use the new IPMA with the MobileEye Q4 chip, which a [different harness](#bluecruise---mobileeye-q4---can-fd).
+These vehicles should theoretically be possible to support, but they use the new IPMA with the MobileEye Q4 chip and require a [different harness (Ford Q4)][ford-q4]. CAN-FD vehicles also require the use of a red panda.
 
-- [Ford F150 2021+](https://en.wikipedia.org/wiki/Ford_F-Series#Fourteenth_generation_(2021%E2%80%93present))
-- [Ford Mustang Mach-E 2021+](https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E)
-- [Ford F-150 Lightning 2022+](https://en.wikipedia.org/wiki/Ford_F-150_Lightning)
+- Ford F-150 2021+
+- Ford F-150 Lightning 2022+
+- Ford Mustang Mach-E 2021+
 
-#### Vision-only vehicles
+### Unsupported vehicles
 
-These vehicles cannot be obtained with ACC (radar), however, they may be supported in the future when openpilot has "vision only" longitudinal (no radar), and code is written to replicate the ACC messages.
+Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 
-- Ford Fiesta Mk8 2017+ ST
-
-    The ST variant does not have space for the radar to be installed due to the intercooler.
+- Ford Bronco 2021
+- Ford Expedition 2021
+- Ford F-250/F-350/F-450 2022
+- Ford Fiesta 2019
+- Ford Fiesta EU 2022
+- Ford Mustang 2021
+- Ford Puma EU 2021
+- Ford Ranger 2021
 
 # Make-Specific Terms
 
@@ -149,6 +135,7 @@ SCCM | Steering Column Control Module | SWC Buttons
 SODL | Side Obstacle Detection Left | BLIS Left Module
 SODR | Side Obstacle Detection Right | BLIS Right Module
 TCU | Telematics Control Unit | SYNC Connect LTE
+TJA | Traffic Jam Assist | A term which describes the combined stop-and-go ACC and lane centering system on Ford vehicles
 
 # openpilot Capabilities
 
@@ -167,8 +154,8 @@ Control over the steering wheel.
 Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
 Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
-Lane Centering|0mph|-|Only some PSCMs are compatible. See flowchart.
-Active Park Assist|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering](#safer-control-of-steering).
+Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. See flowchart.
+Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering](#safer-control-of-steering).
 
 ### Lane Keeping Aid (LKA)
 
@@ -179,9 +166,9 @@ Ford currently has a steering lockout on the PSCM, and after 10 seconds, command
 
 Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph.
 
-### Lane Centering Assist (LCA) / Traffic Jam Assist (TJA)
+### Traffic Jam Assist (TJA) / Lane Centering (LCA)
 
-Some vehicles (those with the option for LCA/TJA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The feature can be enabled on supported vehicles by changing the LCA/TJA Enable bit in the PSCM as-built data using Forscan.
+Some vehicles (those with the option for TJA/LCA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The feature can be enabled on supported vehicles by changing the TJA/LCA Enable bit in the PSCM as-built data using Forscan.
 
 #### Minimum Speeds
 
@@ -197,7 +184,7 @@ On newer vehicles, the IPMA calculates the ACC commands. It has a private CAN bu
 
 ### Older vehicles
 
-Most older Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted. These vehicles run in Lateral Only mode.
+Most older Ford/Lincoln vehicles do not support OP Longitudinal Control. The CCM on these vehicles (Non Stop/Go) interfaces directly with the HS2 CAN bus and cannot be intercepted (note: this might be possible with an extra harness?). These vehicles run in Lateral Only mode.
 
 Stop and Go vehicles can be intercepted, but this has not been tested.
 
@@ -219,7 +206,7 @@ It is a 14-pin connector from [Western Diversified Plastics](https://westerndp.c
 
 However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
-## Lane Centering / MobileEye Q3 (12-pin)
+## MobileEye Q3 / Lane Centering (12-pin)
 
 <details>
   <summary><strong>Click here to reveal images</strong></summary>
@@ -264,7 +251,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
 |CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 
-## BlueCruise / MobileEye Q4 / CAN-FD
+## MobileEye Q4 / BlueCruise / CAN-FD
 
 The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 

@@ -73,6 +73,11 @@ To fix the playback speed and put it in a usable container without re-encoding:
 ffmpeg -r 20 -i input.hevc -c copy output.mp4
 ```
 
+Quicktime/ Final Cut Pro compatible command
+
+```
+ffmpeg -r 20 -i fcamera.hevc -c copy -map 0 -vtag hvc1 out.mp4
+```
 
 
 

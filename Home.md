@@ -14,18 +14,20 @@
 Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.
 
 ## Supported Brands
+* [Honda / Acura](../wiki/Honda-Acura)
+* [Toyota / Lexus](../wiki/Toyota-Lexus)
+
+### Community Supported Brands
 * [Chevrolet / Buick / GMC / Cadillac](../wiki/GM)
 * [Chrysler / Jeep / Dodge](../wiki/FCA)
-* [Honda / Acura](../wiki/Honda-Acura)
 * [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
 * [Mazda](../wiki/Mazda)
 * [Nissan](../wiki/Nissan)
 * [Subaru](../wiki/Subaru)
-* [Toyota / Lexus](../wiki/Toyota-Lexus)
+* [Tesla](../wiki/Tesla)
 * [Volkswagen](../wiki/Volkswagen)
 
 ### Dashcam Mode Only
 * [Ford](../wiki/Ford)
-* [Tesla](../wiki/Tesla)
 
 # [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)

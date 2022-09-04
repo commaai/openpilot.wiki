@@ -21,11 +21,11 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Mazda](../wiki/Mazda)
 * [Nissan](../wiki/Nissan)
 * [Subaru](../wiki/Subaru)
-* [Tesla](../wiki/Tesla)
 * [Toyota / Lexus](../wiki/Toyota-Lexus)
 * [Volkswagen](../wiki/Volkswagen)
 
 ### Dashcam Mode Only
 * [Ford](../wiki/Ford)
+* [Tesla](../wiki/Tesla)
 
 # [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)

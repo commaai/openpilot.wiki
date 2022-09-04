@@ -105,7 +105,7 @@ It is currently unclear whether an extra harness box is required so that the com
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 
-If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying the highest trim vehicle and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way around the [LKA Lockout](#lane-keeping-aid-lka).
+If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keeping-aid-lka).
 
 - Ford Bronco 2021
 - Ford Ecosport 2022
@@ -173,7 +173,7 @@ Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control 
 ### Lane Keeping Aid (LKA)
 
 Vehicles without LKAS can use openpilot, so long as the LKAS Enable bit is changed in the PSCM with Forscan. This will throw a recurring DTC for a missing IPMA, but will not show up on the IPC.
-Ford currently has a steering lockout on the PSCM, and after 10 seconds, commands will drop for approximately 200-300ms. A fix has not yet been implemented.
+Ford currently has a steering lockout on the PSCM, and after 10 seconds of sending commands, or immediately after stopping, the EPS will not respond to new commands for approximately 200-300ms. A fix has not yet been implemented. It is not related to the driver applying torque on the wheel.
 
 #### Minimum Speeds
 

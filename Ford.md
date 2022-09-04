@@ -92,10 +92,11 @@ The vehicle should have the Adaptive Cruise package (or otherwise a radar/retrof
 The vehicles below should theoretically be possible to support, provided they have the necessary hardware, but as of yet are untested and do not have any support in openpilot.
 
 - [Ford Fiesta Mk8 2017+](https://en.wikipedia.org/wiki/Ford_Fiesta#Seventh_generation_(2017))
-  - Testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
+  - Unlikely. Testing by Paper#5590 suggests the Fiesta PSCM does not accept the configuration to enable LCA/TJA.
 - [Ford Puma 2017+](https://en.wikipedia.org/wiki/Ford_Puma_(crossover))
 - [Ford Edge 2019+](https://en.wikipedia.org/wiki/Ford_Edge#2019_facelift)
-- [Ford Transit 2019+](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
+- [Ford Transit 2022?](https://en.wikipedia.org/wiki/Ford_Transit#2020_update)
+  - Not clear which model years are supported.
 - [Ford Explorer 2020+](https://en.wikipedia.org/wiki/Ford_Explorer#Sixth_generation_(U625;_2020))
 - [Ford F450 2020+](https://en.wikipedia.org/wiki/Ford_Super_Duty#2020_refresh)
 - [Ford Bronco 2021+](https://en.wikipedia.org/wiki/Ford_Bronco#Sixth_generation_(U725;_2021))

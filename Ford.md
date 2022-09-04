@@ -19,7 +19,7 @@ graph TD
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
     V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
     V --->|Yes| Y["Compatible with module programming 🪄"]
-    B & C & D ------>|Yes| Z["Likely compatible 🎉"]
+    B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
 ```
 
 - Any vehicle with BlueCruise, Co-Pilot360 Assist+ or Assist 2.0, Lane Centering or Traffic Jam Assist is likely compatible. See [Getting Started](#getting-started) for next steps.
@@ -97,12 +97,15 @@ These vehicles should theoretically be possible to support, but they use the new
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 
+If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying the highest trim vehicle and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way around the [LKA Lockout](#lane-keeping-aid-lka).
+
 - Ford Bronco 2021
 - Ford Ecosport 2022
 - Ford Expedition 2021
 - Ford F-250/F-350/F-450 2022
 - Ford Fiesta 2019
 - Ford Fiesta EU 2022
+- Ford Fusion 2020
 - Ford Mustang 2021
 - Ford Puma EU 2021
 - Ford Ranger 2021
@@ -117,15 +120,16 @@ AHBC | Automatic High Beam Control |
 APA | Active Park Assist | See [Safer Control of Steering](#safer-control-of-steering)
 APIM | Accessory Protocol Interface Module | SYNC Screen
 BLIS | Blind Spot Information System |
-CADS | Collision Avoidance Detection System | ACC Radar Module
-CCM | Cruise Control Module | ACC Radar Module for Non Stop/Go
+CADS | Collision Avoidance Detection System | Radar
+CCM | Cruise Control Module | Radar Module
 CTA | Cross Traffic Alert | 
 DAS | Driver Alertness System |
+DLC | Data Link Connector | OBD-II port
 FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Cam, Hill Descent)
 FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front. Also known as Forward Alert (FA)
 GWM | Gateway Module | Forwards messages between various CAN buses
 HUD | Head Up Display | Used for the Collision Warning and Pre-Collision Assist
-iACC | Intelligent Adaptive Cruise Control | Combines TSR, ACC, and navigation data if present, to automatically adjust the cruise speed
+iACC | Intelligent Adaptive Cruise Control | Automatically adjust ACC speed using TSR and navigation data
 IPC | Instrument Panel Cluster | aka instrument cluster, speedometer...
 IPMA | Image Processing Module A | LKAS Camera (sends LKAS and ACC commands)
 LCA | Lane Centering Assist |
@@ -165,15 +169,19 @@ Ford currently has a steering lockout on the PSCM, and after 10 seconds, command
 
 #### Minimum Speeds
 
+Note: this information is old
+
 Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph.
 
 ### Traffic Jam Assist (TJA) / Lane Centering (LCA)
 
-Some vehicles (those with the option for TJA/LCA from the factory, or otherwise a compatible PSCM) can use an alternate control method which does not have the steering lockout. The feature can be enabled on supported vehicles by changing the TJA/LCA Enable bit in the PSCM as-built data using Forscan.
+Vehicles with the Co-Pilot360 Assist+ package, or an equivalent, can use the "Lane Centering" commands to achieve lateral control. This method is not restricted by a lockout.
+
+The feature can be enabled on supported vehicles which did not come equipped with the required package by changing the TJA/LCA Enable bit in the PSCM as-built data using Forscan.
 
 #### Minimum Speeds
 
-Lateral Control with LCA is functional down to 0mph.
+Lateral Control with LCA is functional down to 0mph and is not linked to the cruise state. However, it cannot turn the wheel at standstill.
 
 ## Longitudinal Control
 
@@ -181,7 +189,7 @@ Control over the gas and brakes.
 
 ### Newer vehicles
 
-On newer vehicles, the IPMA calculates the ACC commands. It has a private CAN bus to the radar. This means we can intercept messages from the camera to the car using the same harness, and openpilot longitudinal is possible to implement.
+On newer vehicles, the IPMA calculates the ACC commands. It has a private CAN bus to the radar. This means we can intercept messages from the camera to the car using the same harness, and it is possible to implement openpilot longitudinal.
 
 ### Older vehicles
 
@@ -224,10 +232,14 @@ It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in U
 <details>
   <summary><strong>Click here to reveal image</strong></summary>
   <img src="https://user-images.githubusercontent.com/4038174/168283467-12cd4efb-c24e-4dfa-bcb3-b263f3d3302e.png" width=400>
-  <img src="https://user-images.githubusercontent.com/4038174/168447280-1711786d-6a4c-45ec-8e88-c9a25e48302e.png" width=200>
 </details>
 
 This is a Molex Mini50 Series 12-pin connector.
+
+<details>
+  <summary><strong>Click here to reveal pinout</strong></summary>
+
+<img src="https://user-images.githubusercontent.com/4038174/168447280-1711786d-6a4c-45ec-8e88-c9a25e48302e.png" width=200>
 
 |Pin|Function|Colour|
 |---|--------|------|
@@ -243,6 +255,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |10 |CAN BUS HIGH SPEED 2 HIGH|GN-OG|
 |11 |RADAR CAN LOW|GY-BU|
 |12 |-       |      |
+</details>
 
 ### Parts
 
@@ -257,6 +270,9 @@ This is a Molex Mini50 Series 12-pin connector.
 The new IPMA with MobileEye Q4 chip for BlueCruise on the CAN-FD platform. The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
 Not all of the connectors have been identified for this harness. 3D printed parts may be required.
+
+<details>
+  <summary><strong>Click here to reveal pinouts</strong></summary>
 
 ### Connector C4242A (IPMA) Pinout
 
@@ -338,6 +354,7 @@ Not all of the connectors have been identified for this harness. 3D printed part
 |18 |-       |      |
 |19 |-       |      |
 |20 |-       |      |
+</details>
 
 ### Parts
 

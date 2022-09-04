@@ -112,10 +112,8 @@ If you're up for a challenge and have some technical knowledge, you might be abl
 - Ford Expedition 2021
 - Ford F-250/F-350/F-450 2022
 - Ford Fiesta 2019
-- Ford Fiesta EU 2022
 - Ford Fusion 2020
 - Ford Mustang 2021
-- Ford Puma EU 2021
 - Ford Ranger 2021
 
 # Make-Specific Terms

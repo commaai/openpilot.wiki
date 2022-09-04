@@ -27,7 +27,9 @@ graph TD
 - Vehicles without one of these packages but where the package is an option on your model year could be supported:
   - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
 
-  - If it does not have ACC, we cannot support it yet. Either [retrofit ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) or wait for vision-only ACC.
+  - If it does not have ACC, we cannot support it yet. Consider [retrofitting ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) and reprogramming your modules.
+
+    - You may find out your model already has the required hardware for ACC! If it has a brake booster designed for ACC, it may be supported with vision-only ACC in the future.
 
 - Vehicles without these features are unlikely to be compatible.
 

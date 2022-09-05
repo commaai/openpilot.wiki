@@ -17,7 +17,7 @@ graph TD
     E -->|No| U("Does your model year have any of these packages as options?")
     U ---->|No| W["Likely not compatible 😔"]
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
-    V --->|No| X["Compatible in future (VO-ACC) or retrofit ACC 🔧"]
+    V --->|No| X["Retrofit ACC 🔧"]
     V --->|Yes| Y["Compatible with module programming 🪄"]
     B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
 ```

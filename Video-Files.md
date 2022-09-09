@@ -8,12 +8,12 @@ Use the Download Camera Segment and/or Copy Current Segment buttons to identify 
 The timestamp is copied to your clipboard as text.
 
 Direct Download
-* [FTP](#FTP)  
+* [SFTP](#SFTP)  
 * [SSH](#SSH)
   
 [Playback and processing](#Playback)
 
-### FTP
+### SFTP
 Requires a Github account, making encryption keys, enabled SSH on the device, and installing a SFTP client on your computer
 
 Software SFTP Clients:

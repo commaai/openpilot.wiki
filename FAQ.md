@@ -24,6 +24,7 @@ Table of Contents
      * [What is the comma three hardware?](#what-is-the-comma-three-hardware)
      * [Will the comma three kill my car battery?](#will-the-comma-three-kill-my-car-battery)
      * [My storage space is filling up, How long are drive segments kept on my device?](#my-storage-space-is-filling-up-how-long-are-drive-segments-kept-on-my-device)
+   * [comma two](#comma-two)
    * [comma prime](#comma-prime)
      * [What are comma points for?](#what-are-comma-points-for)
    * [Development](#development)
@@ -114,6 +115,10 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 ### My storage space is filling up, How long are drive segments kept on my device?
 > Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](https://comma.ai/prime) for 1 year of video storage.
 
+# comma two
+
+> The comma two is no longer supported. The most recent software release for the comma two is [`v0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released. Read more on the [comma two](../wiki/comma-two) page.
+
 # comma prime
 
 ### What are comma points for?
@@ -142,7 +147,7 @@ To contribute to the openpilot codebase:
 * Know Python / C++ (depends on which part of OP you want to contribute to)
 * Learn Git and Github Pull Requests
 * Read comma's blog posts related to development: https://blog.comma.ai/ (older posts on https://comma-ai.medium.com/)
-* Read the openpilot `CONTRIBUTING.md` file: https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md
+* Read the openpilot [`CONTRIBUTING.md`](https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md) file
 * Look at the issues page on Github (Particularly the "good first issue" label: https://github.com/commaai/openpilot/labels/good%20first%20issue)
 * Read through the code and understand the architecture
 * Search Discord with any questions you think of before asking (as per #guidelines )

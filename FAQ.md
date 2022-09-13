@@ -92,7 +92,7 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 # comma three
 
 ### Why won't my comma three turn on?
-> The comma two is designed to be setup in the car. The USB-C to USB-C cable will only work when attached to the car harness in the vehicle. If you wish to power on the device inside, you must use a USB-A to USB-C cable and a wall charger.
+> The comma three is designed to be setup in the car. The USB-C to USB-C cable will only work when attached to the car harness in the vehicle. If you wish to power on the device inside, you must use a USB-A to USB-C cable and a wall charger.
 
 ### What is a Dongle ID?
 > The Dongle ID is what identifies your device. It can be used to look up drives, and troubleshoot.

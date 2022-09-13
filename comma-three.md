@@ -1,4 +1,4 @@
-![Comma3 Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
+![comma three Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
 
 ## Hardware specs
 * 845 SOM from https://www.thundercomm.com/app_en/product/1529761023999618
@@ -16,4 +16,4 @@
 * Better model performance due to camera improvements
 * 3 months of free Comma Prime
 * 8 core CPU will enable more features in the future
-* Runs on Ubuntu 20.04 making it a much better development enviroment, apt, sudo and other nice tools just work
+* Runs on Ubuntu 20.04 making it a much better development environment, apt, sudo and other nice tools just work

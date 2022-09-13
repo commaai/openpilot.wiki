@@ -2,8 +2,6 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-The official comma FAQ is found here [comma.ai/faq](https://comma.ai/faq)
-
 Table of Contents
 =================
 

@@ -15,17 +15,15 @@ Table of Contents
      * [How to a Change a Specific Release?](#how-to-a-change-a-specific-release)
      * [Where is my dashcam video footage stored? How can I stitch the segments together?](#where-is-my-dashcam-video-footage-stored-how-can-i-stitch-the-segments-together)
      * [When are my videos uploaded to the cloud?](#when-are-my-videos-uploaded-to-the-cloud)
-   * [comma two](#comma-two)
-     * [Why won't my comma two turn on?](#why-wont-my-comma-two-turn-on)
+   * [comma three](#comma-three)
+     * [Why won't my comma three turn on?](#why-wont-my-comma-three-turn-on)
      * [What is a Dongle ID?](#what-is-a-dongle-id)
      * [Where can I find my Dongle ID?](#where-can-i-find-my-dongle-id)
      * [How do I delete my drives?](#how-do-i-delete-my-drives)
      * [How can I reset the device?](#how-can-i-reset-the-device)
-     * [What is the comma two hardware?](#what-is-the-comma-two-hardware)
-     * [I can't see my screen while wearing polarized sunglasses](#i-cant-see-my-screen-while-wearing-polarized-sunglasses)
-     * [Will the comma two kill my car battery?](#will-the-comma-two-kill-my-car-battery)
+     * [What is the comma three hardware?](#what-is-the-comma-three-hardware)
+     * [Will the comma three kill my car battery?](#will-the-comma-three-kill-my-car-battery)
      * [My storage space is filling up, How long are drive segments kept on my device?](#my-storage-space-is-filling-up-how-long-are-drive-segments-kept-on-my-device)
-     * [What are the infrared emitter specifications, and are they safe?](#what-are-the-infrared-emitter-specifications-and-are-they-safe)
    * [comma prime](#comma-prime)
      * [What are comma points for?](#what-are-comma-points-for)
    * [Development](#development)
@@ -90,37 +88,31 @@ ffmpeg -I output.hevc -qscale:v 1 output.mpg
 ```
 Step by step guide for accessing video files [here](../wiki/Video-Files).
 
-# comma two
+# comma three
 
-### Why won't my comma two turn on?
+### Why won't my comma three turn on?
 > The comma two is designed to be setup in the car. The USB-C to USB-C cable will only work when attached to the car harness in the vehicle. If you wish to power on the device inside, you must use a USB-A to USB-C cable and a wall charger.
 
 ### What is a Dongle ID?
 > The Dongle ID is what identifies your device. It can be used to look up drives, and troubleshoot.
 
 ### Where can I find my Dongle ID?
-> The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [my.comma.ai/useradmin](https://my.comma.ai/useradmin) and grab your Dongle ID from the main page under `Devices`.
+> The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [connect.comma.ai](https://connect.comma.ai) and grab your Dongle ID from the device list in the sidebar.
 
 ### How do I delete my drives?
 > Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
 
 ### How can I reset the device?
-> Reset the comma two by pressing and holding Power and Volume Up -> Factory Reset -> Full Factory Reset
+> Reset the comma three by pressing and holding the comma logo while the device turns on.
 
-### What is the comma two hardware?
-> LeEco LePro 3, Snapdragon 821. Battery and driver camera infrared filter are removed.
+### What is the comma three hardware?
+> Read more on the [comma three](../wiki/comma-three) page.
 
-### I can't see my screen while wearing polarized sunglasses
-> Try a matte screen protector film which can be trimmed with scissors to fix the screen, that will stop glare and enable you to see the screen with polarized lenses.  This [one from amazon](https://smile.amazon.com/gp/product/B01BZFRC0Y) has been used and recommended.
-
-### Will the comma two kill my car battery?
-> It shouldn't.  The comma two is designed to turn off after 30 hours of inactivity, or after a shorter amount of time if it senses the car battery is running low.
+### Will the comma three kill my car battery?
+> It shouldn't.  The comma three is designed to turn off after 30 hours of inactivity, or after a shorter amount of time if it senses the car battery is running low.
 
 ### My storage space is filling up, How long are drive segments kept on my device?
-> Videos are saved on your device until additional room is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the Comma 2, this results storage for  around 12 hours of segments.  The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded.
-
-### What are the infrared emitter specifications, and are they safe?
-> The 950 nm IR LEDs are, combined, rated for 3 Watts continuous but limited to 1.5 W in software. Assuming a 75 degree spread at 70 cm distance, the intensity is [0.16 mW/cm^2](https://www.wolframalpha.com/input/?i=1.5W+%2F+%28pi*%28tan%2875%2F2+degrees%29*0.7m%29%5E2%29+to+mW%2Fcm%5E2). To avoid thermal injury, a recommended continuous exposure limit is [< 10 mW/cm^2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3116568/).
+> Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](https://comma.ai/prime) for 1 year of video storage.
 
 # comma prime
 
@@ -149,7 +141,7 @@ What aren't they for? Same thing as Reddit karma.
 To contribute to the openpilot codebase:
 * Know Python / C++ (depends on which part of OP you want to contribute to)
 * Learn Git and Github Pull Requests
-* Read comma's blog posts related to development: https://comma-ai.medium.com/
+* Read comma's blog posts related to development: https://blog.comma.ai/ (older posts on https://comma-ai.medium.com/)
 * Read the openpilot `CONTRIBUTING.md` file: https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md
 * Look at the issues page on Github (Particularly the "good first issue" label: https://github.com/commaai/openpilot/labels/good%20first%20issue)
 * Read through the code and understand the architecture

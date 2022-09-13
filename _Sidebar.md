@@ -1,5 +1,5 @@
 ## Popular Pages
-- [Installing Comma Device](https://github.com/commaai/openpilot/wiki/Installation-Guides)
+- [Installing comma device](https://github.com/commaai/openpilot/wiki/Installation-Guides)
 - [Installing openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot)
 - [FAQ](https://github.com/commaai/openpilot/wiki/FAQ) and [General Terms](https://github.com/commaai/openpilot/wiki/General-Terms)
 - [openpilot Development](https://github.com/commaai/openpilot/wiki/Development)

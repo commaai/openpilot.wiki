@@ -8,7 +8,7 @@
 * [Frequently Asked Questions](../wiki/FAQ)
 * [Troubleshooting](../wiki/Troubleshooting)
 * [General Terms](../wiki/General-Terms)
-* [Comma 3](../wiki/Comma3)
+* [comma three](../wiki/comma-three)
 
 # Vehicle Information
 Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.

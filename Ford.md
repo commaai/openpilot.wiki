@@ -6,6 +6,14 @@
 
 Work is underway to provide official support for Ford/Lincoln vehicles in openpilot. Support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
 
+-----
+
+## Looking for testers!
+
+If you have a Ford which you think may be compatible, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
+
+-----
+
 ## Is my car compatible?
 
 ```mermaid
@@ -18,7 +26,7 @@ graph TD
     U ---->|No| W["Likely not compatible 😔"]
     U -->|Yes| V("Do you have Adaptive Cruise Control?")
     V --->|No| X["Retrofit ACC 🔧"]
-    V --->|Yes| Y["Compatible with module programming 🪄"]
+    V --->|Yes| Y["Potentially compatible with module programming 🪄"]
     B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
 ```
 

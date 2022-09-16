@@ -88,7 +88,7 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 |Ford|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|[Port in progress](https://github.com/commaai/openpilot/pull/25614)|
 |Ford|Focus EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
 |Ford|Kuga EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock||||[Ford Q3][ford-q3]|Not started|
-|Ford|Maverick 2022+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
+|Ford|Maverick 2022+|Lariat Trim|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
 |Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 |Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 |Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0, Active 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|

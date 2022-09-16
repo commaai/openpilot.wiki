@@ -102,7 +102,7 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 > Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
 
 ### How can I reset the device?
-> You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". You can then enter the URL for the new software you wish to install.
+> You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". The device will be ready to install new software.
 
 > You can install a custom fork using the comma installer URL (https://installer.comma.ai/<user>/<branch>). For example, to install the `master-ci` branch you should enter https://installer.comma.ai/commaai/master-ci.
 

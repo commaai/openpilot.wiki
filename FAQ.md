@@ -10,7 +10,7 @@ Table of Contents
      * [What is lateral control?](#what-is-lateral-control)
      * [What is longitudinal control?](#what-is-longitudinal-control)
      * [How does Lane Change Assist Work?](#how-does-lane-change-assist-work)
-     * [How to a Change a Specific Release?](#how-to-a-change-a-specific-release)
+     * [How to change to a specific release?](#how-to-change-to-a-specific-release)
      * [Where is my dashcam video footage stored? How can I stitch the segments together?](#where-is-my-dashcam-video-footage-stored-how-can-i-stitch-the-segments-together)
      * [When are my videos uploaded to the cloud?](#when-are-my-videos-uploaded-to-the-cloud)
    * [comma three](#comma-three)
@@ -47,9 +47,9 @@ Table of Contents
 > In openpilot, longitudinal control means that openpilot can control gas and brake. If a car uses stock longitudinal control, that means the stock system that came with you car is in control.
 
 ### How does Lane Change Assist Work?
-> Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn signal and, when it is safe to change lanes, gently nudge the wheel in the direction of the turn signal. This must occur within 10 seconds of initiating the turn signal. **Always pay attention when changing lanes, openpilot has limited or no ability to check if changing lanes is safe.**
+> Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn signal and, when it is safe to change lanes, gently nudge the wheel in the direction of the turn signal. **Always pay attention when changing lanes, openpilot has limited or no ability to check if changing lanes is safe.**
 
-### How to a Change a Specific Release?
+### How to change to a specific release?
 
 > See the instructions for how to [checkout a specific release](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
 
@@ -107,6 +107,8 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 > You can install a custom fork using the comma installer URL (https://installer.comma.ai/<user>/<branch>). For example, to install the `master-ci` branch you should enter https://installer.comma.ai/commaai/master-ci.
 
 > If the device is in a bad state and you cannot get to settings, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
+
+> See [How to change to a specific release?](#how-to-change-to-a-specific-release)
 
 ### What is the comma three hardware?
 > Read more on the [comma three](../wiki/comma-three) page.

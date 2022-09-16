@@ -101,6 +101,7 @@ These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which
 - Ford F-150 2021+
 - Ford F-150 Lightning 2022+
 - Ford Mustang Mach-E 2021+
+- Ford Mustang 2024+
 
 Required hardware for a CAN-FD vehicle:
 

@@ -92,6 +92,7 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 |Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 |Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 |Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0, Active 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
+|Ford|Mustang 2024+|All|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
 
 #### CAN-FD Vehicles
 

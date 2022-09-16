@@ -102,7 +102,11 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 > Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
 
 ### How can I reset the device?
-> Reset the comma three by pressing and holding the comma logo while the device turns on.
+> You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". You can then enter the URL for the new software you wish to install.
+
+> You can install a custom fork using the comma installer URL (https://installer.comma.ai/<user>/<branch>). For example, to install the `master-ci` branch you should enter https://installer.comma.ai/commaai/master-ci.
+
+> If the device is in a bad state and you cannot get to settings, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
 
 ### What is the comma three hardware?
 > Read more on the [comma three](../wiki/comma-three) page.

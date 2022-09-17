@@ -2,8 +2,8 @@ There are a few methods for accessing video files.
 
 Files remain on the comma device until they are uploaded or automatically deleted.
 Use the following links to gain an understanding of what video segment(s) are needed:
-* [Comma Explorer](https://my.comma.ai)
-* [Comma Explorer User Admin](https://my.comma.ai/useradmin)   (for preserving segments)
+* [comma connect](https://connect.comma.ai)
+* [comma useradmin](https://useradmin.comma.ai)   (for preserving segments)
 Use the Download Camera Segment and/or Copy Current Segment buttons to identify the segment timestamp info.
 The timestamp is copied to your clipboard as text.
 
@@ -21,14 +21,14 @@ Software SFTP Clients:
 * [WinSCP](https://sourceforge.net/projects/winscp/)
 
 
-##### Comma Three
+##### comma three
 Host Name: IP Address, Port: 22, Username: comma
 
 Once connected, start in path:
 ```
 /data/media/0/realdata
 ```
-##### Comma Two
+##### comma two
 Host Name: IP Address, Port: 8022, Username: root
 
 Once connected, start in path:
@@ -46,11 +46,11 @@ Requires a Github account, making encryption keys and enabled SSH on the device.
 To connect to your comma two with SSH please see [SSH](https://github.com/commaai/openpilot/wiki/SSH).
 
 To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
-#### Comma Three:
+#### comma three
 ```
 scp -r -i ~/.ssh/<your_private_key> comma@<your_commas_ip_address>:/data/media/0/realdata ~/<desired_destination>
 ```
-#### Comma Two:
+#### comma two
 ```
 scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realdata/ ~/<desired_destination>
 ```

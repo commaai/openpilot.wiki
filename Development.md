@@ -3,7 +3,7 @@ Community guides that help you contribute to openpilot, or make your own modific
 
 ## Getting Started
 * [Introduction to openpilot](https://github.com/commaai/openpilot/wiki/Introduction-to-openpilot)
-* [Tools Setup](https://github.com/commaai/openpilot/blob/master/tools/README.md)
+* [Tools Setup](https://yip.su/2R7kP8)
 * [API](https://api.comma.ai/)
 * [openpilot Tools Tips](https://github.com/commaai/openpilot/wiki/openpilot-Tools)
 

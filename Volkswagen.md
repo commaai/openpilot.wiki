@@ -48,7 +48,7 @@ This has not been explored very much yet. Theoretically, you could retrofit ACC 
 
 # Software
 
-### comma three (Three) 
+### comma three
 #### Camera Integration ####
 
 If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.

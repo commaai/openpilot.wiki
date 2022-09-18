@@ -19,7 +19,7 @@ Lay on your back in the driver's footwell with a torch. Get as close to the fire
 
 ## J533 wiring diagram for White/grey panda [*EOL*, only for openpilot 0.7.9 and below!]
 ![J533_Ver3 1_2019 11 20](https://user-images.githubusercontent.com/61742003/87466638-a0d8ce80-c5e4-11ea-9a8d-9346a46cb4f4.png)
-Note: "Panda Female" is shown when looking at the back of the connector. To avoid confusion ensure the pin numbers on the connector match the pin numbers written on the panda itself.
+Note: "panda Female" is shown when looking at the back of the connector. To avoid confusion ensure the pin numbers on the connector match the pin numbers written on the panda itself.
 ### Shopping list for white/grey panda harness
 1. [Gateway Extension Adapter](https://www.aliexpress.com/item/4000334862080.html)
 2. [OBD Female Connector w/ Wires | check eBay/Aliexpress](https://www.ebay.com/itm/16-Pin-J1962-OBD2-OBDII-OBD-Female-Connector-Diagnostic-Cable-VEHICLE-SIDE-B155/183783394862)

@@ -129,9 +129,9 @@ J533 Harness pinout:
 
 All connections are made by taps. ie make a 3 way junction, no need to cut wires.
 
-Example: gateway pin6, vehicle pin6, and Panda pin 14 should all be wired together
-* Pin 14 on Panda goes to 6 of J533 harness
-* pin 6 on Panda goes to 16 of J533 harness
+Example: gateway pin6, vehicle pin6, and panda pin 14 should all be wired together
+* Pin 14 on panda goes to 6 of J533 harness
+* pin 6 on panda goes to 16 of J533 harness
 * pin 4 on panda goes to 11 of J533 harness
 * pin 16 on panda goes to 1 of J533 harness
 * pin 8 on panda goes to 14 of J533 harness

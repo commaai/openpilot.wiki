@@ -14,9 +14,9 @@ I suggest appending a short ID and a secondary version for your release
 ex: 0.7.4-GM-0.1
 Your version should be incremented with each release to ensure the update can be identified
 
-If you updated Panda code, you should also update
+If you updated panda code, you should also update
 panda/VERSION
-I am using the same format as the OP version. It is even more important to update this, as OP uses it to decide if it should flash the Panda.
+I am using the same format as the OP version. It is even more important to update this, as OP uses it to decide if it should flash the panda.
 
 
 ## release/build_devel.sh

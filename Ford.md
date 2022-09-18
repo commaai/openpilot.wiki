@@ -221,7 +221,7 @@ Currently, comma does not sell any Ford harnesses so we have to build our own. Y
 
 Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
-The CAN bus from the car should be connected to Panda CAN0, the CAN bus from the camera should be connected to Panda CAN2, and if there is a radar present then its private CAN bus should be connected to Panda CAN1.
+The CAN bus from the car should be connected to panda CAN0, the CAN bus from the camera should be connected to panda CAN2, and if there is a radar present then its private CAN bus should be connected to panda CAN1.
 
 ## Old style (14-pin)
 

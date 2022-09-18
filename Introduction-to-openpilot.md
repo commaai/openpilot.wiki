@@ -869,7 +869,7 @@ To learn more about the DBC file protocol, check out [@energee's excellent artic
 
 ## Safety Hooks
 
-## Panda
+## panda
 
 ## Hardware
 

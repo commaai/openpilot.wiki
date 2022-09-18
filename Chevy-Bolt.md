@@ -5,7 +5,7 @@
 To contribute to the above diagrams, download the [.svg file](http://www.justine-haupt.com/bolt/images/openpilot_systemdiagram.svg) and use Inkscape. The .svg file also includes a bunch of "general case" diagrams for openpilot not specific to the Bolt, but they may contain errors.
 
 ## comma two ##
-The comma two has an onboard Panda and removes the need for the comma giraffe by connecting directly to the car's buses.  To do this, you'll need a harness modified to connect properly to the right buses:
+The comma two has an onboard panda and removes the need for the comma giraffe by connecting directly to the car's buses.  To do this, you'll need a harness modified to connect properly to the right buses:
 
 ![comma two Harness Wiring](https://i.imgur.com/0IFJqUi.png)
 [Link to the Diagram on EasyEDA](https://easyeda.com/editor#id=76ac44b218d640e2bd9da8de83d87195)
@@ -36,7 +36,7 @@ Wiring the comma.ai Pedal Interceptor for the Chevy Bolt:
 
 Use the instructions on the official wiki to ssh into the comma two or Eon and to install a different fork of openpilot, as desired: [Configuring_openpilot](https://community.comma.ai/wiki/index.php/Configuring_openpilot)
 
-(From Felger:) The first time you install a new fork that uses submodules (e.g. Panda or Pedal) you need to run:
+(From Felger:) The first time you install a new fork that uses submodules (e.g. panda or Pedal) you need to run:
 
 `git submodule init`
 

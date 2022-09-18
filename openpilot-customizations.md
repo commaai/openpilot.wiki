@@ -76,7 +76,7 @@ git cherry-pick d72f6be5ff4ba4b377228328d5abf25157005755
 echo -en "1" > /data/params/d/DisableUpdates
 ```
 
-## Deprecated Panda Users & installing other versions of openpilot
+## Deprecated panda Users & installing other versions of openpilot
 
 As the black panda is the only panda supported, these are installation commands to force a downgrade to a specific version of openpilot:
 

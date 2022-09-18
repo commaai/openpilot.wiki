@@ -30,7 +30,7 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Unofficial Hardware](../wiki/Unofficial-Hardware)
 * [Retired Hardware](../wiki/Retired-Hardware)
   ## Flashing
-  * [Panda Flashing](https://github.com/commaai/openpilot/wiki/Panda-Flashing)
+  * [panda Flashing](https://github.com/commaai/openpilot/wiki/panda-Flashing)
   * [Flashing NEOS](https://github.com/commaai/openpilot/wiki/Flash-NEOS)
 
 ## Simulation

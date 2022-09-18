@@ -61,7 +61,7 @@ If this doesn't fix the issue, the next step in troubleshooting is to purchase r
 
 ## EON discharges during use, or charges slowly
 
-Get a better USB cable: thicker gauge and shorter length. The Panda outputs at 5 volts, but due to cable resistance, there is voltage drop to the point where the EON cannot charge effectively.
+Get a better USB cable: thicker gauge and shorter length. The panda outputs at 5 volts, but due to cable resistance, there is voltage drop to the point where the EON cannot charge effectively.
 
 ## Errors Relating to CAN or Not Detecting Ignition
 
@@ -103,7 +103,7 @@ If not, the issue may be fixed by reflashing the AGNOS operating system back ont
 
 A guide on how to do this is here for Windows, Mac, or Linux. https://github.com/commaai/agnos
 
-## 'No Panda' on comma two
+## 'No panda' on comma two
 
 This is caused by the UNO board failing to communicate with the phone inside the comma device. `Note: this is always expected when the comma device is powered outside the car.`
 

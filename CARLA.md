@@ -1,6 +1,6 @@
 Run openpilot in the driving simulator world [CARLA](http://carla.org/).
 
-[Simulator Read Me](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla. 
+[Simulator Read Me](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
 
 [![Running comma.ai simulation in PC - Instructions](https://img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](https://www.youtube.com/watch?v=_bZ5OLtvbhk)
 
@@ -16,27 +16,27 @@ Create an Ubuntu USB stick for install https://ubuntu.com/tutorials/create-a-usb
 
 Open a Terminal window by pressing Ctrl + Alt + T
 
-`sudo apt-get update`  
+`sudo apt-get update`
 
-`sudo apt-get upgrade -y`  
+`sudo apt-get upgrade -y`
 
-`ubuntu-drivers devices`  
+`ubuntu-drivers devices`
 
 look for the driver that has "recommended" at the end
 
-for example, the 450 version install command is show below:  
+for example, the 450 version install command is show below:
 
-`sudo apt install nvidia-driver-450`  
+`sudo apt install nvidia-driver-450`
 
-`sudo reboot`  
+`sudo reboot`
 
 ### Install Docker
 
-`sudo apt install curl`  
+`sudo apt install curl`
 
-`curl https://get.docker.com | sh \`  
-`&& sudo systemctl start docker \`  
-`&& sudo systemctl enable docker`  
+`curl https://get.docker.com | sh \`
+`&& sudo systemctl start docker \`
+`&& sudo systemctl enable docker`
 
 # Tips and Troubleshooting
 
@@ -54,13 +54,13 @@ sudo service docker restart
 
 ### Carla scene is slow or fails to load in openpilot ui window
 
-Try setting CARLA to the low quality rendering  
+Try setting CARLA to the low quality rendering
 
-Open the file openpilot/tools/sim/start_carla.sh in the ubuntu file explorer  
+Open the file openpilot/tools/sim/start_carla.sh in the ubuntu file explorer
 
-on the last line, add `./CarlaUE4.sh -quality-level=Low` to the end of the docker command. It should look like the following:  
+on the last line, add `./CarlaUE4.sh -quality-level=Low` to the end of the docker command. It should look like the following:
 
-`docker run -it --net=host --gpus all carlasim/carla:0.9.7 ./CarlaUE4.sh -quality-level=Low`  
+`docker run -it --net=host --gpus all carlasim/carla:0.9.7 ./CarlaUE4.sh -quality-level=Low`
 
 # Noted Dependencies
 
@@ -68,7 +68,7 @@ on the last line, add `./CarlaUE4.sh -quality-level=Low` to the end of the docke
 
 * "onnxruntime-gpu 1.5.2 relies on cuda 10.2"
 
-* "OSError: libcublas.so.10: cannot open shared object file: No such file or directory"  
+* "OSError: libcublas.so.10: cannot open shared object file: No such file or directory"
   * "cuda 10.2 instead of 11.1"
 
 # See Also
@@ -79,7 +79,7 @@ https://carla.readthedocs.io/en/latest/core_concepts/
 
 https://carla.readthedocs.io/en/latest/start_quickstart/
 
-Many users and developers hang out in the [comma.ai Discord](https://discord.comma.ai)'s #openpilot-simulation. 
+Many users and developers hang out in the [comma.ai Discord](https://discord.comma.ai)'s #openpilot-simulation.
 
 Download Page
 

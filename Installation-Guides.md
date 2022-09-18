@@ -63,9 +63,9 @@ comma provides the following instructions in the package:
 * Avoid installing the mount on very cold days. The adhesive may not form a strong bond under cold temperatures. Additionally, the condensation from your breath on the windshield could prevent a strong bond from forming. If necessary, install with with window defrost on to warm up the window and prevent condensation.
 
 ## Attaching Cables
-* Be sure to attach all cables firmly. This is one of the main installation errors. The automotive cables should all click when fully seated. The RJ45 (flat Ethernet cable) should also nicely click into both connections.  
+* Be sure to attach all cables firmly. This is one of the main installation errors. The automotive cables should all click when fully seated. The RJ45 (flat Ethernet cable) should also nicely click into both connections.
 * The USB-C connection should be pushed in with some force. Users with errors have frequently discovered that **the USB-C connection on the back of the C2 is a tight fit** make sure the connector is fully inserted.
-* Try not to bend or pinch the USB-C cable. The wires and connectors, while covered in protective plastic, are sensitive and very thin internally. 
+* Try not to bend or pinch the USB-C cable. The wires and connectors, while covered in protective plastic, are sensitive and very thin internally.
 
 ## Custom Options
 * [Transparent comma mount](https://discord.com/channels/469524606043160576/532179801474203649/671728196475158548) - A transparent mount instead of the black one that comes with the comma. This is handy if you drive around without the comma device mounted to your windshield.

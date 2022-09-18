@@ -138,7 +138,7 @@ APIM | Accessory Protocol Interface Module | SYNC Screen
 BLIS | Blind Spot Information System |
 CADS | Collision Avoidance Detection System | Radar
 CCM | Cruise Control Module | Radar Module
-CTA | Cross Traffic Alert | 
+CTA | Cross Traffic Alert |
 DAS | Driver Alertness System |
 DLC | Data Link Connector | OBD-II port
 FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Cam, Hill Descent)
@@ -151,7 +151,7 @@ IPMA | Image Processing Module A | LKAS Camera (sends LKAS and ACC commands)
 LCA | Lane Centering Assist |
 PAM | Park Aid Module |
 PCA | Pre-Collision Assist |
-PSCM | Power Steering Control Module | 
+PSCM | Power Steering Control Module |
 SCCM | Steering Column Control Module | SWC Buttons
 SODL | Side Obstacle Detection Left | BLIS Left Module
 SODR | Side Obstacle Detection Right | BLIS Right Module

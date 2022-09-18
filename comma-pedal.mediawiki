@@ -1,5 +1,5 @@
 ===  Explanation ===
-The comma pedal is used to provide stop-and-go capability on openpilot-supported cars that don't currently support it. 
+The comma pedal is used to provide stop-and-go capability on openpilot-supported cars that don't currently support it.
 
 The comma pedal is a gas pedal interceptor. It is a device that is inserted between a car's electronic gas pedal and the ECU (Engine Control Unit). It detects the voltage from the gas pedal which represents the pedal's position. It then writes that same voltage back out to the ECU as if the gas pedal had produced it. When openpilot is engaged, openpilot sends the virtual gas position through the comma pedal instead.
 
@@ -9,31 +9,31 @@ When comma originally setup Open Pilot on their Acura ILX, they created their ow
 
 comma reportedly believes ECU hacks are a more elegant solution to the stop-and-go problem. However, it is difficult to hack the ECU of every car.  This is where an interceptor comes in.
 
-Though comma stated that their original interceptor wasn't in any shape to publish, they surprised us all with the gift of an open-sourced interceptor - the comma pedal! 
+Though comma stated that their original interceptor wasn't in any shape to publish, they surprised us all with the gift of an open-sourced interceptor - the comma pedal!
 
-Much of the code comma used on the Acura still exists in openpilot. This means that the Pedal will be (initially) easiest to use on a Honda/Acura car. comma has tweaked and cleaned up a lot of that original code for us to use. 
+Much of the code comma used on the Acura still exists in openpilot. This means that the Pedal will be (initially) easiest to use on a Honda/Acura car. comma has tweaked and cleaned up a lot of that original code for us to use.
 
 comma has also stated very emphatically that the comma pedal is NOT SUPPORTED by comma AT ALL. It is not something they are going to focus on and thus it is mostly up to the community to support it.
 
 === What it Does ===
 The comma pedal has 4 main systems:
 # 2 Analog to Digital Convertors
-#* This is used to read the voltage from the car's gas pedal into the comma pedal's processor. The gas pedal produces an output Voltage between 0 and 5 Volts. 
+#* This is used to read the voltage from the car's gas pedal into the comma pedal's processor. The gas pedal produces an output Voltage between 0 and 5 Volts.
 # 2 Digital to Analog Convertors
 #* This is used to send voltage back to the car's ECU as if the gas pedal had produced it.
-# 1 CAN Bus 
+# 1 CAN Bus
 #* The CAN Bus is the car's communication network. The comma pedal communicates with openpilot using the CAN Bus. It connects to the comma giraffe.
 # 1 USB
 #* This is used to program and monitor the comma pedal, itself.
 
-When openpilot is NOT engaged, the comma pedal reads the voltage from the gas pedal and just passes it along to the ECU. 
+When openpilot is NOT engaged, the comma pedal reads the voltage from the gas pedal and just passes it along to the ECU.
 
-When openpilot IS engaged, the comma pedal gets gas commands from openpilot and emulates a gas pedal to the ECU. 
+When openpilot IS engaged, the comma pedal gets gas commands from openpilot and emulates a gas pedal to the ECU.
 
 The comma pedal is constantly sending the physical gas pedal's position to the CAN bus for openpilot to read.
 
 === Obtaining a comma pedal ===
-You cannot buy a pre-built comma pedal from comma. Perhaps someone will begin selling them, but for now, you must either build it yourself (not recommended) Or have one fabricated through a service like Macrofab. 
+You cannot buy a pre-built comma pedal from comma. Perhaps someone will begin selling them, but for now, you must either build it yourself (not recommended) Or have one fabricated through a service like Macrofab.
 
 More information on HOW to do that will be added to this wiki in the future.
 

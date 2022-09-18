@@ -8,7 +8,7 @@
 
 openpilot [forks](https://en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 
-If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks. 
+If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks.
 
 Fork installation options from a subjective easiest to harder:
 
@@ -21,7 +21,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's
       * Target Repository: https://github.com/some_fork_maintainer_username/openpilot / Target Branch: some_git_branch_name
       * Shane's Fork Installer: At installation where you choose "Custom Software (Advanced)", instead of `https://openpilot.comma.ai` enter `https://smiskol.com/fork/some_fork_maintainer_username/some_git_branch_name` for the installer link. Do you see where `some_fork_maintainer_username` and `some_git_branch_name` come from in making that installer link?
       * comma.ai's Fork Installer: At installation where you choose "Custom Software (Advanced)", instead of `https://openpilot.comma.ai` enter `https://installer.comma.ai/some_fork_maintainer_username/some_git_branch_name` for the installer link. Do you see where `some_fork_maintainer_username` and `some_git_branch_name` come from in making that installer link?
-  * Assumes the repository name is `openpilot` on GitHub but some forks such as Dragonpilot have setup redirects to work around this hardcode. 
+  * Assumes the repository name is `openpilot` on GitHub but some forks such as Dragonpilot have setup redirects to work around this hardcode.
   * No SSH, no terminal, no software, and no computer is needed.
   * Takes a long time to recompile non-precompiled forks or branches when switching.
   * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
@@ -115,9 +115,9 @@ There's an easy way to do this which only involves using the GitHub website, and
 
 - The Easy Way
 
-  This way takes advantage of GitHub's edit & PR (pull request) functionality. 
+  This way takes advantage of GitHub's edit & PR (pull request) functionality.
   - Find the branch you want to bring to your own fork from another user.
-  - Click on a file that isn't important to openpilot, such as the [README.md file](https://github.com/commaai/openpilot/blob/master/README.md) (click to use as an 
+  - Click on a file that isn't important to openpilot, such as the [README.md file](https://github.com/commaai/openpilot/blob/master/README.md) (click to use as an
 example). Or you can edit a file you want to change in the first place.
   - Then find the edit button above the file and click it. Make a small change and click the green "Propose changes" button.
   - The name outlined in red is the new name of the branch on your repo you copied over:

@@ -50,7 +50,7 @@ Upon locating the DSU, install the SDSU between the DSU and its connector.
 
 TODO: Add links to locations for various DSUs on various vehicles:
 
-* Lexus IS (US): DSU is located above the driver's right knee when seated in the driver's seat. 
+* Lexus IS (US): DSU is located above the driver's right knee when seated in the driver's seat.
 * Toyota Corolla: Through the glove box behind the head unit.
 
 After the SDSU is installed, some may also need to connect the SDSU to a comma pedal for some vehicles that do not provide stop and go with a SDSU only setup.

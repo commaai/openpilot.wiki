@@ -61,10 +61,10 @@ Table of Contents
 > Videos are stored on the device in `/sdcard/realdata` as 1 minute segment directories.  Each directory contains the log data and video in `hevc` form.  You can stitch these videos together using this Linux command:
 
 ```
-cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc 
+cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc
 ```
 
-> The Windows equivalent for binary file concatenation would be 
+> The Windows equivalent for binary file concatenation would be
 ```
 copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 ```
@@ -81,7 +81,7 @@ cd /sdcard/realdata
 find . -type f -wholename "*2020-08-01--09-01-14--*/*.hevc" -exec cat {} + > drive.hevc
 ```
 
-> The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like 
+> The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like
 ```
 ffmpeg -I output.hevc -qscale:v 1 output.mpg
 ```
@@ -162,7 +162,7 @@ Join the [Discord](https://discord.comma.ai) and check out the pinned messages i
 
 # Discord Help
 
-comma.ai is a very open company.  Their developers spend a lot of time on the Discord Server working with users and collaborating with other community developers.  This is awesome.  <u>But please don't abuse this.</u>  Asking questions that have already be answered is a waste of everyone's time.  Wasting developer time, means slower improvements for us all.  
+comma.ai is a very open company.  Their developers spend a lot of time on the Discord Server working with users and collaborating with other community developers.  This is awesome.  <u>But please don't abuse this.</u>  Asking questions that have already be answered is a waste of everyone's time.  Wasting developer time, means slower improvements for us all.
 
 ### Before Asking a Question
 > Please follow the instructions on the #Guidelines channel, specifically:

@@ -70,7 +70,7 @@ Windows:
   1. Open powershell and run `python download.py`.
   2. Put your Eon into fastboot mode by turning off your Eon, then holding volume down + power (comma two, eon gold), or volume up + power (eon).
   3. Run flash.ps1 (right click, run with powershell).
-  
+
 Linux/OS X:
   1. Open a terminal.
   2. Run `./download.py`

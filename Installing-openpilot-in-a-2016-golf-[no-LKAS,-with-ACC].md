@@ -29,4 +29,4 @@ _I use a Carista with an iPhone so that is what I will describe. ODBeleven seams
 6. Time to connect your comma two but first, get wifi to you car or get your car to wifi.
 7. plug in your comma two it should start by itself when you plug it in. Install openpilot using the custom url "https://openpilot.comma.ai"
 8. Turn on the cars ignition, the comma two should detect that and switch from the start menu to a camera view.
-9. If it does not work, your cables might be broken or your USB-C cable might only support power delivery or lower speed which is not acceptable for the comma two. Can you validate that your cables are working? Is the comma receiving CAN messages? Are there CAN messages missing? What do you see on https://my.comma.ai/useradmin/ 
+9. If it does not work, your cables might be broken or your USB-C cable might only support power delivery or lower speed which is not acceptable for the comma two. Can you validate that your cables are working? Is the comma receiving CAN messages? Are there CAN messages missing? What do you see on https://my.comma.ai/useradmin/

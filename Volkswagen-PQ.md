@@ -14,7 +14,7 @@ There is work in progress on PQ35/PQ46 (November 2020). Currently these cars are
 
 ## Lateral Control (steering)
 
-VW LKAS message (HCA) is used for steering currently, but HCA won't work down to 0 km/h. Gen 3 steering rack should work and SHOULD be possible being retrofitted to older vehicles (replacing generation 1 and 2 racks). 
+VW LKAS message (HCA) is used for steering currently, but HCA won't work down to 0 km/h. Gen 3 steering rack should work and SHOULD be possible being retrofitted to older vehicles (replacing generation 1 and 2 racks).
 
 When steering via HCA then after 6 minutes (300 sec) the steering will fail for 3 seconds (we call this a "timebomb") and then HCA can be resumed again. This timeout can be prevented - after 5.5 minutes terminate HCA message for 1.05 seconds and the 300 sec timeout will reset (counting new 300 period).
 
@@ -29,7 +29,7 @@ Rack part numbers
 
 SW2xxx steers down to 50 kmh. SW3xxx steers down to 20 kmh.
 
-If your car is not factory fitted with LKAS, you will (probably) need to enable the HCA-message-receiving-feature in your steering rack by editing its configuration. If your rack (adress 44) supports coding it is at byte 0, bit 4 (set it to 1). 
+If your car is not factory fitted with LKAS, you will (probably) need to enable the HCA-message-receiving-feature in your steering rack by editing its configuration. If your rack (adress 44) supports coding it is at byte 0, bit 4 (set it to 1).
 Some of the racks dont support coding (e.g. 1K0909144M). In this case you need to do it via Adaptations. Select "Lane Assist" (Channel 06) from the dropdown in your software and enable it (set it to 1).
 
 EEPROM of the racks can be accessed over OBD. Rack can be flashed to different ROM (partial FW updates only though). Any SW2XXX can be flashed to R SW3501. Contact Edgy#0385 on discord for flash files.
@@ -50,18 +50,18 @@ Braking should be supported through given ABS pump that has ACC braking capabili
 
 The ABS can brake if it can be coded for ACC (Byte16-Bit5 set to 0) and coding is accepted.
 
-Currently, there is no braking below 15 km/h with MK60EC1 H31+ pump. 
+Currently, there is no braking below 15 km/h with MK60EC1 H31+ pump.
 
 The MK60EC1 H46 pump which supports EPB does allow braking till 0 IF a EPB system has been retrofitted and the proper coding has been done.
-Aswell the pump must be flashed to BS FW (1K0907379BS_0166.sgo).  
-  
-Coding needed:  
-Byte 16 bit 5 to 0; Allow listening to mMotor_Bremse message,  
-Byte 18 bit 2 to 1; Follow 2 Stop activation,  
+Aswell the pump must be flashed to BS FW (1K0907379BS_0166.sgo).
 
-One issue remaining is that once at standstill the ABS faults out with:  
-01314 - Engine Control Module.  
-       008 - Implausible Signal  
+Coding needed:
+Byte 16 bit 5 to 0; Allow listening to mMotor_Bremse message,
+Byte 18 bit 2 to 1; Follow 2 Stop activation,
+
+One issue remaining is that once at standstill the ABS faults out with:
+01314 - Engine Control Module.
+       008 - Implausible Signal
 
 This could probably be circumvented but more testing is needed.
 
@@ -83,7 +83,7 @@ EPB retrofit - it should be able to retrofit EPB to at least Golf Mk6. Following
     * front discs 312 mm (1K0 615 301AA)
       * Note: Golf Estate | Jetta Sportwagen Mk6 does not need modification to front brakes. Only rear.
 
-Here you can find the wiring schemes to make the harness required for EPB:  
+Here you can find the wiring schemes to make the harness required for EPB:
 https://drive.google.com/drive/u/0/folders/1n_4RoSohHVmm99WKcGKydXskf4IVxTHu
 
 #### Passat B6/B7
@@ -137,7 +137,7 @@ Example: gateway pin6, vehicle pin6, and Panda pin 14 should all be wired togeth
 * pin 8 on panda goes to 14 of J533 harness
 
 1. Install jyoungs8607 0.7.4 vw-community-private-pq branch onto EON.
-2. Add your fingerprint of your car by using Workbench. This program has a Get fingerprint command built in and add it into 
+2. Add your fingerprint of your car by using Workbench. This program has a Get fingerprint command built in and add it into
   /data/openpilot/selfdrive/car/volkswagen/values.py of the EON using WinSCP or similar.
 3. Using WinSCP log into the EON and find /data/openpilot/selfdrive/car/volkswagen/interface.py
 4. Find this line:  https://github.com/jyoung8607/openpilot/blob/6201db04268c930f30ed025b9e0851ae7248eaeb/selfdrive/car/volkswagen/interface.py#L113
@@ -148,5 +148,5 @@ Example: gateway pin6, vehicle pin6, and Panda pin 14 should all be wired togeth
 
 Extended CAN is defined for PQ since the very beginning and is still used in today’s PQ verhicles (Caddy, Sharan, Alhambra). MQB and PQ have completely different CAN messaging schemes which can’t be mixed. But there do exist units that can be coded (VCDS) to either PQ or MQB (e.g. 3Q0 camera, 5Q0 side assist radar, many PLA units, ...) The manufacturer simply programmed both messaging schemes (PQ or MQB) selectable. Thus, the same part number can be used on either platform. That’s probably why people talk about a PQ-MQB-mix which is technically very wrong. Either the unit is in PQ mode or in MQB mode. (by carlos_ddd)
 
-When you are driving a PQ car, you cannot use the factory provided software on your EON or other device. Instead of the "master" branch you need to use a different branch. use PQ-legacy if you dont have a pedal. If you are using the J533-Harness you need the extcan variation. 
-If you have a pedal and a supported ABS and you feel adventurous, you can use a non-legacy branch. 
+When you are driving a PQ car, you cannot use the factory provided software on your EON or other device. Instead of the "master" branch you need to use a different branch. use PQ-legacy if you dont have a pedal. If you are using the J533-Harness you need the extcan variation.
+If you have a pedal and a supported ABS and you feel adventurous, you can use a non-legacy branch.

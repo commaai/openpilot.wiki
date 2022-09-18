@@ -22,7 +22,7 @@ On older code...
 
 `pkill -f boardd; cd /data/openpilot/panda/board; make; reboot`
 
-Note: C2's (comma two) built-in Panda requires 12V over "OBD-C" (ie. USB-C). 
+Note: C2's (comma two) built-in Panda requires 12V over "OBD-C" (ie. USB-C).
 
 Doing this a few times may unstick a Panda that isn't flashing properly.
 
@@ -46,7 +46,7 @@ If not, power down your c3 and wait at least 20 minutes for the power to fully d
 
 ### Try at your desk
 
-In some cases, the problem with your Panda may be due to code that only runs when CAN traffic is present. 
+In some cases, the problem with your Panda may be due to code that only runs when CAN traffic is present.
 
 You can disconnect your C2 or C3 from your car and instead plug it into an appropriate alternative 12V power source (15W or more; C3 can also take 5V), so the Panda can start and none of the CAN traffic-related code will run.
 
@@ -57,32 +57,32 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 If your comma three's internal panda needs to be reflashed, and the other methods above do not work. Attempt the following
 
 To fix the internal Panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
- 
+
 ```sh
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
 echo 1 > /sys/class/gpio/gpio124/value
- 
+
 echo 134 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio134/direction
 echo 1 > /sys/class/gpio/gpio134/value
- 
+
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
 echo 0 > /sys/class/gpio/gpio124/value
 ```
- 
+
 With these done you should see "STM Device in DFU mode" or something similar when you run `lsusb`. If you do you should be able to run the recover.sh script in the panda folder. It may still be held in DFU after the flash, in which case run the following to get it out of DFU.
- 
+
 ```sh
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
 echo 1 > /sys/class/gpio/gpio124/value
- 
+
 echo 134 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio134/direction
 echo 0 > /sys/class/gpio/gpio134/value
- 
+
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
 echo 0 > /sys/class/gpio/gpio124/value

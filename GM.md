@@ -22,8 +22,8 @@ VIP | Vehicle Intelligence Platform | VIP, which has also been referred to as Gl
 
 # Vehicle Requirements
 
-The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is `KSG`. Most GM 2016-2020 vehicles with ACC, LKA can be supported. 
- 
+The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is `KSG`. Most GM 2016-2020 vehicles with ACC, LKA can be supported.
+
 Look for the smooth Chevy logo on the grill, which is transparent to radar. Car dealers will often reuse external photos, so don't trust them. The left panel of the steering wheel will have a central button to adjust follow distance.
 
 <img src="https://user-images.githubusercontent.com/42746943/138180827-c339ad21-14f3-4ef5-af95-ced5faeccce0.jpg" width="400">
@@ -97,8 +97,8 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 | 14 | CAN1L | A3 | CAN0L |
 | 3 | CAN2H | A11 | CAN1H |
 | 11 | CAN2L | A10 | CAN1L |
-| 12 | CAN3H | B2 | CAN2H 
-| 13 | CAN3L | B3 | CAN2L 
+| 12 | CAN3H | B2 | CAN2H
+| 13 | CAN3L | B3 | CAN2L
 | 16 | 12V | VBUS | |
 | | | B8 | SBU2 1kΩ to GND |
 
@@ -108,7 +108,7 @@ ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C conn
 
 # Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
-An [issue](https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps. 
+An [issue](https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps.
 
 The pedal failure is addressed by service bulletin for 2016-2017 Volt Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf). If using the top of your foot to pull up on the brake pedal resolves the fault, this is likely the cause.
 

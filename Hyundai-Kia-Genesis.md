@@ -4,7 +4,7 @@
 
 # Harness Guide
 
-Before purchasing a harness for an unsupported vehicle, make sure you are purchasing the correct type. 
+Before purchasing a harness for an unsupported vehicle, make sure you are purchasing the correct type.
 ### It's important to look where the notches are on your plug side, and ensure they match correctly.
 
 You can find this connector plugged into your Lane-Keep camera which is located near your rear-view mirror. You will need to pull back some trim to expose the camera. Once you do, unplug the connector and compare it to the types below.
@@ -123,7 +123,7 @@ ret.lateralTuning.indi.actuatorEffectiveness = 1.0
 
 Comment out the lines containing Kp, Ki and Kf with a # at the beginning of the line.
 
-The above is only a start point, and needs tuning like any variable parameter.  Raise and lower the LoopGain's by 0.1 at a time, both up or down, until your condition improves.  For Stinger and Genesis, the actuatorEffectiveness start point should be 1.5. 
+The above is only a start point, and needs tuning like any variable parameter.  Raise and lower the LoopGain's by 0.1 at a time, both up or down, until your condition improves.  For Stinger and Genesis, the actuatorEffectiveness start point should be 1.5.
 
 ## Longitudinal Control
 

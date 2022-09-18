@@ -2,17 +2,17 @@
 
 **openpilot** is software that produces serial messages (CAN Messages) to change the acceleration and steering angle of a car given some camera streams, existing serial messages from the car, and sensor data. In addition to the real-time messages, openpilot produces logs that are used to train machine learning models at a later date.
 
-The goal of this introduction is to introduce you to the moving pieces of openpilot and help you understand how they work together to create these outputs.  
+The goal of this introduction is to introduce you to the moving pieces of openpilot and help you understand how they work together to create these outputs.
 
 ![conceptual_schematic](https://user-images.githubusercontent.com/1314752/136187022-13181eeb-cb06-44dd-a85e-31c0f541c117.png)
 
 ## CAN Messages
 
-Modern vehicles communicate using CAN messaging, a broadcast protocol that allows many computers to talk together in a way that is tolerant to noisy environments. From the openpilot perspective, the good thing about the CAN protocol is that it is inherently trusting, allowing messages to be spoofed. The bad thing about the CAN protocol is that each manufacturer creates their own dictionary of CAN message IDs and data definitions. 
+Modern vehicles communicate using CAN messaging, a broadcast protocol that allows many computers to talk together in a way that is tolerant to noisy environments. From the openpilot perspective, the good thing about the CAN protocol is that it is inherently trusting, allowing messages to be spoofed. The bad thing about the CAN protocol is that each manufacturer creates their own dictionary of CAN message IDs and data definitions.
 
 For example, one manufacturer might put the steering angle on message ID 0x30 at bytes 3 and 4, while another manufacturer describes the steering angle on message ID 0xe4 at bytes 2 and 3.
 
-So even after openpilot figures out what the acceleration and steering angle *should be*, there is still much work to be done to turn it into a CAN message that will be understood by that particular make/model vehicle. 
+So even after openpilot figures out what the acceleration and steering angle *should be*, there is still much work to be done to turn it into a CAN message that will be understood by that particular make/model vehicle.
 
 Below is the heart of the code for turning calculations, `CC`, into manufacturer-specific CAN messages using the car interface, `CI`, which contains information about the make/model of the car:
 
@@ -24,9 +24,9 @@ can_sends = CI.apply(CC)
 pm.send('sendcan', can_list_to_can_capnp(can_sends))
 ```
 
-On each loop of the **controlsd** process, the car control message, `CC`, represents the desired setpoints of the car (acceleration, steering angle, etc). The  `CI.apply` method turns these setpoints into make/model specific CAN messages. 
+On each loop of the **controlsd** process, the car control message, `CC`, represents the desired setpoints of the car (acceleration, steering angle, etc). The  `CI.apply` method turns these setpoints into make/model specific CAN messages.
 
-On the next line, the `pm.send` function publishes the `can_sends` messages on the `sendcan` topic, in Cap'n Proto format. The next snippet of code describes what happens to the message next. Don't worry if it doesn't make sense yet. 
+On the next line, the `pm.send` function publishes the `can_sends` messages on the `sendcan` topic, in Cap'n Proto format. The next snippet of code describes what happens to the message next. Don't worry if it doesn't make sense yet.
 
 
 ```cpp
@@ -51,22 +51,22 @@ while (panda->connected) {
 
 The **boardd** process subscribes to the `sendcan` topic and turns Cap'n Proto messages into physical CAN messages through the [panda](https://github.com/commaai/panda) hardware and firmware. The `panda->can_send` method writes to the hardware's microcontroller, which uses CAN transceivers to send CAN messages directly to the vehicle's CAN network.
 
-To recap: **controlsd** is a process that takes many inputs and turns them into a list of CAN messages for a particular make/model vehicle, and **boardd** is a process that talks to the vehicle through the panda interface to send (and receive) physical CAN messages. The two processes communicate with each other using a pub-sub messaging framework called [cereal](https://github.com/commaai/cereal) where `pm` denotes that a process is a topic publisher, and `sm` denotes that a process is a topic subscriber. 
+To recap: **controlsd** is a process that takes many inputs and turns them into a list of CAN messages for a particular make/model vehicle, and **boardd** is a process that talks to the vehicle through the panda interface to send (and receive) physical CAN messages. The two processes communicate with each other using a pub-sub messaging framework called [cereal](https://github.com/commaai/cereal) where `pm` denotes that a process is a topic publisher, and `sm` denotes that a process is a topic subscriber.
 
 This separation of concerns into purposeful processes that communicate through pub-sub messaging will be covered in greater detail in the next section.
 
 ## Inter-Process Communication
 
-So far, we've mentioned two processes: **controlsd** and **boardd**. This section will give a brief overview of the major processes and how they communicate with each other. You may have noticed that processes all end with the letter d. That's a nod to Linux daemons, background processes that have no user control. Similarly, openpilot's processes run without any direct user intervention. 
+So far, we've mentioned two processes: **controlsd** and **boardd**. This section will give a brief overview of the major processes and how they communicate with each other. You may have noticed that processes all end with the letter d. That's a nod to Linux daemons, background processes that have no user control. Similarly, openpilot's processes run without any direct user intervention.
 
-- **camerad**: interfaces with available camera hardware to generate images, which are encoded as videos 
+- **camerad**: interfaces with available camera hardware to generate images, which are encoded as videos
 - **sensorsd**: interfaces with available sensor hardware to generate data from the hardware's IMU
 - **boardd**: interfaces with vehicle's CAN network and panda's ublox GPS chip to send and generate data
 - **ubloxd**: converts raw GPS messages into real-time GPS data
 - **locationd**: combines inputs from sensors, GPS, and model into real-time estimates for movement and position
 - **modeld**: transforms camera images into estimates for movement, future position, and the location of other vehicles
 - **plannerd**: [TODO](#)
-- **controlsd**: combines a wide range of inputs to produce car-specific messages for a desired future state 
+- **controlsd**: combines a wide range of inputs to produce car-specific messages for a desired future state
 - **paramsd**: [TODO](#)
 - **thermald**: monitors the vitals of the hardware running openpilot
 - **loggerd**: logs and uploads messages history and videos
@@ -112,7 +112,7 @@ Notice how both `can` and `sendcan` use the type `List(CanData)`. `List` is a pr
 
 struct CanData {
   address @0 :UInt32; # 11 or 29-bit address
-  busTime @1 :UInt16; 
+  busTime @1 :UInt16;
   dat     @2 :Data; # up to 8 bytes of data
   src     @3 :UInt8; # 0-3 or 128-131
 }
@@ -135,7 +135,7 @@ Calling `event.getSendcan()` therefore returns a `List<cereal::CanData>::Reader`
 // selfdrive/boardd/panda.cc
 
 void Panda::can_send(capnp::List<cereal::CanData>::Reader can_data_list) {
-    
+
     const int msg_count = can_data_list.size();
     for (int i = 0; i < msg_count; i++) {
         // access structs in a list
@@ -186,23 +186,23 @@ pm = messaging.PubMaster(['liveParameters'])
 while True:
     # when the liveLocationKalman receives a new message
     if sm.updated['liveLocationKalman']:
-      
+
       msg = messaging.new_message('liveParameters')
       msg.logMonoTime = sm.logMonoTime['carState']
       ...
-     
+
       msg.liveParameters.posenetValid = True
       msg.liveParameters.sensorValid = True
       msg.liveParameters.steerRatio = float(x[States.STEER_RATIO])
       msg.liveParameters.stiffnessFactor = float(x[States.STIFFNESS])
       msg.liveParameters.angleOffsetAverageDeg = angle_offset_average
-      msg.liveParameters.angleOffsetDeg = angle_offset    
+      msg.liveParameters.angleOffsetDeg = angle_offset
        msg.liveParameters.valid = all((
         abs(msg.liveParameters.angleOffsetAverageDeg) < 10.0,
         abs(msg.liveParameters.angleOffsetDeg) < 10.0,
         0.2 <= msg.liveParameters.stiffnessFactor <= 5.0,
         min_sr <= msg.liveParameters.steerRatio <= max_sr,
-      ))  
+      ))
       ....
       pm.send('liveParameters', msg)
 ```
@@ -248,7 +248,7 @@ struct Event {
   union {
     ...
     gpsNMEA @3 :GPSNMEAData;
-    can @5 :List(CanData); 
+    can @5 :List(CanData);
     controlsState @7 :ControlsState;
     sensorEvents @11 :List(SensorEventData);
     ...
@@ -335,7 +335,7 @@ Now that we know what the `Event` struct is, let's have a look at 20ms of decomp
       "LensSag":0,
       "LensErr":0,
       "LensTruePos":400,
-      ...    
+      ...
    }
 },
 ```
@@ -373,7 +373,7 @@ Poller * poller = Poller::create();
 
 ```
 
-The **loggerd** process subscribes to every message, and calls `logger_log` on the message data, which eventually uses [libbz2](https://docs.oracle.com/cd/E88353_01/html/E37842/libbz2-3.html) to compress the byte array message into bz2 format, and write it to disk.  
+The **loggerd** process subscribes to every message, and calls `logger_log` on the message data, which eventually uses [libbz2](https://docs.oracle.com/cd/E88353_01/html/E37842/libbz2-3.html) to compress the byte array message into bz2 format, and write it to disk.
 
 ```cpp
 // selfdrive/loggerd/logger.h
@@ -416,7 +416,7 @@ The services dictionary specifies whether the messages from that service should 
 
 Let's look at a few examples to see how this works. The `deviceState` message is sent 2 times per second (2Hz), and every message is saved to the `qlog`. The `radarState` message is sent 20 times per second, and one out of every 5 messages is saved to the `qlog`. The `can` message is sent 100 times per second, but no messages are saved to the `qlog`. The purpose of the `qlog` is for streaming real-time data for users with a cellular data connection. Because cellular data is more expensive, the data resource is limited.
 
-Before moving on to the next section, let's revisit the code for deciding whether a message should be in `qlog`: 
+Before moving on to the next section, let's revisit the code for deciding whether a message should be in `qlog`:
 
 ```cpp
 // selfdrive/loggerd/loggerd.cc
@@ -470,7 +470,7 @@ std::string logger_get_route_name() {
   struct tm timeinfo;
   localtime_r(&rawtime, &timeinfo);
   strftime(route_name, sizeof(route_name), "%Y-%m-%d--%H-%M-%S", &timeinfo);
-  return route_name;  
+  return route_name;
 }
 ```
 
@@ -481,7 +481,7 @@ Finally, `SEGMENT` is a counter variable, converted to a string. The function `r
 
 While messages provide access to real-time state, and logs give us the ability to look back in time, sometimes we need to persist global data between processes. For example, we don't want to ask the user whether to upload logs every time we restart the device or connect to WiFi. It's better to save the user selection as a persistent parameter.
 
-For a lot of developers, persistent key/value storage might sound like a job for a database. But remote databases are not an option because the hardware cannot always access the internet, and local databases like sqlite contain unnecessary complexity for our simple needs. In order to run many processes at near real-time speeds, everything must be optimized for speed and efficiency. 
+For a lot of developers, persistent key/value storage might sound like a job for a database. But remote databases are not an option because the hardware cannot always access the internet, and local databases like sqlite contain unnecessary complexity for our simple needs. In order to run many processes at near real-time speeds, everything must be optimized for speed and efficiency.
 
 Thus, the method employed by openpilot for persisting key/value data is to use the filesystem, using a library called **params**. Params stores keys/values on the Linux filesystem here:
 
@@ -592,7 +592,7 @@ while (true) {
   }
 ```
 
-This code is called when the **boardd** process starts. It waits for the `CarParams` to be set so that it can configure the panda's "safety hooks" according to the make/model of the car. Recall from list of keys that `ControlsReady` has a policy of `CLEAR_ON_MANAGER_START | CLEAR_ON_PANDA_DISCONNECT | CLEAR_ON_IGNITION_ON`. That means that any time the device, car, or panda is disconnected, the parameter will be cleared. 
+This code is called when the **boardd** process starts. It waits for the `CarParams` to be set so that it can configure the panda's "safety hooks" according to the make/model of the car. Recall from list of keys that `ControlsReady` has a policy of `CLEAR_ON_MANAGER_START | CLEAR_ON_PANDA_DISCONNECT | CLEAR_ON_IGNITION_ON`. That means that any time the device, car, or panda is disconnected, the parameter will be cleared.
 
 In the next section, we'll learn about the fingerprinting process, car interfaces, and manufacturer-specific safety hooks.
 
@@ -601,7 +601,7 @@ In the next section, we'll learn about the fingerprinting process, car interface
 
 So far, we've looked at the mechanics of how data is transported in openpilot. In the next few sections, we'll try to understand the interfaces required to support self-driving in hundreds of different cars. To do that, let's start by defining what a fingerprint is.
 
-In openpilot, a *fingerprint* is a dictionary of CAN message IDs and data length (in bytes). A fingerprint is used to identify a car based on the set of CAN messages sent over a few seconds while ignoring the content of the messages. 
+In openpilot, a *fingerprint* is a dictionary of CAN message IDs and data length (in bytes). A fingerprint is used to identify a car based on the set of CAN messages sent over a few seconds while ignoring the content of the messages.
 
 Now suppose there are only two cars, `XTRAIL` and `LEAF`, in the universe. And suppose that each car can have two different possible fingerprints, depending on some manufacturing variability (like the model year). Two cars with two fingerprints give us four possible fingerprints:
 
@@ -632,9 +632,9 @@ The fingerprint values are a set of key/value pairs where the key is the message
 
 For the sake of example, suppose that we receive a message ID 2 with a length of 5 bytes. Given the information provided above, any of the four fingerprints could be valid. Now suppose that we receive a message ID 264 with length 3. Now we can eliminate both fingerprints from `CAR.XTRAIL` because neither of the fingerprints contains message ID 264. Similarly, if we receive message 42 with length 8, we can eliminate the first `CAR.LEAF` fingerprint. If, after listening to many more messages, the second `CAR.LEAF` fingerprint has not been eliminated in this way, we can conclude that the car is a Nissan Leaf.
 
-We use this conclusion to load the correct CAN Dictionaries (DBCs), important information about the geometry and featureset of the car, and functions for reading and writing make/model-specific CAN messages. 
+We use this conclusion to load the correct CAN Dictionaries (DBCs), important information about the geometry and featureset of the car, and functions for reading and writing make/model-specific CAN messages.
 
-Reading the CAN bus is done through `selfdrive/car/<make>/carstate` and writing to the CAN bus is done through `selfdrive/car/<make>/carcontroller`. 
+Reading the CAN bus is done through `selfdrive/car/<make>/carstate` and writing to the CAN bus is done through `selfdrive/car/<make>/carcontroller`.
 
 Every make of car contains a manufacturer-specific, `CarInterface`, `CarState`, and `CarController`, which can be found in the `selfdrive/car/<make>` directory. When needed, these classes provide differentiation between the vehicle's model.
 
@@ -656,7 +656,7 @@ The car interface `CI` is determined by the `get_car` function, which follows th
 CI, CP = get_car(can_sock, pm.sock['sendcan'])
 ```
 
-The `get_car` function is called once on the initialization of the **controlsd** process. It passes the CAN Rx topic subscriber, `can_sock`, and the CAN Tx topic publisher, `sendcan`, which allows the `fingerprint` function to send and receive CAN messages. 
+The `get_car` function is called once on the initialization of the **controlsd** process. It passes the CAN Rx topic subscriber, `can_sock`, and the CAN Tx topic publisher, `sendcan`, which allows the `fingerprint` function to send and receive CAN messages.
 
 The goal of the `get_car` function is to dynamically `__import__` the correct `CarInterface`, `CarController`, and `CarState` from the `selfdrive/car` directories:
 
@@ -669,10 +669,10 @@ def load_interfaces(brand_names):
   ret = {}
   for brand_name in brand_names:
     path = ('selfdrive.car.%s' % brand_name)
-    CarInterface = __import__(path + '.interface').CarInterface 
+    CarInterface = __import__(path + '.interface').CarInterface
     CarState = __import__(path + '.carstate').CarState
     CarController = __import__(path + '.carcontroller').CarController
-    
+
     for model_name in brand_names[brand_name]:
       ret[model_name] = (CarInterface, CarController, CarState)
   return ret
@@ -697,7 +697,7 @@ The `CarInterface.get_params` function takes a fingerprint as an input and retur
 ```python
 # selfdrive/car/toyota/interface.py
 
-def get_params(candidate, fingerprint=gen_empty_fingerprint(), car_fw=[]): 
+def get_params(candidate, fingerprint=gen_empty_fingerprint(), car_fw=[]):
     ret = CarInterfaceBase.get_std_params(candidate, fingerprint)
 
     ret.carName = "toyota"
@@ -781,7 +781,7 @@ class CarController:
 
     can_sends = []
 
-    # apply brake hysteresis 
+    # apply brake hysteresis
     pre_limit_brake, self.braking, self.brake_steady = actuator_hystereses(brake, self.braking, self.brake_steady, CS.out.vEgo, CS.CP.carFingerprint)
 
     # wind brake from air resistance decel at high speed
@@ -795,7 +795,7 @@ class CarController:
       apply_brake = int(clip(apply_brake * P.BRAKE_MAX, 0, P.BRAKE_MAX - 1))
       can_sends.append(hondacan.create_brake_command(self.packer, apply_brake,...))
       self.apply_brake_last = apply_brake
-      
+
       if CS.CP.enableGasInterceptor:
         # way too aggressive at low speed without this
         gas_mult = interp(CS.out.vEgo, [0., 10.], [0.4, 1.0])
@@ -880,5 +880,5 @@ To learn more about the DBC file protocol, check out [@energee's excellent artic
 ## Machine Learning
 
 ## Operating System
- 
+
 #

@@ -1,5 +1,3 @@
-
-
 # Introduction
 
 The normal development flow within the comma.ai repository is that the master branch is the actively developed branch. The master-ci, develop and Release2 branches are created through a CI deployment process. This process is not documented.

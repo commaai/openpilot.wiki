@@ -6,7 +6,7 @@
 
 ### Check `master-ci` first
 
-[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle. 
+[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
 
 The fastest way to try `master-ci` is to uninstall openpilot, and enter in "openpilot-nightly.comma.ai" as the Custom Software URL. If that doesn't work, you should proceed with the rest of the guides.
 
@@ -22,7 +22,7 @@ Used for all officially supported makes such as Honda, Toyota, and is also suppo
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 
-## Step 2 : Log into [comma.ai useradmin](https://my.comma.ai/useradmin) 
+## Step 2 : Log into [comma.ai useradmin](https://my.comma.ai/useradmin)
 
 https://my.comma.ai/useradmin
 
@@ -128,7 +128,7 @@ This does not require login to comma connect, in case it is down, you are unable
 ```sh
 tmux a
 ```
-4. If you are presented with a re-occurring output window, open a new tmux window to get a command prompt, by using the back-tick key plus "c" 
+4. If you are presented with a re-occurring output window, open a new tmux window to get a command prompt, by using the back-tick key plus "c"
 
 (NOTE: comma replaced the tmux key "Ctrl-b" with the back-tick key, "`". Ref "Tmux Cheat Sheet & Quick Reference" for other commands on tmux)
 
@@ -167,23 +167,23 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 2. If you have the car harness, disable openpilot in UI settings so that your car is using the stock system. If you have a giraffe, set the switches so that the stock system is enabled. For this procedure you want to collect the messages sent by the stock system, not openpilot.
 
-3. Run these commands in 2 separate sessions (SSH into comma device, run "tmux a" and press "\` + c" to create new sessions)...  
-in first session run:  
-    `/data/openpilot/selfdrive/boardd/boardd`  
-in second session run (one line):  
-    `PYTHONPATH=/data/openpilot PREPAREONLY=1 /data/openpilot/selfdrive/debug/get_fingerprint.py`  
+3. Run these commands in 2 separate sessions (SSH into comma device, run "tmux a" and press "\` + c" to create new sessions)...
+in first session run:
+    `/data/openpilot/selfdrive/boardd/boardd`
+in second session run (one line):
+    `PYTHONPATH=/data/openpilot PREPAREONLY=1 /data/openpilot/selfdrive/debug/get_fingerprint.py`
 
 4. Turn on the car's ignition, and wait up to ~20 seconds to ensure all the appropriate DBC messages are seen, like this...
 
-    `number of messages 53:`  
+    `number of messages 53:`
     `fingerprint 2: 8, 64: 8, 65: 8, 72: 8, 73: 8, 280: 8, 281: 8, 290: 8, 312: 8, 313: 8, 314: 8, 315: 8, 316: 8, 326: 8, 544: 8, 545: 8, 546: 8, 552: 8, 554: 8, 557: 8, 576: 8, 577: 8, 722: 8, 801: 8, 802: 8, 805: 8, 808: 8, 816: 8, 826: 8, 837: 8, 838: 8, 839: 8, 842: 8, 912: 8, 915: 8, 940: 8, 1614: 8, 1617: 8, 1632: 8, 1650: 8, 1657: 8, 1658: 8, 1677: 8, 1697: 8, 1743: 8, 1759: 8, 1785: 5, 1786: 5, 1787: 5, 1788: 8, 2015: 8, 2016: 8, 2024: 8`
 
 5. Turn on and off the car few times (some messages are only sent on start) and run the car for at least a minute to make sure all messages are received.
 
 6. \<CTRL\> + C to break out of the process.
 
-7. Copy the DBC messages obtained in step 4 into the "FINGERPRINTS" section of  
-    `/data/openpilot/selfdrive/car/<car make>/values.py`  
+7. Copy the DBC messages obtained in step 4 into the "FINGERPRINTS" section of
+    `/data/openpilot/selfdrive/car/<car make>/values.py`
 Create new sub-section for car or overwrite pre-existing fingerprint of similar car.
 
 8. Turn off car's ignition, then reboot comma device.

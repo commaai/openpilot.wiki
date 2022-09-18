@@ -30,9 +30,9 @@ Switching branches is primarily the realm of developers.  However, there are two
 
 SSH is more traditional but Comma's Installer / Shane's Fork Installer doesn't require SSH access and may be easier.
 
-### Shane's Fork Installer 
+### Shane's Fork Installer
 
-1. Ensure you can "Factory Reset" the device. 
+1. Ensure you can "Factory Reset" the device.
   * See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
 2. Factory Reset the device.
 3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "smiskol.com/fork/commaai/master-ci".
@@ -42,9 +42,9 @@ Factory Reset can also be done through "Uninstall openpilot" in Settings but `ma
 
 ### SSH
 
-1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH). 
+1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH).
 2. Then you need to run the following command:
- 
+
 This command will replace whatever version of openpilot you are currently running with the `master-ci` branch. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
 
 For comma2/EON:
@@ -58,7 +58,7 @@ For comma3:
 When switching between branches, if the version of cereal or some other submodule has changed between the branches, you may encounter errors including the "communication between processes" issue.  To reinitialize the submodules after you checkout a new branch run the following commands:
 
 ```
-git submodule deinit --all -f 
+git submodule deinit --all -f
 git submodule init
 git submodule update
 ```
@@ -76,9 +76,9 @@ For comma3:
 
 
 ## How to Checkout a Specific Release
-1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH). 
+1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH).
 2. Then you need to run the following command:
- 
+
 This command will replace whatever version of openpilot you are currently running with version `v0.7.6`. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
 
 For comma2/EON:
@@ -92,14 +92,14 @@ For comma3:
 When switching between branches, if the version of cereal or some other submodule has changed between the branches, you may encounter errors including the "communication between processes" issue.  To reinitialize the submodules after you checkout a new branch run the following commands:
 
 ```
-git submodule deinit --all -f 
+git submodule deinit --all -f
 git submodule init
 git submodule update
 ```
 
 ## For Developers
 
-However, if you want to test out newer, unreleased version like 0.8.0, the easiest way is to `git clone` openpilot directly onto your CommaTwo/EON and `git checkout` the master branch (could potentially be unstable since changes are made daily). The steps below show how to ensure you are on the git branch that has the latest code changes. 
+However, if you want to test out newer, unreleased version like 0.8.0, the easiest way is to `git clone` openpilot directly onto your CommaTwo/EON and `git checkout` the master branch (could potentially be unstable since changes are made daily). The steps below show how to ensure you are on the git branch that has the latest code changes.
 
 The latest openpilot revisions come from the main repository: https://github.com/commaai/openpilot . \
 If you want to test out your own modified code, create a fork of the main repo and clone that one (branches should still be the same)
@@ -136,7 +136,7 @@ For branches that need to be built, you can monitoring the building process by S
 When switching between branches, if the version of cereal or some other submodule has changed between the branches, you may encounter errors including the "communication between processes" issue.  To reinitialize the submodules after you checkout a new branch run the following commands:
 
 ```
-git submodule deinit --all -f 
+git submodule deinit --all -f
 git submodule init
 git submodule update
 ```

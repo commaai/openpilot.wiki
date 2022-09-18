@@ -3,11 +3,11 @@
 If you don't have LKAS (lane keeping assist/lane departure warning) then you need to interface with your car at the J533 CAN Gateway under the steering wheel and above the pedals. The role of the Gateway (also known J533) is the exchange of data between the CAN databus systems ('powertrain CAN databus,' 'convenience CAN databus' and 'infotainment CAN databus') and the conversion of diagnostic data from CAN databus systems. This is a central point where openpilot can intercept data to understand the car's state, and manipulate and insert data to impersonate the lane departure warning system to provide lateral control.
 
 # Technical Information
-A source of some confusion is which direction data flows. In summary, the critical connection is for openpilot to intercept pins 7/17 of the J533 connector. The comma relay 'man-in-the-middles' the flow of data down the VW "extended CAN bus" (7/17 on the J533 connector). It's easy to wire it the wrong way around. 
+A source of some confusion is which direction data flows. In summary, the critical connection is for openpilot to intercept pins 7/17 of the J533 connector. The comma relay 'man-in-the-middles' the flow of data down the VW "extended CAN bus" (7/17 on the J533 connector). It's easy to wire it the wrong way around.
 
-Data from pins 7/17 comes into CAN2 of the black panda from the socket end of the Aliexpress harness, gets manipulated by openpilot to add steering commands, and then is sent out CAN0 of the black panda to the J533 Gateway via the red plug of the Aliexpress harness. CAN0 and CAN2 are electrically connected together when the relay is operating in passthrough mode. So CAN0 should be connected to the red plug and CAN2 should be connected to the black socket. 
+Data from pins 7/17 comes into CAN2 of the black panda from the socket end of the Aliexpress harness, gets manipulated by openpilot to add steering commands, and then is sent out CAN0 of the black panda to the J533 Gateway via the red plug of the Aliexpress harness. CAN0 and CAN2 are electrically connected together when the relay is operating in passthrough mode. So CAN0 should be connected to the red plug and CAN2 should be connected to the black socket.
 
-## Connector Gender 
+## Connector Gender
 There is often confusion between whether connectors are referred to by the housing gender or the pin gender. Throughout this document connectors are referred to by pin gender, thus the *RED* J533 connector, despite being a 'plug' is a *FEMALE* connector because the individual contacts are female sockets
 
 # J533 Gateway location
@@ -38,4 +38,4 @@ Note: "Panda Female" is shown when looking at the back of the connector. To avoi
 1. [Gateway Extension Adapter](https://www.aliexpress.com/item/4000334862080.html)
 2. [MQB Development Harness](https://comma.ai/shop/products/comma-car-harness)
 3. Cloth electrical harness tape
-4. Electrical connectors (butt splices if you're brave or DSUB pins/sockets if you are non-committal) 
+4. Electrical connectors (butt splices if you're brave or DSUB pins/sockets if you are non-committal)

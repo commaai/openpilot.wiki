@@ -12,7 +12,7 @@ For example, take `xBP = [0., 5., 35.]` (in m/s) and `xV = [1.0, 1.5, 2.0]`
 
 If code is easier to read than English, `np.interp(20, [0., 5., 35.], [1.0, 1.5, 2.0]) = 1.75`
 
-When you are traveling `5` m/s, `1.5` is the value that openpilot uses, for `35` m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are **linearly interpolated**, so if you're halfway between `5` and `35` m/s the output will be halfway between `1.5` and `2.0`. 
+When you are traveling `5` m/s, `1.5` is the value that openpilot uses, for `35` m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are **linearly interpolated**, so if you're halfway between `5` and `35` m/s the output will be halfway between `1.5` and `2.0`.
 
 Use the [speed conversion table](speed-conversion-table) for quick conversions.
 
@@ -54,7 +54,7 @@ Note: Tune `kf` and `kp`/`ki` separately.
 1. With the `kp` & `ki` set at 0, look through the OP code for a similar vehicle's `kf` to use as a starting point.
 Or start with `0.00001`. `kf` only applies to curves, so when testing don't worry about straightaway behavior.
 If you start with `0.00001`, try `0.00003` and test again. Use your judgement on how much to increase each time
-`kf` alone should make the steering angle close to target angle in a harder turn - but will not necessarily be properly aligned. This is ok. 
+`kf` alone should make the steering angle close to target angle in a harder turn - but will not necessarily be properly aligned. This is ok.
 Increase `kf` until the car almost makes turns, but doesn't over shoot / oversteer on it's own.
 If `kf` is too high, it will turn too hard, pact the correct curvature, or at the end of a curve it will have trouble straightening out.
 3. Sometimes actuator delay can be fine tuned a little once `kf` is "going through" turns.
@@ -68,7 +68,7 @@ Pay close attention to when OP begins turning the wheel. If it seem too early or
 7. Now reintroduce `kf`. Watch for oscillations again. If they are only showing up in curves, lower `kf` (small steps) and/or `kp` just a tiny bit at a time. Oscillations on straight sections just reduce `kp`. If it is overshooting curves, or seeming to "keep turning too long", "taking too long to straighten out", you may need to reduce `ki` (although I have found tiny reductions in `kf` to resolve this as well)
 8. Once again, watch when it enters turns very closely, and if it's too early or too late adjust steer actuator delay accordingly.
 
-This process can be very time consuming - there are several options out there with live tune adjusting abilities while riding as a passenger. 
+This process can be very time consuming - there are several options out there with live tune adjusting abilities while riding as a passenger.
 
 ## INDI Tuning Strategy
  - Search Discord / Github for prior INDI tuning efforts for your vehicle

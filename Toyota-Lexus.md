@@ -32,7 +32,7 @@ Table of Contents
 
 The most up-to-date list of supported vehicles is on the [openpilot main page](https://github.com/commaai/openpilot#supported-cars).  Please take careful note of the following columns and **pay attention to and read any footnotes**:
 * <u>Supported Package</u> - Mandatory trim levels or options required for openpilot to work, if any.  All means all versions of this model work.
-* <u>ACC</u> - What is in charge of [longitudinal control](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#longitudinal-control). This can be either Stock (your vehicle's cruise control system) or openpilot. 
+* <u>ACC</u> - What is in charge of [longitudinal control](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#longitudinal-control). This can be either Stock (your vehicle's cruise control system) or openpilot.
   * Footnote 3 applies to a number of Toyota vehicles.  See discussion of [Disconnecting DSU](#).
 * <u>No ACC accel below</u> - Cruise control will not work below these speeds.  0 mph means that the vehicle is capable of stop-and-go driving.
   * Footnote 1, see the [comma pedal](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#comma-pedal).
@@ -48,8 +48,8 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 ## 2021+ Toyota ECU Security Key Support (new `STEERING_LKA` + More)
 
-[![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors) 
-[![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount) 
+[![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors)
+[![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount)
 [![Latest comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
 
 
@@ -62,8 +62,8 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2021+ Venza
 * 2021+ Sienna
 * (EUDM/JDM/MXDM) 2021+ Yaris GR
-  * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key such as the manual Corolla. 
-* (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)  
+  * While OP will never support manuals officially, users have hacked OP on forks to work on manual Toyotas without ECU Security Key such as the manual Corolla.
+* (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)
   * Not applicable to Thailand or Brazil.
 * (EUDM/JDM/MXDM) 2021+ Yaris Cross Hybrid
 * (EUDM/JDM/MXDM) 2020+ Yaris Hybrid (Speculated from TechInfo lookup)
@@ -73,7 +73,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2023+ bz4x (Speculated from TechInfo lookup, also probably the same for sister rebranded Subaru Solterra)
 * 2023+ TMC/JP-made Corolla (Speculated from TechInfo lookup)
 
-TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $20) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228 
+TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $20) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 
 The absence of a model on this list doesn't mean that the vehicle is unaffected. It may mean it wasn't looked up yet.
 
@@ -87,7 +87,7 @@ Note: Some may also refer to this as "TSS2.1" before it was later discovered tha
 
 # Toyota/Lexus Terms
 
-The following terms are specific to Toyota and Lexus vehicles and are often used in discussions. 
+The following terms are specific to Toyota and Lexus vehicles and are often used in discussions.
 
 For general terms, [go here](../wiki/General-Terms).
 
@@ -129,7 +129,7 @@ Most TSSP Toyotas have a bad angle sensor. This results in jerky, non-precise st
 
 ### openpilot Replaces LDA LTA
 
-As noted in the [comma.ai FAQ](https://comma.ai/faq), openpilot replaces the LDA and LTA features on Toyota and Lexus vehicles when openpilot is enabled.  LDA alerts will originate from openpilot when openpilot is enabled, even when the cruise control feature is not enabled.  You can disable LDA warnings inside the openpilot settings.  Sadly, if your vehicle is equiped with LDA w/SA, openpilot does not currently emulate the Steering Assist function when the cruise control is disabled.  
+As noted in the [comma.ai FAQ](https://comma.ai/faq), openpilot replaces the LDA and LTA features on Toyota and Lexus vehicles when openpilot is enabled.  LDA alerts will originate from openpilot when openpilot is enabled, even when the cruise control feature is not enabled.  You can disable LDA warnings inside the openpilot settings.  Sadly, if your vehicle is equiped with LDA w/SA, openpilot does not currently emulate the Steering Assist function when the cruise control is disabled.
 
 ## Longitudinal Control
 

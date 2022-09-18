@@ -17,7 +17,7 @@ To build this yourself you'll need the following parts:
 4. 22-24 AWG wire.  Recommend PVC for abrasion resistance.
 5. [comma Dev Harness Wires](https://comma.ai/shop/products/comma-car-harness) (select Development Vehicle, only need a black panda if you have an Eon) or 6 & 7:
 6. [26-socket Connector](https://www.digikey.com/products/en?keywords=5016462600)
-7. [At least 18 crimp sockets](https://www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)  
+7. [At least 18 crimp sockets](https://www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
 
 To assemble, you'll need a crimping tool and a soldering kit.  Crimp the sockets onto the wires for the female connectors and insert to the proper slots.  Solder the wires to the male connector, wire directly to exterior pins. I shrink-wrapped the solder joints and I plan to reinforce the pins / solder joints with epoxy resin once I'm sure no more solder modifications are needed.
 
@@ -51,7 +51,7 @@ Then in /data/openpilot/panda/board run
 `make`
 
 
-## Alternate Single-Side Pedal Interceptor ## 
+## Alternate Single-Side Pedal Interceptor ##
 *This version is only slightly longer and has a much larger test point for entering DFU/programming mode*
 * KiCad design files, Gerber Files and BOM available [here](http://justine-haupt.com/bolt/singlesidepedal/)
 * The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](https://shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)

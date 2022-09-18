@@ -7,7 +7,7 @@
 # Before You Start
 
 1. You need a GitHub account. Make one if you don't already have one.
-2. Enable SSH on your comma device: 
+2. Enable SSH on your comma device:
    * Two: `Settings -> Network -> Enable SSH`
    * Three: `Settings -> Network -> Advanced -> Enable SSH`
 
@@ -44,7 +44,7 @@ NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you 
 
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.
-2. Use PuTTYgen (part of Putty) to generate a key. Save both public (for reference) and private key. 
+2. Use PuTTYgen (part of Putty) to generate a key. Save both public (for reference) and private key.
 3. Copy the contents of the textbox (probably starts with ssh-rsa, this also in your public key file) and add it to https://github.com/settings/ssh/new
 4. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
 5. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
@@ -67,7 +67,7 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 Windows 10 already comes with a SSH client and has everything you need to SSH into an EON/C2/C3. No additional software download or installation required.
 
-1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell". 
+1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
    * You can copy and paste commands from this document by copying, and then "right-clicking" on the PowerShell window to "paste". Try _copying_ and running this command: `echo hello`. The PowerShell window should print out "hello".
    * Command Prompt is not the same as PowerShell! Do not substitute Command Prompt in place of PowerShell.
 2. You'll need to have an SSH key on your PC that is added to GitHub to proceed.  For instructions on how to create a key and upload it to GitHub, please follow these steps.  If you have already created a key and uploaded it to GitHub, skip to the next step.
@@ -80,7 +80,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
 4. Make sure your EON/C2/C3 and your computer connect to the same WiFi or network.
-5. 
+5.
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
    * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced`
 6. Go to `Settings [⚙️ icon] > Network [ > Advanced, if C3] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
@@ -108,7 +108,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
 4. Make sure your EON/C2/C3 and your computer connect to the same WiFi or network.
-5. 
+5.
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
    * Get the IP address of your C3 in settings under `Settings [⚙️ icon] > Network > Advanced`
 6. Go to `Settings [⚙️ icon] > Network [ > Advanced, if C3] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
@@ -266,7 +266,7 @@ With the 0.8.3 update, the SSH requirements have changed. If you have previously
 
 ## `port 22: Connection refused`
 
-Older devices and OSes only listened on port 8022 in the past. Use port 8022 instead. 
+Older devices and OSes only listened on port 8022 in the past. Use port 8022 instead.
 
 ## Incoming packet was garbled on decryption
 

@@ -10,26 +10,26 @@ The vehicle must have ACC (radar-based cruise control).
 For vehicles without factory Lane Assist, a custom harness (Dream Harness - integrates at J533) will be required to use modern comma two hardware, and a diagnostic tool (VCDS/OBD11/etc.) will be needed to make minor coding changes to the steering rack in order for OP to steer, and coding changes to the instrument cluster will be needed to receive feedback and status information.
 
 ### Audi
-- 2012-2019 Mk3 **Audi A3** (tested variants only) 
+- 2012-2019 Mk3 **Audi A3** (tested variants only)
 	- A3
 	- A3 e-tron
-- 2014-current Mk3 **Audi TT** / TTRS 
-- 2017-current Mk1 **Audi Q2** 
-- 2018-current Mk2 **Audi Q3** 
+- 2014-current Mk3 **Audi TT** / TTRS
+- 2017-current Mk1 **Audi Q2**
+- 2018-current Mk2 **Audi Q3**
 
 ### SEAT
-- 2016-current Mk1 **SEAT Ateca** 
+- 2016-current Mk1 **SEAT Ateca**
 - 2014-current Mk3/Mk4 **SEAT León**
 
 ### Škoda
-- 2013-current Mk3 **Škoda Octavia** 
-- 2019-current Mk1 **Škoda Scala** 
-- 2015-current B8 **Škoda Superb** 
-- 2017-current Mk1 **Škoda Kodiaq** 
+- 2013-current Mk3 **Škoda Octavia**
+- 2019-current Mk1 **Škoda Scala**
+- 2015-current B8 **Škoda Superb**
+- 2017-current Mk1 **Škoda Kodiaq**
 
 ### Volkswagen
-- 2018-2019 Mk1 Volkswagen **Atlas** (Teramont in some markets) 
-- 2012-2019 Mk7 and Mk7.5 Volkswagen **Golf** (tested variants only) 
+- 2018-2019 Mk1 Volkswagen **Atlas** (Teramont in some markets)
+- 2012-2019 Mk7 and Mk7.5 Volkswagen **Golf** (tested variants only)
 	- _Please note the MY changeover from Mk6 to Mk7 varied by market, USA did not get Golf 7 until MY 2014!_
 	- **e-Golf**
 	- **Golf**
@@ -37,48 +37,48 @@ For vehicles without factory Lane Assist, a custom harness (Dream Harness - inte
 	- **Golf GTI**
 	- Golf **Sportsvan** / SV
 	- **Golf R**
-- 2019-current Volkswagen **Jetta** and **Sagitar**(Mk7) 
+- 2019-current Volkswagen **Jetta** and **Sagitar**(Mk7)
 	- **Jetta GLI** (MY 2021 only, earlier years did not have factory ACC/LKA)
-- 2015-current B8 Volkswagen **Passat** 
+- 2015-current B8 Volkswagen **Passat**
 	- _This is NOT the Passat currently available in North America, which is based on the currently unsupported NMS platform_
-- 2015-current Mk2 Volkswagen **Touran** 
+- 2015-current Mk2 Volkswagen **Touran**
 
 # Supportable but Untested
 
 These vehicle-classes should work fine with openpilot, to the best of our information, but have not yet been tested. Minor tweaks or other support may be needed. Be cautious if making an openpilot or vehicle purchase decision based on this information. If in doubt, ask on Discord.
 ## All MQB vehicles not listed above, with ACC radar
-### Audi 
+### Audi
 - 2012-current Mk3 Audi A3 variants not explicitly tested so far
 	- Audi **S3**
 	- Audi **RS3**
 ### SEAT
-- 2012-2013 Mk3 SEAT **León** 
-- 2019-current Mk1 SEAT **Tarraco** 
+- 2012-2013 Mk3 SEAT **León**
+- 2019-current Mk1 SEAT **Tarraco**
 - 2019-current SEAT **Mii** / **Mii electric**
 
-### Škoda 
-- 2019-current Mk1 Škoda **Kamiq** 
-- 2017-current Mk1 Škoda **Karoq** 
+### Škoda
+- 2019-current Mk1 Škoda **Kamiq**
+- 2017-current Mk1 Škoda **Karoq**
 - 2019-current Škoda **Citigo** / **Citigo e iV**
 
 ### Volkswagen
 - 2018-current Mk1 Volkswagen **Arteon**
-- 2018-current Mk4 Volkswagen **Bora** 
-- 2013-2019 Volkswagen Golf variants not explicitly tested so far (Mk7 and Mk7.5) 
+- 2018-current Mk4 Volkswagen **Bora**
+- 2013-2019 Volkswagen Golf variants not explicitly tested so far (Mk7 and Mk7.5)
 	- Golf **Alltrack**
 	- Golf **GTD** (sport diesel)
 	- Golf **GTI TCR**
 	- Golf **SportWagen**
-- 2017-current Mk2 Volkswagen **Crafter** 
-- 2015-current Mk1 Volkswagen **Lamando** 
+- 2017-current Mk2 Volkswagen **Crafter**
+- 2015-current Mk1 Volkswagen **Lamando**
 	- _Made in China, limited info available, unable to fully verify_
-- 2018-current Mk3 Volkswagen **Lavida** 
+- 2018-current Mk3 Volkswagen **Lavida**
 	- _Made in China, limited info available, unable to fully verify_
-- 2018-current Mk1 Volkswagen **Tayron** 
+- 2018-current Mk1 Volkswagen **Tayron**
 	- _Made in China, limited info available, unable to fully verify_
-- 2016-current Mk2 Volkswagen **Tiguan** 
+- 2016-current Mk2 Volkswagen **Tiguan**
 	- _In North America, all 2016-2017 Tiguans and the 2018 Tiguan "Limited" are still Mk1 PQ46 Mk1 (see PQ46 below); all other 2018 and all 2019-forward are MQB Mk2_
-- 2018-current Mk1 Volkswagen **Tharu** / **Tarek** 
+- 2018-current Mk1 Volkswagen **Tharu** / **Tarek**
 	- _Made in China, limited info available, unable to fully verify_
 - 2019-current Volkswagen **Up!** / **e-Up!**
 
@@ -117,8 +117,8 @@ These vehicles either don't have electric power steering, or we don't have a kno
 - **Volkswagen Touareg** prior to 2018 (hydraulic power steering, lane departure warning only via steering wheel haptic)
 - **Volkswagen Phaeton** (hydraulic power steering, lane departure warning only via steering wheel haptic)
 - **NSF** prior to 2019 (New Small Family) supermini models
-- **Volkswagen Crafter Mk1**(-2017) uses hydraulic power steering. 
-- **Transporter T6** and down use hydraulic power steering. T6.1 might be supportable in the future as it uses electric power steering. 
+- **Volkswagen Crafter Mk1**(-2017) uses hydraulic power steering.
+- **Transporter T6** and down use hydraulic power steering. T6.1 might be supportable in the future as it uses electric power steering.
 
 
 ***

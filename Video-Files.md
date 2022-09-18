@@ -8,9 +8,9 @@ Use the Download Camera Segment and/or Copy Current Segment buttons to identify 
 The timestamp is copied to your clipboard as text.
 
 Direct Download
-* [SFTP](#SFTP)  
+* [SFTP](#SFTP)
 * [SSH](#SSH)
-  
+
 [Playback and processing](#Playback)
 
 ### SFTP
@@ -56,12 +56,12 @@ scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realda
 ```
 
 
-### Playback 
+### Playback
 Very few apps can play these files, and the ones which can, will default to a playback at 25 fps instead of 20 fps, speeding up the footage.
 
 To combine multiple segments (if needed), use this linux command:
 ```
-cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc 
+cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc
 ```
 or this Windows command
 ```

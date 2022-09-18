@@ -16,7 +16,7 @@ Typically used for customizing an EON case or creating an EON device from scratc
 # Mounts
 * variety of mounts from @Tunder
   * https://github.com/Tundergit/openpilot-mounts
-* Magnectic Mount @CloudJ 
+* Magnectic Mount @CloudJ
   * https://www.thingiverse.com/thing:3497526
   * https://docs.google.com/spreadsheets/d/1UxvMszwfw6LFYjCilk6hNuoX6cheE6PvcsdKKO9ggU8/edit#gid=0
 * comma2 style mount, magnet mount for EON case @Daehyuk
@@ -46,7 +46,7 @@ Typically used for customizing an EON case or creating an EON device from scratc
 The Lithium batteries in Eons cannot handle the heat of being left in an un-cooled windshield. They can expand and even explode if left in the summer heat. They also, of course, wear out.
 ## Problems:
 1. The EON needs to know it has a battery to even try to boot.\
-  The internal software of the phone needs to see that a battery exists. In the case of a OnePlus3T, it just needs to see a voltage between 4.35 and 2.9V from the battery wire. 
+  The internal software of the phone needs to see that a battery exists. In the case of a OnePlus3T, it just needs to see a voltage between 4.35 and 2.9V from the battery wire.
 1. The Eon requires large spikes of power that most USB chargers (including the white/grey panda) can't provide.\
   Power is made up of Current (Amps) and Voltage. We measure power in watts usually. Watts are calculated by multiplying the current times the voltage.\
   In the case of USB, the voltage is 5 Volts. The default USB specification sets the default current to only 500ma (500 miliamps, or 1/2 of an amp.)That is not nearly enough to run an Eon. Measurements show that the eon requires a pretty constant power of over 3 Watts, and it occasionally spikes to over 10 watts. So basic usb chargers that only output 2.5W won't be able to power the Eon. Even more advanced chargers that can output more current (amps) require the device to send them a special signal to ensure it's okay to use so much.\
@@ -72,7 +72,7 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 * Step two: Solder connections to the DC-to-DC converter.
 * Step three: Solder 5V connection to the USB flex cable by stripping the middle section of the USB flex cable.
 * Step four: Solder "battery" connection to battery PCB or logic board.
-* Step five: Solder ground connection to the gold connector on USB flex cable or use logic board ground. 
+* Step five: Solder ground connection to the gold connector on USB flex cable or use logic board ground.
 
 ![OnePlus3TNoBatteryWiring](https://user-images.githubusercontent.com/3239886/86073059-45cda600-ba40-11ea-906b-593ece92bd39.jpg)
 </details>
@@ -81,7 +81,7 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 <summary>Replace battery with Supercapacitors</summary>
 
 **This method is for the OnePlus 3T EON - not tested on LeEco**
-Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.  
+Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.
 
 1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](https://www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
     1. Part number: HV0830-2R7605-R
@@ -96,7 +96,7 @@ Note: Supercapacitors require charging. But unlike with batteries, they will try
 1. Test if it all works.
     1. Plug your battery board back into it's socket [**DON'T PLUG IN UPSIDE-DOWN!**]
     1. Then plug your USB in and see if it boots.
-    1. It may take a few times to boot fully while it tries to charge the capacitors. It may also show the "batteries too low" screen.  But it should eventually (and from now on) boot just fine. 
+    1. It may take a few times to boot fully while it tries to charge the capacitors. It may also show the "batteries too low" screen.  But it should eventually (and from now on) boot just fine.
 1. Mount capacitors and alter case as needed to close up the phone
 1. Somehow arrange inside your case or alter your case so the capacitors fit and are mounted well.
 
@@ -150,8 +150,8 @@ If your Oneplus 3T is running OxygenOS 9.0.x (which at this point it likely is),
   7. Launch MSMTool executable in extracted folder and press start.
   8. Once it finishes (goes green), it should restart. Otherwise, disconnect and boot into system.
 
-- Flashing package with older firmware via TWRP. 
-	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](https://forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/). 
+- Flashing package with older firmware via TWRP.
+	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](https://forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/).
 	- Dropbox: https://www.dropbox.com/sh/5hewkxyl1nm767h/AAD5dPL64kPB5jmGp6Id6CHQa?dl=0
 	- MEGA: https://mega.nz/folder/GvwRRAQb#TI94QsrN6nwDuWH6fKQAAw/folder/LuYDVSKL
 	- Download **OnePlus 3T 5.0.8 image** and flash it from the recovery (TWRP or other custom recovery is needed in advance)
@@ -185,13 +185,13 @@ Windows:
   3. Run `python download.py`.
   4. Put your Eon into fastboot mode by turning off your Eon, then holding **volume down + power** (comma two, EON Gold, LePro 3), or **volume up + power** (EON, OnePlus 3T).
   5. Run `flash.ps1` (right click, run with powershell).
-  
+
 Linux/OS X:
   1. Open a terminal.
   2. Run `./download.py`
   3. Put your Eon into fastboot mode by turning off your Eon, then holding volume down + power (comma two, eon gold), or volume up + power (eon).
   4. Run `./flash.sh`
-  5. Alternatively, if you 
+  5. Alternatively, if you
 
 Success! With NEOS OS installed, you are ready to install openpilot.
 

@@ -77,7 +77,7 @@ Linux/OS X:
   3. Put your Eon into fastboot mode by turning off your Eon, then holding volume down + power (comma two, eon gold), or volume up + power (eon).
   4. Run `./flash.py`
 
-Success! With NEOS OS installed, you are ready to install OpenPilot.
+Success! With NEOS OS installed, you are ready to install openpilot.
 
 ## Other / Old guides
 

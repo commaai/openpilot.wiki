@@ -1,4 +1,4 @@
-Cabana is a tool developed to view raw CAN data. One use for this is creating and editing [CAN Dictionaries](http://socialledge.com/sjsu/index.php/DBC_Format) (DBC files), and the tool provides direct integration with [commaai/opendbc](https://github.com/commaai/opendbc) (a collection of DBC files), allowing you to load the DBC files direct from source, and save to your fork. In addition, you can load routes from [comma connect](https://connect.comma.ai).
+cabana is a tool developed to view raw CAN data. One use for this is creating and editing [CAN Dictionaries](http://socialledge.com/sjsu/index.php/DBC_Format) (DBC files), and the tool provides direct integration with [commaai/opendbc](https://github.com/commaai/opendbc) (a collection of DBC files), allowing you to load the DBC files direct from source, and save to your fork. In addition, you can load routes from [comma connect](https://connect.comma.ai).
 
 ## Opening a Route
 1. Go to the [web page](https://cabana.comma.ai)
@@ -11,8 +11,8 @@ Cabana is a tool developed to view raw CAN data. One use for this is creating an
 
     ![image](https://user-images.githubusercontent.com/2822945/168487944-7cc32906-288e-46f5-bc8a-61bd5328de50.png)
 
-## Sharing Cabana Links
-If you need to share a link to a route in Cabana, do the following:
+## Sharing cabana Links
+If you need to share a link to a route in cabana, do the following:
 1. In [useradmin](https://useradmin.comma.ai), log in and open the route
     * You may want to **preserve** the route, which will make sure it isn't deleted. On useradmin homepage, click *preserve* next a route.
 1. Click *make public*
@@ -23,6 +23,6 @@ If you need to share a link to a route in Cabana, do the following:
 1. Follow the above instructions to [Open a Route](open-a-route)
 
 ## Reverse Engineering Your Car
-One big purpose of Cabana is to discover new CAN messages and signals.
+One big purpose of cabana is to discover new CAN messages and signals.
 
-A good way to go about this is to use the [`can_bit_transition.py`](https://github.com/commaai/panda/blob/master/examples/can_bit_transition.md) script in the panda repo. The idea with this script is that, provided logs downloaded from Cabana, you can quickly locate a specific bit flip.
+A good way to go about this is to use the [`can_bit_transition.py`](https://github.com/commaai/panda/blob/master/examples/can_bit_transition.md) script in the panda repo. The idea with this script is that, provided logs downloaded from cabana, you can quickly locate a specific bit flip.

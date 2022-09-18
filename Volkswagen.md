@@ -10,7 +10,7 @@ This article is about MQB platform (2014-2021). There is a development going on 
 # Supported Vehicles
 
 
-Current Openpilot releases should be able to support most VAG MQB vehicles (2014-2021) . 
+Current openpilot releases should be able to support most VAG MQB vehicles (2014-2021) . 
 
 
 See [Volkswagen Supported Cars](https://github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details. 
@@ -28,7 +28,7 @@ You will for now integrate at the R242 camera.
 You will need a [comma two DevKit](https://comma.ai/shop/products/comma-two-devkit) or a [comma three DevKit](https://comma.ai/shop/products/three) with the MQB Development Harness. The harness comes with the relay box 'harness box' that you will need. 
 <sub><sup>(VW Golf and MQB development car harness's are the same)</sup></sub>
 
-This will take up your OBD2 port and will not allow longitudinal control through Openpilot in the future. If either isn't to your liking, you can just use a J533 harness.
+This will take up your OBD2 port and will not allow longitudinal control through openpilot in the future. If either isn't to your liking, you can just use a J533 harness.
 
 ### If your car only has Adaptive Cruise Control (ACC)
 You will integrate at the J533 gateway since there is no R242 camera. 
@@ -77,7 +77,7 @@ If your car isn't recognized and enters dashcam mode, you probably only have to 
 Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
 
 
-### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - OpenPilot 0.7.9)
+### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - openpilot 0.7.9)
 To run the Community port, you MUST [install stock openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first. 
 
 > Newer C2 ship with NEOS 15+. You must have NEOS 14 for the Community port to work. 
@@ -94,10 +94,10 @@ On the community port you may have to set your **integration location** manually
 or
 `echo -n "camera" > /data/params/d/ForceNetworkLocation`  
 
-# OpenPilot Capabilities
+# openpilot Capabilities
 
 ## Lateral Control
-Control over the steering wheel is provided by OpenPilot. All VAG MQB vehicles tested to-date support steering down to 0mph.
+Control over the steering wheel is provided by openpilot. All VAG MQB vehicles tested to-date support steering down to 0mph.
 
 ### Torque
 Available steering torque is adequate for most highway driving conditions. All MQB models support the exact same amount of commanded torque, but the different steering rack and suspension geometry between models can result in different effective performance. 
@@ -129,7 +129,7 @@ For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-T
 
 Term | Abbreviation | Definition
 --- | --- | ---
-Modularer Querbaukasten / Modular Transverse Matrix | MQB | 2014-2021 Strategy for shared modular design between VAG group makes and models. MQB cars with ACC work with Openpilot.
+Modularer Querbaukasten / Modular Transverse Matrix | MQB | 2014-2021 Strategy for shared modular design between VAG group makes and models. MQB cars with ACC work with openpilot.
 Electronic Parking Brake | EPB |  A handbrake system powered by electric motors. [Wiki](https://en.wikipedia.org/wiki/Electronic_parking_brake)
 Component Protection | CP | Component Protection is required on some newer parts to unlock them in working in that vehicle.
 Adaptive cruise control | ACC| Control of the speed of the car; usually through use of radar in factory systems

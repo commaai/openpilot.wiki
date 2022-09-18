@@ -193,7 +193,7 @@ Linux/OS X:
   4. Run `./flash.sh`
   5. Alternatively, if you 
 
-Success! With NEOS OS installed, you are ready to install OpenPilot.
+Success! With NEOS OS installed, you are ready to install openpilot.
 
 ## Other / Old guides
 

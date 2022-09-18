@@ -16,13 +16,13 @@ Table of Contents
 # Overview
 Updating openpilot for most users is intended to be an automatic process, when it comes to official releases (i.e. versions that are listed here: https://github.com/commaai/openpilot/releases).
 
-By switching away from the default `release2` branch of Openpilot, you will lose the benefit of Comma's rigorous test and review process.  All other branches can and likely do have bugs, some of which may cause undesirable behavior, **you switch branches at your own risk.**
+By switching away from the default `release2` branch of openpilot, you will lose the benefit of Comma's rigorous test and review process.  All other branches can and likely do have bugs, some of which may cause undesirable behavior, **you switch branches at your own risk.**
 
 ## Git Branches
-See the [Pro Git Book](https://git-scm.com/book/en/v2) and specifically the chapter on [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) for an explanation of what a branch is. See the [Openpilot Development Flow](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3#9f7b:~:text=openpilot%20development%20flow) discussion on George's Medium post on Externalization for an explanation of the various Openpilot branches.
+See the [Pro Git Book](https://git-scm.com/book/en/v2) and specifically the chapter on [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) for an explanation of what a branch is. See the [openpilot Development Flow](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3#9f7b:~:text=openpilot%20development%20flow) discussion on George's Medium post on Externalization for an explanation of the various openpilot branches.
 
 ## Why Would a User Switch Branches?
-Switching branches is primarily the realm of developers.  However, there are two reasons why a general user may want to switch to the `master-ci` branch of Openpilot:
+Switching branches is primarily the realm of developers.  However, there are two reasons why a general user may want to switch to the `master-ci` branch of openpilot:
 * Gaining access to a bug fix
 * Gaining access to newly fingerprinted vehicles
 
@@ -38,7 +38,7 @@ SSH is more traditional but Comma's Installer / Shane's Fork Installer doesn't r
 3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "smiskol.com/fork/commaai/master-ci".
   * The startup time for `master-ci` can be slower.
 
-Factory Reset can also be done through "Uninstall Openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall Openpilot" button. The preferred instructions above ensure the reader has visited Recovery.
+Factory Reset can also be done through "Uninstall openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall openpilot" button. The preferred instructions above ensure the reader has visited Recovery.
 
 ### SSH
 

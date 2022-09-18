@@ -19,7 +19,7 @@ Make sure you run the `update_requirements.sh` script beforehand to set up your 
 
 ## General Utility
 
-### Openpilot Toolkit
+### openpilot Toolkit
 
 Looking for easy video downloads, SSH, and wizards?
 

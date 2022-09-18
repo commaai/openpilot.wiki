@@ -27,7 +27,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and Comma.ai's
   * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
   * Black screen or unbootable fork? See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
   * If you're a developer, you should look at the other options below.
-### @spektor56's [OpenpilotToolkit](https://github.com/spektor56/OpenpilotToolkit)
+### @spektor56's [openpilotToolkit](https://github.com/spektor56/openpilotToolkit)
   * Maintained
   * You get a nice GUI and more to walk you through setting up SSH and so on.
   * Currently only runs on Windows and Android

@@ -109,7 +109,7 @@ It's also possible to not retrofit some one those newer MQB assists but the Pass
 
 # Code
 
-There are various OpenPilot forks tuned for particular PQ platforms.
+There are various openpilot forks tuned for particular PQ platforms.
 
 ### PQ35
 

@@ -1,5 +1,5 @@
 ### Explanation
-The SmartDSU (SDSU) is used to provide longitudinal control on Toyota vehicles that otherwise do not have Openpilot (OP) supported longitudinal control.
+The SmartDSU (SDSU) is used to provide longitudinal control on Toyota vehicles that otherwise do not have openpilot (OP) supported longitudinal control.
 
 Depending on the vehicle, OP will run in one of the following modes:
 

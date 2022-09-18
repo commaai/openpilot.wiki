@@ -34,7 +34,7 @@ Wiring the comma.ai Pedal Interceptor for the Chevy Bolt:
 ![](http://justine-haupt.com/bolt/images/PedalBoltWiringDiagram.png)
 ## Installing firmware, updating, etc ##
 
-Use the instructions on the official wiki to ssh into the Comma2 or Eon and to install a different fork of OpenPilot, as desired: [Configuring_OpenPilot](https://community.comma.ai/wiki/index.php/Configuring_OpenPilot)
+Use the instructions on the official wiki to ssh into the Comma2 or Eon and to install a different fork of openpilot, as desired: [Configuring_openpilot](https://community.comma.ai/wiki/index.php/Configuring_openpilot)
 
 (From Felger:) The first time you install a new fork that uses submodules (e.g. Panda or Pedal) you need to run:
 
@@ -66,8 +66,8 @@ Then in /data/openpilot/panda/board run
 ## Adding IR LEDs for improved night performance ##
 (Coming soon)
 
-## Info on an abortive effort to get OpenPilot running on an SBC ##
-[Installing OpenPilot on an NVIDIA Jetson Nano](https://github.com/commaai/openpilot/wiki/Installing-OpenPilot-on-an-NVIDIA-Jetson-Nano)
+## Info on an abortive effort to get openpilot running on an SBC ##
+[Installing openpilot on an NVIDIA Jetson Nano](https://github.com/commaai/openpilot/wiki/Installing-openpilot-on-an-NVIDIA-Jetson-Nano)
 
 ## References ##
 Giraffe Info:

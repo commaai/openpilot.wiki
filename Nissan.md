@@ -30,7 +30,7 @@ To access the instrument cluster you can follow this video [https://youtu.be/gkA
 
 The ADAS module is on the right side in the 40kWh Leaf as marked by the arrow. Pay extra attention as the adapters marked with the X also fit the nissan leaf car harness provided by comma ai.
 
-![image](https://razem.io/blog/20/12/19/OpenpilotNissanLeafICPart1/assets/leaf_ic_instruction.jpg)
+![image](https://razem.io/blog/20/12/19/openpilotNissanLeafICPart1/assets/leaf_ic_instruction.jpg)
 
 The 62kWh Leaf may have an extra module behind the instrument cluster. If so, the ADAS module will be in the middle as shown below.
 
@@ -38,7 +38,7 @@ The 62kWh Leaf may have an extra module behind the instrument cluster. If so, th
 
 With the instrument cluster out of your way, you can also remove the screw shown below. Which should then give easy access to the adapter.
 
-![image](https://razem.io/blog/20/12/19/OpenpilotNissanLeafICPart1/assets/leaf_ic_ads.jpg)
+![image](https://razem.io/blog/20/12/19/openpilotNissanLeafICPart1/assets/leaf_ic_ads.jpg)
 
 For the 62kWh Leaf, you may have to remove the screw holding the left module to be able to access the ADAS module.
 

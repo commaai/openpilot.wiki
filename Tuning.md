@@ -3,7 +3,7 @@
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
 ## Using PlotJuggler
-Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for Openpilot can be found [here](https://youtu.be/DgcMeTpHZnE).
+Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for openpilot can be found [here](https://youtu.be/DgcMeTpHZnE).
 
 ## Breakpoint (`BP`) and Value (`V`) Lists
 When you see `xBP` and `xV`, that means that the speeds defined in the breakpoint list (`xBP`) correspond to the values in the value (`xV`) list.

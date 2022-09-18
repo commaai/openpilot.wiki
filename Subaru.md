@@ -22,7 +22,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Impreza 2017-21               | EyeSight          | Stock            | 0mph               | 0mph         |
 
-Supported models are available in stock Openpilot https://github.com/commaai/openpilot
+Supported models are available in stock openpilot https://github.com/commaai/openpilot
 
 ## Pre-global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
@@ -35,7 +35,7 @@ Supported models are available in stock Openpilot https://github.com/commaai/ope
 
 Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
 
-# Openpilot capabilities
+# openpilot capabilities
 
 ## Lateral control
 

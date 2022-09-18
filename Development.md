@@ -11,8 +11,8 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [SSH Into Your comma two](../wiki/SSH)
 * [Update/Modify openpilot](../wiki/Update-Modify-openpilot)
 * [Fingerprint Your Car](../wiki/Fingerprinting)
-* [Share a Cabana Link](../wiki/Cabana#sharing-cabana-links)
-* [Debug openpilot](../wiki/DebuggingOpenpilot) - **TODO**
+* [Share a cabana Link](../wiki/cabana#sharing-cabana-links)
+* [Debug openpilot](../wiki/Debuggingopenpilot) - **TODO**
 
 # Advanced (Developers Only)
 
@@ -40,5 +40,5 @@ Community guides that help you contribute to openpilot, or make your own modific
 ## Other
 * [Building and deploying a release branch](https://github.com/commaai/openpilot/wiki/Packaging-a-Release)
 * [Requirements](https://github.com/commaai/openpilot/wiki/Requirements)
-* [OP Customizations](../wiki/OpenPilot-Customizations)
+* [OP Customizations](../wiki/openpilot-Customizations)
 * [comma two GPS fix PDF](https://github.com/commaai/openpilot/files/4789621/comma_two_GPS_fix.1.pdf)

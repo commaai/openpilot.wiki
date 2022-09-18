@@ -10,13 +10,13 @@ comma.ai | | The company behind openpilot
 comma API | | [link to docs](https://api.comma.ai/#comma-api-spec)
 comma connect | | An [open source](https://github.com/commaai/connect) progressive web app used to view drives and interact with the device remotely
 car harness | | A universal interface to your car. A unique harness exists for each of the supported makes and models of cars. This replaces the older giraffe Connector
-comma pedal | | A device that provides stop-and-go capability on cars that don't currently support it. This device is not sold by Comma.ai (not officially supported by them), but supported in OpenPilot.
+comma pedal | | A device that provides stop-and-go capability on cars that don't currently support it. This device is not sold by Comma.ai (not officially supported by them), but supported in openpilot.
 comma points | | Awarded for various activities you perform on the platform. Good for bragging rights.
 comma power | CPv1, CPv2 | Use your car's OBD-II port to power your Toyota, Bosch, or FCA Giraffe. CPv1 was the initial version, for use w/ Giraffes. CPv2 came out later, used with Comma Harness, and has an RJ45 jack.
 comma prime | | A subscription service from comma.ai offering a [specific list of benefits](https://comma.ai/shop/products/comma-prime-sim-card)
 comma two devkit | C2, comma two | The latest generation devkit. A smartphone running a customized version of Android and a custom case with additional cooling. This device runs the openpilot software and has an integrated panda
 EON devkit | EON, EON Gold, EON SE | The previous generation of the comma two devkit. It did not have an integrated panda
-fingerprint | FPv1, FPv2 | A list of CAN bus signals unique to a particular vehicle. Allows OpenPilot to recognize which car it is connected to. CAN-based FPv1 is now deprecated; emphasis is now on firmware-based FPv2.
+fingerprint | FPv1, FPv2 | A list of CAN bus signals unique to a particular vehicle. Allows openpilot to recognize which car it is connected to. CAN-based FPv1 is now deprecated; emphasis is now on firmware-based FPv2.
 FrEON | | "Free EON"... an open source variant of the EON case. The repository contains files that can be used for 3D printing a case. Developed by @Chase#7213
 giraffe connector | | An adapter board that lets you read buses that aren't exposed on the main OBD-II connector, with variants for different vehicle makes/models.
 Lane Change Assist | LCA | Activate the turn signal and gently nudge the wheel in the direction you wish to travel to when it's safe. Change lanes while always paying attention.
@@ -56,7 +56,7 @@ Pedestrian Crash Avoidance Mitigation | PCAM | A system that uses computer and a
 ping pong | | 	An undesired behavior where the vehicle sways from one side of the lane to the other repeatedly. The desired behavior is to stay in the center of the lane.
 wobble | | Similar to ping pong, but where the vehicle drives mostly centered in the lane but sways slightly from side to side. Primarily due to improper tuning of the steering control system, influence from wind, or poor lane/path perception due to rain, dirt, and/or debris on the vehicles windshield.
 Traffic-sign recognition | TSR | A system by which a vehicle is able to recognize the traffic signs put on the road e.g. "speed limit" or "children" or "turn ahead".
-Stop and Go | SnG | The ability for the car to be brought to a standstill and then resume driving without needing to disengage or reengage OpenPilot.
+Stop and Go | SnG | The ability for the car to be brought to a standstill and then resume driving without needing to disengage or reengage openpilot.
 Vision Only Adaptive Cruise Control | VOACC | The exclusive use of cameras instead of radar to provide adaptive cruise control functions.
 
 # automotive terms

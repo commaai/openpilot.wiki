@@ -10,9 +10,9 @@ comma.ai | | The company behind openpilot
 comma API | | [link to docs](https://api.comma.ai/#comma-api-spec)
 comma connect | | An [open source](https://github.com/commaai/connect) progressive web app used to view drives and interact with the device remotely
 car harness | | A universal interface to your car. A unique harness exists for each of the supported makes and models of cars. This replaces the older giraffe Connector
-comma pedal | | A device that provides stop-and-go capability on cars that don't currently support it. This device is not sold by Comma.ai (not officially supported by them), but supported in openpilot.
+comma pedal | | A device that provides stop-and-go capability on cars that don't currently support it. This device is not sold by comma.ai (not officially supported by them), but supported in openpilot.
 comma points | | Awarded for various activities you perform on the platform. Good for bragging rights.
-comma power | CPv1, CPv2 | Use your car's OBD-II port to power your Toyota, Bosch, or FCA Giraffe. CPv1 was the initial version, for use w/ Giraffes. CPv2 came out later, used with Comma Harness, and has an RJ45 jack.
+comma power | CPv1, CPv2 | Use your car's OBD-II port to power your Toyota, Bosch, or FCA giraffe. CPv1 was the initial version, for use w/ giraffes. CPv2 came out later, used with comma harness, and has an RJ45 jack.
 comma prime | | A subscription service from comma.ai offering a [specific list of benefits](https://comma.ai/shop/products/comma-prime-sim-card)
 comma two devkit | C2, comma two | The latest generation devkit. A smartphone running a customized version of Android and a custom case with additional cooling. This device runs the openpilot software and has an integrated panda
 EON devkit | EON, EON Gold, EON SE | The previous generation of the comma two devkit. It did not have an integrated panda

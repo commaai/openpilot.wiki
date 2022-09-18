@@ -22,7 +22,7 @@ On older code...
 
 `pkill -f boardd; cd /data/openpilot/panda/board; make; reboot`
 
-Note: C2's (Comma Two) built-in Panda requires 12V over "OBD-C" (ie. USB-C). 
+Note: C2's (comma two) built-in Panda requires 12V over "OBD-C" (ie. USB-C). 
 
 Doing this a few times may unstick a Panda that isn't flashing properly.
 

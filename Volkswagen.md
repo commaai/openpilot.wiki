@@ -3,7 +3,7 @@
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
 # Overview
-Comma AI currently has official support for a number of VAG Vehicles and it's quite easy to add a new one based on the MQB platform. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen-audi-skoda on comma.ai Discord.
+comma.ai currently has official support for a number of VAG Vehicles and it's quite easy to add a new one based on the MQB platform. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen-audi-skoda on comma.ai Discord.
 
 This article is about MQB platform (2014-2021). There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](https://github.com/commaai/openpilot/wiki/Volkswagen-PQ).
 
@@ -48,7 +48,7 @@ This has not been explored very much yet. Theoretically, you could retrofit ACC 
 
 # Software
 
-### Comma 3 (Three) 
+### comma three (Three) 
 #### Camera Integration ####
 
 If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.
@@ -62,7 +62,7 @@ If you are integrated at the Gateway (J533), use the stock installation URL: `ht
 If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](https://github.com/commaai/openpilot/wiki/Fingerprinting).
 Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
  
-### Comma 2 (Two) or Black Panda+LeEco based Eon 
+### comma two or black panda+LeEco based Eon 
 #### Camera Integration ####
 
 If you are integrated at the camera, use the stock installation URL: `https://openpilot.comma.ai`.
@@ -77,7 +77,7 @@ If your car isn't recognized and enters dashcam mode, you probably only have to 
 Be sure to open a pull request, or, share your data in the [comma.ai Discord](https://discord.comma.ai) Volkswagen channel and it will be taken care of. 
 
 
-### Grey Panda/White Panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - openpilot 0.7.9)
+### grey panda/white panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - openpilot 0.7.9)
 To run the Community port, you MUST [install stock openpilot](https://github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first. 
 
 > Newer C2 ship with NEOS 15+. You must have NEOS 14 for the Community port to work. 

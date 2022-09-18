@@ -66,7 +66,7 @@ No steering under 7mph is barely noticeable unless you do a lot of gridlock traf
 
 ## Other ASCM Harness Methods
 * Bypass ASCM and power the radar, choose one of:
-    1. [GM Giraffe](https://zoneos.com/shop/) - $300-$500
+    1. [GM giraffe](https://zoneos.com/shop/) - $300-$500
     <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
     2. ASCM connector [Amazon](https://www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](https://www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](https://www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
     3. 0.1" header [homebrew harness](https://zoneos.com/volt/#manual-radar)

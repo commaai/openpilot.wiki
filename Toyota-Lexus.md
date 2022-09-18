@@ -50,7 +50,7 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 [![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors) 
 [![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount) 
-[![Latest Comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
+[![Latest comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
 
 
 There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude.
@@ -81,7 +81,7 @@ Follow the discussion below for more info such as a timeline of events so far, o
 
 https://github.com/commaai/openpilot/discussions/19932
 
-There is also an open bounty for support. Comma.ai is also crowdfunding a suitable vehicle and compensation. Please see the discussion above and the linked spreadsheets in there for more information:
+There is also an open bounty for support. comma.ai is also crowdfunding a suitable vehicle and compensation. Please see the discussion above and the linked spreadsheets in there for more information:
 
 Note: Some may also refer to this as "TSS2.1" before it was later discovered that there are vehicles with TSS2.5 that do not have ECU Security Key such as the 2021 Toyota Camry and the 2021 Toyota Highlander later. "TSS2.1" was a misnomer in retrospect. All to say, a reasonable guess is that ECU Security Key may be rolled out to more models including revisions of or future TSS2.5 models.
 

@@ -248,7 +248,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 
 ## When SSH is automatically enabled/disabled
 **WiFi**\
-SSH is automatically enabled with a clean comma 2 factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
+SSH is automatically enabled with a clean comma two factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
 \
 **LTE**\
 You can always SSH via the LTE connection. Follow the guide here: [https://ssh.comma.ai](https://ssh.comma.ai)
@@ -272,6 +272,6 @@ Older devices and OSes only listened on port 8022 in the past. Use port 8022 ins
 
 When using putty with ssh.comma.ai for the first time, plink may not properly handle accepting the host keys. To fix this, configure a SSH session to ssh.comma.ai to manually accept the host key and then the proxy session should go through properly.
 
-# Connecting VSCode to the Comma 3
+# Connecting VSCode to the comma three
 
-It is possible to use VSCode Remote to remotely edit on a Comma 3 device as the system is a glibc-based Linux system. There are some caveats though as the home directory is small. To make VSCode work, SSH in and do `mkdir -p /data/vscode-server && ln -s /data/vscode-server ~/.vscode-server`. After that, setup VSCode Remote to login to the comma 3 as the comma user and it will install its dependencies remotely.
+It is possible to use VSCode Remote to remotely edit on a comma three device as the system is a glibc-based Linux system. There are some caveats though as the home directory is small. To make VSCode work, SSH in and do `mkdir -p /data/vscode-server && ln -s /data/vscode-server ~/.vscode-server`. After that, setup VSCode Remote to login to the comma three as the comma user and it will install its dependencies remotely.

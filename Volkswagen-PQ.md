@@ -34,13 +34,13 @@ Some of the racks dont support coding (e.g. 1K0909144M). In this case you need t
 
 EEPROM of the racks can be accessed over OBD. Rack can be flashed to different ROM (partial FW updates only though). Any SW2XXX can be flashed to R SW3501. Contact Edgy#0385 on discord for flash files.
 
-**Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time Comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](https://github.com/pd0wm/pq-flasher).
+**Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](https://github.com/pd0wm/pq-flasher).
 
 ## Longitudinal Control (gas+brakes)
 
 ### Gas
 
-Comma pedal is likely to be used for acceleration on cars not supporting ACC, ACC supported cars can and should be controlled trough mACC_System message on CAN. Note: There is no known interaction of pedal CANID's causing issues on Drivetrain nor Ext Can.
+comma pedal is likely to be used for acceleration on cars not supporting ACC, ACC supported cars can and should be controlled trough mACC_System message on CAN. Note: There is no known interaction of pedal CANID's causing issues on Drivetrain nor Ext Can.
 
 ### Brakes
 Braking should be supported through given ABS pump that has ACC braking capability:
@@ -123,7 +123,7 @@ Discord user Khonsu (Golf Mk6): https://github.com/actuallylemoncurd/openpilot
 
 #### Guide by Discord user Redragon_101
 
-2010 Passat B6 PQ46 with factory ACC on powertrain setup for OP with White Panda.
+2010 Passat B6 PQ46 with factory ACC on powertrain setup for OP with white panda.
 
 J533 Harness pinout:
 

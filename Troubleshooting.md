@@ -19,7 +19,7 @@
 
 # Communication Issue between Processes
 
-This error can mean a number of things. Essentially, it means not all the right processes are broadcasting to the Comma two.
+This error can mean a number of things. Essentially, it means not all the right processes are broadcasting to the comma two.
 
 ## Common Issues
 
@@ -53,7 +53,7 @@ See [Fixing a Connection Issue](https://github.com/commaai/openpilot/wiki/Troubl
 
 ## Fixing a Connection Issue
 
-Disconnect and reconnect every connector from every plug. Ensure each plug is firmly seated in its respective connector. Do this for everything! The Comma Power v2, the harness box, and the OBD-C cable to the Comma device.
+Disconnect and reconnect every connector from every plug. Ensure each plug is firmly seated in its respective connector. Do this for everything! The comma power v2, the harness box, and the OBD-C cable to the comma device.
 
 If the error persists, try flipping the OBD-C connector 180º - Sometimes the device will only accept all data lines from a certain direction on OBD-C connector.
 
@@ -77,25 +77,25 @@ Cables below are recommended and confirmed to work. We ship with a 1.5ft cable f
 
 If none of this resolves the issue, it is most likely a bad harness box. Email support@comma.ai for further assistance, listing the things you tried.
 
-## Comma 3 "Fan Malfunction Likely Hardware Issue"
+## comma three "Fan Malfunction Likely Hardware Issue"
 
-Update the software to version 0.8.16 or higher. Comma 3s made in 2022 and beyond may have a new fan control chip that requires 0.8.16+.
+Update the software to version 0.8.16 or higher. comma threes made in 2022 and beyond may have a new fan control chip that requires 0.8.16+.
 
 https://blog.comma.ai/0816release/#improved-fan-control
 
-## Rebooting Device / Stuck on Comma Logo
+## Rebooting Device / Stuck on comma logo
 
-Very rarely, the Comma device can get corrupted during an update or by being unplugged without proper shut down.
+Very rarely, the comma device can get corrupted during an update or by being unplugged without proper shut down.
 
 If these don't work, or if the device continues to reboot while in 'fastboot' mode, email support@comma.ai with your troubleshooting steps.
 
-### Comma Two
+### comma two
 
 This is usually fixed by reflashing the NEOS operating system back onto the device.
 
 A guide on how to do this is here for Windows, Mac, or Linux. https://github.com/commaai/eon-neos#restoring-on-linuxos-x
 
-### Comma Three
+### comma three
 
 The first thing to try is to disconnect the device from power for 30 minutes and seeing if the issue persists. Do not skimp on the 30 minutes.
 
@@ -103,17 +103,17 @@ If not, the issue may be fixed by reflashing the AGNOS operating system back ont
 
 A guide on how to do this is here for Windows, Mac, or Linux. https://github.com/commaai/agnos
 
-## 'No Panda' on Comma two
+## 'No Panda' on comma two
 
-This is caused by the UNO board failing to communicate with the phone inside the Comma device. `Note: this is always expected when the comma device is powered outside the car.`
+This is caused by the UNO board failing to communicate with the phone inside the comma device. `Note: this is always expected when the comma device is powered outside the car.`
 
-If the Comma device is plugged into the car harness, please proceed.
+If the comma device is plugged into the car harness, please proceed.
 
-**1. Reboot the Comma device a few times**
+**1. Reboot the comma device a few times**
 
 > Sometimes the device needs to be rebooted a few times to flash the internal UNO board. Did this fix the issue?
 
-_If you're running on a fork, you may have to SSH into your Comma two and run `make recover` in `cd /data/openpilot/panda/board`_
+_If you're running on a fork, you may have to SSH into your comma two and run `make recover` in `cd /data/openpilot/panda/board`_
 
 **2. Run SSH commands to reset the UNO board**
 

@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**Getting `Car Unrecognized: Dashcam Mode` on your Comma 2, Comma 3, or similar device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
+**Getting `Car Unrecognized: Dashcam Mode` on your comma two, comma three, or similar device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
 
 ### Check `master-ci` first
 
@@ -115,9 +115,9 @@ Save the file and reboot
 
 ## Fingerprinting 2.0 (Alternative for banned, non-official, or non-comma.ai devices)
 
-In general, these instructions are to get the carFw that comma.ai device users would normally get through Comma Connect.
+In general, these instructions are to get the carFw that comma.ai device users would normally get through comma connect.
 
-This does not require login to Comma Connect, in case it is down, you are unable to pair, or unable to use:
+This does not require login to comma connect, in case it is down, you are unable to pair, or unable to use:
 
 1. Setup SSH in your device
 
@@ -163,7 +163,7 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 ## Creating Fingerprint 1.0 (deprecated)
 
-1. Turn off car, connect Panda to car (normally via Giraffe or car harness) and connect Panda to comma device running openpilot.
+1. Turn off car, connect Panda to car (normally via giraffe or car harness) and connect Panda to comma device running openpilot.
 
 2. If you have the car harness, disable openpilot in UI settings so that your car is using the stock system. If you have a giraffe, set the switches so that the stock system is enabled. For this procedure you want to collect the messages sent by the stock system, not openpilot.
 

@@ -85,7 +85,7 @@ WIP models support is incomplete and untested
 
 ## Harness pin swap
 
-Following models need a pin swap on 26-pin Comma Car Harness connector
+Following models need a pin swap on 26-pin comma Car Harness connector
  - 2020+ Outback
  - 2020+ Legacy
  - Crosstrek Hybrid

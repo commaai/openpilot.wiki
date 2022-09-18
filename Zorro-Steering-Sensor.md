@@ -36,6 +36,6 @@ Taken from ZSS Ad
 1. Remove dust cap from EPS to access shaft to which you adhere a small magnet holder (with 6x2.5mm diametric magnet) using Permatex silicone adhesive or similar (do NOT use super glue).  After initial installation videos, I revised that magnet holder design to have a pointed tip for easier centering.
 2. Attach the ZSS sensor (doesn't require adhesive anymore, now that I include an "installation buddy") to the ZSS, as seen in the relevant video.
 3. ZSS box can be located wherever you want.  Initial recommendation was on the A/C ducts, but I prefer the driver side ECU compartment, behind the access panel.
-4. Connect ethernet cable from DSU/SDSU (uses fake eth. spec 1, to avoid fragmentation across userbase).  Do NOT try connecting to CPv2 directly (if you have a Comma Harness), or via splitter (it's OK if you connect a Pedal that way, though).
+4. Connect ethernet cable from DSU/SDSU (uses fake eth. spec 1, to avoid fragmentation across userbase).  Do NOT try connecting to CPv2 directly (if you have a comma harness), or via splitter (it's OK if you connect a Pedal that way, though).
 5. Load a ZSS-enabled branch to your EON/C2...
 ```cd /data && rm -rf openpilot && git clone -b 0710_zss https://github.com/ErichMoraga/openpilot && cd params/d && rm -f *aram* && reboot```

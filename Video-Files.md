@@ -72,11 +72,16 @@ copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 ```
 
 To fix the playback speed and put it in a usable container without re-encoding:
-#### [download ffmpeg](https://ffmpeg.org/download.html)
 
-```
-ffmpeg -r 20 -i input.hevc -c copy -map 0 -vtag hvc1 output.mp4
-```
+#### Making the HEVC more consumable in other applications that support HEVC mp4s.
+
+1. [download ffmpeg](https://ffmpeg.org/download.html)
+
+2. Run ffmpeg against the video file
+
+   ```
+   ffmpeg -r 20 -i input.hevc -c copy -map 0 -vtag hvc1 output.mp4
+   ```
 
 #### Rendering with UI
 

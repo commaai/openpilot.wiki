@@ -78,5 +78,11 @@ To fix the playback speed and put it in a usable container without re-encoding:
 ffmpeg -r 20 -i input.hevc -c copy -map 0 -vtag hvc1 output.mp4
 ```
 
+#### Rendering with UI
+
+It's a bit intensive, but a tool like this can use OP's internal replay tools inside a Docker container to render short clips for posting.
+
+https://github.com/nelsonjchen/op-replay-clipper/
+
 
 

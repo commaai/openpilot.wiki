@@ -293,6 +293,8 @@ Not all of the connectors have been identified for this harness. 3D printed part
 
 ### Connector C4242A (IPMA) Pinout
 
+Connector colour: Black
+
 |Pin|Function|Colour|
 |---|--------|------|
 |1  |12V*    |WH-OG |
@@ -324,6 +326,8 @@ Not all of the connectors have been identified for this harness. 3D printed part
 
 ### Connector C4242B (IPMA) Pinout
 
+Connector colour: Grey
+
 |Pin|Function|Colour|
 |---|--------|------|
 |1  |-       |      |
@@ -348,6 +352,8 @@ Not all of the connectors have been identified for this harness. 3D printed part
 |20 |FORWARD LOOKING RADAR CAN BUS HIGH|BN-BU|
 
 ### Connector C4242C (IPMA) Pinout
+
+Connector colour: Black
 
 |Pin|Function|Colour|
 |---|--------|------|

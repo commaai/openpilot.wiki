@@ -77,7 +77,8 @@ Drives
 | Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
 | Subaru    | Outback 2020                  | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
 | Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open |
-| Subaru    | Forester 2022                 | EyeSight          | TBD            | TBD               | TBD         | New car harness required |
+| Subaru    | Forester 2022                 | EyeSight          | TBD            | TBD               | TBD         | New Subaru C harness required |
+| Subaru    | Outback 2023                 | EyeSight          | TBD            | TBD               | TBD         | New Subaru D harness required |
 
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community

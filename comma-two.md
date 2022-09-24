@@ -2,7 +2,7 @@
 
 # comma two is no longer supported
 
-The most recent software release for the comma two is [`v0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released.
+The most recent software release for the comma two is [`0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features are expected to be released.
 
 ## FAQ
 

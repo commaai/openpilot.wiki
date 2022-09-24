@@ -1,14 +1,14 @@
 Run openpilot in the driving simulator world [CARLA](http://carla.org/).
 
-[Simulator Read Me](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
+[Simulator README](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
 
 [![Running comma.ai simulation in PC - Instructions](https://img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](https://www.youtube.com/watch?v=_bZ5OLtvbhk)
 
 ## Install Drivers and Software
 
-### Download and Install Ubuntu
+### Download and Install Ubuntu 20.04
 
-https://ubuntu.com/download/desktop
+https://releases.ubuntu.com/20.04.5/
 
 Create an Ubuntu USB stick for install https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview
 

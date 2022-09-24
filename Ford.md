@@ -58,17 +58,33 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
 
 **Table of Contents**
 
-- [Supported Vehicles](#supported-vehicles)
-  * [CAN-FD vehicles](#can-fd-vehicles)
-  * [Unsupported vehicles](#unsupported-vehicles)
+- [Overview](#overview)
+  - [Looking for testers!](#looking-for-testers)
+  - [Is my car compatible?](#is-my-car-compatible)
+  - [Getting Started](#getting-started)
+- [Supported vehicles](#supported-vehicles)
+      - [CAN-FD Vehicles](#can-fd-vehicles)
+    - [Unsupported vehicles](#unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
-  * [Lateral Control](#lateral-control)
-  * [Longitudinal Control](#longitudinal-control)
+  - [Lateral Control](#lateral-control)
+    - [Lane Keeping Aid (LKA)](#lane-keeping-aid-lka)
+      - [Minimum Speeds](#minimum-speeds)
+    - [Traffic Jam Assist (TJA) / Lane Centering (LCA)](#traffic-jam-assist-tja--lane-centering-lca)
+      - [Minimum Speeds](#minimum-speeds-1)
+  - [Longitudinal Control](#longitudinal-control)
+    - [Newer vehicles](#newer-vehicles)
+    - [Older vehicles](#older-vehicles)
 - [Harnesses](#harnesses)
-  * [Old style (14-pin)](#old-style-14-pin)
-  * [MobileEye Q3 / Lane Centering (12-pin)][ford-q3]
-  * [MobileEye Q4 / BlueCruise / CAN-FD][ford-q4]
+  - [Old style (14-pin)](#old-style-14-pin)
+  - [MobileEye Q3 / Lane Centering (12-pin)](#mobileeye-q3--lane-centering-12-pin)
+    - [Connector C9224 (IPMA) Pinout](#connector-c9224-ipma-pinout)
+    - [Parts](#parts)
+  - [MobileEye Q4 / BlueCruise / CAN-FD](#mobileeye-q4--bluecruise--can-fd)
+    - [Connector C4242A (IPMA) Pinout](#connector-c4242a-ipma-pinout)
+    - [Connector C4242B (IPMA) Pinout](#connector-c4242b-ipma-pinout)
+    - [Connector C4242C (IPMA) Pinout](#connector-c4242c-ipma-pinout)
+    - [Parts](#parts-1)
 - [Useful links](#useful-links)
 
 # Supported vehicles
@@ -80,7 +96,7 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
-|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Harness|Support?|
+|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Equipment|Support?|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Ford|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock||||[Ford Q3][ford-q3]|Not started|
 |Ford|Edge 2019+|Co-Pilot360 Assist+|Stock||||[Ford Q3][ford-q3]|Not started|
@@ -90,10 +106,10 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 |Ford|Kuga EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock||||[Ford Q3][ford-q3]|Not started|
 |Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
 |Ford|Maverick 2023|Co-Pilot360 Assist|Stock|0 mph|0 mph|![star][half-star]|[Ford Q3][ford-q3]|Testing|
-|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
-|Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
-|Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0, Active 2.0|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
-|Ford|Mustang 2024+|All|Stock||||[Ford Q4 (red panda)][ford-q4]|Not started|
+|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
+|Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
+|Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0|Stock||||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
+|Ford|Mustang 2024+ (likely)|All|Stock||||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
 
 #### CAN-FD Vehicles
 

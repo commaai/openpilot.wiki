@@ -5,11 +5,11 @@
 # On comma two or three
 
 ## Prerequisite
-Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures [here](https://comma.ai/setup/) or the [device installation guide](https://github.com/commaai/openpilot/wiki/Installation-Guides).
+Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures at [comma.ai/setup](https://comma.ai/setup/) or the [device installation guide](../Installation-Guides).
 
 Upon first boot of the comma device, do _not_ tap "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
 
-Note: The comma device is intended to be setup in your car. If you attempt to power up the comma device outside of your vehicle, you need to use a usb-A to usb-C adapter with a high output wall charger (min 2A output suggested).
+Note: The comma device is intended to be setup in your car. If you attempt to power up the comma device outside of your vehicle, you need to use a USB-A to USB-C adapter with a high output wall charger (min 2A output suggested).
 
 ## Install openpilot
 
@@ -18,7 +18,7 @@ Note: only follow this if you have _not_ selected "Dashcam software" on the firs
 [Video walkthrough](https://www.youtube.com/watch?v=RbD1X6luc0Q).
 
 1. When your device boots up for the first time, you'll have the choice of either installing "Dashcam software" or "Custom Software (Advanced)." Let's go through this process to install openpilot instead of the Dashcam software (which does not pilot the car).
-2. Ensure you're connected either to a Wifi hotspot, or that you can "Skip" the wifi hotspot selection (that means the SIM card is connected to a network).
+2. Ensure you're connected either to a WiFi hotspot, or that you can "Skip" the WiFi hotspot selection (that means the SIM card is connected to a network).
 3. Select "Custom Software (Advanced)."
 4. Enter `openpilot.comma.ai` and click "Install Software."
 5. Your device will then download the software, and install it. Note that when using the SIM card for this, you may need to retry once or twice depending on the quality of the connection. When using a wall charger at your desk, make sure it can output 2-3A (installation draws just a little above 1.0A)

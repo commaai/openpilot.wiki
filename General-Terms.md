@@ -14,7 +14,8 @@ comma pedal | | A device that provides stop-and-go capability on cars that don't
 comma points | | Awarded for various activities you perform on the platform. Good for bragging rights.
 comma power | CPv1, CPv2 | Use your car's OBD-II port to power your Toyota, Bosch, or FCA giraffe. CPv1 was the initial version, for use w/ giraffes. CPv2 came out later, used with comma harness, and has an RJ45 jack.
 comma prime | | A subscription service from comma.ai offering a [specific list of benefits](https://comma.ai/shop/products/comma-prime-sim-card)
-comma two devkit | C2, comma two | The latest generation devkit. A smartphone running a customized version of Android and a custom case with additional cooling. This device runs the openpilot software and has an integrated panda
+comma three devkit | C3, comma three | The latest generation devkit from comma. Runs Ubuntu linux and suppors the latest openpilot releases. Has an integrated panda (dos). Supports using an external red panda to interface with CAN-FD vehicles.
+comma two devkit | C2, comma two | A smartphone running a customized version of Android and a custom case with additional cooling. This device runs the openpilot software and has an integrated panda (uno)
 EON devkit | EON, EON Gold, EON SE | The previous generation of the comma two devkit. It did not have an integrated panda
 fingerprint | FPv1, FPv2 | A list of CAN bus signals unique to a particular vehicle. Allows openpilot to recognize which car it is connected to. CAN-based FPv1 is now deprecated; emphasis is now on firmware-based FPv2.
 FrEON | | "Free EON"... an open source variant of the EON case. The repository contains files that can be used for 3D printing a case. Developed by @Chase#7213
@@ -24,7 +25,8 @@ LeEco Le Pro 3 | LeEco, Lepro | The phone used in comma two and EON Gold devkits
 LiveParameters | | 	A continually updated file (ie. "Live") that stores learned calibration data for the vehicle.
 OnePlus 3T | op3t | One of the phones used in the previous generation EON devkits. It was discontinued due to a lack of supply. Known model numbers: A3000(US version) A3010(Asian version)
 openpilot | op | An open source driver assistance system developed by comma.ai
-panda | | CAN bus to USB adapter. Available in 3 variants: white (last supported 0.7.6.1) / grey (last supported  0.7.10) / black / uno (comma two).
+panda | | CAN bus interface. Available in 3 variants: white (last supported 0.7.6.1) / grey (last supported 0.7.10) / black. Internal pandas are also found inside the
+comma two (uno) and comma three (dos).
 panda paw | | A device to help you unbrick a panda.
 
 # openpilot terms
@@ -66,6 +68,7 @@ Make-specific terms should be added to [their perspective wiki page](https://git
 Term | Abbreviation | Definition
 --- | --- | ---
 Controller Area Network | CAN, CAN bus | A message-based protocol that provides a standardized way for ECUs to communicate with each other.
+CAN-FD | | A newer version of CAN that supports higher data rates and longer messages. A red panda is required to interface with CAN-FD vehicles.
 Electronic Control Unit | ECU | Any embedded system in automotive electronics that controls one or more of the electrical systems or subsystems in a vehicle.
 Electric Power Steering | EPS | Uses an electric motor to assist the driver of a vehicle. Sensors detect the position and torque of the steering column, and a computer module applies assistive torque via the motor, which connects to either the steering gear or steering column.
 On-Board Diagnostics Connector | OBD-II, OBD-II port | OBD systems give the vehicle owner or repair technician access to the status of the various vehicle sub-systems. The comma power v2 uses this port to provide constant power to the comma two as well as access the diagnostic bus for FW query.

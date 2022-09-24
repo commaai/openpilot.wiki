@@ -22,7 +22,7 @@ FrEON | | "Free EON"... an open source variant of the EON case. The repository c
 giraffe connector | | An adapter board that lets you read buses that aren't exposed on the main OBD-II connector, with variants for different vehicle makes/models.
 Lane Change Assist | LCA | Activate the turn signal and gently nudge the wheel in the direction you wish to travel to when it's safe. Change lanes while always paying attention.
 LeEco Le Pro 3 | LeEco, Lepro | The phone used in comma two and EON Gold devkits
-LiveParameters | | 	A continually updated file (ie. "Live") that stores learned calibration data for the vehicle.
+LiveParameters | | A continually updated file (ie. "Live") that stores learned calibration data for the vehicle.
 OnePlus 3T | op3t | One of the phones used in the previous generation EON devkits. It was discontinued due to a lack of supply. Known model numbers: A3000(US version) A3010(Asian version)
 openpilot | op | An open source driver assistance system developed by comma.ai
 panda | | CAN bus interface. Available in 3 variants: white (last supported 0.7.6.1) / grey (last supported 0.7.10) / black. Internal pandas are also found inside the
@@ -55,7 +55,7 @@ hugging | | An undesired behavior where the vehicle drives too closely to one si
 Lane Keep Assist (System) | LKA(S) | Lane keep assist is what comes with most cars sold today. It will assist the driver if they go over a lane line, but will not keep the car centered in the lane.
 Lane Departure Warning (System) | LDW(S), LDA | Lane departure warning will beep when a car goes over a lane line.
 Pedestrian Crash Avoidance Mitigation | PCAM | A system that uses computer and artificial intelligence technology to recognize pedestrians and bicycles in an automobile's path to take action for safety.
-ping pong | | 	An undesired behavior where the vehicle sways from one side of the lane to the other repeatedly. The desired behavior is to stay in the center of the lane.
+ping pong | | An undesired behavior where the vehicle sways from one side of the lane to the other repeatedly. The desired behavior is to stay in the center of the lane.
 wobble | | Similar to ping pong, but where the vehicle drives mostly centered in the lane but sways slightly from side to side. Primarily due to improper tuning of the steering control system, influence from wind, or poor lane/path perception due to rain, dirt, and/or debris on the vehicles windshield.
 Traffic-sign recognition | TSR | A system by which a vehicle is able to recognize the traffic signs put on the road e.g. "speed limit" or "children" or "turn ahead".
 Stop and Go | SnG | The ability for the car to be brought to a standstill and then resume driving without needing to disengage or reengage openpilot.
@@ -79,5 +79,5 @@ Term | Abbreviation | Definition
 --- | --- | ---
 Direct Message | DM (PM preferred to avoid confusion with driver monitoring) | Private message to an individual on Discord
 Private Message | PM | Private message to an individual on Discord
-Want To Buy | WTB | You want to buy an item (on For-Sale channel)
-For Sale | FS | You want to sell an item (on For-Sale channel)
+Want To Buy | WTB | You want to buy an item (on #for-sale channel)
+For Sale | FS | You want to sell an item (on #for-sale channel)

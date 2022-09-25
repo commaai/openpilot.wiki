@@ -21,7 +21,6 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 - [Overview](#overview)
   - [Getting Started](#getting-started)
 - [Supported vehicles](#supported-vehicles)
-  - [Testing](#testing)
   - [Looking for testers](#looking-for-testers)
   - [Footnotes](#footnotes)
       - [CAN-FD Vehicles](#can-fd-vehicles)
@@ -60,8 +59,6 @@ If you have a Ford which you think may be compatible, let us know [on the discus
 
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
-
-## Testing
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|

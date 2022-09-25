@@ -55,7 +55,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 
 Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet supported.
 
-If you have a Ford which you think may be compatible, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
+If you have a Ford which you think may be compatible, and you're interested in helping us add support, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
 
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg

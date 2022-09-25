@@ -111,7 +111,8 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 |Mustang Mach-E 2021+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
 
 [^1]: Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
-[^2]: Requires a red panda and additional harness box.
+
+[^2]: This vehicle uses CAN-FD. Requires a red panda and additional harness box.
 
 #### CAN-FD Vehicles
 

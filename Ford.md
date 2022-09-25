@@ -181,7 +181,7 @@ Control over the steering wheel.
 
 Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
-Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. See [flowchart](#is-my-car-compatible).
+Traffic Jam Assist (TJA) / Lane Centering Assist (LCA)|0mph|-|Only some PSCMs are compatible. See [flowchart](#is-my-car-compatible).
 Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
 Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering].
 

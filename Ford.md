@@ -259,7 +259,7 @@ However, STL files exist which can be used to 3D print the connectors. These hav
   <img src="https://user-images.githubusercontent.com/4038174/168285314-8c0180ff-0621-4c8a-8321-910b07cbf2c7.png" width=400>
 </details>
 
-The newer IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
+The newer IPMA contains the Mobileye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
 It is found on the vehicles as early as 2017, such as the Ford Fiesta in Europe. All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
 ### Connector C9224 (IPMA) Pinout
@@ -302,7 +302,7 @@ This is a Molex Mini50 Series 12-pin connector.
 
 ## Ford Q4 / BlueCruise / CAN-FD
 
-The latest IPMA with MobileEye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
+The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
 Not all of the connectors have been identified for this harness. 3D printed parts may be required.
 

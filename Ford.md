@@ -44,7 +44,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 [ford-q3]: #ford-q3--lane-centering-12-pin
 [ford-q4]: #ford-q4--bluecruise--can-fd
 
-Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet supported.
+Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet implemented, although it is expected to be implemented in the future.
 
 If you have a Ford which you think may be compatible, and you're interested in helping us add support, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
 

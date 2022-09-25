@@ -96,20 +96,22 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
-|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Equipment|Support?|
-|---|---|---|:---:|:---:|:---:|:---:|:---:|
-|Ford|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
-|Ford|Edge 2019+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
-|Ford|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing||
-|Ford|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|[Port in progress](https://github.com/commaai/openpilot/pull/25614)|
-|Ford|Focus EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|Ford|Kuga EU 2019+|Driver Assistance Package (Automatic Transmission)|Stock|||[Ford Q3][ford-q3]|Not started|
-|Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|Ford|Maverick 2023|Co-Pilot360 Assist|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|Ford|F-150 2021+|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
-|Ford|F-150 Lightning 2022+|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
-|Ford|Mustang Mach-E 2021+|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
-|Ford|Mustang 2024+ (likely)|All|Stock|||[Ford Q4][ford-q4], red panda and additional harness box|Not started|
+|Model|Supported Package|ACC|No ACC accel below|No ALC below|Harness|Support|
+|---|---|:---:|:---:|:---:|:---:|:---:|
+|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
+|Edge 2019+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
+|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing||
+|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|[Port in progress](https://github.com/commaai/openpilot/pull/25614)|
+|Focus 2019+ [^1]|Driver Assistance Package (Automatic Transmission)|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
+|Kuga 2019+|Driver Assistance Package (Automatic Transmission)|Stock|||[Ford Q3][ford-q3]|Not started|
+|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
+|Maverick 2023|Co-Pilot360 Assist|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
+|F-150 2021+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
+|F-150 Lightning 2022+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
+|Mustang Mach-E 2021+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
+
+[^1]: Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
+[^2]: Requires a red panda and additional harness box.
 
 #### CAN-FD Vehicles
 

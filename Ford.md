@@ -38,13 +38,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 - [Harnesses](#harnesses)
   - [Old style (14-pin)](#old-style-14-pin)
   - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
-    - [Connector C9224 (IPMA) Pinout](#connector-c9224-ipma-pinout)
-    - [Ford Q3 Parts](#ford-q3-parts)
   - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
-    - [Connector C4242A (IPMA) Pinout](#connector-c4242a-ipma-pinout)
-    - [Connector C4242B (IPMA) Pinout](#connector-c4242b-ipma-pinout)
-    - [Connector C4242C (IPMA) Pinout](#connector-c4242c-ipma-pinout)
-    - [Ford Q4 Parts](#ford-q4-parts)
 - [Useful links](#useful-links)
 
 # Supported vehicles
@@ -190,8 +184,8 @@ Control over the steering wheel.
 Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
 Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
-Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. See flowchart.
-Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering](#safer-control-of-steering).
+Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. See [flowchart](#is-my-car-compatible).
+Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering].
 
 ### Lane Keeping Aid (LKA)
 
@@ -267,7 +261,7 @@ It is found on the vehicles as early as 2017, such as the Ford Fiesta in Europe.
 <details>
   <summary><strong>Click here to reveal pinout</strong></summary>
 
-### Connector C9224 (IPMA) Pinout
+**Connector C9224 (IPMA) Pinout**
 
 This is a Molex Mini50 Series 12-pin connector.
 
@@ -290,9 +284,7 @@ This is a Molex Mini50 Series 12-pin connector.
 </details>
 
 <details>
-  <summary><strong>Click here to reveal parts</strong></summary>
-
-### Ford Q3 Parts
+  <summary><strong>Click here to reveal parts list</strong></summary>
 
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
@@ -303,14 +295,14 @@ This is a Molex Mini50 Series 12-pin connector.
 
 ## Ford Q4 / BlueCruise / CAN-FD (20-pin)
 
-The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
+The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F-150 2021+ and the new Ford F-150 Lightning 2022+.
 
-Not all of the connectors have been identified for this harness. 3D printed parts may be required.
+Not all of the connectors sources have been identified for this harness. 3D printed parts are required.
 
 <details>
   <summary><strong>Click here to reveal pinouts</strong></summary>
 
-### Connector C4242A (IPMA) Pinout
+**Connector C4242A (IPMA) Pinout**
 
 Connector colour: Black
 
@@ -343,7 +335,7 @@ Connector colour: Black
 
 * Unclear if this is battery 12V or accessory
 
-### Connector C4242B (IPMA) Pinout
+**Connector C4242B (IPMA) Pinout**
 
 Connector colour: Grey
 
@@ -370,7 +362,7 @@ Connector colour: Grey
 |19 |FORWARD LOOKING RADAR CAN BUS LOW|GY-BU|
 |20 |FORWARD LOOKING RADAR CAN BUS HIGH|BN-BU|
 
-### Connector C4242C (IPMA) Pinout
+**Connector C4242C (IPMA) Pinout**
 
 Connector colour: Black
 
@@ -399,9 +391,7 @@ Connector colour: Black
 </details>
 
 <details>
-  <summary><strong>Click here to reveal parts</strong></summary>
-
-### Ford Q4 Parts
+  <summary><strong>Click here to reveal parts list</strong></summary>
 
 Note: These parts haven't been tested/confirmed.
 

@@ -29,10 +29,9 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   - [Lateral Control](#lateral-control)
-    - [Lane Keeping Aid (LKA)](#lane-keeping-aid-lka)
-      - [Minimum Speeds](#minimum-speeds)
     - [Traffic Jam Assist (TJA) / Lane Centering (LCA)](#traffic-jam-assist-tja--lane-centering-lca)
-      - [Minimum Speeds](#minimum-speeds-1)
+      - [Minimum Speeds](#minimum-speeds)
+    - [Lane Keep Assist (LKA)](#lane-keep-assist-lka)
   - [Longitudinal Control](#longitudinal-control)
     - [Older vehicles](#older-vehicles)
 - [Harnesses](#harnesses)
@@ -133,7 +132,7 @@ Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles.
 - Ford Mustang 2021
 - Ford Ranger 2021
 
-If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keeping-aid-lka).
+If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keep-assist-lka).
 
 # Make-Specific Terms
 
@@ -183,20 +182,9 @@ Control over the steering wheel.
 
 Method|Min Steer Speed|Max Steer Speed|Notes
 ---|---|---|---
-Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
 Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. See [flowchart](#is-my-car-compatible).
+Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
 Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering].
-
-### Lane Keeping Aid (LKA)
-
-Vehicles without LKAS can use openpilot, so long as the LKAS Enable bit is changed in the PSCM with Forscan. This will throw a recurring DTC for a missing IPMA, but will not show up on the IPC.
-Ford currently has a steering lockout on the PSCM, and after 10 seconds of sending commands, or immediately after stopping, the EPS will not respond to new commands for approximately 200-300ms. A fix has not yet been implemented. It is not related to the driver applying torque on the wheel.
-
-#### Minimum Speeds
-
-Note: this information is old
-
-Lateral Control with LKA is tied to the Cruise Control. On non Stop/Go vehicles, Lateral stops at 12mph, and can be manually engaged above 20mph.  On Stop/Go vehicles, Lateral stops at 10mph.
 
 ### Traffic Jam Assist (TJA) / Lane Centering (LCA)
 
@@ -207,6 +195,18 @@ The feature can be enabled on supported vehicles which did not come equipped wit
 #### Minimum Speeds
 
 Lateral Control with LCA is functional down to 0mph and is not linked to the cruise state. However, it cannot turn the wheel at standstill.
+
+### Lane Keep Assist (LKA)
+
+LKA is the system on Ford vehicles which applies torque to the wheel to nudge the car back into lane when a departure event is detected. This system is only designed to provide temporary steering assistance and is not designed to be used for long periods of time. It is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
+
+The lockout is triggered either after 10 seconds of operation, or immediately after operation ceases. Operation cannot be resumed for approximately 200-300ms. This makes steering control very uncomfortable, especially when approaching a curve or at highway speeds, and there is no workaround to allow for steering events which last more than 10 seconds.
+
+It may be possible to develop a workaround, either through CAN messages or by modifying the EPS firmware. Prior work has determined the lockout applies regardless of driver input torque so wheel weights are not a solution.
+
+**Minimum speeds**
+
+On the vehicles tested so far, LKA is only functional at speeds above 35 mph.
 
 ## Longitudinal Control
 

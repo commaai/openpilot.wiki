@@ -74,8 +74,8 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
-|Ford|Focus 2019-22[<sup>1</sup>](#footnotes)|Driver Assistance Pack[<sup>2</sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
-|Ford|Kuga 2019-22|Driver Assistance Pack[<sup>2</sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Focus 2019-22[<sup><strong>1</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>2</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>2</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 |Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 
 ## Looking for testers
@@ -86,9 +86,9 @@ Currently there are no known users of these vehicles with comma hardware. [Let u
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
-|Ford|F-150 Lightning 2022[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
-|Ford|F-150 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
-|Ford|Mustang Mach-E 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Ford|F-150 Lightning 2022[<sup><strong>3</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Ford|F-150 2021-22[<sup><strong>3</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Ford|Mustang Mach-E 2021-22[<sup><strong>3</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
 
 ## Footnotes
 

@@ -14,40 +14,9 @@ If you have a Ford which you think may be compatible, let us know [on the discus
 
 -----
 
-## Is my car compatible?
-
-```mermaid
-graph TD
-    A([Start]) --> B("Do you have BlueCruise?")
-    B -->|No| C("Do you have Co-Pilot360 Assist+ or Assist 2.0?")
-    C -->|No| D("Do you have Lane Centering?")
-    D -->|No| E("Do you have Traffic Jam Assist?")
-    E -->|No| U("Does your model year have any of these packages as options?")
-    U ---->|No| W["Likely not compatible 😔"]
-    U -->|Yes| V("Do you have Adaptive Cruise Control?")
-    V --->|No| X["Retrofit ACC 🔧"]
-    V --->|Yes| Y["Potentially compatible with module programming 🪄"]
-    B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
-```
-
-- Any vehicle with BlueCruise, Co-Pilot360 Assist+ or Assist 2.0, Lane Centering or Traffic Jam Assist is likely compatible. See [Getting Started](#getting-started) for next steps.
-
-- Vehicles without one of these packages but where the package is an option on your model year could be supported:
-  - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
-
-  - If it does not have ACC, we cannot support it yet. Consider [retrofitting ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) and reprogramming your modules.
-
-    - You may find out your model already has the required hardware for ACC! If it has a brake booster designed for ACC, it may be supported with vision-only ACC in the future.
-
-- Most cars ship with "Co-Pilot360" but this is not the same as "Co-Pilot360 Assist+" or "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
-
-- Active Park Assist is not an indicator of compatibility. It cannot be used above 5mph. See [Safer Control of Steering] for more information.
-
-- Lane Keep Assist is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
-
 ## Getting Started
 
-If you want to help add support for your vehicle then you should buy a [comma three devkit](https://comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported Vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
+If you want to help add support for your vehicle then you should buy a [comma three devkit](https://comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
 
 If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
 
@@ -57,14 +26,14 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 
 - [Overview](#overview)
   - [Looking for testers!](#looking-for-testers)
-  - [Is my car compatible?](#is-my-car-compatible)
   - [Getting Started](#getting-started)
 - [Supported vehicles](#supported-vehicles)
   - [Testing](#testing)
   - [Looking for testers](#looking-for-testers-1)
-    - [Footnotes](#footnotes)
+  - [Footnotes](#footnotes)
       - [CAN-FD Vehicles](#can-fd-vehicles)
-  - [Unsupported vehicles](#unsupported-vehicles)
+  - [Is my car compatible?](#is-my-car-compatible)
+    - [Unsupported vehicles](#unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   - [Lateral Control](#lateral-control)
@@ -121,7 +90,7 @@ Currently there are no known users of these vehicles with comma hardware. [Let u
 |Ford|F-150 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
 |Ford|Mustang Mach-E 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
 
-### Footnotes
+## Footnotes
 
 1. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 2. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
@@ -137,7 +106,38 @@ Required hardware for a CAN-FD vehicle:
 - a [red panda](https://comma.ai/shop/products/panda)
 - an additional [harness box](https://comma.ai/shop/products/harness-box)
 
-## Unsupported vehicles
+## Is my car compatible?
+
+```mermaid
+graph TD
+    A([Start]) --> B("Do you have BlueCruise?")
+    B -->|No| C("Do you have Co-Pilot360 Assist+ or Assist 2.0?")
+    C -->|No| D("Do you have Lane Centering?")
+    D -->|No| E("Do you have Traffic Jam Assist?")
+    E -->|No| U("Does your model year have any of these packages as options?")
+    U ---->|No| W["Likely not compatible 😔"]
+    U -->|Yes| V("Do you have Adaptive Cruise Control?")
+    V --->|No| X["Retrofit ACC 🔧"]
+    V --->|Yes| Y["Potentially compatible with module programming 🪄"]
+    B & C & D & E ----->|Yes| Z["Likely compatible 🎉"]
+```
+
+- Any vehicle with BlueCruise, Co-Pilot360 Assist+ or Assist 2.0, Lane Centering or Traffic Jam Assist is likely compatible. See [Getting Started](#getting-started) for next steps.
+
+- Vehicles without one of these packages but where the package is an option on your model year could be supported:
+  - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
+
+  - If it does not have ACC, we cannot support it yet. Consider [retrofitting ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) and reprogramming your modules.
+
+    - You may find out your model already has the required hardware for ACC! If it has a brake booster designed for ACC, it may be supported with vision-only ACC in the future.
+
+- Most cars ship with "Co-Pilot360" but this is not the same as "Co-Pilot360 Assist+" or "Co-Pilot360 Assist 2.0". The same applies to "Lane Keep Assist" on older vehicles, which is not the same as "Lane Centering" and "Traffic Jam Assist".
+
+- Active Park Assist is not an indicator of compatibility. It cannot be used above 5mph. See [Safer Control of Steering] for more information.
+
+- Lane Keep Assist is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
+
+### Unsupported vehicles
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 

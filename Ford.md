@@ -252,7 +252,6 @@ There are some videos online of apparent "continuous lane centering" functionali
 
 <details>
   <summary><strong>Click here to reveal images</strong></summary>
-
   <img src="https://user-images.githubusercontent.com/4038174/168285425-c7a49ad2-d33a-4bd4-949b-743b51b528a5.png" width=400>
   <img src="https://user-images.githubusercontent.com/4038174/168285314-8c0180ff-0621-4c8a-8321-910b07cbf2c7.png" width=400>
 </details>
@@ -260,17 +259,17 @@ There are some videos online of apparent "continuous lane centering" functionali
 The newer IPMA contains the Mobileye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
 It is found on the vehicles as early as 2017, such as the Ford Fiesta in Europe. All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
-### Connector C9224 (IPMA) Pinout
-
 <details>
   <summary><strong>Click here to reveal image</strong></summary>
   <img src="https://user-images.githubusercontent.com/4038174/168283467-12cd4efb-c24e-4dfa-bcb3-b263f3d3302e.png" width=400>
 </details>
 
-This is a Molex Mini50 Series 12-pin connector.
-
 <details>
   <summary><strong>Click here to reveal pinout</strong></summary>
+
+### Connector C9224 (IPMA) Pinout
+
+This is a Molex Mini50 Series 12-pin connector.
 
 <img src="https://user-images.githubusercontent.com/4038174/168447280-1711786d-6a4c-45ec-8e88-c9a25e48302e.png" width=200>
 
@@ -290,6 +289,9 @@ This is a Molex Mini50 Series 12-pin connector.
 |12 |-       |      |
 </details>
 
+<details>
+  <summary><strong>Click here to reveal parts</strong></summary>
+
 ### Ford Q3 Parts
 
 |Name|Part|Manufacturer|Links|Notes|
@@ -297,6 +299,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness connector|
 |CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
 |CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
+</details>
 
 ## Ford Q4 / BlueCruise / CAN-FD (20-pin)
 
@@ -395,6 +398,9 @@ Connector colour: Black
 |20 |-       |      |
 </details>
 
+<details>
+  <summary><strong>Click here to reveal parts</strong></summary>
+
 ### Ford Q4 Parts
 
 Note: These parts haven't been tested/confirmed.
@@ -404,6 +410,7 @@ Note: These parts haven't been tested/confirmed.
 |?|?|TE Connectivity||Need to source C4242A harness connector|
 |Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](https://www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
 |?|?|TE Connectivity||Need to source harness receptacles|
+</details>
 
 # Useful links
 

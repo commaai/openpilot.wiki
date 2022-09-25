@@ -186,13 +186,20 @@ Traffic Jam Assist (TJA, Lane Centering)|0mph|-|Only some PSCMs are compatible. 
 Lane Keep Assist (LKA)|35mph|-|Lockout for 200-300ms every 10 seconds.
 Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control of Steering].
 
-### Traffic Jam Assist (TJA) / Lane Centering (LCA)
+### Traffic Jam Assist (TJA) / Lane Centering Assist (LCA)
+
+<table>
+<tr>
+<td><img src=https://user-images.githubusercontent.com/4038174/192129435-a78457a0-c576-4fce-ab1f-f87eb4f3427b.png height=250 /></td>
+<td><img src=https://user-images.githubusercontent.com/4038174/192129480-7b6e1e53-8dbf-4b6a-a952-639e8441ec4c.png height=250 /></td>
+</tr>
+</table>
 
 Vehicles with the Co-Pilot360 Assist+ package, or an equivalent, can use the "Lane Centering" commands to achieve lateral control. This method is not restricted by a lockout.
 
 The feature can be enabled on supported vehicles which did not come equipped with the required package by changing the TJA/LCA Enable bit in the PSCM as-built data using Forscan.
 
-#### Minimum Speeds
+**Minimum speeds**
 
 Lateral Control with LCA is functional down to 0mph and is not linked to the cruise state. However, it cannot turn the wheel at standstill.
 

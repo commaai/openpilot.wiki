@@ -63,13 +63,13 @@ If you have a Ford which you think may be compatible, and you're interested in h
 
 Currently there are no known users of these vehicles with comma hardware, however, they are still believe to be compatible, they will just require some more time to add support.
 
-|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
-|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
-|Ford|Edge 2019-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
-|Ford|F-150 Lightning 2022[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
-|Ford|F-150 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
-|Ford|Mustang Mach-E 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Make|Model|Supported Package|Harness|
+|---|---|---|:---:|:---:|
+|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|
+|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|
+|Ford|F-150 Lightning 2022[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
+|Ford|F-150 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
+|Ford|Mustang Mach-E 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 
 ## Footnotes
 

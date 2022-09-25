@@ -49,12 +49,9 @@ graph TD
 
 The supported vehicles are summarised in the table below. If you want to help add support for your vehicle then you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. It is expected that comma will release their own "Ford dev harnesses" soon.
 
-If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
+If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
 
 ---
-
-[ford-q3]: #mobileeye-q3--lane-centering-12-pin
-[ford-q4]: #mobileeye-q4--bluecruise--can-fd
 
 **Table of Contents**
 
@@ -63,8 +60,11 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
   - [Is my car compatible?](#is-my-car-compatible)
   - [Getting Started](#getting-started)
 - [Supported vehicles](#supported-vehicles)
+  - [Testing](#testing)
+  - [Looking for testers](#looking-for-testers-1)
+    - [Footnotes](#footnotes)
       - [CAN-FD Vehicles](#can-fd-vehicles)
-    - [Unsupported vehicles](#unsupported-vehicles)
+  - [Unsupported vehicles](#unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   - [Lateral Control](#lateral-control)
@@ -77,10 +77,10 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
     - [Older vehicles](#older-vehicles)
 - [Harnesses](#harnesses)
   - [Old style (14-pin)](#old-style-14-pin)
-  - [MobileEye Q3 / Lane Centering (12-pin)](#mobileeye-q3--lane-centering-12-pin)
+  - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
     - [Connector C9224 (IPMA) Pinout](#connector-c9224-ipma-pinout)
     - [Parts](#parts)
-  - [MobileEye Q4 / BlueCruise / CAN-FD](#mobileeye-q4--bluecruise--can-fd)
+  - [Ford Q4 / BlueCruise / CAN-FD](#ford-q4--bluecruise--can-fd)
     - [Connector C4242A (IPMA) Pinout](#connector-c4242a-ipma-pinout)
     - [Connector C4242B (IPMA) Pinout](#connector-c4242b-ipma-pinout)
     - [Connector C4242C (IPMA) Pinout](#connector-c4242c-ipma-pinout)
@@ -89,6 +89,9 @@ If you need help, ask on [Discord](https://discord.comma.ai)! Keep in mind that 
 
 # Supported vehicles
 
+[ford-q3]: #ford-q3--lane-centering-12-pin
+[ford-q4]: #ford-q4--bluecruise--can-fd
+
 Support for these vehicles is being _actively developed_. All of these vehicles are "dashcam only" as panda safety code has not yet been upstreamed.
 
 Lateral control is implemented using the TJA/LCA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not yet supported.
@@ -96,46 +99,47 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
-|Model|Supported Package|ACC|No ACC accel below|No ALC below|Harness|Support|
-|---|---|:---:|:---:|:---:|:---:|:---:|
-|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
-|Edge 2019+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
-|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing||
-|Explorer 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|[Port in progress](https://github.com/commaai/openpilot/pull/25614)|
-|Focus 2019+ [^1]|Driver Assistance Package (Automatic Transmission)|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|Kuga 2019+|Driver Assistance Package (Automatic Transmission)|Stock|||[Ford Q3][ford-q3]|Not started|
-|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|Maverick 2023|Co-Pilot360 Assist|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing|
-|F-150 2021+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
-|F-150 Lightning 2022+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
-|Mustang Mach-E 2021+ [^2]|Co-Pilot360 Assist 2.0|Stock|||[Ford Q4][ford-q4]|Not started|
+## Testing
 
-[^1]: Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
+|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
+|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+|Ford|Escape 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Focus 2019-22[<sup>1</sup>](#footnotes)|Driver Assistance Pack[<sup>2</sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Kuga 2019-22|Driver Assistance Pack[<sup>2</sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 
-[^2]: This vehicle uses CAN-FD. Requires a red panda and additional harness box.
+## Looking for testers
+
+Currently there are no known users of these vehicles with comma hardware. [Let us know][Discord] if you are interested in testing!
+
+|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
+|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
+|Ford|Edge 2019-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|||Ford Q3|
+|Ford|F-150 Lightning 2022[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Ford|F-150 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+|Ford|Mustang Mach-E 2021-22[<sup>3</sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|||Ford Q4|
+
+### Footnotes
+
+1. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
+2. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
+3. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
 
 #### CAN-FD Vehicles
 
-These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN-FD bus. All of these vehicles use the [Ford Q4][ford-q4] harness.
-
-- Ford F-150 2021+
-- Ford F-150 Lightning 2022+
-- Ford Mustang Mach-E 2021+
-- Ford Mustang 2024+
+These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN-FD bus.
 
 Required hardware for a CAN-FD vehicle:
 
-- comma three
-- red panda
-- Ford Q4 harness
+- [comma three (select Ford Q4 harness kit)](https://comma.ai/shop/products/three)
+- a [red panda](https://comma.ai/shop/products/panda)
+- an additional [harness box](https://comma.ai/shop/products/harness-box)
 
-It is currently unclear whether an extra harness box is required so that the comma power can be connected to the internal black panda.
-
-### Unsupported vehicles
+## Unsupported vehicles
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
-
-If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keeping-aid-lka).
 
 - Ford Bronco 2021
 - Ford Ecosport 2022
@@ -146,6 +150,8 @@ If you're up for a challenge and have some technical knowledge, you might be abl
 - Ford Mustang 2021
 - Ford Ranger 2021
 
+If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keeping-aid-lka).
+
 # Make-Specific Terms
 
 For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
@@ -153,7 +159,7 @@ For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-T
 Abbreviation | Term | Definition
 --- | --- | ---
 AHBC | Automatic High Beam Control |
-APA | Active Park Assist | See [Safer Control of Steering](#safer-control-of-steering)
+APA | Active Park Assist | See [Safer Control of Steering]
 APIM | Accessory Protocol Interface Module | SYNC Screen
 BLIS | Blind Spot Information System |
 CADS | Collision Avoidance Detection System | Radar
@@ -237,21 +243,21 @@ Stop and Go vehicles can be intercepted, but this has not been tested.
 
 In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features.
 
-Currently, comma does not sell any Ford harnesses so we have to build our own. You can buy the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors) and build your own harness.
+comma now sells the [Ford Q3][ford-q3] and [Ford Q4][ford-q4] harnesses on their [shop](https://comma.ai/shop).
 
-Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
+Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
 The CAN bus from the car should be connected to panda CAN0, the CAN bus from the camera should be connected to panda CAN2, and if there is a radar present then its private CAN bus should be connected to panda CAN1.
 
 ## Old style (14-pin)
 
-This connector is present on the original IPMA which, as far as we know, does not support "Lane Centering" feature.
+This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
-It is a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals.
+It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals.
 
 However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
-## MobileEye Q3 / Lane Centering (12-pin)
+## Ford Q3 / Lane Centering (12-pin)
 
 <details>
   <summary><strong>Click here to reveal images</strong></summary>
@@ -261,7 +267,7 @@ However, STL files exist which can be used to 3D print the connectors. These hav
 </details>
 
 The newer IPMA contains the MobileEye Q3 chip and introduced the "Lane Centering" feature for vehicles with stop-and-go ACC.
-It is found on the newer vehicles as early as the Ford Fiesta Mk7 (EU) (Mk8 in UK). All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
+It is found on the vehicles as early as 2017, such as the Ford Fiesta in Europe. All vehicles with this IPMA are potentially supportable by openpilot provided they have, or have retrofitted, Adaptive Cruise Control.
 
 ### Connector C9224 (IPMA) Pinout
 
@@ -301,9 +307,9 @@ This is a Molex Mini50 Series 12-pin connector.
 |CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
 |CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 
-## MobileEye Q4 / BlueCruise / CAN-FD
+## Ford Q4 / BlueCruise / CAN-FD
 
-The new IPMA with MobileEye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
+The latest IPMA with MobileEye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
 Not all of the connectors have been identified for this harness. 3D printed parts may be required.
 
@@ -410,6 +416,8 @@ Note: These parts haven't been tested/confirmed.
 
 # Useful links
 
-- [Safer Control of Steering].
+- [Safer Control of Steering]
+- [Discord]
 
 [Safer Control of Steering]: https://medium.com/@comma_ai/safer-control-of-steering-362f3526c9ab
+[Discord]: https://discord.comma.ai

@@ -8,12 +8,6 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 
 -----
 
-## Looking for testers!
-
-If you have a Ford which you think may be compatible, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
-
------
-
 ## Getting Started
 
 If you want to help add support for your vehicle then you should buy a [comma three devkit](https://comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
@@ -25,11 +19,10 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 **Table of Contents**
 
 - [Overview](#overview)
-  - [Looking for testers!](#looking-for-testers)
   - [Getting Started](#getting-started)
 - [Supported vehicles](#supported-vehicles)
   - [Testing](#testing)
-  - [Looking for testers](#looking-for-testers-1)
+  - [Looking for testers](#looking-for-testers)
   - [Footnotes](#footnotes)
       - [CAN-FD Vehicles](#can-fd-vehicles)
   - [Is my car compatible?](#is-my-car-compatible)
@@ -65,6 +58,8 @@ Support for these vehicles is being _actively developed_. All of these vehicles 
 
 Lateral control is implemented using the TJA/LCA method allowing for steering down to 0mph. Currently, ACC is stock and OP long is not yet supported.
 
+If you have a Ford which you think may be compatible, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
+
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
@@ -80,7 +75,7 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 
 ## Looking for testers
 
-Currently there are no known users of these vehicles with comma hardware. [Let us know][Discord] if you are interested in testing!
+Currently there are no known users of these vehicles with comma hardware, so we cannot be sure that they will be compatible.
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|

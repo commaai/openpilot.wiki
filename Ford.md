@@ -61,7 +61,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 
 ## Looking for testers
 
-Currently there are no known users of these vehicles with comma hardware, so we cannot be sure that they will be compatible.
+Currently there are no known users of these vehicles with comma hardware, however, they are still believe to be compatible, they will just require some more time to add support.
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|

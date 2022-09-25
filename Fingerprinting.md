@@ -2,7 +2,15 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**Getting `Car Unrecognized: Dashcam Mode` on your comma two, comma three, or similar device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
+**Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
+
+# What is a fingerprint?
+
+A fingerprint is the method openpilot uses to determine which vehicle it is connected to. 
+
+Current methods use vehicle ECU firmware logging. openpilot will fingerprint the vehicle on each start up. 
+
+If openpilot detects a firmware version not previously logged, it will need to be added to the codebase.
 
 ### Check `master-ci` first
 
@@ -14,7 +22,7 @@ The fastest way to try `master-ci` is to uninstall openpilot, and enter in "open
 
 Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](https://github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
 
-Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai and Volkswagen.
+Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai, Volkswagen and Ford.
 
 🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
 

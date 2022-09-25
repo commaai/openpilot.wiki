@@ -97,7 +97,7 @@ Lateral control is implemented using the TJA/LCA method allowing for steering do
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Equipment|Support?|
-|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+|---|---|---|:---:|:---:|:---:|:---:|:---:|
 |Ford|Bronco Sport 2020+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
 |Ford|Edge 2019+|Co-Pilot360 Assist+|Stock|||[Ford Q3][ford-q3]|Not started|
 |Ford|Escape 2020+|Co-Pilot360 Assist+|Stock|0 mph|0 mph|[Ford Q3][ford-q3]|Testing||

@@ -34,18 +34,17 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
     - [Traffic Jam Assist (TJA) / Lane Centering (LCA)](#traffic-jam-assist-tja--lane-centering-lca)
       - [Minimum Speeds](#minimum-speeds-1)
   - [Longitudinal Control](#longitudinal-control)
-    - [Newer vehicles](#newer-vehicles)
     - [Older vehicles](#older-vehicles)
 - [Harnesses](#harnesses)
   - [Old style (14-pin)](#old-style-14-pin)
   - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
     - [Connector C9224 (IPMA) Pinout](#connector-c9224-ipma-pinout)
-    - [Parts](#parts)
-  - [Ford Q4 / BlueCruise / CAN-FD](#ford-q4--bluecruise--can-fd)
+    - [Ford Q3 Parts](#ford-q3-parts)
+  - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
     - [Connector C4242A (IPMA) Pinout](#connector-c4242a-ipma-pinout)
     - [Connector C4242B (IPMA) Pinout](#connector-c4242b-ipma-pinout)
     - [Connector C4242C (IPMA) Pinout](#connector-c4242c-ipma-pinout)
-    - [Parts](#parts-1)
+    - [Ford Q4 Parts](#ford-q4-parts)
 - [Useful links](#useful-links)
 
 # Supported vehicles
@@ -219,9 +218,7 @@ Lateral Control with LCA is functional down to 0mph and is not linked to the cru
 
 Control over the gas and brakes.
 
-### Newer vehicles
-
-On newer vehicles, the IPMA calculates the ACC commands. It has a private CAN bus to the radar. This means we can intercept messages from the camera to the car using the same harness, and it is possible to implement openpilot longitudinal.
+On newer vehicles, the IPMA sends longitudinal commands to the PCM. It uses information from its own camera sensor and point cloud data from the front radar (CCM) to calculate these. The CCM is connected to the IPMA on a private CAN bus. Since the messages are sent from the IPMA where we can intercept them, it will be possible to implement openpilot longitudinal for all supported vehicles in the future.
 
 ### Older vehicles
 
@@ -233,7 +230,11 @@ Stop and Go vehicles can be intercepted, but this has not been tested.
 
 In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features.
 
-comma now sells the [Ford Q3][ford-q3] and [Ford Q4][ford-q4] harnesses on their [shop](https://comma.ai/shop).
+- [Old style (14-pin)](#old-style-14-pin)
+- [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
+- [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
+
+comma now sells [Ford Q3][ford-q3] and [Ford Q4][ford-q4] development harnesses at [comma.ai/shop](https://comma.ai/shop).
 
 Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
@@ -243,9 +244,9 @@ The CAN bus from the car should be connected to panda CAN0, the CAN bus from the
 
 This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
-It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals.
+It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
-However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
+There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](https://youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
 
 ## Ford Q3 / Lane Centering (12-pin)
 
@@ -289,7 +290,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |12 |-       |      |
 </details>
 
-### Parts
+### Ford Q3 Parts
 
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
@@ -297,7 +298,7 @@ This is a Molex Mini50 Series 12-pin connector.
 |CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
 |CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 
-## Ford Q4 / BlueCruise / CAN-FD
+## Ford Q4 / BlueCruise / CAN-FD (20-pin)
 
 The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F150 2021+ and the new Ford F-150 Lightning 2022+.
 
@@ -394,7 +395,7 @@ Connector colour: Black
 |20 |-       |      |
 </details>
 
-### Parts
+### Ford Q4 Parts
 
 Note: These parts haven't been tested/confirmed.
 

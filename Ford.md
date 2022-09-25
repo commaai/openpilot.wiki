@@ -198,7 +198,9 @@ Lateral Control with LCA is functional down to 0mph and is not linked to the cru
 
 ### Lane Keep Assist (LKA)
 
-LKA is the system on Ford vehicles which applies torque to the wheel to nudge the car back into lane when a departure event is detected. This system is only designed to provide temporary steering assistance and is not designed to be used for long periods of time. It is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
+![Image showing the LKA toggle button on the steering column stalk](https://user-images.githubusercontent.com/4038174/192128863-592c970c-ee74-40b7-9764-ea8d3f1106e6.png)
+
+LKA is the driver assist system on Ford vehicles which applies torque to the wheel to nudge the car back into lane when a departure event is detected. This system is only designed to provide temporary steering assistance. It is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
 
 The lockout is triggered either after 10 seconds of operation, or immediately after operation ceases. Operation cannot be resumed for approximately 200-300ms. This makes steering control very uncomfortable, especially when approaching a curve or at highway speeds, and there is no workaround to allow for steering events which last more than 10 seconds.
 

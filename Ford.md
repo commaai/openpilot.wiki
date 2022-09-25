@@ -47,7 +47,7 @@ graph TD
 
 ## Getting Started
 
-The supported vehicles are summarised in the table below. If you want to help add support for your vehicle then you should buy some [comma hardware](https://comma.ai/shop/products/three) (there is also the option of buying second hand!) and a development harness in order to build your own ["Ford harness"](#harnesses). The extra parts required vary depending on which IPMA your car has. It is expected that comma will release their own "Ford dev harnesses" soon.
+If you want to help add support for your vehicle then you should buy a [comma three devkit](https://comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported Vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
 
 If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
 

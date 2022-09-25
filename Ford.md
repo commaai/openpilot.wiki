@@ -29,8 +29,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   - [Lateral Control](#lateral-control)
-    - [Traffic Jam Assist (TJA) / Lane Centering (LCA)](#traffic-jam-assist-tja--lane-centering-lca)
-      - [Minimum Speeds](#minimum-speeds)
+    - [Traffic Jam Assist (TJA) / Lane Centering Assist (LCA)](#traffic-jam-assist-tja--lane-centering-assist-lca)
     - [Lane Keep Assist (LKA)](#lane-keep-assist-lka)
   - [Longitudinal Control](#longitudinal-control)
     - [Older vehicles](#older-vehicles)
@@ -195,9 +194,13 @@ Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control 
 </tr>
 </table>
 
-Vehicles with the Co-Pilot360 Assist+ package, or an equivalent, can use the "Lane Centering" commands to achieve lateral control. This method is not restricted by a lockout.
+Traffic Jam Assist (TJA) is the driver assistance system on Ford vehicles which applies torque to the steering wheel to enable continuous lane centering. It is packaged as "Intelligent Adaptive Cruise Control (with stop and go and lane centering)" on many vehicles. TJA can describe the combination of both the stop-and-go ACC and lane centering systems.
 
-The feature can be enabled on supported vehicles which did not come equipped with the required package by changing the TJA/LCA Enable bit in the PSCM as-built data using Forscan.
+In the stock system, the driver is required to keep their hands on the steering wheel during operation. If no driver input is detected after displaying warnings it may begin to slow the vehicle before coming to a stop.
+
+The IPMA is responsible for calculating the characteristics of the lane and sending this information to the PSCM. The PSCM then applies torque to the steering wheel to keep the vehicle centered in the lane.
+
+The feature can be enabled on supported vehicles which did not come equipped with the required package from the factory by changing the TJA/LCA Enable bit in the PSCM as-built data using diagnostic tools such as Forscan.
 
 **Minimum speeds**
 
@@ -207,11 +210,11 @@ Lateral Control with LCA is functional down to 0mph and is not linked to the cru
 
 ![Image showing the LKA toggle button on the steering column stalk](https://user-images.githubusercontent.com/4038174/192128863-592c970c-ee74-40b7-9764-ea8d3f1106e6.png)
 
-LKA is the driver assist system on Ford vehicles which applies torque to the wheel to nudge the car back into lane when a departure event is detected. This system is only designed to provide temporary steering assistance. It is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
+Lane Keep Assist (LKA) is the driver assist system on Ford vehicles which applies torque to the wheel to nudge the car back into lane when a departure event is detected. This system is only designed to provide temporary steering assistance. It is subject to a steering lockout in the PSCM firmware and so this cannot be used for openpilot.
 
 The lockout is triggered either after 10 seconds of operation, or immediately after operation ceases. Operation cannot be resumed for approximately 200-300ms. This makes steering control very uncomfortable, especially when approaching a curve or at highway speeds, and there is no workaround to allow for steering events which last more than 10 seconds.
 
-It may be possible to develop a workaround, either through CAN messages or by modifying the EPS firmware. Prior work has determined the lockout applies regardless of driver input torque so wheel weights are not a solution.
+It may be possible to develop a workaround, either through CAN messages or by modifying the PSCM firmware. Prior work has determined the lockout applies regardless of driver input torque so wheel weights are not a solution.
 
 **Minimum speeds**
 

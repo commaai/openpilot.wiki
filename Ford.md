@@ -194,7 +194,7 @@ Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control 
 </tr>
 </table>
 
-Traffic Jam Assist (TJA) is the driver assistance system on Ford vehicles which applies torque to the steering wheel to enable continuous lane centering. It is packaged as "Intelligent Adaptive Cruise Control (with stop and go and lane centering)" on many vehicles. TJA can describe the combination of both the stop-and-go ACC and lane centering systems.
+Traffic Jam Assist (TJA) is the driver assistance system on Ford vehicles which applies torque to the steering wheel to enable continuous lane centering. It is packaged as "Intelligent Adaptive Cruise Control (with Stop-and-Go and Lane Centering)" on many vehicles. TJA can describe the combination of both the stop-and-go ACC and lane centering systems.
 
 In the stock system, the driver is required to keep their hands on the steering wheel during operation. If no driver input is detected after displaying warnings it may begin to slow the vehicle before coming to a stop.
 

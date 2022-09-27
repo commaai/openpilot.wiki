@@ -25,7 +25,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
   - [Footnotes](#footnotes)
       - [CAN-FD Vehicles](#can-fd-vehicles)
   - [Is my car compatible?](#is-my-car-compatible)
-    - [Unsupported vehicles](#unsupported-vehicles)
+    - [Likely unsupported vehicles](#likely-unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
 - [openpilot Capabilities](#openpilot-capabilities)
   - [Lateral Control](#lateral-control)
@@ -118,7 +118,7 @@ graph TD
 
 - Lane Keep Assist is subject to a steering lockout in the EPS firmware and so this cannot be used for openpilot.
 
-### Unsupported vehicles
+### Likely unsupported vehicles
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle. A compatible package may be introduced in later model years.
 

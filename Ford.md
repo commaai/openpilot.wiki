@@ -203,6 +203,8 @@ The IPMA is responsible for calculating the characteristics of the lane and send
 
 The feature can be enabled on supported vehicles which did not come equipped with the required package from the factory by changing the TJA/LCA Enable bit in the PSCM as-built data using diagnostic tools such as Forscan.
 
+There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](https://youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
+
 **Minimum speeds**
 
 Lateral Control with LCA is functional down to 0mph and is not linked to the cruise state. However, it cannot turn the wheel at standstill.
@@ -252,8 +254,6 @@ The CAN bus from the car should be connected to panda CAN0, the CAN bus from the
 This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
 It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
-
-There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](https://youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
 
 ## Ford Q3 / Lane Centering (12-pin)
 

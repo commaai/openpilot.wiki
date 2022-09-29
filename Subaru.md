@@ -86,7 +86,7 @@ WIP models support is incomplete and untested
 
 ## Harness pin swap
 
-Following models need a pin swap on 26-pin comma Car Harness connector
+Following models need a pin swap on 26-pin comma Car Harness connector if using "Subaru A Harness" converting it into "Subaru B Harness"
  - 2020+ Outback
  - 2020+ Legacy
  - Crosstrek Hybrid

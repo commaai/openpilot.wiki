@@ -320,7 +320,7 @@ Connector colour: Black
 
 |Pin|Function|Colour|
 |---|--------|------|
-|1  |12V*    |WH-OG |
+|1  |12V<strong>*</strong>|WH-OG |
 |2  |-       |      |
 |3  |-       |      |
 |4  |PARKING AID SENSORS REAR -|GN-WH|
@@ -345,7 +345,7 @@ Connector colour: Black
 |23 |-       |      |
 |24 |SWITCH - PARKING AID|GN-BN|
 
-* Unclear if this is battery 12V or accessory
+*: Unclear if this is constant battery 12V or only in accessory mode/ignition
 
 **Connector C4242B (IPMA) Pinout**
 
@@ -363,16 +363,18 @@ Connector colour: Grey
 |8  |CAN BUS HIGH SPEED FD HIGH|YE-OG|
 |9  |FRONT RADAR GROUND|GN-WH|
 |10 |-       |      |
-|11 |RIGHT REAR RADAR POWER|VT-GY|
+|11 |RIGHT REAR RADAR POWER*|VT-GY|
 |12 |REAR RADAR CAN BUS LOW|YE-BU|
 |13 |REAR RADAR CAN BUS HIGH|GN-VT|
-|14 |LEFT REAR RADAR POWER|YE-GN|
+|14 |LEFT REAR RADAR POWER*|YE-GN|
 |15 |REAR RADAR CAN BUS LOW|YE-BU|
 |16 |REAR RADAR CAN BUS HIGH|GN-VT|
 |17 |LANE DEPARTURE WARNING HEATER FRONT WINDOW +|BU-GY|
-|18 |FRONT RADAR POWER|GY|
+|18 |FRONT RADAR POWER*|GY|
 |19 |FORWARD LOOKING RADAR CAN BUS LOW|GY-BU|
 |20 |FORWARD LOOKING RADAR CAN BUS HIGH|BN-BU|
+
+*: Seems to be switched 12V power (only on accessory mode/ignition)
 
 **Connector C4242C (IPMA) Pinout**
 

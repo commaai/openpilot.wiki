@@ -67,6 +67,7 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 |---|---|---|:---:|
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|
+|Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3|
 |Ford|F-150 Lightning 2022[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 |Ford|F-150 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 |Ford|Mustang Mach-E 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|

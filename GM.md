@@ -42,7 +42,7 @@ For the Chevy Bolt, see the [openpilot Bolt wiki](https://github.com/commaai/ope
 
 # Capabilities
 
-Steering is unavailable under 7mph.
+Steering is unavailable under 6 MPH(10 KPH).
 
 ### Model year differences
 

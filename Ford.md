@@ -55,8 +55,9 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
-|Ford|Focus 2019-22[<sup><strong>[1]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
-|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q4|
+|Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
+|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 |Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|![half-star]|![half-star]|Ford Q3|
 
 ## Looking for testers
@@ -68,15 +69,14 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3|
-|Ford|F-150 Lightning 2022[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
-|Ford|F-150 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
-|Ford|Mustang Mach-E 2021-22[<sup><strong>[3]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
+|Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
+|Ford|Mustang Mach-E 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 
 ## Footnotes
 
-1. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
-2. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
-3. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
+1. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
+2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
+3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
 
 #### CAN-FD Vehicles
 

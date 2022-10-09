@@ -50,6 +50,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
+[full-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-full.svg
 
 |Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
 |---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|

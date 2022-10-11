@@ -91,7 +91,7 @@ This connector has unique notches on the top corners and is symmetrical.
 ![Hyundai P](https://user-images.githubusercontent.com/31773928/174400720-3143ab58-114c-4c36-89d0-2e0c4a14b5f7.png)
 
 
-This harness is currently only used for the Kia EV6
+This harness is currently only used for the Kia EV6 (HDA2 only)
 
 ---
 ![Hyundai Q](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)

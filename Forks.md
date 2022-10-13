@@ -25,6 +25,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's
   * No SSH, no terminal, no software, and no computer is needed.
   * Takes a long time to recompile non-precompiled forks or branches when switching.
   * Uninstalling as part of the installation wipes settings and data. The upside is you can look at this as always starting with a clean slate with this method.
+  * Because Uninstalling wipes all data, make sure you've uploaded all data you wanted from your device to comma connect before Uninstalling. Otherwise, it will be lost.
   * Black screen or unbootable fork? See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
   * If you're a developer, you should look at the other options below.
 ### @spektor56's [openpilotToolkit](https://github.com/spektor56/openpilotToolkit)

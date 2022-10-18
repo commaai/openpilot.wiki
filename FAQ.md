@@ -38,50 +38,50 @@ Table of Contents
 # openpilot
 
 ### How do I report a bug?
-> Search Discord and this wiki to confirm anomalous behavior. Find the [segment](https://api.comma.ai/#definitions) of interest in [explorer](https://my.comma.ai), then click the lower right `Copy Current Segment`. Go to [#bug-reports](http://discord.comma.ai) and share the segment with a description of the issue.
+Search Discord and this wiki to confirm anomalous behavior. Find the [segment](https://api.comma.ai/#definitions) of interest in [explorer](https://my.comma.ai), then click the lower right `Copy Current Segment`. Go to [#bug-reports](http://discord.comma.ai) and share the segment with a description of the issue.
 
 ### What is lateral control?
-> In openpilot, lateral control means that openpilot can control your steering wheel.
+In openpilot, lateral control means that openpilot can control your steering wheel.
 
 ### What is longitudinal control?
-> In openpilot, longitudinal control means that openpilot can control gas and brake. If a car uses stock longitudinal control, that means the stock system that came with you car is in control.
+In openpilot, longitudinal control means that openpilot can control gas and brake. If a car uses stock longitudinal control, that means the stock system that came with you car is in control.
 
 ### How does Lane Change Assist Work?
-> Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn signal and, when it is safe to change lanes, gently nudge the wheel in the direction of the turn signal. **Always pay attention when changing lanes, openpilot has limited or no ability to check if changing lanes is safe.**
+Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn signal and, when it is safe to change lanes, gently nudge the wheel in the direction of the turn signal. **Always pay attention when changing lanes, openpilot has limited or no ability to check if changing lanes is safe.**
 
 ### How to change to a specific release?
 
-> See the instructions for how to [checkout a specific release](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
+See the instructions for how to [checkout a specific release](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
 
 ### When are my videos uploaded to the cloud?
-> With comma prime, low quality videos and condensed logs are uploaded constantly, but at a maximum rate of 512kbps.  When your device connects to wifi and the vehicle is stopped, it will upload the full logs and high quality videos.
+With comma prime, low quality videos and condensed logs are uploaded constantly, but at a maximum rate of 512kbps.  When your device connects to Wi-Fi and the vehicle is stopped, it will upload the full logs and high quality videos.
 
 ### Where is my dashcam video footage stored? How can I stitch the segments together?
 
-> Videos are stored on the device in `/sdcard/realdata` as 1 minute segment directories.  Each directory contains the log data and video in `hevc` form.  You can stitch these videos together using this Linux command:
+Videos are stored on the device in `/sdcard/realdata` as 1 minute segment directories.  Each directory contains the log data and video in `hevc` form.  You can stitch these videos together using this Linux command:
 
 ```
 cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc
 ```
 
-> The Windows equivalent for binary file concatenation would be
+The Windows equivalent for binary file concatenation would be
 ```
 copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 ```
 
-> If you rename the videos in sequence, you can use the shorter command:
+If you rename the videos in sequence, you can use the shorter command:
 
 ```
 cat fcamera* > output.hevc
 ```
 
-> Yet another option that doesn't require any renaming, simply change the date and time to match the start of your drive:
+Yet another option that doesn't require any renaming, simply change the date and time to match the start of your drive:
 ```
 cd /sdcard/realdata
 find . -type f -wholename "*2020-08-01--09-01-14--*/*.hevc" -exec cat {} + > drive.hevc
 ```
 
-> The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like
+The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like
 ```
 ffmpeg -I output.hevc -qscale:v 1 output.mpg
 ```
@@ -90,38 +90,38 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 # comma three
 
 ### Why won't my comma three turn on?
-> The comma three is designed to be setup in the car. The USB-C to USB-C cable will only work when attached to the car harness in the vehicle. If you wish to power on the device inside, you must use a USB-A to USB-C cable and a wall charger.
+The comma three is designed to be setup in the car. The USB-C to USB-C cable will only work when attached to the car harness in the vehicle. If you wish to power on the device inside, you must use a USB-A to USB-C cable and a wall charger.
 
 ### What is a Dongle ID?
-> The Dongle ID is what identifies your device. It can be used to look up drives, and troubleshoot.
+The Dongle ID is what identifies your device. It can be used to look up drives, and troubleshoot.
 
 ### Where can I find my Dongle ID?
-> The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [connect.comma.ai](https://connect.comma.ai) and grab your Dongle ID from the device list in the sidebar.
+The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [connect.comma.ai](https://connect.comma.ai) and grab your Dongle ID from the device list in the sidebar.
 
 ### How do I delete my drives?
-> Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
+Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
 
 ### How can I reset the device?
-> You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". The device will be ready to install new software.
+You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". The device will be ready to install new software.
 
-> You can install a custom fork using the comma installer URL (`https://installer.comma.ai/<user>/<branch>`). For example, to install the `master-ci` branch you should enter `https://installer.comma.ai/commaai/master-ci`. See [How to change to a specific release?](#how-to-change-to-a-specific-release)
+You can install a custom fork using the comma installer URL (`https://installer.comma.ai/<user>/<branch>`). For example, to install the `master-ci` branch you should enter `https://installer.comma.ai/commaai/master-ci`. See [How to change to a specific release?](#how-to-change-to-a-specific-release)
 
-> You can also factory reset the device by tapping and holding on the comma logo while the device boots. After that, the factory reset screen will come up.
+You can also factory reset the device by tapping and holding on the comma logo while the device boots. After that, the factory reset screen will come up.
 
-> If the device is in a bad state and you cannot factory reset it normally, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
+If the device is in a bad state and you cannot factory reset it normally, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
 
 ### What is the comma three hardware?
-> Read more on the [comma three](../wiki/comma-three) page.
+Read more on the [comma three](../wiki/comma-three) page.
 
 ### Will the comma three kill my car battery?
-> It shouldn't.  The comma three is designed to turn off after 30 hours of inactivity, or after a shorter amount of time if it senses the car battery is running low.
+It shouldn't.  The comma three is designed to turn off after 30 hours of inactivity, or after a shorter amount of time if it senses the car battery is running low.
 
 ### My storage space is filling up, How long are drive segments kept on my device?
-> Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](https://comma.ai/prime) for 1 year of video storage.
+Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](https://comma.ai/prime) for 1 year of video storage.
 
 # comma two
 
-> The comma two is no longer supported. The most recent software release for the comma two is [`0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released. Read more on the [comma two](../wiki/comma-two) page.
+The comma two is no longer supported. The most recent software release for the comma two is [`0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released. Read more on the [comma two](../wiki/comma-two) page.
 
 # comma prime
 
@@ -132,10 +132,10 @@ What aren't they for? Same thing as Reddit karma.
 # Development
 
 ### What is the openpilot development workflow? / What are the branches `master`, `devel`, and `release`?
-> Read [this Medium post on Externalization](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3).
+Read [this Medium post on Externalization](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3).
 
 ### What do the LED colors mean?
-> The LED indicates the status of the inbuilt panda (UNO).
+The LED indicates the status of the inbuilt panda (UNO).
 
 ```
 * White: CAN send enabled
@@ -165,7 +165,7 @@ Join the [Discord](https://discord.comma.ai) and check out the pinned messages i
 comma.ai is a very open company.  Their developers spend a lot of time on the Discord Server working with users and collaborating with other community developers.  This is awesome.  <u>But please don't abuse this.</u>  Asking questions that have already be answered is a waste of everyone's time.  Wasting developer time, means slower improvements for us all.
 
 ### Before Asking a Question
-> Please follow the instructions on the #Guidelines channel, specifically:
+Please follow the instructions on the #Guidelines channel, specifically:
 
 ```
 • Is it answered on https://comma.ai/faq ?
@@ -176,22 +176,22 @@ comma.ai is a very open company.  Their developers spend a lot of time on the Di
 ```
 
 ### How do I search on discord?
-> Basic word searching is simple, but you may have better luck if you use search modifiers:
+Basic word searching is simple, but you may have better luck if you use search modifiers:
 
 ![image](https://user-images.githubusercontent.com/3046315/88340440-afb03700-ccf0-11ea-8572-0fa203cf927d.png)
 
-> So if you have a question about a Toyota Camry you should search in the #Toyota-Lexus channel such as: `in:#toyota-lexus <search term>`
+So if you have a question about a Toyota Camry you should search in the #toyota-lexus channel such as: `in:#toyota-lexus <search term>`
 
 ### How do I read discord channel pins?
-> On the web app, it is as simple as clicking on the pin icon in the top right of the channel:
+On the web app, it is as simple as clicking on the pin icon in the top right of the channel:
 
 ![image](https://user-images.githubusercontent.com/3046315/88341372-55b07100-ccf2-11ea-8dbd-446492805946.png)
 
-> On the mobile app pins can be found by dragging from the right edge of the screen to the left.
+On the mobile app pins can be found by dragging from the right edge of the screen to the left.
 
 ### How do I read the channel description?
-> On the desktop/web app, the channel description is located at the top of the page.  If the description is truncated, you can click on it to read the entire contents:
+On the desktop/web app, the channel description is located at the top of the page.  If the description is truncated, you can click on it to read the entire contents:
 
 ![image](https://user-images.githubusercontent.com/3046315/88342237-e63b8100-ccf3-11ea-823a-660dfd1e3b99.png)
 
-> On the mobile app the channel description can be found by dragging from the right edge of the screen to the left.
+On the mobile app the channel description can be found by dragging from the right edge of the screen to the left.

@@ -106,7 +106,7 @@ Step by step guide for accessing video files [here](../wiki/Video-Files).
 
 > You can install a custom fork using the comma installer URL (`https://installer.comma.ai/<user>/<branch>`). For example, to install the `master-ci` branch you should enter `https://installer.comma.ai/commaai/master-ci`. See [How to change to a specific release?](#how-to-change-to-a-specific-release)
 
-> You can also factory reset the device by tapping and holding on the comma logo while the device boots.
+> You can also factory reset the device by tapping and holding on the comma logo while the device boots. After that, the factory reset screen will come up.
 
 > If the device is in a bad state and you cannot factory reset it normally, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
 

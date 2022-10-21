@@ -24,7 +24,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Toyota / Lexus](../wiki/Toyota-Lexus)
 * [Volkswagen](../wiki/Volkswagen)
 
-### Dashcam Mode Only / Community Supported
+### Dashcam Mode Only
 * [Tesla](../wiki/Tesla)
 * [Ford](../wiki/Ford)
 

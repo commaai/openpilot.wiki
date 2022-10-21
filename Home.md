@@ -25,7 +25,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Volkswagen](../wiki/Volkswagen)
 
 ### Dashcam Mode Only
-* [Tesla](../wiki/Tesla)
 * [Ford](../wiki/Ford)
+* [Tesla](../wiki/Tesla)
 
 # [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)

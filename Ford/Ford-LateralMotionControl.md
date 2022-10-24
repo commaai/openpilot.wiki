@@ -15,7 +15,7 @@ BO_ 979 LateralMotionControl: 8 IPMA_ADAS
 
 The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
 
-[jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679
+[jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
 > The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset
 > from the center of that path, a curvature and curvature rate, and how aggressive it should be
 > about following it. The implication is that your IPMA sees a path it wants to drive, describes

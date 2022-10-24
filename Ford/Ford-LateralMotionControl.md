@@ -1,5 +1,3 @@
-# LateralMotionControl
-
 [◄ Ford](https://github.com/commaai/openpilot/wiki/Ford)
 
 ```

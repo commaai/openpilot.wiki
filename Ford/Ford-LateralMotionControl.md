@@ -1,5 +1,62 @@
 [◄ Ford](https://github.com/commaai/openpilot/wiki/Ford)
 
+# Notes
+
+The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
+
+> [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
+>
+> The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset
+> from the center of that path, a curvature and curvature rate, and how aggressive it should be
+> about following it. The implication is that your IPMA sees a path it wants to drive, describes
+> that path to the the PSCM, and otherwise says "pls just handle it kthxbai".
+
+The power steering module (PSCM) presumably combines this information with other data (speed, yaw
+rate) to determine the correct steering angle.
+
+I did experiments sending `curvature` alone (see
+[this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
+memory this worked okay on the highway, I don't have any logs for this though since it was from
+early this year. I think the problem with using only the curvature signal is that the signal range
+is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.
+
+I also tried sending `curvature` and `path offset` and previously opened a
+[PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to
+take information from the model and lateral plan wasn't the right way to do it - we need to
+calculate the signals from the `desired_curvature` instead.
+
+I've also experimented with using the `path angle` signal, and this is what the users on my fork are
+driving on now. We can send values from -0.5 to 0.5 radians and the steering angle seems to be
+proportional to this, but looking at the logs there is a weird ratio (x2.75) between the command
+that we send and the actual steering angle.
+
+command: 0.5 radians => steering angle: 1.4 radians (80 degrees)
+
+However, when testing with a joystick in a car park I found that by slowly ramping up the command I
+could get the wheel to steer beyond 180 degrees, so there is something weird going on. I don't think
+it is only related to speed because I checked and the ratio in the logs is the same at 30mph as
+70mph. My script for calculating this could be wrong, but I am using the 2.75 ratio on my fork and
+users complained when I decreased the ratio for 30mph that it was steering too much. It might be
+that we have to be smart about how quickly the command signal is ramped up.
+
+I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
+steering I have no idea how the steering angle is calculated from this (the precision and ramp type
+signals probably control this).
+
+## Useful links
+
+- Analysis of stock route by jyoung8607: https://github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
+  - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
+    would work fine for the highway, it won't be able to negotiate real turns.
+
+## Routes
+
+- Ford Explorer 2021 King Ranch (the car we rented)
+  - `62241b0c7fea4589|2022-08-30--13-28-11` stock
+  - `62241b0c7fea4589|2022-09-01--15-32-49` [ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch
+- Ford Escape 2020 - [ford-devel](https://github.com/commaai/openpilot/blob/9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b/selfdrive/car/ford/carcontroller.py#L89) branch
+  - `26b2cace68e36212|2022-10-21--23-53-26`
+
 # DBC
 
 ```
@@ -57,60 +114,3 @@ VAL_ 982 HandsOffCnfm_B_Rq 1 "Active" 0 "Inactive";
 VAL_ 982 LatCtlRampType_D_Rq 3 "Immediately" 2 "Fast" 1 "Medium" 0 "Slow";
 VAL_ 982 LatCtlPrecision_D_Rq 3 "NotUsed2" 2 "NotUsed1" 1 "Precise" 0 "Comfortable";
 ```
-
-# Notes
-
-The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
-
-> [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
->
-> The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset
-> from the center of that path, a curvature and curvature rate, and how aggressive it should be
-> about following it. The implication is that your IPMA sees a path it wants to drive, describes
-> that path to the the PSCM, and otherwise says "pls just handle it kthxbai".
-
-The power steering module (PSCM) presumably combines this information with other data (speed, yaw
-rate) to determine the correct steering angle.
-
-I did experiments sending `curvature` alone (see
-[this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
-memory this worked okay on the highway, I don't have any logs for this though since it was from
-early this year. I think the problem with using only the curvature signal is that the signal range
-is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.
-
-I also tried sending `curvature` and `path offset` and previously opened a
-[PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to
-take information from the model and lateral plan wasn't the right way to do it - we need to
-calculate the signals from the `desired_curvature` instead.
-
-I've also experimented with using the `path angle` signal, and this is what the users on my fork are
-driving on now. We can send values from -0.5 to 0.5 radians and the steering angle seems to be
-proportional to this, but looking at the logs there is a weird ratio (x2.75) between the command
-that we send and the actual steering angle.
-
-command: 0.5 radians => steering angle: 1.4 radians (80 degrees)
-
-However, when testing with a joystick in a car park I found that by slowly ramping up the command I
-could get the wheel to steer beyond 180 degrees, so there is something weird going on. I don't think
-it is only related to speed because I checked and the ratio in the logs is the same at 30mph as
-70mph. My script for calculating this could be wrong, but I am using the 2.75 ratio on my fork and
-users complained when I decreased the ratio for 30mph that it was steering too much. It might be
-that we have to be smart about how quickly the command signal is ramped up.
-
-I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
-steering I have no idea how the steering angle is calculated from this (the precision and ramp type
-signals probably control this).
-
-## Useful links
-
-- Analysis of stock route by jyoung8607: https://github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
-  - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
-    would work fine for the highway, it won't be able to negotiate real turns.
-
-## Routes
-
-- Ford Explorer 2021 King Ranch (the car we rented)
-  - `62241b0c7fea4589|2022-08-30--13-28-11` stock
-  - `62241b0c7fea4589|2022-09-01--15-32-49` [ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch
-- Ford Escape 2020 - [ford-devel](https://github.com/commaai/openpilot/blob/9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b/selfdrive/car/ford/carcontroller.py#L89) branch
-  - `26b2cace68e36212|2022-10-21--23-53-26`

@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-[► LateralMotionControl](https://github.com/commaai/openpilot/wiki/Ford/LateralMotionControl)
+[► LateralMotionControl](https://github.com/commaai/openpilot/wiki/Ford-LateralMotionControl)
 
 # Overview
 

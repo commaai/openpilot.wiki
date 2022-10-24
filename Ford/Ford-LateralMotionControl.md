@@ -54,8 +54,10 @@ signals probably control this).
 - Ford Explorer 2021 King Ranch (the car we rented)
   - `62241b0c7fea4589|2022-08-30--13-28-11` stock
   - `62241b0c7fea4589|2022-09-01--15-32-49` [ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch
-- Ford Escape 2020 - [ford-devel](https://github.com/commaai/openpilot/blob/9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b/selfdrive/car/ford/carcontroller.py#L89) branch
-  - `26b2cace68e36212|2022-10-21--23-53-26`
+- Ford Explorer 2020
+  - `59a107f5793d9cc0|2022-10-08--16-03-20` (openpilot)
+- Ford Escape 2020
+  - `26b2cace68e36212|2022-10-21--23-53-26` (openpilot)
 
 # DBC
 

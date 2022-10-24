@@ -52,14 +52,15 @@ If you have a Ford which you think may be compatible, and you're interested in h
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
 [full-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-full.svg
 
-|Make|Model|Supported Package|ACC|No ACC accel below|No ALC below|Steering Torque|Resume from stop|Harness|
-|---|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
-|Ford|Escape 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|?|![full-star]|Ford Q3|
-|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Stock|0 mph|0 mph|?|![full-star]|Ford Q3|
-|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Stock|0 mph|0 mph|?|![full-star]|Ford Q4|
-|Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|?|![full-star]|Ford Q3|
-|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Stock|0 mph|0 mph|?|![full-star]|Ford Q3|
-|Ford|Maverick 2022|LARIAT Luxury Package|Stock|0 mph|0 mph|?|![full-star]|Ford Q3|
+|Make|Model|Required Package|Harness|Current Port State|
+|---|---|---|:---:|:---:|
+|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|Port in progress|
+|Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
+|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
+|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|**Ford Q4**|Requires CAN-FD changes|
+|Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Waiting for steering fixes|
+|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|See Escape|
+|Ford|Maverick 2022|LARIAT Luxury Package|Ford Q3|Waiting for steering fixes|
 
 ## Looking for testers
 
@@ -67,7 +68,6 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 
 |Make|Model|Supported Package|Harness|
 |---|---|---|:---:|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3|
 |Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|

@@ -57,7 +57,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|Port in progress|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
-|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|**Ford Q4**|Requires CAN-FD changes|
+|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Requires CAN-FD changes|
 |Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Waiting for steering fixes|
 |Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|See Escape|
 |Ford|Maverick 2022|LARIAT Luxury Package|Ford Q3|Waiting for steering fixes|

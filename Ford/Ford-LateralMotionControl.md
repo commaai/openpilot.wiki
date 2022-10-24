@@ -72,10 +72,11 @@ The Ford "Lane Centering" feature uses the `LateralMotionControl` message to con
 The power steering module (PSCM) presumably combines this information with other data (speed, yaw
 rate) to determine the correct steering angle.
 
-I did experiments sending `curvature` alone and from memory this worked okay on the highway, I don't
-have any logs for this though since it was from early this year. I think the problem with using only
-the curvature signal is that the signal range is small (-0.02 to 0.02 m^-1) so in theory it could
-only navigate curves with a radius > 50 metres.
+I did experiments sending `curvature` alone (see
+[this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
+memory this worked okay on the highway, I don't have any logs for this though since it was from
+early this year. I think the problem with using only the curvature signal is that the signal range
+is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.
 
 I also tried sending `curvature` and `path offset` and previously opened a
 [PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to
@@ -99,3 +100,17 @@ that we have to be smart about how quickly the command signal is ramped up.
 I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
 steering I have no idea how the steering angle is calculated from this (the precision and ramp type
 signals probably control this).
+
+## Useful links
+
+- Analysis of stock route by jyoung8607: https://github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
+  - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
+    would work fine for the highway, it won't be able to negotiate real turns.
+
+## Routes
+
+- Ford Explorer 2021 King Ranch (the car we rented)
+  - `62241b0c7fea4589|2022-08-30--13-28-11` stock
+  - `62241b0c7fea4589|2022-09-01--15-32-49` [ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch
+- Ford Escape 2020 - [ford-devel](https://github.com/commaai/openpilot/blob/9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b/selfdrive/car/ford/carcontroller.py#L89) branch
+  - `26b2cace68e36212|2022-10-21--23-53-26`

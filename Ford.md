@@ -2,6 +2,8 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
+[► LateralMotionControl](https://github.com/commaai/openpilot/wiki/Ford/LateralMotionControl)
+
 # Overview
 
 Work is underway to provide official support for Ford/Lincoln vehicles in openpilot. Support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].

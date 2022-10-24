@@ -1,0 +1,55 @@
+# LateralMotionControl
+
+[◄ Ford](https://github.com/commaai/openpilot/wiki/Ford)
+
+```
+BO_ 979 LateralMotionControl: 8 IPMA_ADAS
+ SG_ LatCtlRng_L_Max : 63|6@0+ (2,0) [0|126] "meter"  PSCM
+ SG_ HandsOffCnfm_B_Rq : 51|1@0+ (1,0) [0|1] "SED"  PSCM
+ SG_ LatCtl_D_Rq : 36|3@0+ (1,0) [0|7] "SED"  PSCM
+ SG_ LatCtlRampType_D_Rq : 53|2@0+ (1,0) [0|3] "SED"  PSCM
+ SG_ LatCtlPrecision_D_Rq : 33|2@0+ (1,0) [0|3] "SED"  PSCM
+ SG_ LatCtlPathOffst_L_Actl : 47|10@0+ (0.01,-5.12) [-5.12|5.11] "meter"  PSCM
+ SG_ LatCtlPath_An_Actl : 31|11@0+ (0.0005,-0.5) [-0.5|0.5235] "radians"  PSCM
+ SG_ LatCtlCurv_NoRate_Actl : 12|13@0+ (2.5E-007,-0.001024) [-0.001024|0.00102375] "1/meter"  PSCM
+ SG_ LatCtlCurv_No_Actl : 7|11@0+ (2E-005,-0.02) [-0.02|0.02094] "1/meter"  PSCM
+```
+
+The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
+
+[jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679
+> The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset
+> from the center of that path, a curvature and curvature rate, and how aggressive it should be
+> about following it. The implication is that your IPMA sees a path it wants to drive, describes
+> that path to the the PSCM, and otherwise says "pls just handle it kthxbai".
+
+The power steering module (PSCM) presumably combines this information with other data (speed, yaw
+rate) to determine the correct steering angle.
+
+I did experiments sending `curvature` alone and from memory this worked okay on the highway, I don't
+have any logs for this though since it was from early this year. I think the problem with using only
+the curvature signal is that the signal range is small (-0.02 to 0.02 m^-1) so in theory it could
+only navigate curves with a radius > 50 metres.
+
+I also tried sending `curvature` and `path offset` and previously opened a
+[PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to
+take information from the model and lateral plan wasn't the right way to do it - we need to
+calculate the signals from the `desired_curvature` instead.
+
+I've also experimented with using the `path angle` signal, and this is what the users on my fork are
+driving on now. We can send values from -0.5 to 0.5 radians and the steering angle seems to be
+proportional to this, but looking at the logs there is a weird ratio (x2.75) between the command
+that we send and the actual steering angle.
+
+command: 0.5 radians => steering angle: 1.4 radians (80 degrees)
+
+However, when testing with a joystick in a car park I found that by slowly ramping up the command I
+could get the wheel to steer beyond 180 degrees, so there is something weird going on. I don't think
+it is only related to speed because I checked and the ratio in the logs is the same at 30mph as
+70mph. My script for calculating this could be wrong, but I am using the 2.75 ratio on my fork and
+users complained when I decreased the ratio for 30mph that it was steering too much. It might be
+that we have to be smart about how quickly the command signal is ramped up.
+
+I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
+steering I have no idea how the steering angle is calculated from this (the precision and ramp type
+signals probably control this).

@@ -67,9 +67,9 @@ it is only related to speed because I checked and the ratio in the logs is the s
 users complained when I decreased the ratio for 30mph that it was steering too much. It might be
 that we have to be smart about how quickly the command signal is ramped up.
 
-Also, the EPS can sometimes freeze up when the signal is ramped up too quickly. I don't know if this
-a limit on the signal, or something to do with the output torque. There is no signal for the EPS
-motor torque. [Example here.](https://github.com/commaai/openpilot/pull/25713#issuecomment-1244459336)
+Also, the EPS can sometimes [freeze up](https://github.com/commaai/openpilot/pull/25713#issuecomment-1244459336)
+when the signal is ramped up too quickly. I don't know if this a limit on the signal, or something
+to do with the output torque. There is no signal for the EPS motor torque.
 
 ## Hugging / Roll Compensation
 

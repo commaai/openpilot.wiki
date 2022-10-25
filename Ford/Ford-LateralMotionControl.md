@@ -6,7 +6,7 @@ The Ford "Lane Centering" feature uses the `LateralMotionControl` message to con
 
 The Lane Centering feature is not the same as Lane Keep Assist, which had the 10 second "lockout".
 The Lane Keep Assist command is still present on almost all Ford vehicles and is now branded as
-Co-Pilot 360. Lane Centering is usually packaged with Co-Pilot 360 Assist 2.0.
+Co-Pilot 360. Lane Centering is usually packaged with Co-Pilot 360 Assist+ or Assist 2.0.
 
 ```python
 values = {

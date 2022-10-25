@@ -52,12 +52,10 @@ signals probably control this).
 # Routes
 
 ## Explorer 2021
-The car we rented
-
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
-|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
 |`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](https://connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
+|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
 
 ## Explorer 2020
 |Route|connect Link|LKAS|Notes|
@@ -78,14 +76,14 @@ The car we rented
 ## Focus 2019
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
-|`86d00e12925f4df7\|2022-06-18--11-45-12`||[b8c9893](https://github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)||
-|`86d00e12925f4df7\|2022-07-19--15-02-16`||[42e9333](https://github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)||
-|`86d00e12925f4df7\|2022-07-28--16-19-12`||[41c7334](https://github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)||
-|`86d00e12925f4df7\|2022-08-01--20-02-49`||[65fcfa7](https://github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)||
-|`86d00e12925f4df7\|2022-08-05--15-28-15`||[ba0afe7](https://github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58)||
-|`86d00e12925f4df7\|2022-08-12--17-12-18`||[c93d846](https://github.com/commaai/openpilot/commit/c93d8467cf9fea6f628cacfa7ccd99e3439f65b0)||
-|`86d00e12925f4df7\|2022-08-15--11-33-15`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
-|`86d00e12925f4df7\|2022-08-15--16-12-59`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
+|`86d00e12925f4df7\|2022-08-15--16-12-59`|[connect](https://connect.comma.ai/86d00e12925f4df7/1660576380247/1660578790068)|[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
+|`86d00e12925f4df7\|2022-08-15--11-33-15`|[connect](https://connect.comma.ai/86d00e12925f4df7/1660559595250/1660562204125)|[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
+|`86d00e12925f4df7\|2022-08-12--17-12-18`|[connect](https://connect.comma.ai/86d00e12925f4df7/1660320735004/1660323769448)|[c93d846](https://github.com/commaai/openpilot/commit/c93d8467cf9fea6f628cacfa7ccd99e3439f65b0)||
+|`86d00e12925f4df7\|2022-08-05--15-28-15`|[connect](https://connect.comma.ai/86d00e12925f4df7/1659709696110/1659712143197)|[ba0afe7](https://github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58)||
+|`86d00e12925f4df7\|2022-08-01--20-02-49`|[connect](https://connect.comma.ai/86d00e12925f4df7/1659380569445/1659383207658)|[65fcfa7](https://github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)||
+|`86d00e12925f4df7\|2022-07-28--16-19-12`|[connect](https://connect.comma.ai/86d00e12925f4df7/1659021552439/1659024117737)|[41c7334](https://github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)||
+|`86d00e12925f4df7\|2022-07-19--15-02-16`|[connect](https://connect.comma.ai/86d00e12925f4df7/1658239336498/1658240497990)|[42e9333](https://github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)||
+|`86d00e12925f4df7\|2022-06-18--11-45-12`|[connect](https://connect.comma.ai/86d00e12925f4df7/1655549112080/1655554981672)|[b8c9893](https://github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)||
 
 # DBC
 

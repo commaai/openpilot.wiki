@@ -4,6 +4,18 @@
 
 The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
 
+```python
+values = {
+  "LatCtl_D_Rq": lca_rq,                      # Mode: 0=NoLateralControl, 1=ContinuousPathFollowing, 2=InterventionLeft, 3=InterventionRight [0|7]
+  "LatCtlRampType_D_Rq": ramp_type,           # Ramp type: 0=Slow, 1=Medium, 2=Fast, 3=Immediate [0|3]
+  "LatCtlPrecision_D_Rq": precision,          # Precision: 0=Comfortable, 1=Precise [0|3]
+  "LatCtlPathOffst_L_Actl": path_offset,      # Path offset [-5.12|5.11] meter
+  "LatCtlPath_An_Actl": path_angle,           # Path angle [-0.5|0.5235] radians
+  "LatCtlCurv_No_Actl": curvature,            # Curvature [-0.02|0.02094] 1/meter
+  "LatCtlCurv_NoRate_Actl": curvature_rate,   # Curvature rate [-0.001024|0.00102375] 1/meter^2
+}
+```
+
 > [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
 >
 > The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset

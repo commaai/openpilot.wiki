@@ -90,6 +90,9 @@ the last car.
 
 # Routes
 
+The stock camera always sends the lane centering command, even when the system isn't engaged, except
+the active bit is set low.
+
 ### Explorer
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|

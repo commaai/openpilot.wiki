@@ -2,8 +2,6 @@
 
 # Notes
 
-## The command
-
 The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
 
 > [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)

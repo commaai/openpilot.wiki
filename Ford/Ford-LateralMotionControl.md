@@ -122,6 +122,8 @@ the last car.
 
 # DBC
 
+[`ford_licoln_base_pt.dbc`](https://github.com/commaai/opendbc/blob/master/ford_lincoln_base_pt.dbc)
+
 ```
 # Lane Keep Assist message
 BO_ 970 Lane_Assist_Data1: 8 IPMA_ADAS

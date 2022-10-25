@@ -72,14 +72,14 @@ The car we rented
 ## Focus 2019
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
-|Focus 2019|`86d00e12925f4df7\|2022-06-18--11-45-12`||[b8c9893](https://github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)||
-|Focus 2019|`86d00e12925f4df7\|2022-07-19--15-02-16`||[42e9333](https://github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)||
-|Focus 2019|`86d00e12925f4df7\|2022-07-28--16-19-12`||[41c7334](https://github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)||
-|Focus 2019|`86d00e12925f4df7\|2022-08-01--20-02-49`||[65fcfa7](https://github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)||
-|Focus 2019|`86d00e12925f4df7\|2022-08-05--15-28-15`||[ba0afe7](https://github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58)||
-|Focus 2019|`86d00e12925f4df7\|2022-08-12--17-12-18`||[c93d846](https://github.com/commaai/openpilot/commit/c93d8467cf9fea6f628cacfa7ccd99e3439f65b0)||
-|Focus 2019|`86d00e12925f4df7\|2022-08-15--11-33-15`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
-|Focus 2019|`86d00e12925f4df7\|2022-08-15--16-12-59`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
+|`86d00e12925f4df7\|2022-06-18--11-45-12`||[b8c9893](https://github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)||
+|`86d00e12925f4df7\|2022-07-19--15-02-16`||[42e9333](https://github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)||
+|`86d00e12925f4df7\|2022-07-28--16-19-12`||[41c7334](https://github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)||
+|`86d00e12925f4df7\|2022-08-01--20-02-49`||[65fcfa7](https://github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)||
+|`86d00e12925f4df7\|2022-08-05--15-28-15`||[ba0afe7](https://github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58)||
+|`86d00e12925f4df7\|2022-08-12--17-12-18`||[c93d846](https://github.com/commaai/openpilot/commit/c93d8467cf9fea6f628cacfa7ccd99e3439f65b0)||
+|`86d00e12925f4df7\|2022-08-15--11-33-15`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
+|`86d00e12925f4df7\|2022-08-15--16-12-59`||[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)||
 
 # DBC
 

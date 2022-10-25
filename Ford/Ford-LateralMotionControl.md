@@ -86,30 +86,22 @@ the last car.
 
 # Routes
 
-### Explorer 2021
-|Route|connect|code|Notes|
-|:---|:---|:---|:---|
-|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](https://connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
-|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
-
-### Explorer 2020
+### Explorer
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`59a107f5793d9cc0\|2022-10-23--12-33-09`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1666542787673/1666543405634)|ford-devel|
 |`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](https://github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch|trying breakpoints for path angle ratio, did not get good feedback|
+|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](https://connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
+|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
 
-### Escape 2021
+### Escape
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`f8eaaccd2a90aef8\|2022-10-24--19-24-24--0`|[connect](https://connect.comma.ai/f8eaaccd2a90aef8/1666653864702/1666655401026)|stock||
 |`f8eaaccd2a90aef8\|2022-10-22--13-39-26--0`|[connect](https://connect.comma.ai/f8eaaccd2a90aef8/1666460366290/1666463304052)|[ford-devel](https://github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
-
-### Escape 2020
-|Route|connect|code|Notes|
-|:---|:---|:---|:---|
 |`26b2cace68e36212\|2022-10-21--23-53-26`|[connect](https://connect.comma.ai/26b2cace68e36212/1666410807139/1666412307020)|[ford-devel](https://github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
 
-### Focus 2019
+### Focus
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`86d00e12925f4df7\|2022-08-15--16-12-59`|[connect](https://connect.comma.ai/86d00e12925f4df7/1660576380247/1660578790068)|[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.1 / self.VM.sR```|

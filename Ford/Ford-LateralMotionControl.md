@@ -30,7 +30,7 @@ driving on now. We can send values from -0.5 to 0.5 radians and the steering ang
 proportional to this, but looking at the logs there is a weird ratio (x2.75) between the command
 that we send and the actual steering angle.
 
-command: 0.5 radians => steering angle: 1.4 radians (80 degrees)
+command: 0.5 radians => steering angle: 80 degrees
 
 However, when testing with a joystick in a car park I found that by slowly ramping up the command I
 could get the wheel to steer beyond 180 degrees, so there is something weird going on. I don't think
@@ -38,6 +38,8 @@ it is only related to speed because I checked and the ratio in the logs is the s
 70mph. My script for calculating this could be wrong, but I am using the 2.75 ratio on my fork and
 users complained when I decreased the ratio for 30mph that it was steering too much. It might be
 that we have to be smart about how quickly the command signal is ramped up.
+
+Also, the EPS can sometimes freeze up when the signal is ramped up too quickly. I don't know if this a limit on the signal, or something to do with the output torque. There is no signal for the EPS motor torque.
 
 I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
 steering I have no idea how the steering angle is calculated from this (the precision and ramp type

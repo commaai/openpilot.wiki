@@ -2,6 +2,8 @@
 
 # Notes
 
+## The command
+
 The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
 
 > [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
@@ -14,6 +16,8 @@ The Ford "Lane Centering" feature uses the `LateralMotionControl` message to con
 The power steering module (PSCM) presumably combines this information with other data (speed, yaw
 rate) to determine the correct steering angle.
 
+## Experiments
+
 I did experiments sending `curvature` alone (see
 [this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
 memory this worked okay on the highway, I don't have any logs for this though since it was from
@@ -24,6 +28,12 @@ I also tried sending `curvature` and `path offset` and previously opened a
 [PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to
 take information from the model and lateral plan wasn't the right way to do it - we need to
 calculate the signals from the `desired_curvature` instead.
+
+I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
+steering I have no idea how the steering angle is calculated from this (the precision and ramp type
+signals probably control this).
+
+### Path angle
 
 I've also experimented with using the `path angle` signal, and this is what the users on my fork are
 driving on now. We can send values from -0.5 to 0.5 radians and the steering angle seems to be
@@ -40,10 +50,6 @@ users complained when I decreased the ratio for 30mph that it was steering too m
 that we have to be smart about how quickly the command signal is ramped up.
 
 Also, the EPS can sometimes freeze up when the signal is ramped up too quickly. I don't know if this a limit on the signal, or something to do with the output torque. There is no signal for the EPS motor torque.
-
-I haven't experimented with the `path offset` signal yet, and although I know that this does actuate
-steering I have no idea how the steering angle is calculated from this (the precision and ramp type
-signals probably control this).
 
 ## Useful links
 

@@ -62,7 +62,7 @@ The car we rented
 ## Explorer 2020
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
-|`59a107f5793d9cc0\|2022-10-08--16-03-20`|||
+|`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](https://github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch||
 
 ## Escape 2021
 |Route|connect Link|LKAS|Notes|
@@ -73,7 +73,7 @@ The car we rented
 ## Escape 2020
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
-|`26b2cace68e36212\|2022-10-21--23-53-26`|||
+|`26b2cace68e36212\|2022-10-21--23-53-26`|[connect](https://connect.comma.ai/26b2cace68e36212/1666410807139/1666412307020)|[ford-devel](https://github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch||
 
 ## Focus 2019
 |Route|connect Link|LKAS|Notes|

@@ -35,6 +35,7 @@ It is recommended that you fully watch an installation video before undertaking 
 | Video           | Car           | Creator        |
 |:-------------:|:-------------:|:----------------:|
 | [![](https://img.youtube.com/vi/zmuWNfJ-wDQ/mqdefault.jpg)](http://www.youtube.com/watch?v=zmuWNfJ-wDQ) | Toyota Corolla 2020 | Logan LeGrand |
+| [![](https://www.youtube.com/watch?v=Pel4LKiNiY0) | GMC Sierra/Chevy Silverado 1500 2020 | Morris Lee |
 
 # Installation Instructions
 

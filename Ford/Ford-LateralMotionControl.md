@@ -40,6 +40,10 @@ that we send and the actual steering angle.
 
 command: 0.5 radians => steering angle: 80 degrees
 
+```
+path_angle = math.radians(actuators.steeringAngleDeg) / CarControllerParams.LKAS_RATIO  # 2.75
+```
+
 However, when testing with a joystick in a car park I found that by slowly ramping up the command I
 could get the wheel to steer beyond 180 degrees, so there is something weird going on. I don't think
 it is only related to speed because I checked and the ratio in the logs is the same at 30mph as

@@ -82,7 +82,7 @@ the last car.
 
 - Analysis of stock route by jyoung8607: https://github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
   - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
-    would work fine for the highway, it won't be able to negotiate real turns.
+    would work fine for the highway, I don't think it would be able to handle turns
 
 # Routes
 

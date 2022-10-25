@@ -4,6 +4,10 @@
 
 The Ford "Lane Centering" feature uses the `LateralMotionControl` message to control steering.
 
+The Lane Centering feature is not the same as Lane Keep Assist, which had the 10 second "lockout".
+The Lane Keep Assist command is still present on almost all Ford vehicles and is now branded as
+Co-Pilot 360.
+
 ```python
 values = {
   "LatCtl_D_Rq": lca_rq,                      # Mode: 0=NoLateralControl, 1=ContinuousPathFollowing, 2=InterventionLeft, 3=InterventionRight [0|7]

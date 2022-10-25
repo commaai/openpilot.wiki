@@ -70,6 +70,7 @@ Also, the EPS can sometimes freeze up when the signal is ramped up too quickly. 
 ## Explorer 2020
 |Route|connect Link|LKAS|Notes|
 |:---|:---|:---|:---|
+|`59a107f5793d9cc0\|2022-10-23--12-33-09`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1666542787673/1666543405634)|ford-devel|
 |`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](https://github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch|trying breakpoints for path angle ratio, did not get good feedback|
 
 ## Escape 2021

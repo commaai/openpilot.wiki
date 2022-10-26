@@ -35,8 +35,9 @@ rate) to determine the correct steering angle.
 I did experiments sending `curvature` alone (see
 [this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
 memory this worked okay on the highway, I don't have any logs for this though since it was from
-early this year. I think the problem with using only the curvature signal is that the signal range
-is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.
+early this year. ~~I think the problem with using only the curvature signal is that the signal range
+is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.~~
+EDIT: I think this assumption was wrong. It seems to perform well on highway curves.
 
 I also tried sending `curvature` and `path offset` and previously opened a
 [PR](https://github.com/commaai/openpilot/pull/24839), but it was clear that the way I set it up to

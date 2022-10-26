@@ -94,7 +94,7 @@ This connector has unique notches on the top corners and is symmetrical.
 This harness is currently only used for the Kia EV6 (HDA2 only)
 
 ---
-![Hyundai Q](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)
+![Hyundai Q](https://user-images.githubusercontent.com/31773928/197909179-b9db852a-58eb-4698-9288-5c61a0e85dd9.png)
 
 
 This harness is currently only used for the Hyundai IONIQ 5

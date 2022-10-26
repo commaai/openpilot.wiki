@@ -93,6 +93,12 @@ the last car.
 The stock camera always sends the lane centering command, even when the system isn't engaged, except
 the active bit is set low.
 
+### Bronco Sport
+|Route|connect|code|Notes|
+|:---|:---|:---|:---|
+|`62241b0c7fea4589\|2022-10-25--15-00-46`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666737263079/1666737815106)|stock ACC and LCA|car we rented - did not perform very well|
+|`62241b0c7fea4589\|2022-10-25--11-50-48`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666723848566/1666724698212)|NO ADAS|car we rented|
+
 ### Explorer
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|

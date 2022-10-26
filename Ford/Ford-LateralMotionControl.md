@@ -94,18 +94,29 @@ The stock camera always sends the lane centering command, even when the system i
 the active bit is set low.
 
 ### Bronco Sport
+car we rented
+
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
-|`62241b0c7fea4589\|2022-10-25--15-00-46`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666737263079/1666737815106)|stock ACC and LCA|car we rented - did not perform very well|
+|`62241b0c7fea4589\|2022-10-25--21-39-41`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666759181854/1666760106282)|openpilot using LCA curvature signal|felt pretty good, have not reviewed data yet|
+|`62241b0c7fea4589\|2022-10-25--15-00-46`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666737263079/1666737815106)|stock ACC and LCA|did not perform very well|
 |`62241b0c7fea4589\|2022-10-25--11-50-48`|[connect](https://connect.comma.ai/62241b0c7fea4589/1666723848566/1666724698212)|NO ADAS|car we rented|
 
 ### Explorer
+the car we rented
+
+|Route|connect|code|Notes|
+|:---|:---|:---|:---|(https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
+|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
+
+### Explorer
+other explorers
+
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`59a107f5793d9cc0\|2022-10-23--12-33-09`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1666542787673/1666543405634)|ford-devel|
 |`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](https://connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](https://github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch|trying breakpoints for path angle ratio, did not get good feedback|
-|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](https://connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
-|`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](https://connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
+|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](https://connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon]
 
 ### Escape
 |Route|connect|code|Notes|

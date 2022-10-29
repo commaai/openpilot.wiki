@@ -54,7 +54,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 
 |Make|Model|Required Package|Harness|Current Port State|
 |---|---|---|:---:|:---:|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|Port in progress|
+|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
 |Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Requires CAN-FD changes|

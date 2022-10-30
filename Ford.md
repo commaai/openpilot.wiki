@@ -124,14 +124,13 @@ graph TD
 
 Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles. Further investigation would require testing with the vehicle, or compatible package may be introduced in later model years. If the vehicle has a compatible PSCM, it may be possible to enable the LCA/TJA commands, but this can't be determined without attempting it.
 
-- Ford Bronco 2021
-- Ford Ecosport 2022
-- Ford Expedition 2021
-- Ford F-250/F-350/F-450 2022
-- Ford Fiesta 2019
-- Ford Fusion 2020
-- Ford Mustang 2021
-- Ford Ranger 2021
+- Ford Bronco
+- Ford Ecosport
+- Ford F-250/F-350/F-450
+- Ford Fiesta/Puma
+- Ford Fusion/Mondeo/Taurus
+- Ford Mustang
+- Ford Ranger
 - Ford Transit
 
 If you're up for a challenge and have some technical knowledge, you might be able to find a way to support one of these vehicles! Improve your chances by buying a vehicle with adaptive cruise control and by getting access to some diagnostic software such as Forscan. Alternatively, you could attempt to reverse engineer some module firmware if you have knowledge in that area. Perhaps you can find a way to bypass the [LKA Lockout](#lane-keep-assist-lka).

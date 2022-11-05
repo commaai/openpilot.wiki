@@ -2,8 +2,8 @@ There are a few methods for accessing video files.
 
 Files remain on the comma device until they are uploaded or automatically deleted.
 Use the following links to gain an understanding of what video segment(s) are needed:
-* [comma connect](//connect.comma.ai)
-* [comma useradmin](//useradmin.comma.ai)   (for preserving segments)
+* [comma connect](https://connect.comma.ai)
+* [comma useradmin](https://useradmin.comma.ai)   (for preserving segments)
 Use the Download Camera Segment and/or Copy Current Segment buttons to identify the segment timestamp info.
 The timestamp is copied to your clipboard as text.
 
@@ -17,8 +17,8 @@ Direct Download
 Requires a Github account, making encryption keys, enabled SSH on the device, and installing a SFTP client on your computer
 
 Software SFTP Clients:
-* [Filezilla](//filezilla-project.org/)
-* [WinSCP](//sourceforge.net/projects/winscp/)
+* [Filezilla](https://filezilla-project.org/)
+* [WinSCP](https://sourceforge.net/projects/winscp/)
 
 
 ##### comma three
@@ -43,7 +43,7 @@ The output.hevc file can be uploaded to YouTube straight away for processing, or
 ### SSH
 Requires a Github account, making encryption keys and enabled SSH on the device.
 
-To connect to your comma two with SSH please see [SSH](//github.com/commaai/openpilot/wiki/SSH).
+To connect to your comma two with SSH please see [SSH](https://github.com/commaai/openpilot/wiki/SSH).
 
 To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
 #### comma three
@@ -75,7 +75,7 @@ To fix the playback speed and put it in a usable container without re-encoding:
 
 #### Making the HEVC more consumable in other applications that support HEVC mp4s.
 
-1. [download ffmpeg](//ffmpeg.org/download.html)
+1. [download ffmpeg](https://ffmpeg.org/download.html)
 
 2. Run ffmpeg against the video file
 
@@ -87,5 +87,5 @@ To fix the playback speed and put it in a usable container without re-encoding:
 
 It's a bit hardware intensive, but a tool like this can use comma/OP's internal route replay tools inside a Docker container to render and record short clips for posting. If you don't have a setup that can run it, you can run the tool for cheap on DigitalOcean for ~10 cents for a 30 second clip.
 
-//github.com/nelsonjchen/op-replay-clipper/
+https://github.com/nelsonjchen/op-replay-clipper/
 

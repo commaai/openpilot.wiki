@@ -1,6 +1,6 @@
-![Mazda](//user-images.githubusercontent.com/37757984/82703104-287b1000-9c28-11ea-989e-6d9e691dd60f.png)
+![Mazda](https://user-images.githubusercontent.com/37757984/82703104-287b1000-9c28-11ea-989e-6d9e691dd60f.png)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
 # Overview
 
@@ -9,7 +9,7 @@
 The Mazda community is strong, and most Mazda models are community supported with limitations. Out of the box, only CX-5 2022 and CX-9 2021 is officially supported. For all other models openpilot is only available in dashcam mode due to a steering lockout that occurs when driver does not touch the steering wheel for more than 5 seconds. Using Stock openpilot with Mazda models that have limitations requires source code changes, and always keeping your hands on the wheel or use of a weighted steering lockout mitigation or changing Electronic Power Steering motor (EPS) to 2021 CX-9 where compatible. Failure to overcome the steering lockout results in the car not responding to steer commands from openpilot.
 
 
-To change source code from dashcam only mode, change the line in `selfdrive/car/mazda/interface.py` [[here]](//github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L25)
+To change source code from dashcam only mode, change the line in `selfdrive/car/mazda/interface.py` [[here]](https://github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L25)
 from:
 ```
 ret.dashcamOnly = candidate not in [CAR.CX9_2021]
@@ -23,7 +23,7 @@ If you don't want to make source code change, you can use Mazda community fork, 
 
 # Make-Specific Terms
 
-For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
 
 Mazda I-ACTIVSENSE is an umbrella term that Mazda uses to describe a series of advanced safety and driver assistance technologies such as ACC, LKAS, Blind-spot monitoring, Smart City brakes and so on. Most models/trims from 2017 and newer come with ACC and LKAS as standard options.
 
@@ -68,21 +68,21 @@ Longitudinal control is not supported by OP with Mazda. OP relies on the stock M
 # Custom solutions:
 Note: Mazda harness is now available at comma shop. Look for "Mazda Development" when you select a vehicle.
 ## Harness Connector parts:
-* [OP connector](//www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)
-* [Camera side](//www.digikey.com/product-detail/en/molex/0348240124/WM10324-ND/4504597)
-* [Car Side](//www.digikey.com/product-detail/en/molex/0348250124/WM10326-ND/4504599)
-* [car connector crimps](//www.digikey.com/product-detail/en/molex/5600230421/WM8745CT-ND/3178491)
-* [OP connector crimps](//www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
+* [OP connector](https://www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)
+* [Camera side](https://www.digikey.com/product-detail/en/molex/0348240124/WM10324-ND/4504597)
+* [Car Side](https://www.digikey.com/product-detail/en/molex/0348250124/WM10326-ND/4504599)
+* [car connector crimps](https://www.digikey.com/product-detail/en/molex/5600230421/WM8745CT-ND/3178491)
+* [OP connector crimps](https://www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
 
 Harness wiring:
 
-  ![](//media.discordapp.net/attachments/533836721541087242/669598201438928937/mazda-connector.png)
+  ![](https://media.discordapp.net/attachments/533836721541087242/669598201438928937/mazda-connector.png)
 
 ## Steering Lockout Mitigation
-* [Steering Cover](//www.amazon.com/gp/product/B07465843H/)
-* [Weight](//www.amazon.com/gp/product/B071WP8HGP/)
+* [Steering Cover](https://www.amazon.com/gp/product/B07465843H/)
+* [Weight](https://www.amazon.com/gp/product/B071WP8HGP/)
 
-![](//media.discordapp.net/attachments/533836721541087242/715957164098715718/steering_wheel_cover_weights.png)
+![](https://media.discordapp.net/attachments/533836721541087242/715957164098715718/steering_wheel_cover_weights.png)
 
 # Developer TODOs
 * Steer down to zero
@@ -91,5 +91,5 @@ Harness wiring:
 
 # See Also
 
-* //medium.com/@to.jafar/how-to-setup-openpilot-on-mazda-3eb54c62fdc5
+* https://medium.com/@to.jafar/how-to-setup-openpilot-on-mazda-3eb54c62fdc5
 

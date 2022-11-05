@@ -1,6 +1,6 @@
-![SSH into comma two](//user-images.githubusercontent.com/37757984/82586797-0496cc00-9b4d-11ea-9e98-48d193cf38ff.jpg)
+![SSH into comma two](https://user-images.githubusercontent.com/37757984/82586797-0496cc00-9b4d-11ea-9e98-48d193cf38ff.jpg)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
 **NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22.
 
@@ -20,7 +20,7 @@ Table of Contents
       * [Option 1 - Putty SSH Client](#option-1---putty-ssh-client)
       * [Option 2 - Preinstalled OpenSSH Client on Windows 10](#option-2---pre-installed-openssh-client-on-windows-10)
       * [Option 2.Mac - Preinstalled OpenSSH Client on macOS](#option-2mac---pre-installed-openssh-client-on-macos)
-      * [Option 3 - Github's official instructions](//github.com/commaai/openpilot/wiki/SSH#option-3---githubs-official-instructions)
+      * [Option 3 - Github's official instructions](https://github.com/commaai/openpilot/wiki/SSH#option-3---githubs-official-instructions)
    * [Advanced](#advanced)
       * [OpenSSH or Similar Client](#openssh-or-similar-client)
       * [Connecting to ssh.comma.ai](#connecting-to-sshcommaai)
@@ -36,7 +36,7 @@ Table of Contents
 
 # Beginner
 
-NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](//github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork) especially as a beginner. Of course, deeper debugging and whatnot usually eventually requires SSH access setup which the fork installer won't help with.
+NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](https://github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork) especially as a beginner. Of course, deeper debugging and whatnot usually eventually requires SSH access setup which the fork installer won't help with.
 
 ## Option 1 - Putty SSH Client
 
@@ -45,7 +45,7 @@ NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you 
 Putty is a simple beginner friendly way to connect to a comma device via SSH.
 1. Download and install Putty.
 2. Use PuTTYgen (part of Putty) to generate a key. Save both public (for reference) and private key.
-3. Copy the contents of the textbox (probably starts with ssh-rsa, this also in your public key file) and add it to //github.com/settings/ssh/new
+3. Copy the contents of the textbox (probably starts with ssh-rsa, this also in your public key file) and add it to https://github.com/settings/ssh/new
 4. Get the IP address of your EON/C2 in settings under `Settings > WiFi > Open WiFi Settings > More Options > Three Dots in Top Left > Advanced` (Please make sure your EON and your computer connect to the same WiFi)
 5. Go to `Settings [⚙️ icon] > Network > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove**.
@@ -53,11 +53,11 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 6. Make sure `Settings [⚙️ icon] > Network > Enable SSH` is enabled. It should be green.
 7. Open Putty, and enter the hostname as `comma@<ip_address>`  where <ip_address> is your device IP and leave the port to `22` (screenshot below showing port 8022 and the root user is from an older version):
 
-![Putty Main Page](//user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
+![Putty Main Page](https://user-images.githubusercontent.com/3046315/87094708-3561bc00-c1f4-11ea-96c9-0029bda9664e.png)
 
 8. Load the private key file in `Connection > SSH > Auth > Private key for authentication`:
 
-![Putty Private Key](//user-images.githubusercontent.com/3046315/86837824-54c1e300-c054-11ea-9b61-fdbfefa8e834.png)
+![Putty Private Key](https://user-images.githubusercontent.com/3046315/86837824-54c1e300-c054-11ea-9b61-fdbfefa8e834.png)
 
 9. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "comma@localhost:/data/openpilot$"
 
@@ -75,7 +75,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
          * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
    2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
          * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.
-   3. Visit //github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
+   3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
@@ -103,7 +103,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
        * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
    2. Run `cat $HOME/.ssh/id_ed25519.pub | pbcopy`
        * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.
-   3. Visit //github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
+   3. Visit https://github.com/settings/ssh/new, paste the contents of your clipboard to "*Key*", give it a name of your choice in "*Title*", and press **Add SSH Key**.
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
@@ -122,18 +122,18 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 
 If nothing above works, perhaps instructions based more from GitHub's official documentation may work. They certainly got paid a lot more than the person(s) writing this page.
 
-1. Follow the steps [here](//docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
+1. Follow the steps [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
 4. Enter a GitHub username for SSH: `Settings -> Network -> SSH Keys` (hit `Remove` and then `Add` if needed).  This enables SSH to the comma two via a private key corresponding to any public key saved in your GitHub settings.
 
 
 # Advanced
-This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](//github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).
+This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](https://github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).
 
 ## OpenSSH or Similar Client
 
 (⚠ Instructions are not updated for 0.8.3+)
 
-1. Download the private key [from the openpilot repo.](//github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
+1. Download the private key [from the openpilot repo.](https://github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
 2. Open a terminal
 3. Run C$ chmod 600 key.pem` (otherwise, the system will think the text file is not safe).
 4. Get the IP address of your comma two from `Settings > WiFi > Open WiFi Settings > More Options > Options (top right icon) > Advanced` (please make sure your comma two and your computer connect to the same WiFi).
@@ -151,7 +151,7 @@ $ ssh comma@192.168.1.100 -p 8022 -i key.pem
 
 ## Connecting to ssh.comma.ai
 ### Using OpenSSH
-The instructions on [ssh.comma.ai](//ssh.comma.ai/) for a saved connection are slightly wrong.  If you want to connect to your comma device by typing `ssh comma-{dongleid}` your `~/.ssh/config` file should read as follows (Note the ${%h} entries in the ProxyCommand):
+The instructions on [ssh.comma.ai](https://ssh.comma.ai/) for a saved connection are slightly wrong.  If you want to connect to your comma device by typing `ssh comma-{dongleid}` your `~/.ssh/config` file should read as follows (Note the ${%h} entries in the ProxyCommand):
 
 ```
 Host comma-*
@@ -179,30 +179,30 @@ Host ssh.comma.ai
   Hostname ssh.comma.ai
 ```
 
-The one time connection listed on [ssh.comma.ai](//ssh.comma.ai/) works just fine.
+The one time connection listed on [ssh.comma.ai](https://ssh.comma.ai/) works just fine.
 
 ### Using Putty to Connect to ssh.comma.ai
 Using Putty to connect to ssh.comma.ai is a bit involved.  First, it assumes you have already gotten the direct SSH connection using Putty to work as described [above](#option-1---putty-ssh-client).
 
 1. Start the pageant program (it is found in the same folder as Putty).
-2. Pageant will load in your taskbar ![](//user-images.githubusercontent.com/3046315/87094964-b456f480-c1f4-11ea-971e-57e4ba63e161.png).  Right click the icon and select View Keys
+2. Pageant will load in your taskbar ![](https://user-images.githubusercontent.com/3046315/87094964-b456f480-c1f4-11ea-971e-57e4ba63e161.png).  Right click the icon and select View Keys
 
-![](//user-images.githubusercontent.com/3046315/87095063-e7998380-c1f4-11ea-9843-474119b4e6bb.png)
+![](https://user-images.githubusercontent.com/3046315/87095063-e7998380-c1f4-11ea-9843-474119b4e6bb.png)
 
 3. Click Add Key
 
-![image](//user-images.githubusercontent.com/3046315/87095188-24fe1100-c1f5-11ea-8c43-65abfbc20589.png)
+![image](https://user-images.githubusercontent.com/3046315/87095188-24fe1100-c1f5-11ea-8c43-65abfbc20589.png)
 
 4. Locate and select your private key `id_rsa.ppk`
 5. After opening the key, you should see it in the key list
 
-![image](//user-images.githubusercontent.com/3046315/87095343-6ee6f700-c1f5-11ea-8749-6a91d55be424.png)
+![image](https://user-images.githubusercontent.com/3046315/87095343-6ee6f700-c1f5-11ea-8749-6a91d55be424.png)
 
 6. You can click Close (pageant will keep running)
 7. Open Putty
 8. In the Host Name enter `comma@<dongleid>` where <dongleid> is your dongle id and Port `22`
 
-![image](//user-images.githubusercontent.com/3046315/87095535-c08f8180-c1f5-11ea-9e3d-69707f93d306.png)
+![image](https://user-images.githubusercontent.com/3046315/87095535-c08f8180-c1f5-11ea-9e3d-69707f93d306.png)
 
 9. Under `Connection > Proxy` enter the following:
 - Proxy type `Local`
@@ -210,12 +210,12 @@ Using Putty to connect to ssh.comma.ai is a bit involved.  First, it assumes you
 - Port `22`
 - Telnet command or local proxy command `plink.exe -v %host@%proxyhost -nc %host:%port`
 
-![image](//user-images.githubusercontent.com/3046315/87095770-31cf3480-c1f6-11ea-9b42-3a37415d50c1.png)
+![image](https://user-images.githubusercontent.com/3046315/87095770-31cf3480-c1f6-11ea-9b42-3a37415d50c1.png)
 
 10. Go back to `Session`
 11. Type a name in `Saved Session`
 
-![image](//user-images.githubusercontent.com/3046315/87095535-c08f8180-c1f5-11ea-9e3d-69707f93d306.png)
+![image](https://user-images.githubusercontent.com/3046315/87095535-c08f8180-c1f5-11ea-9e3d-69707f93d306.png)
 
 12. Click `Save`
 13. Click `Open`
@@ -228,13 +228,13 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 # Mobile SSH Clients
 
 * Android
-  * ConnectBot - //f-droid.org/en/packages/org.connectbot/
-  * Termius - //play.google.com/store/apps/details?id=com.server.auditor.ssh.client
+  * ConnectBot - https://f-droid.org/en/packages/org.connectbot/
+  * Termius - https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client
     - Supports Putty .ppk key.
-  * JuiceSSH - //play.google.com/store/apps/details?id=com.sonelli.juicessh
+  * JuiceSSH - https://play.google.com/store/apps/details?id=com.sonelli.juicessh
 
 * iOS
-  * Termius - //apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908
+  * Termius - https://apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908
 
 # Troubleshoot SSH Issues
 
@@ -251,7 +251,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 SSH is automatically enabled with a clean comma two factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
 \
 **LTE**\
-You can always SSH via the LTE connection. Follow the guide here: [//ssh.comma.ai](//ssh.comma.ai)
+You can always SSH via the LTE connection. Follow the guide here: [https://ssh.comma.ai](https://ssh.comma.ai)
 
 ## Invalid Format when trying to connect
 Something is wrong with your private key.  Again, Putty and OpenSSH private keys are in different formats, make sure you are using the correct one.

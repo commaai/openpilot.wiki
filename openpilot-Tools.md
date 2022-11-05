@@ -4,9 +4,9 @@ This wiki page is an aggregated list of helpful tips to make you a Tools master 
 
 ## Developers
 
-*Important!* Follow the set up instructions here: [Tools Setup](//github.com/commaai/openpilot/blob/master/tools/README.md)
+*Important!* Follow the set up instructions here: [Tools Setup](https://github.com/commaai/openpilot/blob/master/tools/README.md)
 
-### [PlotJuggler](//github.com/commaai/openpilot/tree/master/tools/plotjuggler)
+### [PlotJuggler](https://github.com/commaai/openpilot/tree/master/tools/plotjuggler)
 
 
 Supports live message streaming over WiFi, and analyzing of openpilot rlogs.
@@ -25,5 +25,5 @@ Looking for easy video downloads, SSH, and wizards?
 
 Modern replacement and alternative for Workbench from Spektor56:
 
-//github.com/spektor56/openpilottoolkit
+https://github.com/spektor56/openpilottoolkit
 

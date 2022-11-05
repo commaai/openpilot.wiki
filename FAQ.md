@@ -1,6 +1,6 @@
-![FAQ](//user-images.githubusercontent.com/37757984/82256992-20f7f600-990c-11ea-86b2-48c3c8746197.jpg)
+![FAQ](https://user-images.githubusercontent.com/37757984/82256992-20f7f600-990c-11ea-86b2-48c3c8746197.jpg)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
 Table of Contents
 =================
@@ -38,7 +38,7 @@ Table of Contents
 # openpilot
 
 ### How do I report a bug?
-Search Discord and this wiki to confirm anomalous behavior. Find the [segment](//api.comma.ai/#definitions) of interest in [explorer](//my.comma.ai), then click the lower right `Copy Current Segment`. Go to [#bug-reports](//discord.comma.ai) and share the segment with a description of the issue.
+Search Discord and this wiki to confirm anomalous behavior. Find the [segment](https://api.comma.ai/#definitions) of interest in [explorer](https://my.comma.ai), then click the lower right `Copy Current Segment`. Go to [#bug-reports](http://discord.comma.ai) and share the segment with a description of the issue.
 
 ### What is lateral control?
 In openpilot, lateral control means that openpilot can control your steering wheel.
@@ -51,7 +51,7 @@ Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn sign
 
 ### How to change to a specific release?
 
-See the instructions for how to [checkout a specific release](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
+See the instructions for how to [checkout a specific release](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
 
 ### When are my videos uploaded to the cloud?
 With comma prime, low quality videos and condensed logs are uploaded constantly, but at a maximum rate of 512kbps.  When your device connects to Wi-Fi and the vehicle is stopped, it will upload the full logs and high quality videos.
@@ -81,7 +81,7 @@ cd /sdcard/realdata
 find . -type f -wholename "*2020-08-01--09-01-14--*/*.hevc" -exec cat {} + > drive.hevc
 ```
 
-The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](//ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like
+The output.hevc file can be uploaded to YouTube straight away, or played in VLC. But many others won’t know what to do with a .hevc file. So if sending, then [download ffmpeg](https://ffmpeg.org/download.html) and convert it first. To make a .mpg copy for emailing etc., put the output.hevc file in the same folder as the ffmpeg program, then run a command like
 ```
 ffmpeg -I output.hevc -qscale:v 1 output.mpg
 ```
@@ -96,7 +96,7 @@ The comma three is designed to be setup in the car. The USB-C to USB-C cable wil
 The Dongle ID is what identifies your device. It can be used to look up drives, and troubleshoot.
 
 ### Where can I find my Dongle ID?
-The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [connect.comma.ai](//connect.comma.ai) and grab your Dongle ID from the device list in the sidebar.
+The device Dongle ID is found in `Settings -> Device -> Dongle ID`. If your device is paired with comma connect, you can also log into [connect.comma.ai](https://connect.comma.ai) and grab your Dongle ID from the device list in the sidebar.
 
 ### How do I delete my drives?
 Perform a factory reset to delete your drives fully (answer below this one). An uninstall / reinstall of openpilot will still keep the drives preserved on the device.
@@ -104,11 +104,11 @@ Perform a factory reset to delete your drives fully (answer below this one). An 
 ### How can I reset the device?
 You can uninstall openpilot by heading into Settings -> Software, scrolling to the bottom and tapping "uninstall". The device will be ready to install new software.
 
-You can install a custom fork using the comma installer URL (`//installer.comma.ai/<user>/<branch>`). For example, to install the `master-ci` branch you should enter `//installer.comma.ai/commaai/master-ci`. See [How to change to a specific release?](#how-to-change-to-a-specific-release)
+You can install a custom fork using the comma installer URL (`https://installer.comma.ai/<user>/<branch>`). For example, to install the `master-ci` branch you should enter `https://installer.comma.ai/commaai/master-ci`. See [How to change to a specific release?](#how-to-change-to-a-specific-release)
 
 You can also factory reset the device by tapping and holding on the comma logo while the device boots. After that, the factory reset screen will come up.
 
-If the device is in a bad state and you cannot factory reset it normally, you should check out the [agnos](//github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
+If the device is in a bad state and you cannot factory reset it normally, you should check out the [agnos](https://github.com/commaai/agnos) repository for instructions to re-flash it using fastboot from a computer or laptop.
 
 ### What is the comma three hardware?
 Read more on the [comma three](../wiki/comma-three) page.
@@ -117,11 +117,11 @@ Read more on the [comma three](../wiki/comma-three) page.
 It shouldn't.  The comma three is designed to turn off after 30 hours of inactivity, or after a shorter amount of time if it senses the car battery is running low.
 
 ### My storage space is filling up, How long are drive segments kept on my device?
-Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](//comma.ai/prime) for 1 year of video storage.
+Videos are saved on your device until additional space is needed.  When less than 5GB or 10% of the drive space remains, the oldest segments will be deleted to clear up room.  On the comma three 32GB stores approximately 1 hour of footage. The more storage you have, the more driving video you can store. The 250GB stores approximately 15 hours of footage, while the crosscountry edition with 1TB storage can save stores approximately 60 hours of footage. The oldest segments will be deleted to make room for new segments even if the old segments have not been uploaded. Want your video footage saved for longer? – Sign up for [comma prime](https://comma.ai/prime) for 1 year of video storage.
 
 # comma two
 
-The comma two is no longer supported. The most recent software release for the comma two is [`0.8.13.1`](//github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released. Read more on the [comma two](../wiki/comma-two) page.
+The comma two is no longer supported. The most recent software release for the comma two is [`0.8.13.1`](https://github.com/commaai/openpilot/blob/commatwo_master/RELEASES.md). Hot fixes may be pushed to the `commatwo_master` branch, but no new features will be released. Read more on the [comma two](../wiki/comma-two) page.
 
 # comma prime
 
@@ -132,7 +132,7 @@ What aren't they for? Same thing as Reddit karma.
 # Development
 
 ### What is the openpilot development workflow? / What are the branches `master`, `devel`, and `release`?
-Read [this Medium post on Externalization](//medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3).
+Read [this Medium post on Externalization](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3).
 
 ### What do the LED colors mean?
 The LED indicates the status of the inbuilt panda (UNO).
@@ -150,15 +150,15 @@ The LED indicates the status of the inbuilt panda (UNO).
 To contribute to the openpilot codebase:
 * Know Python / C++ (depends on which part of OP you want to contribute to)
 * Learn Git and Github Pull Requests
-* Read comma's blog posts related to development: //blog.comma.ai/ (older posts on //comma-ai.medium.com/)
-* Read the openpilot [`CONTRIBUTING.md`](//github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md) file
-* Look at the issues page on Github (Particularly the "good first issue" label: //github.com/commaai/openpilot/labels/good%20first%20issue)
+* Read comma's blog posts related to development: https://blog.comma.ai/ (older posts on https://comma-ai.medium.com/)
+* Read the openpilot [`CONTRIBUTING.md`](https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md) file
+* Look at the issues page on Github (Particularly the "good first issue" label: https://github.com/commaai/openpilot/labels/good%20first%20issue)
 * Read through the code and understand the architecture
 * Search Discord with any questions you think of before asking (as per #guidelines )
 
 If you're not into coding, feel free to join the comma pencil movement! You can help comma train their driving model by annotating driving data.
 
-Join the [Discord](//discord.comma.ai) and check out the pinned messages in the `#comma-pencil` channel!
+Join the [Discord](https://discord.comma.ai) and check out the pinned messages in the `#comma-pencil` channel!
 
 # Discord Help
 
@@ -168,8 +168,8 @@ comma.ai is a very open company.  Their developers spend a lot of time on the Di
 Please follow the instructions on the #Guidelines channel, specifically:
 
 ```
-• Is it answered on //comma.ai/faq ?
-• Is it answered on //wiki.comma.ai/ ?
+• Is it answered on https://comma.ai/faq ?
+• Is it answered on https://wiki.comma.ai/ ?
 • Is the answer found in the pins of a related channel? (Discord Pins)
 • Has the question been asked before? (Discord Search)
 • Have you read the channel description to confirm this is the correct place for your question?
@@ -178,20 +178,20 @@ Please follow the instructions on the #Guidelines channel, specifically:
 ### How do I search on discord?
 Basic word searching is simple, but you may have better luck if you use search modifiers:
 
-![image](//user-images.githubusercontent.com/3046315/88340440-afb03700-ccf0-11ea-8572-0fa203cf927d.png)
+![image](https://user-images.githubusercontent.com/3046315/88340440-afb03700-ccf0-11ea-8572-0fa203cf927d.png)
 
 So if you have a question about a Toyota Camry you should search in the #toyota-lexus channel such as: `in:#toyota-lexus <search term>`
 
 ### How do I read discord channel pins?
 On the web app, it is as simple as clicking on the pin icon in the top right of the channel:
 
-![image](//user-images.githubusercontent.com/3046315/88341372-55b07100-ccf2-11ea-8dbd-446492805946.png)
+![image](https://user-images.githubusercontent.com/3046315/88341372-55b07100-ccf2-11ea-8dbd-446492805946.png)
 
 On the mobile app pins can be found by dragging from the right edge of the screen to the left.
 
 ### How do I read the channel description?
 On the desktop/web app, the channel description is located at the top of the page.  If the description is truncated, you can click on it to read the entire contents:
 
-![image](//user-images.githubusercontent.com/3046315/88342237-e63b8100-ccf3-11ea-823a-660dfd1e3b99.png)
+![image](https://user-images.githubusercontent.com/3046315/88342237-e63b8100-ccf3-11ea-823a-660dfd1e3b99.png)
 
 On the mobile app the channel description can be found by dragging from the right edge of the screen to the left.

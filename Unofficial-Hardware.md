@@ -1,6 +1,6 @@
-![Unofficial Hardware](//user-images.githubusercontent.com/37757984/83460050-63e0c000-a41a-11ea-8041-ffe0fe9a6077.png)
+![Unofficial Hardware](https://user-images.githubusercontent.com/37757984/83460050-63e0c000-a41a-11ea-8041-ffe0fe9a6077.png)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
 Community developed hardware based on EON style form factor. For webcam and pc based development click [here](../wiki/Webcam/).
 
@@ -9,38 +9,38 @@ Typically used for customizing an EON case or creating an EON device from scratc
 # Cases
 
 * Unibody LePro3 @CloudJ
-  * //www.thingiverse.com/thing:4069425
+  * https://www.thingiverse.com/thing:4069425
 * FrEON @ch4se
-  * //github.com/ch4se/OpenFrEON
+  * https://github.com/ch4se/OpenFrEON
 
 # Mounts
 * variety of mounts from @Tunder
-  * //github.com/Tundergit/openpilot-mounts
+  * https://github.com/Tundergit/openpilot-mounts
 * Magnectic Mount @CloudJ
-  * //www.thingiverse.com/thing:3497526
-  * //docs.google.com/spreadsheets/d/1UxvMszwfw6LFYjCilk6hNuoX6cheE6PvcsdKKO9ggU8/edit#gid=0
+  * https://www.thingiverse.com/thing:3497526
+  * https://docs.google.com/spreadsheets/d/1UxvMszwfw6LFYjCilk6hNuoX6cheE6PvcsdKKO9ggU8/edit#gid=0
 * comma2 style mount, magnet mount for EON case @Daehyuk
-  * //github.com/daehahn/comma1.5
-  * //github.com/daehahn/comma1.6
+  * https://github.com/daehahn/comma1.5
+  * https://github.com/daehahn/comma1.6
 
 # Fan Replacement
 
 * Noctua - Quiet
-  * //www.amazon.com/gp/product/B00NEMGCIA
+  * https://www.amazon.com/gp/product/B00NEMGCIA
 
 # Large Format Fans
 
 * CloudJ 60mm Fan Mount
-  * //www.thingiverse.com/thing:3570209
+  * https://www.thingiverse.com/thing:3570209
 
 # Car AV Vent Redirectors
 
 * Ramp @ch4se
-  * //www.thingiverse.com/thing:3014002
+  * https://www.thingiverse.com/thing:3014002
 
 # Replacement Batteries
 
-* //www.ifixit.com/Store/Android/OnePlus-3-Replacement-Battery/IF330-017?o=2
+* https://www.ifixit.com/Store/Android/OnePlus-3-Replacement-Battery/IF330-017?o=2
 
 # Batteryless
 The Lithium batteries in Eons cannot handle the heat of being left in an un-cooled windshield. They can expand and even explode if left in the summer heat. They also, of course, wear out.
@@ -74,7 +74,7 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 * Step four: Solder "battery" connection to battery PCB or logic board.
 * Step five: Solder ground connection to the gold connector on USB flex cable or use logic board ground.
 
-![OnePlus3TNoBatteryWiring](//user-images.githubusercontent.com/3239886/86073059-45cda600-ba40-11ea-906b-593ece92bd39.jpg)
+![OnePlus3TNoBatteryWiring](https://user-images.githubusercontent.com/3239886/86073059-45cda600-ba40-11ea-906b-593ece92bd39.jpg)
 </details>
 
 <details>
@@ -83,10 +83,10 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 **This method is for the OnePlus 3T EON - not tested on LeEco**
 Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.
 
-1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](//www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
+1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](https://www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
     1. Part number: HV0830-2R7605-R
     1. You want a low ESR Value (Max initial of 0.040ohms in this setup). Thus, the small flat low farad (less than 1F) supercaps will not work!
-1. Carefully remove the battery [(iFixit how-to link)](//www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0_bfVsajqAhXSqp4KHRp_DRYQFjATegQIBBAB&url=https%3A%2F%2Fwww.ifixit.com%2FGuide%2FOnePlus%2B3%2BBattery%2BReplacement%2F119676&usg=AOvVaw0USUqLRFEuYnONLSLj3VzY)
+1. Carefully remove the battery [(iFixit how-to link)](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0_bfVsajqAhXSqp4KHRp_DRYQFjATegQIBBAB&url=https%3A%2F%2Fwww.ifixit.com%2FGuide%2FOnePlus%2B3%2BBattery%2BReplacement%2F119676&usg=AOvVaw0USUqLRFEuYnONLSLj3VzY)
 1. Remove the tiny circuit board from the old battery (shown below). Cut the big metal from the batteries so the board comes out like below. *Take note of which direction the connector for the battery plugs into the phone's socket*, since its possible to insert upside-down. **DON'T PUT IT IN UPSIDE DOWN LATER!**
 1. Cut that circuit board at the point shown in the picture.(Can just use wire-cutters)
 1. Peel the blue stuff off of the [B- SDA SCL B+] section.
@@ -100,7 +100,7 @@ Note: Supercapacitors require charging. But unlike with batteries, they will try
 1. Mount capacitors and alter case as needed to close up the phone
 1. Somehow arrange inside your case or alter your case so the capacitors fit and are mounted well.
 
-![BatteryBoard](//user-images.githubusercontent.com/3239886/86186825-4d9c5180-baf7-11ea-9f64-7b79b6039a53.jpg)
+![BatteryBoard](https://user-images.githubusercontent.com/3239886/86186825-4d9c5180-baf7-11ea-9f64-7b79b6039a53.jpg)
 </details>
 
 ---
@@ -114,13 +114,13 @@ Note: Supercapacitors require charging. But unlike with batteries, they will try
 You will need `platform-tools`, `eon-neos repo` and `python3` to unlock your bootloader and flash the OS.
 
 - platform-tools
-	- Windows: <//dl.google.com/android/repository/platform-tools-latest-windows.zip> and extract.
+	- Windows: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> and extract.
 	- Linux: `sudo apt-get install android-sdk-tools-platform -y` or your distro equivalent.
 - python3
-  - Older Version of Windows: <//www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
+  - Older Version of Windows: <https://www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
   - If you're running Windows 10 May 2019 (version 1903) of newer, type `python3` in Command Prompt and it will redirect you to Python installation page within Microsoft Store.
   - Linux: `sudo apt install python3` or distro equivalent.
-- eon-neos: <//github.com/commaai/eon-neos/archive/master.zip> and extract it.
+- eon-neos: <https://github.com/commaai/eon-neos/archive/master.zip> and extract it.
 
 ### Preparation
 
@@ -131,9 +131,9 @@ openpilot 0.8.3 dropped the support for EON (OnePlus 3T), therefore openpilot **
 Open `eon-neos-master` folder and find `update.json` file. Replace the contents with following:
 
     {
-      "ota_url": "//commadist.azureedge.net/neosupdate/ota-signed-827a2324b19e5ff45ec3553b8f73afa3ac8b9fafa3415df6e93926733deaa07c.zip",
+      "ota_url": "https://commadist.azureedge.net/neosupdate/ota-signed-827a2324b19e5ff45ec3553b8f73afa3ac8b9fafa3415df6e93926733deaa07c.zip",
       "ota_hash": "827a2324b19e5ff45ec3553b8f73afa3ac8b9fafa3415df6e93926733deaa07c",
-      "recovery_url": "//commadist.azureedge.net/neosupdate/recovery-db31ffe79dfd60be966fba6d1525a5081a920062b883644dc8f5734bcc6806bb.img",
+      "recovery_url": "https://commadist.azureedge.net/neosupdate/recovery-db31ffe79dfd60be966fba6d1525a5081a920062b883644dc8f5734bcc6806bb.img",
       "recovery_len": 15926572,
       "recovery_hash": "db31ffe79dfd60be966fba6d1525a5081a920062b883644dc8f5734bcc6806bb"
     }
@@ -145,15 +145,15 @@ If your Oneplus 3T is running OxygenOS 9.0.x (which at this point it likely is),
   1. Turn your device off. If it's unresponsive, hold the power button for 40 seconds.
   2. Once it's off, hold Volume Up while plugging the phone to computer.
   3. If Device Manager recognizes the device as `QDLoader` or `Qualcomm 9008`, It means you're running a recent version of Windows and installed the necessary drivers automatically.
-  4.  If `Unknown devices` or `QHUSB_BULK`, you need to install drivers with [this guide](//forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306). (Step 1-1, 5, 6)
-  6. Download [OxygenOS 5.0.8 Unbrick Image](//www.androidfilehost.com/?fid=11410963190603910547) and extract.
+  4.  If `Unknown devices` or `QHUSB_BULK`, you need to install drivers with [this guide](https://forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306). (Step 1-1, 5, 6)
+  6. Download [OxygenOS 5.0.8 Unbrick Image](https://www.androidfilehost.com/?fid=11410963190603910547) and extract.
   7. Launch MSMTool executable in extracted folder and press start.
   8. Once it finishes (goes green), it should restart. Otherwise, disconnect and boot into system.
 
 - Flashing package with older firmware via TWRP.
-	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](//forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/).
-	- Dropbox: //www.dropbox.com/sh/5hewkxyl1nm767h/AAD5dPL64kPB5jmGp6Id6CHQa?dl=0
-	- MEGA: //mega.nz/folder/GvwRRAQb#TI94QsrN6nwDuWH6fKQAAw/folder/LuYDVSKL
+	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](https://forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/).
+	- Dropbox: https://www.dropbox.com/sh/5hewkxyl1nm767h/AAD5dPL64kPB5jmGp6Id6CHQa?dl=0
+	- MEGA: https://mega.nz/folder/GvwRRAQb#TI94QsrN6nwDuWH6fKQAAw/folder/LuYDVSKL
 	- Download **OnePlus 3T 5.0.8 image** and flash it from the recovery (TWRP or other custom recovery is needed in advance)
 
 ### Unlocking bootloader
@@ -198,8 +198,8 @@ Success! With NEOS OS installed, you are ready to install openpilot.
 ## Other / Old guides
 
 * Image Flashing
-  * //medium.com/@kirk_40929/getting-comma-openpilot-running-on-a-used-phone-c72d609cb4d3
-  * //drive.google.com/file/d/1HCqYRi2cavgelM00v4bv-S8CnI0neyaI/view
+  * https://medium.com/@kirk_40929/getting-comma-openpilot-running-on-a-used-phone-c72d609cb4d3
+  * https://drive.google.com/file/d/1HCqYRi2cavgelM00v4bv-S8CnI0neyaI/view
 
 <details>
   <summary>Flashing Steps and Troubleshooting</summary>
@@ -207,27 +207,27 @@ Success! With NEOS OS installed, you are ready to install openpilot.
 
 Flashing Notes from @Erich
 > Images that'll work with 0.6...
-> system.simg //drive.google.com/file/d/1ySz1zLiy9bP6c8lDRgCo7k2kcCReGF__/view?usp=drivesdk
-> boot.img //drive.google.com/file/d/1c1ovbvBP8TqOEiNbh-KAPyI5hxlW1_a1/view?usp=drivesdk
-> recovery.img //drive.google.com/open?id=1mbXjhU2qlfz0jCNdDxHFnFj1YM5CeAQn
-> logo.bin //drive.google.com/file/d/1UEFVnuMp3wlfN9P9pdys33-sNlVfDkLj/view?usp=sharing
+> system.simg https://drive.google.com/file/d/1ySz1zLiy9bP6c8lDRgCo7k2kcCReGF__/view?usp=drivesdk
+> boot.img https://drive.google.com/file/d/1c1ovbvBP8TqOEiNbh-KAPyI5hxlW1_a1/view?usp=drivesdk
+> recovery.img https://drive.google.com/open?id=1mbXjhU2qlfz0jCNdDxHFnFj1YM5CeAQn
+> logo.bin https://drive.google.com/file/d/1UEFVnuMp3wlfN9P9pdys33-sNlVfDkLj/view?usp=sharing
 
 Flashing Notes from @Ari
 > Just for everyone stuck, I took my working eon and flashed the latest Android 9 then flashed neos and got mac 02:00:00
 > Then I flashed this unbrick image
-> //androidfilehost.com/?fid=11410963190603910547
+> https://androidfilehost.com/?fid=11410963190603910547
 > Booted into android 8, enabled oem unlock and unlocked the bootloader again. After it finished booting into android, > I went back to the bootloader and flashed the system and boot images extracted from this OTA zip
-> //commadist.azureedge.net/neosupdate/ota-signed-c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
+> https://commadist.azureedge.net/neosupdate/ota-signed-c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
 > Then I ran fastboot format userdata (because neos doesn't support encrypted data partition from Oxygen OS) and then I rebooted into neos and wifi was working again
 
 </details>
 
 # Installation schematics
 
-![](//justine-haupt.com/bolt/images/openpilot_BoltConfigurations.png)
+![](http://justine-haupt.com/bolt/images/openpilot_BoltConfigurations.png)
 
 # Hardware Modifications/Additions
 
-* [Smart DSU/SDSU](//github.com/commaai/openpilot/wiki/Smart-DSU)
-* [Zorro Steering Sensor](//github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor)
+* [Smart DSU/SDSU](https://github.com/commaai/openpilot/wiki/Smart-DSU)
+* [Zorro Steering Sensor](https://github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor)
 

@@ -1,9 +1,9 @@
-![Tuning](//user-images.githubusercontent.com/37757984/83087550-658b3c00-a046-11ea-9744-8f1e51fa8009.png)
+![Tuning](https://user-images.githubusercontent.com/37757984/83087550-658b3c00-a046-11ea-9744-8f1e51fa8009.png)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
 ## Using PlotJuggler
-Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for openpilot can be found [here](//youtu.be/DgcMeTpHZnE).
+Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for openpilot can be found [here](https://youtu.be/DgcMeTpHZnE).
 
 ## Breakpoint (`BP`) and Value (`V`) Lists
 When you see `xBP` and `xV`, that means that the speeds defined in the breakpoint list (`xBP`) correspond to the values in the value (`xV`) list.
@@ -42,7 +42,7 @@ Note that `steerRatio` is part of `liveParams` automatically calculated, but doe
 
 `steerActuatorDelay` is _vital_ (as it is INDI), and should be adjusted first. This can be relatively easily calculated in PlotJuggler by overlaying the desired torque with the actual torque graphs for even a short drive. Even very small adjustments can have a huge impact on cornering.
 
-The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. Reviewing the [Wikipedia article on PID controllers](//en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
+The PI controller has 3 sets of settings. Proportional, Integral, and Feedforward. Reviewing the [Wikipedia article on PID controllers](https://en.wikipedia.org/wiki/PID_controller) to get a basic understanding of the purpose of these.
 
 `kpBP` and `kiBP` are generally identical. The [breakpoint](breakpoint-bp-and-value-v-lists) units are [meters/s](speed-conversion-table) and apply to the vehicle speed. Most cars only have two BPs - a low speed and a high speed (41 m/s is about 90 mph for example). The purpose of these tuning arrays is to tweak the proportional and integral gain based on vehicle speed.
 
@@ -129,7 +129,7 @@ This process can be very time consuming - there are several options out there wi
 ### Understanding how openpilot decides what speed to travel
 *This will change when comma.ai moves to using the driving model for full longitudinal control*.
 
-openpilot uses your car's radar (which returns up to 16 to 18 detected objects) and the driving model to select a radar point using the camera. openpilot runs the selected radar point (called a lead) through a kalman filter to get a more accurate acceleration and speed of the lead. The lead's speed, acceleration, and distance is sent to a longitudinal [MPC](//en.wikipedia.org/wiki/Model_predictive_control) which after some complex math returns a desired speed to travel (along with desired acceleration) to [long_mpc.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/long_mpc.py). This speed (which we'll mostly focus on) is then used by [longcontrol.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/longcontrol.py) and a PI loop (not PID) which controls the gas and brakes.
+openpilot uses your car's radar (which returns up to 16 to 18 detected objects) and the driving model to select a radar point using the camera. openpilot runs the selected radar point (called a lead) through a kalman filter to get a more accurate acceleration and speed of the lead. The lead's speed, acceleration, and distance is sent to a longitudinal [MPC](https://en.wikipedia.org/wiki/Model_predictive_control) which after some complex math returns a desired speed to travel (along with desired acceleration) to [long_mpc.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/long_mpc.py). This speed (which we'll mostly focus on) is then used by [longcontrol.py](/commaai/openpilot/blob/master/selfdrive/controls/lib/longcontrol.py) and a PI loop (not PID) which controls the gas and brakes.
 
 **TL;DR**: Input the lead's **speed**, **acceleration**, and **distance** to the `LongitudinalMpc`, and a desired speed to travel is returned (along with extra values like future desired speed, acceleration, etc.).
 

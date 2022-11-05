@@ -1,8 +1,8 @@
-![comma three Image](//user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
+![comma three Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
 
 ## Hardware specs
-* 845 SOM from //www.thundercomm.com/app_en/product/1529761023999618
-* 185 degree front and driver facing camera and 45 degree front facing camera with //www.onsemi.com/products/sensors/image-sensors-processors/image-sensors/ar0231at image sensors
+* 845 SOM from https://www.thundercomm.com/app_en/product/1529761023999618
+* 185 degree front and driver facing camera and 45 degree front facing camera with https://www.onsemi.com/products/sensors/image-sensors-processors/image-sensors/ar0231at image sensors
 * Dual IR front facing LEDs
 * Samsung 980 Evo NVME SSD 256GB or 1TB
 * 2160x1080 OLED front display

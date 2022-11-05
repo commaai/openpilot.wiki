@@ -1,7 +1,7 @@
 This is an abbreviated version for experienced developers
 
 ## SSH
-1. Add your public key to [Github](//docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
+1. Add your public key to [Github](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
 2. Enable SSH in the comma settings & add your GitHub username via `Settings -> Developer -> GitHub Username`
 3. SSH into your comma using the key published on GitHub. NOTE: Must be LAN, SSH is inaccessible from WAN
     * For C2: SSH as root user `ssh root@192.168.x.x`

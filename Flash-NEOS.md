@@ -5,24 +5,24 @@
 
 You will need **ADB and fastboot** to unlock your bootloader and flash the OS.
 
-- Windows: <//dl.google.com/android/repository/platform-tools-latest-windows.zip> . Extract to folder where you will use these programs in CMD.
+- Windows: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip> . Extract to folder where you will use these programs in CMD.
 - Linux: `sudo apt-get install android-sdk-tools-platform -y` or your distro equivalent.
 
 If your Oneplus 3T is running Oxygen OS 9.0.x, you will have to rollback to OOS 5.0.x or earlier to avoid issues. You can do this by:
 
 - Using MSM Tool on windows. You have will need proper device drivers (QDLoader) to recognize phone's Qualcomm download mode. I recommend this because you can't go wrong.
-  - Install device driver's with this guide: <//forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306>
+  - Install device driver's with this guide: <https://forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306>
     - **DO NOT PERFORM STEP 1b, 2, 7, 8, AND 9**. We are using firmware in next bullet to rollback.
     - Recent windows appears to recognize this mode and installs QDLoader driver automatically. You can check by booting phone into this Qualcomm Download mode (further down / someone do hyperlink shortcut) and see if device manager has QDLoader driver. If it's unrecognized, go ahead with instructions.
-  - Download this: <//www.androidfilehost.com/?fid=11410963190603910547> (OOS 5.0.8) and extract.
+  - Download this: <https://www.androidfilehost.com/?fid=11410963190603910547> (OOS 5.0.8) and extract.
 - Flashing package with older firmware via TWRP. Fill this in.
 
 You will need **eon-neos repo** and **python 3**, this should do the majority of your work!
 
 - python3
-  - Windows: <//www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
+  - Windows: <https://www.python.org/ftp/python/3.8.2/python-3.8.2.exe>
   - Linux: `sudo apt install python3` or distro equivalent.
-- eon-neos: <//github.com/commaai/eon-neos/archive/master.zip> and extract it.
+- eon-neos: <https://github.com/commaai/eon-neos/archive/master.zip> and extract it.
 
 ### Device-specific
 
@@ -82,8 +82,8 @@ Success! With NEOS OS installed, you are ready to install openpilot.
 ## Other / Old guides
 
 * Image Flashing
-  * //medium.com/@kirk_40929/getting-comma-openpilot-running-on-a-used-phone-c72d609cb4d3
-  * //drive.google.com/file/d/1HCqYRi2cavgelM00v4bv-S8CnI0neyaI/view
+  * https://medium.com/@kirk_40929/getting-comma-openpilot-running-on-a-used-phone-c72d609cb4d3
+  * https://drive.google.com/file/d/1HCqYRi2cavgelM00v4bv-S8CnI0neyaI/view
 
 <details>
   <summary>Flashing Steps and Troubleshooting</summary>
@@ -91,17 +91,17 @@ Success! With NEOS OS installed, you are ready to install openpilot.
 
 Flashing Notes from @Erich
 > Images that'll work with 0.6...
-> system.simg //drive.google.com/file/d/1ySz1zLiy9bP6c8lDRgCo7k2kcCReGF__/view?usp=drivesdk
-> boot.img //drive.google.com/file/d/1c1ovbvBP8TqOEiNbh-KAPyI5hxlW1_a1/view?usp=drivesdk
-> recovery.img //drive.google.com/open?id=1mbXjhU2qlfz0jCNdDxHFnFj1YM5CeAQn
-> logo.bin //drive.google.com/file/d/1UEFVnuMp3wlfN9P9pdys33-sNlVfDkLj/view?usp=sharing
+> system.simg https://drive.google.com/file/d/1ySz1zLiy9bP6c8lDRgCo7k2kcCReGF__/view?usp=drivesdk
+> boot.img https://drive.google.com/file/d/1c1ovbvBP8TqOEiNbh-KAPyI5hxlW1_a1/view?usp=drivesdk
+> recovery.img https://drive.google.com/open?id=1mbXjhU2qlfz0jCNdDxHFnFj1YM5CeAQn
+> logo.bin https://drive.google.com/file/d/1UEFVnuMp3wlfN9P9pdys33-sNlVfDkLj/view?usp=sharing
 
 Flashing Notes from @Ari
 > Just for everyone stuck, I took my working eon and flashed the latest Android 9 then flashed neos and got mac 02:00:00
 > Then I flashed this unbrick image
-> //androidfilehost.com/?fid=11410963190603910547
+> https://androidfilehost.com/?fid=11410963190603910547
 > Booted into android 8, enabled oem unlock and unlocked the bootloader again. After it finished booting into android, > I went back to the bootloader and flashed the system and boot images extracted from this OTA zip
-> //commadist.azureedge.net/neosupdate/ota-signed-> c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
+> https://commadist.azureedge.net/neosupdate/ota-signed-> c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
 > Then I ran fastboot format userdata (because neos doesn't support encrypted data partition from Oxygen OS) and then I rebooted into neos and wifi was working again
 
 </details>

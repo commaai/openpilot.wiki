@@ -1,4 +1,4 @@
-![comma three Image](//user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
+![comma three Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
 
 # Quick Start
 * [Installing Physical Device](../wiki/Installation-Guides)
@@ -28,4 +28,4 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Ford](../wiki/Ford)
 * [Tesla](../wiki/Tesla)
 
-# [Development with openpilot](//github.com/commaai/openpilot/wiki/Development)
+# [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)

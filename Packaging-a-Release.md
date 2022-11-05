@@ -41,7 +41,7 @@ add_subtree "openpilot-pyextra" "pyextra" master`
 
 Around line 34
 Update the repository url
-`#define GIT_CLONE_COMMAND "git clone //github.com/jasonjshuler/openpilot.git"`
+`#define GIT_CLONE_COMMAND "git clone https://github.com/jasonjshuler/openpilot.git"`
 
 
 ## installer/Makefile
@@ -77,14 +77,14 @@ They will stay there until you do a factory reset.
 
 ## 2. Add deploy key to your Github account
 On the EON, run cat /tmp/deploy_key.pub. Copy the block of text that is outputted. (It should begin with ssh-rsa and end with your email in quotes)
-Open your Github profile settings, and select keys: [//github.com/settings/keys](//github.com/settings/keys)
+Open your Github profile settings, and select keys: [https://github.com/settings/keys](https://github.com/settings/keys)
 Click New SSH Key, enter any name you wish, and paste the public key text. Save
 
 ## 3. Prepare the working directories
 `cd /data
 rm -r openpilot
 rm -r openpilot_source
-git clone //github.com/JasonJShuler/openpilot.git openpilot_source`
+git clone https://github.com/JasonJShuler/openpilot.git openpilot_source`
 In the clone line, replace the url with your repository and the branch name with your desired source branch. (note that this branch needs to match your deployment script and installer code
 
 ## Optional Step - compile installers (Only needs to be done once after you change the installer files)

@@ -1,8 +1,8 @@
-![fingerprinting](//user-images.githubusercontent.com/37757984/82519263-1b4e0c00-9ad6-11ea-9ded-039a72e1d8d7.jpg)
+![fingerprinting](https://user-images.githubusercontent.com/37757984/82519263-1b4e0c00-9ad6-11ea-9ded-039a72e1d8d7.jpg)
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+[◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](//github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
+**Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
 
 # What is a fingerprint?
 
@@ -14,52 +14,52 @@ If openpilot detects a firmware version not previously logged, it will need to b
 
 ### Check `master-ci` first
 
-[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
+[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
 
 The fastest way to try `master-ci` is to uninstall openpilot, and enter in "openpilot-nightly.comma.ai" as the Custom Software URL. If that doesn't work, you should proceed with the rest of the guides. If it does work, however, you should consider going back to stable release openpilot with "openpilot.comma.ai" as the Custom Software URL when the new version of the stable release is released.
 
 # Fingerprinting 2.0
 
-Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](//github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
+Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](https://github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
 
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai, Volkswagen and Ford.
 
-🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
+🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
 
 ## Step 1 : Record a Drive
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 
-## Step 2 : Log into [comma.ai useradmin](//my.comma.ai/useradmin)
+## Step 2 : Log into [comma.ai useradmin](https://my.comma.ai/useradmin)
 
-//my.comma.ai/useradmin
+https://my.comma.ai/useradmin
 
 Login to the same account you paired your comma device with.
 
 Click the most recent drive:
 
-![Screen Shot 2020-06-02 at 11 20 22 AM](//user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
+![Screen Shot 2020-06-02 at 11 20 22 AM](https://user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
 
 Click the first segment (segment 0)
 
-![Screen Shot 2020-06-02 at 11 20 49 AM](//user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
+![Screen Shot 2020-06-02 at 11 20 49 AM](https://user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
 
 ## Step 3 : Find the firmware
 
 In the log dropdown select **carParams**
 
-<img width="216" alt="useradmin-carParams" src="//user-images.githubusercontent.com/148686/116000203-e4427d80-a5f7-11eb-9d91-64dc6a3440d0.png">
+<img width="216" alt="useradmin-carParams" src="https://user-images.githubusercontent.com/148686/116000203-e4427d80-a5f7-11eb-9d91-64dc6a3440d0.png">
 
 Search the page for `carFw = [`
 
-<img width="693" alt="Screen Shot 2022-08-31 at 8 03 24 PM" src="//user-images.githubusercontent.com/5363/187823201-afd4ddd3-d6d9-4544-9fe1-09715f28dc43.png">
+<img width="693" alt="Screen Shot 2022-08-31 at 8 03 24 PM" src="https://user-images.githubusercontent.com/5363/187823201-afd4ddd3-d6d9-4544-9fe1-09715f28dc43.png">
 
 If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
 
 ## Step 4 : Add new firmware versions
 [SSH](../wiki/SSH/) into the comma device and navigate to `/data/openpilot/selfdrive/car/<car make>`. You want to edit the `values.py` file here.
 
-In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
+In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 
 ```python
   CAR.MODEL: {

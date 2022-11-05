@@ -160,7 +160,7 @@ A [comma pedal](../wiki/comma-pedal) allows Toyotas without full-range cruise co
 
 ## SDSU (SmartDSU/SmartenedDSU)
 
-Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.  [SDSU](https://github.com/wocsor/panda/tree/smart_dsu) was first sold as an external, harness-style contraption, and later the [SmartenedDSU](//discord.com/channels/469524606043160576/532179801474203649/687669433145229385) (DSU modified by forwarding a severed CAN connection back into the network by way of an onboard, stripped down, reflashed panda) and became preferred, with quick creation/installation.
+Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.  [SDSU](//github.com/wocsor/panda/tree/smart_dsu) was first sold as an external, harness-style contraption, and later the [SmartenedDSU](//discord.com/channels/469524606043160576/532179801474203649/687669433145229385) (DSU modified by forwarding a severed CAN connection back into the network by way of an onboard, stripped down, reflashed panda) and became preferred, with quick creation/installation.
 
 * [Smart DSU](//github.com/commaai/openpilot/wiki/Smart-DSU)
 
@@ -170,7 +170,7 @@ Upgrades TSSP cars with a [better angle sensor](//github.com/zorrobyte/betterToy
 
 ## Manual Transmission (6MT)
 
-Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](https://github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/selfdrive/car/toyota/carstate.py` from `2` to `False`, like in [this commit](//github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
+Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](//github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/selfdrive/car/toyota/carstate.py` from `2` to `False`, like in [this commit](//github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
 
 This [video](//youtu.be/ITxknEpp9R8) describes how it operates. TL;DR in gears > 1st, and at > ~18mph. Below that, everything disengages (unless using sunnypilot, only ACC disengages).
 

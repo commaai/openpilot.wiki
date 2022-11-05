@@ -26,7 +26,7 @@ The comma pedal can be connected to the comma power and the harness using an eth
 ## Pedal Interceptor ##
 * Gerber files and BOM available [here](//www.justine-haupt.com/bolt/pedalfab/)
 * The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](//shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
-* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](https://www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
+* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](//www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
 * The Pedal Interceptor wiki is [here](//community.comma.ai/wiki/index.php/Comma_Pedal)
 * Instructions for the initial installation of the firmware are [here](//medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
 
@@ -55,7 +55,7 @@ Then in /data/openpilot/panda/board run
 *This version is only slightly longer and has a much larger test point for entering DFU/programming mode*
 * KiCad design files, Gerber Files and BOM available [here](//justine-haupt.com/bolt/singlesidepedal/)
 * The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](//shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
-* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](https://www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
+* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](//www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
 * The Pedal Interceptor wiki is [here](//community.comma.ai/wiki/index.php/Comma_Pedal)
 * Instructions for the initial installation of the firmware are [here](//medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
 

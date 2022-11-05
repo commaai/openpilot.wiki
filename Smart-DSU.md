@@ -55,7 +55,7 @@ TODO: Add links to locations for various DSUs on various vehicles:
 
 After the SDSU is installed, some may also need to connect the SDSU to a comma pedal for some vehicles that do not provide stop and go with a SDSU only setup.
 
-If a [ZSS](https://github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor) also needs to be installed, this [splitter](//www.amazon.com/gp/product/B07NYWKJS9) also allows ZSS + Pedal to be installed.
+If a [ZSS](//github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor) also needs to be installed, this [splitter](//www.amazon.com/gp/product/B07NYWKJS9) also allows ZSS + Pedal to be installed.
 
 #### Installation - comma pedal w/ SDSU
 

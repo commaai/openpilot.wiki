@@ -4,7 +4,7 @@
 
 # Make-Specific Terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -44,7 +44,7 @@ Allows Nidec Hondas without cruise control capable of Low Speed Follow to gain s
 
 The Clarity has one extra CAN bus at the camera connector. Due to this, it needs custom hardware and a custom fork to run.
 
-Join the #honda-acura channel on [discord](https://discord.comma.ai) with questions.
+Join the #honda-acura channel on [discord](//discord.comma.ai) with questions.
 
 ## Serial Steering
 
@@ -56,4 +56,4 @@ The current list of 'serial steering' cars:
 * 15-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
 * 15-20 Acura TLX (2021+ TLX uses the same Bosch harness with the same wiring pinout)
 
-Join the #topic-serial-steering channel on [discord](https://discord.comma.ai) with questions.
+Join the #topic-serial-steering channel on [discord](//discord.comma.ai) with questions.

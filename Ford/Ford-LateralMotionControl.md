@@ -20,7 +20,7 @@ values = {
 }
 ```
 
-> [jyoung8607 commented on Jan 17](https://github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
+> [jyoung8607 commented on Jan 17](//github.com/commaai/openpilot/pull/23331#issuecomment-1014956679)
 >
 > The LateralMotionControl command carries a path angle (as opposed to steering angle), an offset
 > from the center of that path, a curvature and curvature rate, and how aggressive it should be
@@ -68,7 +68,7 @@ it is only related to speed because I checked and the ratio in the logs is the s
 users complained when I decreased the ratio for 30mph that it was steering too much. It might be
 that we have to be smart about how quickly the command signal is ramped up.
 
-Also, the EPS can sometimes [freeze up](https://github.com/commaai/openpilot/pull/25713#issuecomment-1244459336)
+Also, the EPS can sometimes [freeze up](//github.com/commaai/openpilot/pull/25713#issuecomment-1244459336)
 when the signal is ramped up too quickly. I don't know if this a limit on the signal, or something
 to do with the output torque. There is no signal for the EPS motor torque.
 

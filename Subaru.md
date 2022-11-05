@@ -4,7 +4,7 @@
 
 # Make-Specific terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -59,17 +59,17 @@ Longitudinal control is provided by the stock system that came with the car.
 
 Eyesight ACC stops the car behind lead car. On models with electric parking brake, ACC will engage hold mode for up to 2 minutes, after which, the parking brake will be engaged. Resuming ACC is a manual operation. For traditional handbrake models, ACC is disengaged after 3 seconds after stopping.
 
-Automatic resume for stop and go is implemented in community supported [subaru-community](https://github.com/martinl/openpilot/tree/subaru-community) branch.
+Automatic resume for stop and go is implemented in community supported [subaru-community](//github.com/martinl/openpilot/tree/subaru-community) branch.
 
 # Community videos
 Subaru harness install
-- [2018 Subaru Crosstrek (global)](https://www.youtube.com/watch?v=LD7qiOcPFtU)
-- [2018 Subaru Legacy (pre-global, using old hardware/giraffe)](https://www.youtube.com/watch?v=-1Snpp3cQEg)
-- [Install image for cars without enough space overhead](https://cdn.discordapp.com/attachments/525718620517564446/827604083841171476/20210402_125047.jpg)
+- [2018 Subaru Crosstrek (global)](//www.youtube.com/watch?v=LD7qiOcPFtU)
+- [2018 Subaru Legacy (pre-global, using old hardware/giraffe)](//www.youtube.com/watch?v=-1Snpp3cQEg)
+- [Install image for cars without enough space overhead](//cdn.discordapp.com/attachments/525718620517564446/827604083841171476/20210402_125047.jpg)
 
 Drives
-- [2018 Subaru Crosstrek City Drive Timelapse](https://www.youtube.com/watch?v=1iNOc3cq8cs)
-- [2018 Subaru Impreza City Drive Timelapse](https://www.youtube.com/watch?v=LMCTiQE_Ado)
+- [2018 Subaru Crosstrek City Drive Timelapse](//www.youtube.com/watch?v=1iNOc3cq8cs)
+- [2018 Subaru Impreza City Drive Timelapse](//www.youtube.com/watch?v=LMCTiQE_Ado)
 
 # Work in progress
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |

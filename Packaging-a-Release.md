@@ -77,7 +77,7 @@ They will stay there until you do a factory reset.
 
 ## 2. Add deploy key to your Github account
 On the EON, run cat /tmp/deploy_key.pub. Copy the block of text that is outputted. (It should begin with ssh-rsa and end with your email in quotes)
-Open your Github profile settings, and select keys: [https://github.com/settings/keys](https://github.com/settings/keys)
+Open your Github profile settings, and select keys: [https://github.com/settings/keys](//github.com/settings/keys)
 Click New SSH Key, enter any name you wish, and paste the public key text. Save
 
 ## 3. Prepare the working directories

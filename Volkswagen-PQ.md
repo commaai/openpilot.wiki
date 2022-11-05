@@ -1,6 +1,6 @@
-[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](https://github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
+[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
 
-This page is about Volkswagen PQ35/PQ46 platforms. For MQB platform, see [Volkswagen page](https://github.com/commaai/openpilot/wiki/Volkswagen). Usernames are from Discord (User:Name).
+This page is about Volkswagen PQ35/PQ46 platforms. For MQB platform, see [Volkswagen page](//github.com/commaai/openpilot/wiki/Volkswagen). Usernames are from Discord (User:Name).
 
 There is work in progress on PQ35/PQ46 (November 2020). Currently these cars are being tested:
 * Golf Mk6 1.2 TSI DSG (User:Edgy)
@@ -34,7 +34,7 @@ Some of the racks dont support coding (e.g. 1K0909144M). In this case you need t
 
 EEPROM of the racks can be accessed over OBD. Rack can be flashed to different ROM (partial FW updates only though). Any SW2XXX can be flashed to R SW3501. Contact Edgy#0385 on discord for flash files.
 
-**Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](https://github.com/pd0wm/pq-flasher).
+**Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](//github.com/pd0wm/pq-flasher).
 
 ## Longitudinal Control (gas+brakes)
 

@@ -2,7 +2,7 @@
 
 [◄ Home](https://github.com/commaai/openpilot/wiki)
 
-**Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](https://github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
+**Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](//github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
 
 # What is a fingerprint?
 
@@ -20,17 +20,17 @@ The fastest way to try `master-ci` is to uninstall openpilot, and enter in "open
 
 # Fingerprinting 2.0
 
-Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](https://github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
+Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](//github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
 
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai, Volkswagen and Ford.
 
-🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](https://discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
+🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
 
 ## Step 1 : Record a Drive
 
 Ensure your comma power v2 is hooked up to your car harness. Drive around your neighborhood for a bit, then return to upload the drive on WiFi to the comma servers.
 
-## Step 2 : Log into [comma.ai useradmin](https://my.comma.ai/useradmin)
+## Step 2 : Log into [comma.ai useradmin](//my.comma.ai/useradmin)
 
 https://my.comma.ai/useradmin
 
@@ -59,7 +59,7 @@ If "`carFw = [`" is empty, please check your harness's CAT5 connection to the co
 ## Step 4 : Add new firmware versions
 [SSH](../wiki/SSH/) into the comma device and navigate to `/data/openpilot/selfdrive/car/<car make>`. You want to edit the `values.py` file here.
 
-In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
+In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 
 ```python
   CAR.MODEL: {

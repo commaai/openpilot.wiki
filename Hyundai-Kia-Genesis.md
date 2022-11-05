@@ -103,7 +103,7 @@ This harness is currently only used for the Hyundai IONIQ 5
 
 # Make-Specific Terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Abbreviation | Term | Definition
 --- | --- | ---

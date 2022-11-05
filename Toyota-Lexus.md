@@ -30,14 +30,14 @@ Table of Contents
 
 # Supported Toyota/Lexus Vehicles
 
-The most up-to-date list of supported vehicles is on the [openpilot main page](https://github.com/commaai/openpilot#supported-cars).  Please take careful note of the following columns and **pay attention to and read any footnotes**:
+The most up-to-date list of supported vehicles is on the [openpilot main page](//github.com/commaai/openpilot#supported-cars).  Please take careful note of the following columns and **pay attention to and read any footnotes**:
 * <u>Supported Package</u> - Mandatory trim levels or options required for openpilot to work, if any.  All means all versions of this model work.
-* <u>ACC</u> - What is in charge of [longitudinal control](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#longitudinal-control). This can be either Stock (your vehicle's cruise control system) or openpilot.
-  * Footnote 3 applies to a number of Toyota vehicles.  See discussion of [Disconnecting DSU](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#tssp-vehicles).
+* <u>ACC</u> - What is in charge of [longitudinal control](//github.com/commaai/openpilot/wiki/Toyota-Lexus#longitudinal-control). This can be either Stock (your vehicle's cruise control system) or openpilot.
+  * Footnote 3 applies to a number of Toyota vehicles.  See discussion of [Disconnecting DSU](//github.com/commaai/openpilot/wiki/Toyota-Lexus#tssp-vehicles).
 * <u>No ACC accel below</u> - Cruise control will not work below these speeds.  0 mph means that the vehicle is capable of stop-and-go driving.
-  * Footnote 1, see the [comma pedal](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#comma-pedal).
-  * For footnote 4 see [openpilot Camry Support](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#toyota-camry-support).
-* <u>No ALC below</u> - No [lateral control](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#lateral-control), this doesn't apply to any supported Toyota/Lexus vehicles currently.
+  * Footnote 1, see the [comma pedal](//github.com/commaai/openpilot/wiki/Toyota-Lexus#comma-pedal).
+  * For footnote 4 see [openpilot Camry Support](//github.com/commaai/openpilot/wiki/Toyota-Lexus#toyota-camry-support).
+* <u>No ALC below</u> - No [lateral control](//github.com/commaai/openpilot/wiki/Toyota-Lexus#lateral-control), this doesn't apply to any supported Toyota/Lexus vehicles currently.
 
 ## Toyota Camry Support
 Toyota Camry / Camry Hybrid 2018-20 can only use Stock adaptive cruise control due to having the radar directly control gas and brakes, with no external DSU to unplug. (unplugging the radar = no radar tracks and no ACC)
@@ -117,7 +117,7 @@ Lane Tracing Assist | LTA | The stock feature that enables lane centering or lan
 
 ## Lateral Control
 
-Control over the steering wheel.  openpilot handles lateral control for all supported Toyota/Lexus vehicles.  However, some TSSP vehicles may have jerky non-precise steering as noted in [Steering Sensor](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#steering-sensor).
+Control over the steering wheel.  openpilot handles lateral control for all supported Toyota/Lexus vehicles.  However, some TSSP vehicles may have jerky non-precise steering as noted in [Steering Sensor](//github.com/commaai/openpilot/wiki/Toyota-Lexus#steering-sensor).
 
 ### Torque
 
@@ -130,7 +130,7 @@ Most TSSP Toyotas have a bad angle sensor. This results in jerky, non-precise st
 
 ### openpilot Replaces LDA LTA
 
-As noted in the [comma.ai FAQ](https://comma.ai/faq), openpilot replaces the LDA and LTA features on Toyota and Lexus vehicles when openpilot is enabled.  LDA alerts will originate from openpilot when openpilot is enabled, even when the cruise control feature is not enabled.  You can disable LDA warnings inside the openpilot settings.  Sadly, if your vehicle is equiped with LDA w/SA, openpilot does not currently emulate the Steering Assist function when the cruise control is disabled.
+As noted in the [comma.ai FAQ](//comma.ai/faq), openpilot replaces the LDA and LTA features on Toyota and Lexus vehicles when openpilot is enabled.  LDA alerts will originate from openpilot when openpilot is enabled, even when the cruise control feature is not enabled.  You can disable LDA warnings inside the openpilot settings.  Sadly, if your vehicle is equiped with LDA w/SA, openpilot does not currently emulate the Steering Assist function when the cruise control is disabled.
 
 ## Longitudinal Control
 
@@ -142,11 +142,11 @@ openpilot handles longitudinal control for these vehicles without any additional
 
 ### TSSP Vehicles
 
-The Driver Support Unit is what controls AEB and longitudinal on TSSP cars. This unit must be unplugged to give openpilot control, although this removes AEB.  Users are strongly discouraged from disconnecting their DSU and abandoning AEB.  Instead, a [SDSU](https://github.com/commaai/openpilot/wiki/Toyota-Lexus#sdsu-smartdsusmarteneddsu) solves this problem, by passing through the correct AEB messages while allowing openpilot to control longitudinal.
+The Driver Support Unit is what controls AEB and longitudinal on TSSP cars. This unit must be unplugged to give openpilot control, although this removes AEB.  Users are strongly discouraged from disconnecting their DSU and abandoning AEB.  Instead, a [SDSU](//github.com/commaai/openpilot/wiki/Toyota-Lexus#sdsu-smartdsusmarteneddsu) solves this problem, by passing through the correct AEB messages while allowing openpilot to control longitudinal.
 
 TSSP vehicle owners have the benefit of choosing to use openpilot or stock ACC, this is not an option for TSS2 vehicle owners.  SmartenedDSU owners may also have the option to switch between stock and openpilot for each drive.
 
-It is possible to enable OP stop-and-go in TSSP vehicles with a non-zero value for "no ACC accel below" on the [official supported cars list](https://github.com/commaai/openpilot#supported-cars) with an SDSU and [comma pedal](../wiki/comma-pedal). Some models may have luck with only an SDSU and the 2-line "SnG hack". See the discord for more information.
+It is possible to enable OP stop-and-go in TSSP vehicles with a non-zero value for "no ACC accel below" on the [official supported cars list](//github.com/commaai/openpilot#supported-cars) with an SDSU and [comma pedal](../wiki/comma-pedal). Some models may have luck with only an SDSU and the 2-line "SnG hack". See the discord for more information.
 
 ### Stock vs openpilot Longitudinal Control Differences
 
@@ -160,26 +160,26 @@ A [comma pedal](../wiki/comma-pedal) allows Toyotas without full-range cruise co
 
 ## SDSU (SmartDSU/SmartenedDSU)
 
-Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.  [SDSU](https://github.com/wocsor/panda/tree/smart_dsu) was first sold as an external, harness-style contraption, and later the [SmartenedDSU](https://discord.com/channels/469524606043160576/532179801474203649/687669433145229385) (DSU modified by forwarding a severed CAN connection back into the network by way of an onboard, stripped down, reflashed panda) and became preferred, with quick creation/installation.
+Upgrades the Driver Support Unit to passthrough AEB and enable openpilot longitudinal control.  [SDSU](https://github.com/wocsor/panda/tree/smart_dsu) was first sold as an external, harness-style contraption, and later the [SmartenedDSU](//discord.com/channels/469524606043160576/532179801474203649/687669433145229385) (DSU modified by forwarding a severed CAN connection back into the network by way of an onboard, stripped down, reflashed panda) and became preferred, with quick creation/installation.
 
-* [Smart DSU](https://github.com/commaai/openpilot/wiki/Smart-DSU)
+* [Smart DSU](//github.com/commaai/openpilot/wiki/Smart-DSU)
 
 ## Zorro Steering Sensor (ZSS)
 
-Upgrades TSSP cars with a [better angle sensor](https://github.com/zorrobyte/betterToyotaAngleSensorForOP) which allows more accurate steering with openpilot.
+Upgrades TSSP cars with a [better angle sensor](//github.com/zorrobyte/betterToyotaAngleSensorForOP) which allows more accurate steering with openpilot.
 
 ## Manual Transmission (6MT)
 
-Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](https://github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/selfdrive/car/toyota/carstate.py` from `2` to `False`, like in [this commit](https://github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
+Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](https://github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/selfdrive/car/toyota/carstate.py` from `2` to `False`, like in [this commit](//github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
 
-This [video](https://youtu.be/ITxknEpp9R8) describes how it operates. TL;DR in gears > 1st, and at > ~18mph. Below that, everything disengages (unless using sunnypilot, only ACC disengages).
+This [video](//youtu.be/ITxknEpp9R8) describes how it operates. TL;DR in gears > 1st, and at > ~18mph. Below that, everything disengages (unless using sunnypilot, only ACC disengages).
 
 This has been tested in TSS2 Corolla Hatchbacks from 2019 to 2022.
 
 # Common Toyota/Lexus Questions:
 
 ## How can I find out what version of Toyota Safety Sense (TSS) or other features my car has?
-> A couple of helpful links.  You can lookup you vehicle details using your VIN on the [Toyota Vehicle Information Lookup](https://www.toyota.com/owners/my-vehicle/vehicle-specification).  You can also review this handy [TSS Applicability Chart](https://engage.toyota.com/static/images/toyota_safety_sense/TSS_Applicability_Chart.pdf)
+> A couple of helpful links.  You can lookup you vehicle details using your VIN on the [Toyota Vehicle Information Lookup](https://www.toyota.com/owners/my-vehicle/vehicle-specification).  You can also review this handy [TSS Applicability Chart](//engage.toyota.com/static/images/toyota_safety_sense/TSS_Applicability_Chart.pdf)
 
 ## How do I remove the camera cover in my car?
 
@@ -188,5 +188,5 @@ This has been tested in TSS2 Corolla Hatchbacks from 2019 to 2022.
 
 # Links:
 
-* 2010-2015 [Prius wiring drawing](https://cdn.discordapp.com/attachments/524327905937850394/779136097498169364/2010-2015-Prius-schematic-v1.1.png)
-* [Toyota Wiring Harnesses](https://www.toyota-tech.eu/wire_harness_rm/RM06H0E.pdf)
+* 2010-2015 [Prius wiring drawing](//cdn.discordapp.com/attachments/524327905937850394/779136097498169364/2010-2015-Prius-schematic-v1.1.png)
+* [Toyota Wiring Harnesses](//www.toyota-tech.eu/wire_harness_rm/RM06H0E.pdf)

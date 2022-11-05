@@ -19,7 +19,7 @@ Updating openpilot for most users is intended to be an automatic process, when i
 By switching away from the default `release2` branch of openpilot, you will lose the benefit of Comma's rigorous test and review process.  All other branches can and likely do have bugs, some of which may cause undesirable behavior, **you switch branches at your own risk.**
 
 ## Git Branches
-See the [Pro Git Book](https://git-scm.com/book/en/v2) and specifically the chapter on [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) for an explanation of what a branch is. See the [openpilot Development Flow](https://medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3#9f7b:~:text=openpilot%20development%20flow) discussion on George's Medium post on Externalization for an explanation of the various openpilot branches.
+See the [Pro Git Book](https://git-scm.com/book/en/v2) and specifically the chapter on [Git Branches](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell) for an explanation of what a branch is. See the [openpilot Development Flow](//medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3#9f7b:~:text=openpilot%20development%20flow) discussion on George's Medium post on Externalization for an explanation of the various openpilot branches.
 
 ## Why Would a User Switch Branches?
 Switching branches is primarily the realm of developers.  However, there are two reasons why a general user may want to switch to the `master-ci` branch of openpilot:
@@ -42,7 +42,7 @@ Factory Reset can also be done through "Uninstall openpilot" in Settings but `ma
 
 ### SSH
 
-1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH).
+1. You will first need to gain access to your device using SSH, see the [SSH instructions](//github.com/commaai/openpilot/wiki/SSH).
 2. Then you need to run the following command:
 
 This command will replace whatever version of openpilot you are currently running with the `master-ci` branch. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.
@@ -76,7 +76,7 @@ For comma3:
 
 
 ## How to Checkout a Specific Release
-1. You will first need to gain access to your device using SSH, see the [SSH instructions](https://github.com/commaai/openpilot/wiki/SSH).
+1. You will first need to gain access to your device using SSH, see the [SSH instructions](//github.com/commaai/openpilot/wiki/SSH).
 2. Then you need to run the following command:
 
 This command will replace whatever version of openpilot you are currently running with version `v0.7.6`. **Caution:** this command will blow away the openpilot directory, so if you are a developer who has made changes to openpilot, this command is not for you.

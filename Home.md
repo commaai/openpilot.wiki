@@ -28,4 +28,4 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Ford](../wiki/Ford)
 * [Tesla](../wiki/Tesla)
 
-# [Development with openpilot](https://github.com/commaai/openpilot/wiki/Development)
+# [Development with openpilot](//github.com/commaai/openpilot/wiki/Development)

@@ -20,7 +20,7 @@ Table of Contents
       * [Option 1 - Putty SSH Client](#option-1---putty-ssh-client)
       * [Option 2 - Preinstalled OpenSSH Client on Windows 10](#option-2---pre-installed-openssh-client-on-windows-10)
       * [Option 2.Mac - Preinstalled OpenSSH Client on macOS](#option-2mac---pre-installed-openssh-client-on-macos)
-      * [Option 3 - Github's official instructions](https://github.com/commaai/openpilot/wiki/SSH#option-3---githubs-official-instructions)
+      * [Option 3 - Github's official instructions](//github.com/commaai/openpilot/wiki/SSH#option-3---githubs-official-instructions)
    * [Advanced](#advanced)
       * [OpenSSH or Similar Client](#openssh-or-similar-client)
       * [Connecting to ssh.comma.ai](#connecting-to-sshcommaai)
@@ -36,7 +36,7 @@ Table of Contents
 
 # Beginner
 
-NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](https://github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork) especially as a beginner. Of course, deeper debugging and whatnot usually eventually requires SSH access setup which the fork installer won't help with.
+NOTE: If you're just doing this to try to install forks, tunes, or whatnot, you may be better served by [Shane's Fork Installer](//github.com/commaai/openpilot/wiki/Forks#shanes-fork-installer-at-httpssmiskolcomfork) especially as a beginner. Of course, deeper debugging and whatnot usually eventually requires SSH access setup which the fork installer won't help with.
 
 ## Option 1 - Putty SSH Client
 
@@ -122,18 +122,18 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 
 If nothing above works, perhaps instructions based more from GitHub's official documentation may work. They certainly got paid a lot more than the person(s) writing this page.
 
-1. Follow the steps [here](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
+1. Follow the steps [here](//docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh): to create and test your GitHub SSH keys.
 4. Enter a GitHub username for SSH: `Settings -> Network -> SSH Keys` (hit `Remove` and then `Add` if needed).  This enables SSH to the comma two via a private key corresponding to any public key saved in your GitHub settings.
 
 
 # Advanced
-This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](https://github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).
+This section assumes that you have used SSH before.  If you want to use Putty, use [the instructions above](//github.com/commaai/openpilot/wiki/SSH#option-1---putty-ssh-client).
 
 ## OpenSSH or Similar Client
 
 (⚠ Instructions are not updated for 0.8.3+)
 
-1. Download the private key [from the openpilot repo.](https://github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
+1. Download the private key [from the openpilot repo.](//github.com/commaai/openpilot/blob/master/tools/ssh/id_rsa). Save the key file as a text file and name it something like key.pem.
 2. Open a terminal
 3. Run C$ chmod 600 key.pem` (otherwise, the system will think the text file is not safe).
 4. Get the IP address of your comma two from `Settings > WiFi > Open WiFi Settings > More Options > Options (top right icon) > Advanced` (please make sure your comma two and your computer connect to the same WiFi).
@@ -151,7 +151,7 @@ $ ssh comma@192.168.1.100 -p 8022 -i key.pem
 
 ## Connecting to ssh.comma.ai
 ### Using OpenSSH
-The instructions on [ssh.comma.ai](https://ssh.comma.ai/) for a saved connection are slightly wrong.  If you want to connect to your comma device by typing `ssh comma-{dongleid}` your `~/.ssh/config` file should read as follows (Note the ${%h} entries in the ProxyCommand):
+The instructions on [ssh.comma.ai](//ssh.comma.ai/) for a saved connection are slightly wrong.  If you want to connect to your comma device by typing `ssh comma-{dongleid}` your `~/.ssh/config` file should read as follows (Note the ${%h} entries in the ProxyCommand):
 
 ```
 Host comma-*
@@ -179,7 +179,7 @@ Host ssh.comma.ai
   Hostname ssh.comma.ai
 ```
 
-The one time connection listed on [ssh.comma.ai](https://ssh.comma.ai/) works just fine.
+The one time connection listed on [ssh.comma.ai](//ssh.comma.ai/) works just fine.
 
 ### Using Putty to Connect to ssh.comma.ai
 Using Putty to connect to ssh.comma.ai is a bit involved.  First, it assumes you have already gotten the direct SSH connection using Putty to work as described [above](#option-1---putty-ssh-client).
@@ -251,7 +251,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 SSH is automatically enabled with a clean comma two factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
 \
 **LTE**\
-You can always SSH via the LTE connection. Follow the guide here: [https://ssh.comma.ai](https://ssh.comma.ai)
+You can always SSH via the LTE connection. Follow the guide here: [https://ssh.comma.ai](//ssh.comma.ai)
 
 ## Invalid Format when trying to connect
 Something is wrong with your private key.  Again, Putty and OpenSSH private keys are in different formats, make sure you are using the correct one.

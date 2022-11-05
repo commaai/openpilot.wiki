@@ -10,9 +10,9 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 
 ## Getting Started
 
-If you want to help add support for your vehicle then you should buy a [comma three devkit](https://comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
+If you want to help add support for your vehicle then you should buy a [comma three devkit](//comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
 
-If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](https://comma.ai/shipping) from the comma shop if you are not happy with it.
+If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](//comma.ai/shipping) from the comma shop if you are not happy with it.
 
 ---
 
@@ -46,7 +46,7 @@ If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days 
 
 Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet implemented, although it is expected to be implemented in the future.
 
-If you have a Ford which you think may be compatible, and you're interested in helping us add support, let us know [on the discussion page](https://github.com/commaai/openpilot/discussions/25600)!
+If you have a Ford which you think may be compatible, and you're interested in helping us add support, let us know [on the discussion page](//github.com/commaai/openpilot/discussions/25600)!
 
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
@@ -85,9 +85,9 @@ These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which
 
 Required hardware for a CAN-FD vehicle:
 
-- [comma three (select Ford Q4 harness kit)](https://comma.ai/shop/products/three)
-- a [red panda](https://comma.ai/shop/products/panda)
-- an additional [harness box](https://comma.ai/shop/products/harness-box)
+- [comma three (select Ford Q4 harness kit)](//comma.ai/shop/products/three)
+- a [red panda](//comma.ai/shop/products/panda)
+- an additional [harness box](//comma.ai/shop/products/harness-box)
 
 ## Is my car compatible?
 
@@ -108,9 +108,9 @@ graph TD
 - Any vehicle with BlueCruise, Co-Pilot360 Assist+ or Assist 2.0, Lane Centering or Traffic Jam Assist is likely compatible. See [Getting Started](#getting-started) for next steps.
 
 - Vehicles without one of these packages but where the package is an option on your model year could be supported:
-  - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](https://www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
+  - If it has ACC, it is probably compatible, since there aren't hardware differences between the cars which chose the LKAS package and did not. The modules simply need reprogramming (this is not the same as firmware flashing). [You can even do this to get stock lane centering on your car!](//www.fordescape.org/threads/how-to-enable-lane-centering-assist.117546/)
 
-  - If it does not have ACC, we cannot support it yet. Consider [retrofitting ACC](https://www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) and reprogramming your modules.
+  - If it does not have ACC, we cannot support it yet. Consider [retrofitting ACC](//www.fordescape.org/threads/how-to-adding-adaptive-cruise-non-stop-go-and-copilot-assist.117530/) (e.g. radar, brakes module) and reprogramming your modules.
 
     - You may find out your model already has the required hardware for ACC! If it has a brake booster designed for ACC, it may be supported with vision-only ACC in the future.
 
@@ -137,7 +137,7 @@ If you're up for a challenge and have some technical knowledge, you might be abl
 
 # Make-Specific Terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Abbreviation | Term | Definition
 --- | --- | ---
@@ -205,7 +205,7 @@ The IPMA is responsible for calculating the characteristics of the lane and send
 
 The feature can be enabled on supported vehicles which did not come equipped with the required package from the factory by changing the TJA/LCA Enable bit in the PSCM as-built data using diagnostic tools such as Forscan.
 
-There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](https://youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
+There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](//youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
 
 **Minimum speeds**
 
@@ -245,9 +245,9 @@ In order to intercept the CAN messages from the IPMA we need to use a harness. T
 - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
 - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
 
-comma now sells [Ford Q3][ford-q3] and [Ford Q4][ford-q4] development harnesses at [comma.ai/shop](https://comma.ai/shop).
+comma now sells [Ford Q3][ford-q3] and [Ford Q4][ford-q4] development harnesses at [comma.ai/shop](//comma.ai/shop).
 
-Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](https://github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
+Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](//github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
 The CAN bus from the car should be connected to panda CAN0, the CAN bus from the camera should be connected to panda CAN2, and if there is a radar present then its private CAN bus should be connected to panda CAN1.
 
@@ -255,7 +255,7 @@ The CAN bus from the car should be connected to panda CAN0, the CAN bus from the
 
 This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
-It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](https://drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
+It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](//drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
 ## Ford Q3 / Lane Centering (12-pin)
 

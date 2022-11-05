@@ -20,4 +20,4 @@ https://littlemountainman.github.io/2020/05/12/openpilot/
 
 # Links
 
-* [Webcam discussion](https://github.com/commaai/openpilot/discussions/2561)
+* [Webcam discussion](//github.com/commaai/openpilot/discussions/2561)

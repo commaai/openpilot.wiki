@@ -6,7 +6,7 @@
 
 The Nissan harness needs to be plugged into the ADAS module (NOT the lane keep assist camera). This module can be in a wide range of locations, which is why the Nissan harness ships with a 3 meter USB-C cable.
 
-Below are locations the community has found for their cars. Please note, if your car isn't below you will need to locate the ADAS module. Join others on [discord.comma.ai](https://discord.comma.ai) in the #nissan channel to get tips and tricks. [Techinfo](https://www.nissan-techinfo.com/) can help.
+Below are locations the community has found for their cars. Please note, if your car isn't below you will need to locate the ADAS module. Join others on [discord.comma.ai](https://discord.comma.ai) in the #nissan channel to get tips and tricks. [Techinfo](//www.nissan-techinfo.com/) can help.
 
 ## Leaf 2018-20
 
@@ -26,7 +26,7 @@ There are two known locations. Check your glovebox first as this is really easy 
 It is just above the glove box location once removed. The picture is taken with the camera pointed up into the cavity - not directly head on. To access the glovebox remove the screws, directly above and below the glovebox. You can then gently pull the glovebox out and access everything needed behind it.
 
 ### Instrument Cluster
-To access the instrument cluster you can follow this video [https://youtu.be/gkA1WDu8cq0](https://youtu.be/gkA1WDu8cq0). You do NOT need to disconnect the instrument cluster itself as shown in the video. Just put it to the side. The cable is long enough.
+To access the instrument cluster you can follow this video [https://youtu.be/gkA1WDu8cq0](//youtu.be/gkA1WDu8cq0). You do NOT need to disconnect the instrument cluster itself as shown in the video. Just put it to the side. The cable is long enough.
 
 The ADAS module is on the right side in the 40kWh Leaf as marked by the arrow. Pay extra attention as the adapters marked with the X also fit the nissan leaf car harness provided by comma ai.
 
@@ -47,13 +47,13 @@ For the 62kWh Leaf, you may have to remove the screw holding the left module to 
 ## Rogue 2018-19
 [Here is a great guide on how to wire up a 2019 Rouge. From @NM007ACE on discord.](https://imgur.com/gallery/dDjJpuf)![image](https://user-images.githubusercontent.com/37757984/94323035-2368fd00-ff49-11ea-8b42-3fc9c40cf2cb.png)
 
-There is no need to disassemble anything. Remove the luggage floor cover, and expose the spare tire. The ADAS can be reach by hand, and the harness wire disconnects with minimal effort. This may require a [USB-C 3.1 Gen 2 extender](https://www.amazon.com/gp/product/B07KK9QXPM/) to reach the comma device.
+There is no need to disassemble anything. Remove the luggage floor cover, and expose the spare tire. The ADAS can be reach by hand, and the harness wire disconnects with minimal effort. This may require a [USB-C 3.1 Gen 2 extender](//www.amazon.com/gp/product/B07KK9QXPM/) to reach the comma device.
 
 ![image](https://user-images.githubusercontent.com/37757984/94323063-3bd91780-ff49-11ea-8637-7a4ca4745b0c.png)
 
 # Make-Specific Terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---

@@ -83,10 +83,10 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 **This method is for the OnePlus 3T EON - not tested on LeEco**
 Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.
 
-1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](https://www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
+1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](//www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
     1. Part number: HV0830-2R7605-R
     1. You want a low ESR Value (Max initial of 0.040ohms in this setup). Thus, the small flat low farad (less than 1F) supercaps will not work!
-1. Carefully remove the battery [(iFixit how-to link)](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0_bfVsajqAhXSqp4KHRp_DRYQFjATegQIBBAB&url=https%3A%2F%2Fwww.ifixit.com%2FGuide%2FOnePlus%2B3%2BBattery%2BReplacement%2F119676&usg=AOvVaw0USUqLRFEuYnONLSLj3VzY)
+1. Carefully remove the battery [(iFixit how-to link)](//www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwi0_bfVsajqAhXSqp4KHRp_DRYQFjATegQIBBAB&url=https%3A%2F%2Fwww.ifixit.com%2FGuide%2FOnePlus%2B3%2BBattery%2BReplacement%2F119676&usg=AOvVaw0USUqLRFEuYnONLSLj3VzY)
 1. Remove the tiny circuit board from the old battery (shown below). Cut the big metal from the batteries so the board comes out like below. *Take note of which direction the connector for the battery plugs into the phone's socket*, since its possible to insert upside-down. **DON'T PUT IT IN UPSIDE DOWN LATER!**
 1. Cut that circuit board at the point shown in the picture.(Can just use wire-cutters)
 1. Peel the blue stuff off of the [B- SDA SCL B+] section.
@@ -145,13 +145,13 @@ If your Oneplus 3T is running OxygenOS 9.0.x (which at this point it likely is),
   1. Turn your device off. If it's unresponsive, hold the power button for 40 seconds.
   2. Once it's off, hold Volume Up while plugging the phone to computer.
   3. If Device Manager recognizes the device as `QDLoader` or `Qualcomm 9008`, It means you're running a recent version of Windows and installed the necessary drivers automatically.
-  4.  If `Unknown devices` or `QHUSB_BULK`, you need to install drivers with [this guide](https://forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306). (Step 1-1, 5, 6)
-  6. Download [OxygenOS 5.0.8 Unbrick Image](https://www.androidfilehost.com/?fid=11410963190603910547) and extract.
+  4.  If `Unknown devices` or `QHUSB_BULK`, you need to install drivers with [this guide](//forum.xda-developers.com/oneplus-3t/how-to/unbrick-unbrick-tutorial-oneplus-3t-t3515306). (Step 1-1, 5, 6)
+  6. Download [OxygenOS 5.0.8 Unbrick Image](//www.androidfilehost.com/?fid=11410963190603910547) and extract.
   7. Launch MSMTool executable in extracted folder and press start.
   8. Once it finishes (goes green), it should restart. Otherwise, disconnect and boot into system.
 
 - Flashing package with older firmware via TWRP.
-	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](https://forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/).
+	- XDA user hellcat50 has compiled a list of OnePlus 3/3T modem firmware images [here](//forum.xda-developers.com/t/op3-3t-flashable-firmware-modem-zips.3816066/).
 	- Dropbox: https://www.dropbox.com/sh/5hewkxyl1nm767h/AAD5dPL64kPB5jmGp6Id6CHQa?dl=0
 	- MEGA: https://mega.nz/folder/GvwRRAQb#TI94QsrN6nwDuWH6fKQAAw/folder/LuYDVSKL
 	- Download **OnePlus 3T 5.0.8 image** and flash it from the recovery (TWRP or other custom recovery is needed in advance)
@@ -228,6 +228,6 @@ Flashing Notes from @Ari
 
 # Hardware Modifications/Additions
 
-* [Smart DSU/SDSU](https://github.com/commaai/openpilot/wiki/Smart-DSU)
-* [Zorro Steering Sensor](https://github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor)
+* [Smart DSU/SDSU](//github.com/commaai/openpilot/wiki/Smart-DSU)
+* [Zorro Steering Sensor](//github.com/commaai/openpilot/wiki/Zorro-Steering-Sensor)
 

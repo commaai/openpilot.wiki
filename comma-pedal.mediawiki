@@ -39,21 +39,21 @@ More information on HOW to do that will be added to this wiki in the future.
 
 You can find an article written by a community member on how to build your own through MacroFab:
 
-[https://medium.com/@joshuairl/comma-pedal-building-with-macrofab-6328bea791e8 comma pedal: Building with MacroFab by Joshua F. Rountree]
+[//medium.com/@joshuairl/comma-pedal-building-with-macrofab-6328bea791e8 comma pedal: Building with MacroFab by Joshua F. Rountree]
 
-The information needed to build one is located in comma's [https://github.com/commaai/neo/tree/master/pedal NEO GitHub repo.]
+The information needed to build one is located in comma's [//github.com/commaai/neo/tree/master/pedal NEO GitHub repo.]
 
 === Guides for Building / Troubleshooting Your comma pedal ===
 
-'''[https://medium.com/@jfrux/comma-pedal-updating-the-firmware-over-can-fa438a3cf910 comma pedal: Updating the Firmware over CAN]''' by [https://medium.com/@jfrux @jfrux] Use this guide to update your comma pedal for compatibility with openpilot v0.5.10+
+'''[//medium.com/@jfrux/comma-pedal-updating-the-firmware-over-can-fa438a3cf910 comma pedal: Updating the Firmware over CAN]''' by [//medium.com/@jfrux @jfrux] Use this guide to update your comma pedal for compatibility with openpilot v0.5.10+
 
-'''[https://medium.com/@jfrux/comma-pedal-building-with-macrofab-6328bea791e8 comma pedal: Building with MacroFab]''' by [https://medium.com/@jfrux @jfrux]
+'''[//medium.com/@jfrux/comma-pedal-building-with-macrofab-6328bea791e8 comma pedal: Building with MacroFab]''' by [//medium.com/@jfrux @jfrux]
 
-'''[https://medium.com/@jfrux/comma-pedal-wiring-the-connectors-2a453675de9a comma pedal: Wiring the Connectors]''' by [https://medium.com/@jfrux @jfrux]
+'''[//medium.com/@jfrux/comma-pedal-wiring-the-connectors-2a453675de9a comma pedal: Wiring the Connectors]''' by [//medium.com/@jfrux @jfrux]
 
-'''[https://medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2 comma pedal: Flashing the Firmware]''' by [https://medium.com/@jfrux @jfrux]
+'''[//medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2 comma pedal: Flashing the Firmware]''' by [//medium.com/@jfrux @jfrux]
 
-'''[https://medium.com/@jfrux/comma-pedal-installing-in-your-vehicle-5f3592eff9ed comma pedal: Installing in Your Vehicle]''' by [https://medium.com/@jfrux @jfrux]
+'''[//medium.com/@jfrux/comma-pedal-installing-in-your-vehicle-5f3592eff9ed comma pedal: Installing in Your Vehicle]''' by [//medium.com/@jfrux @jfrux]
 
 === Vehicles Tested / Being Tested ===
 ==== Acura ====

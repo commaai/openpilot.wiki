@@ -10,4 +10,4 @@
   - [Utilities for Developers](//github.com/commaai/openpilot/wiki/Utilities-for-developers)
   - [Experienced Developer Quick-Start](//github.com/commaai/openpilot/wiki/Experienced-Developer-Quick-Start)
 
-[Join the Discord!](https://discord.comma.ai/)
+[Join the Discord!](//discord.comma.ai/)

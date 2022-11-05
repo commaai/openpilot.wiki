@@ -67,10 +67,10 @@ Then in /data/openpilot/panda/board run
 (Coming soon)
 
 ## Info on an abortive effort to get openpilot running on an SBC ##
-[Installing openpilot on an NVIDIA Jetson Nano](https://github.com/commaai/openpilot/wiki/Installing-openpilot-on-an-NVIDIA-Jetson-Nano)
+[Installing openpilot on an NVIDIA Jetson Nano](//github.com/commaai/openpilot/wiki/Installing-openpilot-on-an-NVIDIA-Jetson-Nano)
 
 ## References ##
 giraffe info:
-[Gerber files](http://www.justine-haupt.com/bolt/giraffefab/)
-[Parts list](http://www.justine-haupt.com/bolt/giraffeparts/)
-[J. Shuler's design page](https://easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3)
+[Gerber files](//www.justine-haupt.com/bolt/giraffefab/)
+[Parts list](//www.justine-haupt.com/bolt/giraffeparts/)
+[J. Shuler's design page](//easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3)

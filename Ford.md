@@ -1,6 +1,6 @@
 ![Ford](https://user-images.githubusercontent.com/37757984/82703102-25801f80-9c28-11ea-9072-212f93180e14.png)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # Overview
 
@@ -188,7 +188,7 @@ Active Park Assist (APA)|0mph|5mph|Cannot be used over 5mph. See [Safer Control 
 
 ### Traffic Jam Assist (TJA) / Lane Centering Assist (LCA)
 
-[► Read More: LateralMotionControl](https://github.com/commaai/openpilot/wiki/Ford-LateralMotionControl)
+[► Read More: LateralMotionControl](//github.com/commaai/openpilot/wiki/Ford-LateralMotionControl)
 
 <table>
 <tr>
@@ -247,7 +247,7 @@ In order to intercept the CAN messages from the IPMA we need to use a harness. T
 
 comma now sells [Ford Q3][ford-q3] and [Ford Q4][ford-q4] development harnesses at [comma.ai/shop](//comma.ai/shop).
 
-Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](https://comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](//github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
+Alternatively, one could build their own harness by buying the ["Developer Harness" from comma](//comma.ai/shop/products/comma-car-harness) (with the comma power, harness box and fully-wired harness with no connectors). Building a harness requires the dev harness, connectors (female connector for car side, and male connector to the camera) and crimp pins for attaching the dev harness wires to the connectors. You can use the information below (pinouts, part lists) to help you source these parts. The pinout for the 26-pin harness wire can be found [on GitHub](//github.com/commaai/neo/blob/master/car_harness/open_pinout.sch.pdf).
 
 The CAN bus from the car should be connected to panda CAN0, the CAN bus from the camera should be connected to panda CAN2, and if there is a radar present then its private CAN bus should be connected to panda CAN1.
 
@@ -255,7 +255,7 @@ The CAN bus from the car should be connected to panda CAN0, the CAN bus from the
 
 This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
-It has a 14-pin connector from [Western Diversified Plastics](https://westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](//drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
+It has a 14-pin connector from [Western Diversified Plastics](//westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](//drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
 
 ## Ford Q3 / Lane Centering (12-pin)
 
@@ -303,9 +303,9 @@ This is a Molex Mini50 Series 12-pin connector.
 
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
-|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness connector|
-|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
-|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](https://www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
+|MINI50 CONN RCPT 12CKT NB NP BLK|0348240124|Molex|[WM10324-ND at DigiKey](//www.digikey.com/en/products/detail/molex/0348240124/4504597)|Harness connector|
+|CONN HEADER R/A 12POS 2MM|0348260124|Molex|[WM10328-ND at DigiKey](//www.digikey.com/en/products/detail/molex/0348260124/4504601)|Harness receptacle|
+|CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](//www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 </details>
 
 ## Ford Q4 / BlueCruise / CAN-FD (20-pin)
@@ -415,7 +415,7 @@ Note: These parts haven't been tested/confirmed.
 |Name|Part|Manufacturer|Links|Notes|
 |----|----|------------|-----|-----|
 |?|?|TE Connectivity||Need to source C4242A harness connector|
-|Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](https://www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
+|Generation Y Connector, 20 Pos, 2.54mm|2288276-1|TE Connectivity|[TE Connectivity](//www.te.com/usa-en/product-2288276-1.html)|For C4242B and C4242C harness connectors?|
 |?|?|TE Connectivity||Need to source harness receptacles|
 </details>
 
@@ -424,5 +424,5 @@ Note: These parts haven't been tested/confirmed.
 - [Safer Control of Steering]
 - [Discord]
 
-[Safer Control of Steering]: https://medium.com/@comma_ai/safer-control-of-steering-362f3526c9ab
-[Discord]: https://discord.comma.ai
+[Safer Control of Steering]: //medium.com/@comma_ai/safer-control-of-steering-362f3526c9ab
+[Discord]: //discord.comma.ai

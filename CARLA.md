@@ -1,8 +1,8 @@
 Run openpilot in the driving simulator world [CARLA](//carla.org/).
 
-[Simulator README](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
+[Simulator README](//github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
 
-[![Running comma.ai simulation in PC - Instructions](https://img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](https://www.youtube.com/watch?v=_bZ5OLtvbhk)
+[![Running comma.ai simulation in PC - Instructions](https://img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](//www.youtube.com/watch?v=_bZ5OLtvbhk)
 
 ## Install Drivers and Software
 

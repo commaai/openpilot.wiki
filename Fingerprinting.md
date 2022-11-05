@@ -1,6 +1,6 @@
 ![fingerprinting](https://user-images.githubusercontent.com/37757984/82519263-1b4e0c00-9ad6-11ea-9ded-039a72e1d8d7.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 **Getting `Car Unrecognized: Dashcam Mode` on your device but have a [supported make and model of car](//github.com/commaai/openpilot/blob/master/docs/CARS.md)? Use the following guides to add support.**
 
@@ -14,7 +14,7 @@ If openpilot detects a firmware version not previously logged, it will need to b
 
 ### Check `master-ci` first
 
-[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](https://github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
+[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch **already has your fingerprint**.](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers) If so, the next stable release of openpilot will likely successfully identify your vehicle.
 
 The fastest way to try `master-ci` is to uninstall openpilot, and enter in "openpilot-nightly.comma.ai" as the Custom Software URL. If that doesn't work, you should proceed with the rest of the guides. If it does work, however, you should consider going back to stable release openpilot with "openpilot.comma.ai" as the Custom Software URL when the new version of the stable release is released.
 
@@ -38,11 +38,11 @@ Login to the same account you paired your comma device with.
 
 Click the most recent drive:
 
-![Screen Shot 2020-06-02 at 11 20 22 AM](https://user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
+![Screen Shot 2020-06-02 at 11 20 22 AM](//user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
 
 Click the first segment (segment 0)
 
-![Screen Shot 2020-06-02 at 11 20 49 AM](https://user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
+![Screen Shot 2020-06-02 at 11 20 49 AM](//user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
 
 ## Step 3 : Find the firmware
 

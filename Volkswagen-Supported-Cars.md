@@ -1,4 +1,4 @@
-[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](https://github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen Supported Cars
+[◄ Home](//github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen Supported Cars
 
 This page details vehicle support for the Volkswagen community port.
 ***
@@ -97,8 +97,8 @@ All MQB-A0 vehicles. We think these SHOULD work, but ran into unknown issues wit
 
 ### PQ35/PQ46/NMS
 All PQ35/PQ46/NMS vehicles. We hope and plan to provide some level of official support in the long-term future, and we are having good success in early testing. Vehicles in this set may or may not be supportable. Most if not all should have electric power steering racks, but earlier vehicles may or may not have configurable support for Lane Assist commands. Do not purchase a vehicle based solely on this list.
-- PQ35: https://en.wikipedia.org/wiki/Volkswagen_Group_A_platform#PQ35_(A5)
-- PQ46, including New Midsize Sedan (NMS): https://en.wikipedia.org/wiki/Volkswagen_Group_B_platform#PQ46_(A6)
+- PQ35: //en.wikipedia.org/wiki/Volkswagen_Group_A_platform#PQ35_(A5)
+- PQ46, including New Midsize Sedan (NMS): //en.wikipedia.org/wiki/Volkswagen_Group_B_platform#PQ46_(A6)
 
 ### MLB/MLBevo
 All MLB and MLBevo vehicles (requires FlexRay support, VERY long term future)

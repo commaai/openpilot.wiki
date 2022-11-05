@@ -1,10 +1,10 @@
-![Subaru](https://user-images.githubusercontent.com/37757984/82103719-fbc77580-96c8-11ea-99d7-6697f1a3ef6f.jpg)
+![Subaru](//user-images.githubusercontent.com/37757984/82103719-fbc77580-96c8-11ea-99d7-6697f1a3ef6f.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # Make-Specific terms
 
-For general terms, [go here](https://github.com/commaai/openpilot/wiki/General-Terms).
+For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -22,7 +22,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Impreza 2017-21               | EyeSight          | Stock            | 0mph               | 0mph         |
 
-Supported models are available in stock openpilot https://github.com/commaai/openpilot
+Supported models are available in stock openpilot //github.com/commaai/openpilot
 
 ## Pre-global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
@@ -33,7 +33,7 @@ Supported models are available in stock openpilot https://github.com/commaai/ope
 | Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |
 
-Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
+Additional community supported models are available in custom fork at //github.com/martinl/openpilot
 
 # openpilot capabilities
 
@@ -59,17 +59,17 @@ Longitudinal control is provided by the stock system that came with the car.
 
 Eyesight ACC stops the car behind lead car. On models with electric parking brake, ACC will engage hold mode for up to 2 minutes, after which, the parking brake will be engaged. Resuming ACC is a manual operation. For traditional handbrake models, ACC is disengaged after 3 seconds after stopping.
 
-Automatic resume for stop and go is implemented in community supported [subaru-community](https://github.com/martinl/openpilot/tree/subaru-community) branch.
+Automatic resume for stop and go is implemented in community supported [subaru-community](//github.com/martinl/openpilot/tree/subaru-community) branch.
 
 # Community videos
 Subaru harness install
-- [2018 Subaru Crosstrek (global)](https://www.youtube.com/watch?v=LD7qiOcPFtU)
-- [2018 Subaru Legacy (pre-global, using old hardware/giraffe)](https://www.youtube.com/watch?v=-1Snpp3cQEg)
-- [Install image for cars without enough space overhead](https://cdn.discordapp.com/attachments/525718620517564446/827604083841171476/20210402_125047.jpg)
+- [2018 Subaru Crosstrek (global)](//www.youtube.com/watch?v=LD7qiOcPFtU)
+- [2018 Subaru Legacy (pre-global, using old hardware/giraffe)](//www.youtube.com/watch?v=-1Snpp3cQEg)
+- [Install image for cars without enough space overhead](//cdn.discordapp.com/attachments/525718620517564446/827604083841171476/20210402_125047.jpg)
 
 Drives
-- [2018 Subaru Crosstrek City Drive Timelapse](https://www.youtube.com/watch?v=1iNOc3cq8cs)
-- [2018 Subaru Impreza City Drive Timelapse](https://www.youtube.com/watch?v=LMCTiQE_Ado)
+- [2018 Subaru Crosstrek City Drive Timelapse](//www.youtube.com/watch?v=1iNOc3cq8cs)
+- [2018 Subaru Impreza City Drive Timelapse](//www.youtube.com/watch?v=LMCTiQE_Ado)
 
 # Work in progress
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
@@ -81,8 +81,8 @@ Drives
 | Subaru    | Outback 2023                 | EyeSight          | TBD            | TBD               | TBD         | New Subaru D harness required |
 
 WIP models support is incomplete and untested
-- current state https://github.com/martinl/openpilot/tree/subaru-community
-- open issues https://github.com/martinl/openpilot/issues
+- current state //github.com/martinl/openpilot/tree/subaru-community
+- open issues //github.com/martinl/openpilot/issues
 
 ## Harness pin swap
 
@@ -93,7 +93,7 @@ Following models need a pin swap on 26-pin comma Car Harness connector if using 
 
 ### Pin swap guide
 
-<img width="408" alt="subaru-outback-2020-pin-swap" src="https://user-images.githubusercontent.com/148686/115105836-19046400-9f6a-11eb-9bbd-3d14309861d2.png">
+<img width="408" alt="subaru-outback-2020-pin-swap" src="//user-images.githubusercontent.com/148686/115105836-19046400-9f6a-11eb-9bbd-3d14309861d2.png">
 
 - 4 <> 8, Can0 High with Can1 High
 - 6 <> 10, Can0 Low with Can1 Low

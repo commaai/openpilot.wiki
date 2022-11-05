@@ -1,16 +1,16 @@
-Run openpilot in the driving simulator world [CARLA](http://carla.org/).
+Run openpilot in the driving simulator world [CARLA](//carla.org/).
 
-[Simulator README](https://github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
+[Simulator README](//github.com/commaai/openpilot/tree/master/tools/sim#openpilot-in-simulator) - Instructions for running openpilot and Carla.
 
-[![Running comma.ai simulation in PC - Instructions](https://img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](https://www.youtube.com/watch?v=_bZ5OLtvbhk)
+[![Running comma.ai simulation in PC - Instructions](//img.youtube.com/vi/_bZ5OLtvbhk/0.jpg)](//www.youtube.com/watch?v=_bZ5OLtvbhk)
 
 ## Install Drivers and Software
 
 ### Download and Install Ubuntu 20.04
 
-https://releases.ubuntu.com/20.04.5/
+//releases.ubuntu.com/20.04.5/
 
-Create an Ubuntu USB stick for install https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview
+Create an Ubuntu USB stick for install //ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview
 
 ### Update Nvidia Drivers
 
@@ -34,7 +34,7 @@ for example, the 450 version install command is show below:
 
 `sudo apt install curl`
 
-`curl https://get.docker.com | sh \`
+`curl //get.docker.com | sh \`
 `&& sudo systemctl start docker \`
 `&& sudo systemctl enable docker`
 
@@ -75,12 +75,12 @@ on the last line, add `./CarlaUE4.sh -quality-level=Low` to the end of the docke
 
 openpilot sim
 
-https://carla.readthedocs.io/en/latest/core_concepts/
+//carla.readthedocs.io/en/latest/core_concepts/
 
-https://carla.readthedocs.io/en/latest/start_quickstart/
+//carla.readthedocs.io/en/latest/start_quickstart/
 
-Many users and developers hang out in the [comma.ai Discord](https://discord.comma.ai)'s #openpilot-simulation.
+Many users and developers hang out in the [comma.ai Discord](//discord.comma.ai)'s #openpilot-simulation.
 
 Download Page
 
-https://github.com/carla-simulator/carla/blob/master/Docs/download.md
+//github.com/carla-simulator/carla/blob/master/Docs/download.md

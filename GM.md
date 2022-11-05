@@ -1,23 +1,23 @@
-![Chevy](https://user-images.githubusercontent.com/37757984/82255575-ba71d880-9909-11ea-9143-d4670684426e.jpg)
+![Chevy](//user-images.githubusercontent.com/37757984/82255575-ba71d880-9909-11ea-9143-d4670684426e.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # GM Terms
 
-[See general terms](https://github.com/commaai/openpilot/wiki/General-Terms).
+[See general terms](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---
 Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
-Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](https://www.acdelcotds.com)
-Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](https://www.acdelcotds.com)
+Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
+Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
 GDS2 | Global Diagnostic System 2 | GM system for advanced diagnostics and firmware flashing
 GMLAN | GM Local Area Network | Single wire propriety interface present on the CAN connector in GM vehicles.
 MDI | Multiple Diagnostic Interface | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
 Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.
-SPS | Service Programming System | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](https://tis2web.service.gm.com/tis2web).
+SPS | Service Programming System | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
 Tech2Win | Tech2 for Windows | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
-TIS2Web | Techline Information System | [ACDelco site](https://www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
+TIS2Web | Techline Information System | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
 VIP | Vehicle Intelligence Platform | VIP, which has also been referred to as Global B, is a new electrical architecture that has a fivefold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
 
 # Vehicle Requirements
@@ -26,19 +26,19 @@ The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is `KSG`. 
 
 Look for the smooth Chevy logo on the grill, which is transparent to radar. Car dealers will often reuse external photos, so don't trust them. The left panel of the steering wheel will have a central button to adjust follow distance.
 
-<img src="https://user-images.githubusercontent.com/42746943/138180827-c339ad21-14f3-4ef5-af95-ced5faeccce0.jpg" width="400">
+<img src="//user-images.githubusercontent.com/42746943/138180827-c339ad21-14f3-4ef5-af95-ced5faeccce0.jpg" width="400">
 
-<img src="https://media.discordapp.net/attachments/524611823090008065/572962897202774029/Cf8RfUjUkAEfliS.png" width="400">
+<img src="//media.discordapp.net/attachments/524611823090008065/572962897202774029/Cf8RfUjUkAEfliS.png" width="400">
 
 Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
-<img src="https://media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
+<img src="//media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
 
 ## Unofficial Vehicles
 
 Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
-For the Chevy Bolt, see the [openpilot Bolt wiki](https://github.com/commaai/openpilot/wiki/Chevy-Bolt).
+For the Chevy Bolt, see the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
 
 # Capabilities
 
@@ -60,35 +60,35 @@ No steering under 6 MPH is barely noticeable unless you do a lot of gridlock tra
 
 ## Recommended
 
-1. [comma three devkit w/ OBD-II car harness](https://comma.ai/shop/products/three)
-2. [ASCM wiring harness](https://leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true)
-<br><img src="https://cdn.discordapp.com/attachments/524611823090008065/578723742100881409/Volt_Wiring_Without_Giraffe.png" width="600">
+1. [comma three devkit w/ OBD-II car harness](//comma.ai/shop/products/three)
+2. [ASCM wiring harness](//leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true)
+<br><img src="//cdn.discordapp.com/attachments/524611823090008065/578723742100881409/Volt_Wiring_Without_Giraffe.png" width="600">
 
 ## Other ASCM Harness Methods
 * Bypass ASCM and power the radar, choose one of:
-    1. [GM giraffe](https://zoneos.com/shop/) - $300-$500
-    <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
-    2. ASCM connector [Amazon](https://www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](https://www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](https://www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
-    3. 0.1" header [homebrew harness](https://zoneos.com/volt/#manual-radar)
+    1. [GM giraffe](//zoneos.com/shop/) - $300-$500
+    <br><img src="//cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
+    2. ASCM connector [Amazon](//www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](//www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](//www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
+    3. 0.1" header [homebrew harness](//zoneos.com/volt/#manual-radar)
 
 ## Harness Examples
 
 ASCM 14-pin stub
 
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016754509480056/20200529_1250562.jpg" width="300">
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016757436973056/20200529_1251122.jpg" width="300">
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016758405988402/20200529_1251432.jpg" width="300">
+<img src="//cdn.discordapp.com/attachments/631935882756358174/716016754509480056/20200529_1250562.jpg" width="300">
+<img src="//cdn.discordapp.com/attachments/631935882756358174/716016757436973056/20200529_1251122.jpg" width="300">
+<img src="//cdn.discordapp.com/attachments/631935882756358174/716016758405988402/20200529_1251432.jpg" width="300">
 
 Camera stub
 
-<img src="https://cdn.discordapp.com/attachments/643098390363766798/650085947395801102/20190928_134009.jpg" width="400">
+<img src="//cdn.discordapp.com/attachments/643098390363766798/650085947395801102/20190928_134009.jpg" width="400">
 
 Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fusebox) to pin 9 (radar power) of cam connector. This will turn on the front radar when the car is powered on.
 
-**Original instructions from [Zoneos](https://zoneos.com/volt/)**
+**Original instructions from [Zoneos](//zoneos.com/volt/)**
 
 # Homemade OBD-II to OBD-C Harness
-  Map OBD-II to [OBD-C female (at comma device) schematic](https://github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf)
+  Map OBD-II to [OBD-C female (at comma device) schematic](//github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf)
 
 |   | OBD-II |   | OBD-C |
 |---|---|---|---|
@@ -108,9 +108,9 @@ ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C conn
 
 # Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
-An [issue](https://github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps.
+An [issue](//github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps.
 
-The pedal failure is addressed by service bulletin for 2016-2017 Volt Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](https://static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf). If using the top of your foot to pull up on the brake pedal resolves the fault, this is likely the cause.
+The pedal failure is addressed by service bulletin for 2016-2017 Volt Brake Pedal Push Rod Retainer (part 39081933), [TSB 16-NA-147](//static.nhtsa.gov/odi/tsbs/2017/MC-10137629-9999.pdf). If using the top of your foot to pull up on the brake pedal resolves the fault, this is likely the cause.
 
 GM dealerships may fix this fault for free - just make sure to remove the OBD-II splitter and put the ASCM toggle switch in dealer mode before taking the Volt in for service.
 
@@ -118,11 +118,11 @@ This condition is often mis-diagnosed by service centers - their first diagnosti
 
 # Forks that Play Nice with GM Vehicles
 
-* [OPGM](https://github.com/opgm/openpilot)
-* [Twilsonco Volt GM Fork](https://github.com/twilsonco/openpilot)
+* [OPGM](//github.com/opgm/openpilot)
+* [Twilsonco Volt GM Fork](//github.com/twilsonco/openpilot)
 
 # Helpful Videos
 
-* [2017 Volt Install](https://youtu.be/fCd1X99xnO00)
-* [2018 Volt Install](https://youtu.be/6QlZUncANQE)
-* [WatchJRGo Install and Demo Video](https://youtu.be/Q-_Ai-KOPtg)
+* [2017 Volt Install](//youtu.be/fCd1X99xnO00)
+* [2018 Volt Install](//youtu.be/6QlZUncANQE)
+* [WatchJRGo Install and Demo Video](//youtu.be/Q-_Ai-KOPtg)

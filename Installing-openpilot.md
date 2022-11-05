@@ -1,11 +1,11 @@
-![installing openpilot](https://user-images.githubusercontent.com/37757984/82701893-d3d69580-9c25-11ea-8910-3b65c5bc84f6.png)
+![installing openpilot](//user-images.githubusercontent.com/37757984/82701893-d3d69580-9c25-11ea-8910-3b65c5bc84f6.png)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # On comma two or three
 
 ## Prerequisite
-Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures at [comma.ai/setup](https://comma.ai/setup/) or the [device installation guide](../Installation-Guides).
+Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures at [comma.ai/setup](//comma.ai/setup/) or the [device installation guide](../Installation-Guides).
 
 Upon first boot of the comma device, do _not_ tap "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
 
@@ -15,7 +15,7 @@ Note: The comma device is intended to be setup in your car. If you attempt to po
 
 Note: only follow this if you have _not_ selected "Dashcam software" on the first boot of the comma device.
 
-[Video walkthrough](https://www.youtube.com/watch?v=RbD1X6luc0Q).
+[Video walkthrough](//www.youtube.com/watch?v=RbD1X6luc0Q).
 
 1. When your device boots up for the first time, you'll have the choice of either installing "Dashcam software" or "Custom Software (Advanced)." Let's go through this process to install openpilot instead of the Dashcam software (which does not pilot the car).
 2. Ensure you're connected either to a WiFi hotspot, or that you can "Skip" the WiFi hotspot selection (that means the SIM card is connected to a network).

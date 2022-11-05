@@ -1,19 +1,19 @@
-![General Terms](https://user-images.githubusercontent.com/37757984/82586637-bd104000-9b4c-11ea-92bf-6affc4f03835.jpg)
+![General Terms](//user-images.githubusercontent.com/37757984/82586637-bd104000-9b4c-11ea-92bf-6affc4f03835.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # comma.ai terms
 
 Term | Abbreviation | Definition
 --- | --- | ---
 comma.ai | | The company behind openpilot
-comma API | | [link to docs](https://api.comma.ai/#comma-api-spec)
-comma connect | | An [open source](https://github.com/commaai/connect) progressive web app used to view drives and interact with the device remotely
+comma API | | [link to docs](//api.comma.ai/#comma-api-spec)
+comma connect | | An [open source](//github.com/commaai/connect) progressive web app used to view drives and interact with the device remotely
 car harness | | A universal interface to your car. A unique harness exists for each of the supported makes and models of cars. This replaces the older giraffe Connector
 comma pedal | | A device that provides stop-and-go capability on cars that don't currently support it. This device is not sold by comma.ai (not officially supported by them), but supported in openpilot.
 comma points | | Awarded for various activities you perform on the platform. Good for bragging rights.
 comma power | CPv1, CPv2 | Use your car's OBD-II port to power your Toyota, Bosch, or FCA giraffe. CPv1 was the initial version, for use w/ giraffes. CPv2 came out later, used with comma harness, and has an RJ45 jack.
-comma prime | | A subscription service from comma.ai offering a [specific list of benefits](https://comma.ai/shop/products/comma-prime-sim-card)
+comma prime | | A subscription service from comma.ai offering a [specific list of benefits](//comma.ai/shop/products/comma-prime-sim-card)
 comma three devkit | C3, comma three | The latest generation devkit from comma. Runs Ubuntu linux and suppors the latest openpilot releases. Has an integrated panda (dos). Supports using an external red panda to interface with CAN-FD vehicles.
 comma two devkit | C2, comma two | A smartphone running a customized version of Android and a custom case with additional cooling. This device runs the openpilot software and has an integrated panda (uno)
 EON devkit | EON, EON Gold, EON SE | The previous generation of the comma two devkit. It did not have an integrated panda
@@ -41,7 +41,7 @@ lead | | Selected radar point from your car's radar by the driving model of open
 
 # driver-assistance terms
 
-Make-specific terms should be added to [their perspective wiki page](https://github.com/commaai/openpilot/wiki#vehicle-information).
+Make-specific terms should be added to [their perspective wiki page](//github.com/commaai/openpilot/wiki#vehicle-information).
 
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -63,7 +63,7 @@ Vision Only Adaptive Cruise Control | VOACC | The exclusive use of cameras inste
 
 # automotive terms
 
-Make-specific terms should be added to [their perspective wiki page](https://github.com/commaai/openpilot/wiki#vehicle-information).
+Make-specific terms should be added to [their perspective wiki page](//github.com/commaai/openpilot/wiki#vehicle-information).
 
 Term | Abbreviation | Definition
 --- | --- | ---

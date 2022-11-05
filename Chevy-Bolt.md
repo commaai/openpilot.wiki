@@ -1,40 +1,40 @@
 ## Configuration Variations ##
 
-![](http://justine-haupt.com/bolt/images/openpilot_BoltConfigurations.png)
+![](//justine-haupt.com/bolt/images/openpilot_BoltConfigurations.png)
 
-To contribute to the above diagrams, download the [.svg file](http://www.justine-haupt.com/bolt/images/openpilot_systemdiagram.svg) and use Inkscape. The .svg file also includes a bunch of "general case" diagrams for openpilot not specific to the Bolt, but they may contain errors.
+To contribute to the above diagrams, download the [.svg file](//www.justine-haupt.com/bolt/images/openpilot_systemdiagram.svg) and use Inkscape. The .svg file also includes a bunch of "general case" diagrams for openpilot not specific to the Bolt, but they may contain errors.
 
 ## comma two ##
 The comma two has an onboard panda and removes the need for the comma giraffe by connecting directly to the car's buses.  To do this, you'll need a harness modified to connect properly to the right buses:
 
-![comma two Harness Wiring](https://i.imgur.com/0IFJqUi.png)
-[Link to the Diagram on EasyEDA](https://easyeda.com/editor#id=76ac44b218d640e2bd9da8de83d87195)
+![comma two Harness Wiring](//i.imgur.com/0IFJqUi.png)
+[Link to the Diagram on EasyEDA](//easyeda.com/editor#id=76ac44b218d640e2bd9da8de83d87195)
 
 To build this yourself you'll need the following parts:
-1. [Male LKAS Connector](https://www.digikey.com/products/en?keywords=34825-0124%20)
-2. [Female LKAS Connector](https://www.digikey.com/products/en?keywords=%2034824-0124)
-3. [At least 12 crimp sockets for the Female Connector](https://www.digikey.com/product-detail/en/molex/5600230548/WM16762CT-ND/7428700)
+1. [Male LKAS Connector](//www.digikey.com/products/en?keywords=34825-0124%20)
+2. [Female LKAS Connector](//www.digikey.com/products/en?keywords=%2034824-0124)
+3. [At least 12 crimp sockets for the Female Connector](//www.digikey.com/product-detail/en/molex/5600230548/WM16762CT-ND/7428700)
 4. 22-24 AWG wire.  Recommend PVC for abrasion resistance.
-5. [comma Dev Harness Wires](https://comma.ai/shop/products/comma-car-harness) (select Development Vehicle, only need a black panda if you have an Eon) or 6 & 7:
-6. [26-socket Connector](https://www.digikey.com/products/en?keywords=5016462600)
-7. [At least 18 crimp sockets](https://www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
+5. [comma Dev Harness Wires](//comma.ai/shop/products/comma-car-harness) (select Development Vehicle, only need a black panda if you have an Eon) or 6 & 7:
+6. [26-socket Connector](//www.digikey.com/products/en?keywords=5016462600)
+7. [At least 18 crimp sockets](//www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
 
 To assemble, you'll need a crimping tool and a soldering kit.  Crimp the sockets onto the wires for the female connectors and insert to the proper slots.  Solder the wires to the male connector, wire directly to exterior pins. I shrink-wrapped the solder joints and I plan to reinforce the pins / solder joints with epoxy resin once I'm sure no more solder modifications are needed.
 
 The comma pedal can be connected to the comma power and the harness using an ethernet splitter. (This configuration is tested to work on the Bolt, however, the harness provides enough power making the use of the comma power unnecessary).
 
 ## Pedal Interceptor ##
-* Gerber files and BOM available [here](http://www.justine-haupt.com/bolt/pedalfab/)
-* The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](https://shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
-* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](https://www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](http://justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
-* The Pedal Interceptor wiki is [here](https://community.comma.ai/wiki/index.php/Comma_Pedal)
-* Instructions for the initial installation of the firmware are [here](https://medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
+* Gerber files and BOM available [here](//www.justine-haupt.com/bolt/pedalfab/)
+* The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](//shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
+* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](//www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
+* The Pedal Interceptor wiki is [here](//community.comma.ai/wiki/index.php/Comma_Pedal)
+* Instructions for the initial installation of the firmware are [here](//medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
 
 Wiring the comma.ai Pedal Interceptor for the Chevy Bolt:
-![](http://justine-haupt.com/bolt/images/PedalBoltWiringDiagram.png)
+![](//justine-haupt.com/bolt/images/PedalBoltWiringDiagram.png)
 ## Installing firmware, updating, etc ##
 
-Use the instructions on the official wiki to ssh into the comma two or Eon and to install a different fork of openpilot, as desired: [Configuring_openpilot](https://community.comma.ai/wiki/index.php/Configuring_openpilot)
+Use the instructions on the official wiki to ssh into the comma two or Eon and to install a different fork of openpilot, as desired: [Configuring_openpilot](//community.comma.ai/wiki/index.php/Configuring_openpilot)
 
 (From Felger:) The first time you install a new fork that uses submodules (e.g. panda or Pedal) you need to run:
 
@@ -53,11 +53,11 @@ Then in /data/openpilot/panda/board run
 
 ## Alternate Single-Side Pedal Interceptor ##
 *This version is only slightly longer and has a much larger test point for entering DFU/programming mode*
-* KiCad design files, Gerber Files and BOM available [here](http://justine-haupt.com/bolt/singlesidepedal/)
-* The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](https://shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
-* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](https://www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](http://justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
-* The Pedal Interceptor wiki is [here](https://community.comma.ai/wiki/index.php/Comma_Pedal)
-* Instructions for the initial installation of the firmware are [here](https://medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
+* KiCad design files, Gerber Files and BOM available [here](//justine-haupt.com/bolt/singlesidepedal/)
+* The vehicle-side TPS connector is [BWD P/N PT977 (AKA S-1478)](//shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme)
+* J. Shuler's 3D model for printing the mating connector housing for the TPS connector is [here](//www.tinkercad.com/things/em6XUplxMTj). If you don't feel like making an Autocad account, the STL can be downloaded directly [here](//justine-haupt.com/bolt/pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl)
+* The Pedal Interceptor wiki is [here](//community.comma.ai/wiki/index.php/Comma_Pedal)
+* Instructions for the initial installation of the firmware are [here](//medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2)
 
 ## Modding the EON ##
 (Coming soon)
@@ -67,10 +67,10 @@ Then in /data/openpilot/panda/board run
 (Coming soon)
 
 ## Info on an abortive effort to get openpilot running on an SBC ##
-[Installing openpilot on an NVIDIA Jetson Nano](https://github.com/commaai/openpilot/wiki/Installing-openpilot-on-an-NVIDIA-Jetson-Nano)
+[Installing openpilot on an NVIDIA Jetson Nano](//github.com/commaai/openpilot/wiki/Installing-openpilot-on-an-NVIDIA-Jetson-Nano)
 
 ## References ##
 giraffe info:
-[Gerber files](http://www.justine-haupt.com/bolt/giraffefab/)
-[Parts list](http://www.justine-haupt.com/bolt/giraffeparts/)
-[J. Shuler's design page](https://easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3)
+[Gerber files](//www.justine-haupt.com/bolt/giraffefab/)
+[Parts list](//www.justine-haupt.com/bolt/giraffeparts/)
+[J. Shuler's design page](//easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3)

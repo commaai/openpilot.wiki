@@ -4,7 +4,7 @@
 
 The goal of this introduction is to introduce you to the moving pieces of openpilot and help you understand how they work together to create these outputs.
 
-![conceptual_schematic](https://user-images.githubusercontent.com/1314752/136187022-13181eeb-cb06-44dd-a85e-31c0f541c117.png)
+![conceptual_schematic](//user-images.githubusercontent.com/1314752/136187022-13181eeb-cb06-44dd-a85e-31c0f541c117.png)
 
 ## CAN Messages
 
@@ -49,9 +49,9 @@ while (panda->connected) {
 }
 ```
 
-The **boardd** process subscribes to the `sendcan` topic and turns Cap'n Proto messages into physical CAN messages through the [panda](https://github.com/commaai/panda) hardware and firmware. The `panda->can_send` method writes to the hardware's microcontroller, which uses CAN transceivers to send CAN messages directly to the vehicle's CAN network.
+The **boardd** process subscribes to the `sendcan` topic and turns Cap'n Proto messages into physical CAN messages through the [panda](//github.com/commaai/panda) hardware and firmware. The `panda->can_send` method writes to the hardware's microcontroller, which uses CAN transceivers to send CAN messages directly to the vehicle's CAN network.
 
-To recap: **controlsd** is a process that takes many inputs and turns them into a list of CAN messages for a particular make/model vehicle, and **boardd** is a process that talks to the vehicle through the panda interface to send (and receive) physical CAN messages. The two processes communicate with each other using a pub-sub messaging framework called [cereal](https://github.com/commaai/cereal) where `pm` denotes that a process is a topic publisher, and `sm` denotes that a process is a topic subscriber.
+To recap: **controlsd** is a process that takes many inputs and turns them into a list of CAN messages for a particular make/model vehicle, and **boardd** is a process that talks to the vehicle through the panda interface to send (and receive) physical CAN messages. The two processes communicate with each other using a pub-sub messaging framework called [cereal](//github.com/commaai/cereal) where `pm` denotes that a process is a topic publisher, and `sm` denotes that a process is a topic subscriber.
 
 This separation of concerns into purposeful processes that communicate through pub-sub messaging will be covered in greater detail in the next section.
 
@@ -74,9 +74,9 @@ So far, we've mentioned two processes: **controlsd** and **boardd**. This sectio
 
 In the openpilot process map below, processes are represented by nodes, and the topics that they publish-to and subscribe-to are represented by the arrows between the nodes. A process is a publisher of a topic if the arrow points away from the process and is a subscriber if the arrow points toward the process. So, for example, the **thermald** process publishes `deviceState` and subscribes to `managerState`, `pandaState`, and `gpsLocationExternal`.
 
-![pub_sub](https://user-images.githubusercontent.com/1314752/136187018-a70e4990-0ae2-41f3-b4b5-597008eca220.png)
+![pub_sub](//user-images.githubusercontent.com/1314752/136187018-a70e4990-0ae2-41f3-b4b5-597008eca220.png)
 
-In the cereal pub-sub framework, any process can subscribe to any topic, but each topic can only have one publisher. Messages are stored and exchanged in [Cap'n Proto](https://capnproto.org/) format, an extremely fast and lightweight way to send objects (like JSON) as binary (like ProtoBufs). The structure of every message is contained in the [log.capnp](https://github.com/commaai/cereal/blob/master/log.capnp) file in the cereal sub-module.
+In the cereal pub-sub framework, any process can subscribe to any topic, but each topic can only have one publisher. Messages are stored and exchanged in [Cap'n Proto](//capnproto.org/) format, an extremely fast and lightweight way to send objects (like JSON) as binary (like ProtoBufs). The structure of every message is contained in the [log.capnp](//github.com/commaai/cereal/blob/master/log.capnp) file in the cereal sub-module.
 
 
 ## Cereal
@@ -237,7 +237,7 @@ Now that we understand what the major processes are and how they talk to each ot
 
 There are two types of log files in openpilot. Cap'n Proto logs, and videos. The two are used in conjunction to replay drives, diagnose problems, train machine learning models, and reverse engineer CAN message definitions. In this section, we'll focus on the Cap'n Proto logs and leave video for later in our introduction. So what is a Cap'n Proto log file?
 
-To answer that question, we'll return our `Event` struct from cereal's [log.capnp](https://github.com/commaai/cereal/blob/master/log.capnp) file.
+To answer that question, we'll return our `Event` struct from cereal's [log.capnp](//github.com/commaai/cereal/blob/master/log.capnp) file.
 
 ```capnp
 struct Event {
@@ -258,7 +258,7 @@ struct Event {
 
 The important thing to understand here is that `union` is like an `enum`, meaning that each instance of `Event` contains exactly one of the message definitions defined in the `union`. Thus, each `Event` has a `logMonoTime`, a `valid` property, and a message.
 
-Now that we know what the `Event` struct is, let's have a look at 20ms of decompressed log data [converted](https://github.com/commaai/log_reader_js) to JSON. You may notice that the log is just a series of `Event` instances:
+Now that we know what the `Event` struct is, let's have a look at 20ms of decompressed log data [converted](//github.com/commaai/log_reader_js) to JSON. You may notice that the log is just a series of `Event` instances:
 
 ```json
 [{
@@ -373,7 +373,7 @@ Poller * poller = Poller::create();
 
 ```
 
-The **loggerd** process subscribes to every message, and calls `logger_log` on the message data, which eventually uses [libbz2](https://docs.oracle.com/cd/E88353_01/html/E37842/libbz2-3.html) to compress the byte array message into bz2 format, and write it to disk.
+The **loggerd** process subscribes to every message, and calls `logger_log` on the message data, which eventually uses [libbz2](//docs.oracle.com/cd/E88353_01/html/E37842/libbz2-3.html) to compress the byte array message into bz2 format, and write it to disk.
 
 ```cpp
 // selfdrive/loggerd/logger.h
@@ -541,7 +541,7 @@ std::unordered_map<std::string, uint32_t> keys = {
 };
 ```
 
-The **params** library has two primary methods: `Params().get(key)` and `Params().put(key, value)`. The `Params().get(key)` method is blocking, and `Params.put(key, value)` [writes atomically](https://lwn.net/Articles/457667/). Let's take a look at how these methods are used to cache the expensive operation of determining the car firmware and VIN number:
+The **params** library has two primary methods: `Params().get(key)` and `Params().put(key, value)`. The `Params().get(key)` method is blocking, and `Params.put(key, value)` [writes atomically](//lwn.net/Articles/457667/). Let's take a look at how these methods are used to cache the expensive operation of determining the car firmware and VIN number:
 
 ```python
 # selfdrive/car/car_helpers.py
@@ -845,7 +845,7 @@ def create_brake_command(packer, apply_brake, pump_on, ...):
   return packer.make_can_msg("BRAKE_COMMAND", bus, values, idx)
 ```
 
-The `packer` function is attached to the car controller and passed as an argument. It is initialized with the name of the DBC file from [opendbc](https://github.com/commaai/opendbc), a set of CAN dictionaries.
+The `packer` function is attached to the car controller and passed as an argument. It is initialized with the name of the DBC file from [opendbc](//github.com/commaai/opendbc), a set of CAN dictionaries.
 
 The job of the `packer` is to `make_can_msg`. Here is the DBC file excerpt from the message above.
 
@@ -865,7 +865,7 @@ BO_ 506 BRAKE_COMMAND: 8 ADAS
 ...
 ```
 
-To learn more about the DBC file protocol, check out [@energee's excellent article](https://medium.com/@energee/what-are-dbc-files-469a3bf9b04b).
+To learn more about the DBC file protocol, check out [@energee's excellent article](//medium.com/@energee/what-are-dbc-files-469a3bf9b04b).
 
 ## Safety Hooks
 

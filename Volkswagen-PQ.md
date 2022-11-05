@@ -1,6 +1,6 @@
-[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](https://github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
+[◄ Home](//github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
 
-This page is about Volkswagen PQ35/PQ46 platforms. For MQB platform, see [Volkswagen page](https://github.com/commaai/openpilot/wiki/Volkswagen). Usernames are from Discord (User:Name).
+This page is about Volkswagen PQ35/PQ46 platforms. For MQB platform, see [Volkswagen page](//github.com/commaai/openpilot/wiki/Volkswagen). Usernames are from Discord (User:Name).
 
 There is work in progress on PQ35/PQ46 (November 2020). Currently these cars are being tested:
 * Golf Mk6 1.2 TSI DSG (User:Edgy)
@@ -34,7 +34,7 @@ Some of the racks dont support coding (e.g. 1K0909144M). In this case you need t
 
 EEPROM of the racks can be accessed over OBD. Rack can be flashed to different ROM (partial FW updates only though). Any SW2XXX can be flashed to R SW3501. Contact Edgy#0385 on discord for flash files.
 
-**Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](https://github.com/pd0wm/pq-flasher).
+**Edit January 2022**: There is a new [steering rack firmware mod](//blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](//github.com/pd0wm/pq-flasher).
 
 ## Longitudinal Control (gas+brakes)
 
@@ -84,10 +84,10 @@ EPB retrofit - it should be able to retrofit EPB to at least Golf Mk6. Following
       * Note: Golf Estate | Jetta Sportwagen Mk6 does not need modification to front brakes. Only rear.
 
 Here you can find the wiring schemes to make the harness required for EPB:
-https://drive.google.com/drive/u/0/folders/1n_4RoSohHVmm99WKcGKydXskf4IVxTHu
+//drive.google.com/drive/u/0/folders/1n_4RoSohHVmm99WKcGKydXskf4IVxTHu
 
 #### Passat B6/B7
-All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-stop = braking till 0) and B7 had ACC with F2S. It is possible to retrofit B7 ACC to B6 ([Kamold's Passat B6 retrofit guide](https://www.vwwatercooled.com.au/forums/f234/adaptive-cruise-retrofit-118949.html)) - you should not need to touch the brakes (discs+calipers).
+All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-stop = braking till 0) and B7 had ACC with F2S. It is possible to retrofit B7 ACC to B6 ([Kamold's Passat B6 retrofit guide](//www.vwwatercooled.com.au/forums/f234/adaptive-cruise-retrofit-118949.html)) - you should not need to touch the brakes (discs+calipers).
 
 # Possible Retrofits
 PQ Vehicles can be retrofitted with allot of the latest MQB features if done in correct order.
@@ -113,10 +113,10 @@ There are various openpilot forks tuned for particular PQ platforms.
 
 ### PQ35
 
-Discord user Edgy (Golf Mk6): https://github.com/CineXWorm/openpilot
+Discord user Edgy (Golf Mk6): //github.com/CineXWorm/openpilot
 * Bleeding edge of PQ. All retrofits* : vw-private-pq-merge
 
-Discord user Khonsu (Golf Mk6): https://github.com/actuallylemoncurd/openpilot
+Discord user Khonsu (Golf Mk6): //github.com/actuallylemoncurd/openpilot
 * Works with most PQ's. OP Version 0.7.9, timebomb bypass : community-master-merge
 
 ### Passat
@@ -140,7 +140,7 @@ Example: gateway pin6, vehicle pin6, and panda pin 14 should all be wired togeth
 2. Add your fingerprint of your car by using Workbench. This program has a Get fingerprint command built in and add it into
   /data/openpilot/selfdrive/car/volkswagen/values.py of the EON using WinSCP or similar.
 3. Using WinSCP log into the EON and find /data/openpilot/selfdrive/car/volkswagen/interface.py
-4. Find this line:  https://github.com/jyoung8607/openpilot/blob/6201db04268c930f30ed025b9e0851ae7248eaeb/selfdrive/car/volkswagen/interface.py#L113
+4. Find this line:  //github.com/jyoung8607/openpilot/blob/6201db04268c930f30ed025b9e0851ae7248eaeb/selfdrive/car/volkswagen/interface.py#L113
 5. comment it out and add a line below saying ret.canValid = True
 6. Reboot EON and take it for a test drive.   Hope this helps someone out.
 

@@ -76,7 +76,7 @@ In the openpilot process map below, processes are represented by nodes, and the 
 
 ![pub_sub](https://user-images.githubusercontent.com/1314752/136187018-a70e4990-0ae2-41f3-b4b5-597008eca220.png)
 
-In the cereal pub-sub framework, any process can subscribe to any topic, but each topic can only have one publisher. Messages are stored and exchanged in [Cap'n Proto](https://capnproto.org/) format, an extremely fast and lightweight way to send objects (like JSON) as binary (like ProtoBufs). The structure of every message is contained in the [log.capnp](//github.com/commaai/cereal/blob/master/log.capnp) file in the cereal sub-module.
+In the cereal pub-sub framework, any process can subscribe to any topic, but each topic can only have one publisher. Messages are stored and exchanged in [Cap'n Proto](//capnproto.org/) format, an extremely fast and lightweight way to send objects (like JSON) as binary (like ProtoBufs). The structure of every message is contained in the [log.capnp](//github.com/commaai/cereal/blob/master/log.capnp) file in the cereal sub-module.
 
 
 ## Cereal

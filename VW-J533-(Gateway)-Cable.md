@@ -1,4 +1,4 @@
-[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / VW J533 Cable
+[◄ Home](//github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / VW J533 Cable
 # Introduction
 If you don't have LKAS (lane keeping assist/lane departure warning) then you need to interface with your car at the J533 CAN Gateway under the steering wheel and above the pedals. The role of the Gateway (also known J533) is the exchange of data between the CAN databus systems ('powertrain CAN databus,' 'convenience CAN databus' and 'infotainment CAN databus') and the conversion of diagnostic data from CAN databus systems. This is a central point where openpilot can intercept data to understand the car's state, and manipulate and insert data to impersonate the lane departure warning system to provide lateral control.
 

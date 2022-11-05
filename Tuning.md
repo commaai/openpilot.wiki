@@ -1,6 +1,6 @@
 ![Tuning](https://user-images.githubusercontent.com/37757984/83087550-658b3c00-a046-11ea-9744-8f1e51fa8009.png)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 ## Using PlotJuggler
 Using PlotJuggler helps objectively determine if you are tuning in the "right direction" A quick tutorial for openpilot can be found [here](//youtu.be/DgcMeTpHZnE).

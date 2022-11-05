@@ -1,4 +1,4 @@
-[◄ Home](https://github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
+[◄ Home](//github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen PQ
 
 This page is about Volkswagen PQ35/PQ46 platforms. For MQB platform, see [Volkswagen page](//github.com/commaai/openpilot/wiki/Volkswagen). Usernames are from Discord (User:Name).
 

@@ -4,7 +4,7 @@
 
 *Unsafe forks will get you banned from comma servers and their associated services.*
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 
@@ -32,7 +32,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's
   * Maintained
   * You get a nice GUI and more to walk you through setting up SSH and so on.
   * Currently only runs on Windows and Android
-### Fork manager at [emu-sh/.oh-my-comma](https://github.com/emu-sh/.oh-my-comma) see: [demo](//emu.sh/demo.gif)
+### Fork manager at [emu-sh/.oh-my-comma](//github.com/emu-sh/.oh-my-comma) see: [demo](//emu.sh/demo.gif)
   * Requires [SSH-ing][ssh] and setup.
   * Requires some knowledge of Linux shell behavior.
   * Maintained
@@ -97,7 +97,7 @@ Forks can change many of the fundamental pieces of openpilot software. Because o
 
 ## Don'ts
 
-- By and large, comma.ai recommends developers to not touch any of the [panda safety code](https://github.com/commaai/panda) to add new features or modify existing behavior. One exception is `unsafe_mode` defined in [`safety_declarations.h`](//github.com/commaai/panda/blob/master/board/safety_declarations.h), near the bottom. Some definitions of what each mode does can also be found in that file.
+- By and large, comma.ai recommends developers to not touch any of the [panda safety code](//github.com/commaai/panda) to add new features or modify existing behavior. One exception is `unsafe_mode` defined in [`safety_declarations.h`](//github.com/commaai/panda/blob/master/board/safety_declarations.h), near the bottom. Some definitions of what each mode does can also be found in that file.
 
   - If you would like to propose a change in panda safety, consider opening a pull request.
 
@@ -143,4 +143,4 @@ example). Or you can edit a file you want to change in the first place.
   To push to your fork:
   - `git push -u origin` - This will push the fork's branch you just pulled and checked out to your own fork with the name `ANY_NAME_FOR_BRANCH` by default.
 
-[ssh]: https://github.com/commaai/openpilot/wiki/SSH
+[ssh]: //github.com/commaai/openpilot/wiki/SSH

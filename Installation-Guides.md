@@ -1,6 +1,6 @@
 ![Installation Guides](https://user-images.githubusercontent.com/37757984/82280629-207b5180-9944-11ea-9a4c-573b0eeb61c1.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # Introduction
 This page is a repository of the numerous existing installation guides as well as a supplement for additional information. If you read through this entire page and relevant links before starting your installation, you are less likely to have installation issues. *Note:* it is recommended that you install the device in your car before loading openpilot onto the device.
@@ -73,7 +73,7 @@ comma provides the following instructions in the package:
 
 # Installation Troubleshooting
 ## My mount fell off
-If your mount falls off, discard at least the VHB (the adhesive) or the whole mount if you like. Any adhesive that has attempted to stick and failed is compromised and the same thing will happen if you attempt to reuse it. comma provides you with a second mount, so just use that. Another option is to order [two new mounts](https://comma.ai/shop/products/comma-two-replacement-mounts) from the shop. Be sure to go through all of the cleaning steps again, especially use of isopropyl alcohol. You can also purchase additional [VHB adhesive from Amazon](//smile.amazon.com/gp/product/B07HJ5RLHV), the 3in squares work well.
+If your mount falls off, discard at least the VHB (the adhesive) or the whole mount if you like. Any adhesive that has attempted to stick and failed is compromised and the same thing will happen if you attempt to reuse it. comma provides you with a second mount, so just use that. Another option is to order [two new mounts](//comma.ai/shop/products/comma-two-replacement-mounts) from the shop. Be sure to go through all of the cleaning steps again, especially use of isopropyl alcohol. You can also purchase additional [VHB adhesive from Amazon](//smile.amazon.com/gp/product/B07HJ5RLHV), the 3in squares work well.
 ## How do I Remove the Residue on the Windshield after removing the Mount
 IPA is usually all you need to do this (see above for what IPA is). If it is really bad, products like goo-gone can be used, but be sure to clean them off thoroughly before reinstalling a mount again.
 

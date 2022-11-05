@@ -1,10 +1,10 @@
 ![Chevy](https://user-images.githubusercontent.com/37757984/82255575-ba71d880-9909-11ea-9143-d4670684426e.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 # GM Terms
 
-[See general terms](https://github.com/commaai/openpilot/wiki/General-Terms).
+[See general terms](//github.com/commaai/openpilot/wiki/General-Terms).
 
 Term | Abbreviation | Definition
 --- | --- | ---
@@ -68,7 +68,7 @@ No steering under 6 MPH is barely noticeable unless you do a lot of gridlock tra
 * Bypass ASCM and power the radar, choose one of:
     1. [GM giraffe](//zoneos.com/shop/) - $300-$500
     <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
-    2. ASCM connector [Amazon](//www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](https://www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](//www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
+    2. ASCM connector [Amazon](//www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](//www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](//www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
     3. 0.1" header [homebrew harness](//zoneos.com/volt/#manual-radar)
 
 ## Harness Examples

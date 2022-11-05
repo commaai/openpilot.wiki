@@ -1,6 +1,6 @@
 ![SSH into comma two](https://user-images.githubusercontent.com/37757984/82586797-0496cc00-9b4d-11ea-9e98-48d193cf38ff.jpg)
 
-[◄ Home](https://github.com/commaai/openpilot/wiki)
+[◄ Home](//github.com/commaai/openpilot/wiki)
 
 **NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22.
 
@@ -228,13 +228,13 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 # Mobile SSH Clients
 
 * Android
-  * ConnectBot - https://f-droid.org/en/packages/org.connectbot/
-  * Termius - https://play.google.com/store/apps/details?id=com.server.auditor.ssh.client
+  * [ConnectBot](//f-droid.org/en/packages/org.connectbot)
+  * [Termius](//play.google.com/store/apps/details?id=com.server.auditor.ssh.client)
     - Supports Putty .ppk key.
-  * JuiceSSH - https://play.google.com/store/apps/details?id=com.sonelli.juicessh
+  * [JuiceSSH](//play.google.com/store/apps/details?id=com.sonelli.juicessh)
 
 * iOS
-  * Termius - https://apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908
+  * [Termius](//apps.apple.com/us/app/termius-ssh-shell-console-terminal/id549039908)
 
 # Troubleshoot SSH Issues
 
@@ -251,7 +251,7 @@ Pageant will keep running until you log off your computer.  You can also exit pa
 SSH is automatically enabled with a clean comma two factory reset. It is disabled once you start installing dashcam or custom software. You then will need to enable SSH through the phone's UI settings if you want to SSH after install. SSH'ing into the phone before installing software (and typing `tmux a`) is helpful in understanding what is going on if you are having trouble performing your install.\
 \
 **LTE**\
-You can always SSH via the LTE connection. Follow the guide here: [https://ssh.comma.ai](//ssh.comma.ai)
+You can always SSH via the LTE connection. Follow the guide here: [ssh.comma.ai](//ssh.comma.ai)
 
 ## Invalid Format when trying to connect
 Something is wrong with your private key.  Again, Putty and OpenSSH private keys are in different formats, make sure you are using the correct one.

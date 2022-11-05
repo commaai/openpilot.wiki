@@ -1,4 +1,4 @@
-[◄ Ford](https://github.com/commaai/openpilot/wiki/Ford)
+[◄ Ford](//github.com/commaai/openpilot/wiki/Ford)
 
 # Notes
 
@@ -33,7 +33,7 @@ rate) to determine the correct steering angle.
 ## Experiments
 
 I did experiments sending `curvature` alone (see
-[this comment](https://github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
+[this comment](//github.com/commaai/openpilot/pull/23331#issuecomment-1020704878)) and from
 memory this worked okay on the highway, I don't have any logs for this though since it was from
 early this year. ~~I think the problem with using only the curvature signal is that the signal range
 is small (-0.02 to 0.02 m^-1) so in theory it could only navigate curves with a radius > 50 metres.~~
@@ -78,14 +78,14 @@ Since the PSCM does extra calculations on the signals we send, many users experi
 car doesn't achieve the desired steering angle.
 
 I have tried using an integral term to
-[learn the offset](https://github.com/incognitojam/openpilot/blob/ford-devel/selfdrive/car/ford/carcontroller.py#L35)
+[learn the offset](//github.com/incognitojam/openpilot/blob/ford-devel/selfdrive/car/ford/carcontroller.py#L35)
 between the desired and actual steering angle and correct for it, but it doesn't seem to have
 helped. I haven't been able to iterate much on this since I started testing it after we returned
 the last car.
 
 ## Useful links
 
-- Analysis of stock route by jyoung8607: https://github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
+- Analysis of stock route by jyoung8607: //github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
   - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
     would work fine for the highway, I don't think it would be able to handle turns
 
@@ -108,7 +108,7 @@ the car we rented
 
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
-|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](//connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](https://github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
+|`62241b0c7fea4589\|2022-09-01--15-32-49`|[connect](//connect.comma.ai/62241b0c7fea4589/1662071569029/1662072685276)|[ford-soon](//github.com/incognitojam/openpilot/blob/7f3968fdd6469d5ad983694eaed60c27e26380c9/selfdrive/car/ford/carcontroller.py#L60) branch|the car we rented|
 |`62241b0c7fea4589\|2022-08-30--13-28-11`|[connect](//connect.comma.ai/62241b0c7fea4589/1661891291354/1661891878252)|stock|the car we rented|
 
 ### Explorer
@@ -117,29 +117,29 @@ other explorers
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`59a107f5793d9cc0\|2022-10-23--12-33-09`|[connect](//connect.comma.ai/59a107f5793d9cc0/1666542787673/1666543405634)|ford-devel|
-|`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](//connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](https://github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch|trying breakpoints for path angle ratio, did not get good feedback|
+|`59a107f5793d9cc0\|2022-10-08--16-03-20`|[connect](//connect.comma.ai/59a107f5793d9cc0/1665259400450/1665260798111)|[ford-devel](//github.com/commaai/openpilot/compare/master...874713d09ccc160aa040b90dd1c4e6043fcfbff2) branch|trying breakpoints for path angle ratio, did not get good feedback|
 
 ### Escape
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
 |`f8eaaccd2a90aef8\|2022-10-24--19-24-24--0`|[connect](//connect.comma.ai/f8eaaccd2a90aef8/1666653864702/1666655401026)|stock||
-|`f8eaaccd2a90aef8\|2022-10-22--13-39-26--0`|[connect](//connect.comma.ai/f8eaaccd2a90aef8/1666460366290/1666463304052)|[ford-devel](https://github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
-|`26b2cace68e36212\|2022-10-21--23-53-26`|[connect](//connect.comma.ai/26b2cace68e36212/1666410807139/1666412307020)|[ford-devel](https://github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
+|`f8eaaccd2a90aef8\|2022-10-22--13-39-26--0`|[connect](//connect.comma.ai/f8eaaccd2a90aef8/1666460366290/1666463304052)|[ford-devel](//github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
+|`26b2cace68e36212\|2022-10-21--23-53-26`|[connect](//connect.comma.ai/26b2cace68e36212/1666410807139/1666412307020)|[ford-devel](//github.com/commaai/openpilot/compare/master...9b0d7721dd4f7dbaedb7d07ab271eac1a57c570b) branch|using `2.75` path angle ratio and `0.01` integral term|
 
 ### Focus
 |Route|connect|code|Notes|
 |:---|:---|:---|:---|
-|`86d00e12925f4df7\|2022-08-15--16-12-59`|[connect](//connect.comma.ai/86d00e12925f4df7/1660576380247/1660578790068)|[ad555a2](https://github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.1 / self.VM.sR```|
-|`86d00e12925f4df7\|2022-08-12--17-12-18`|[connect](//connect.comma.ai/86d00e12925f4df7/1660320735004/1660323769448)|[fe8617e](https://github.com/commaai/openpilot/commit/fe8617ee6dbef9309537ee63ff828d24bca6d4ba)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.1 / self.VM.sR```|
-|`86d00e12925f4df7\|2022-08-05--15-28-15`|[connect](//connect.comma.ai/86d00e12925f4df7/1659709696110/1659712143197)|[ba0afe7](https://github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58) same as `65fcfa7` but rebased|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.15 / self.VM.sR```|
-|`86d00e12925f4df7\|2022-08-01--20-02-49`|[connect](//connect.comma.ai/86d00e12925f4df7/1659380569445/1659383207658)|[65fcfa7](https://github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.15 / self.VM.sR```|
-|`86d00e12925f4df7\|2022-07-28--16-19-12`|[connect](//connect.comma.ai/86d00e12925f4df7/1659021552439/1659024117737)|[41c7334](https://github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4. / self.VM.sR```|
-|`86d00e12925f4df7\|2022-07-19--15-02-16`|[connect](//connect.comma.ai/86d00e12925f4df7/1658239336498/1658240497990)|[42e9333](https://github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.52182 / self.VM.sR```|
-|`86d00e12925f4df7\|2022-06-18--11-45-12`|[connect](//connect.comma.ai/86d00e12925f4df7/1655549112080/1655554981672)|[b8c9893](https://github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)|```path_angle = math.radians(actuators.steeringAngleDeg) * 0.285```|
+|`86d00e12925f4df7\|2022-08-15--16-12-59`|[connect](//connect.comma.ai/86d00e12925f4df7/1660576380247/1660578790068)|[ad555a2](//github.com/commaai/openpilot/commit/ad555a20a502118744537d199c64936066ddf63c)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.1 / self.VM.sR```|
+|`86d00e12925f4df7\|2022-08-12--17-12-18`|[connect](//connect.comma.ai/86d00e12925f4df7/1660320735004/1660323769448)|[fe8617e](//github.com/commaai/openpilot/commit/fe8617ee6dbef9309537ee63ff828d24bca6d4ba)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.1 / self.VM.sR```|
+|`86d00e12925f4df7\|2022-08-05--15-28-15`|[connect](//connect.comma.ai/86d00e12925f4df7/1659709696110/1659712143197)|[ba0afe7](//github.com/commaai/openpilot/commit/ba0afe7adbdc812838edbea1258fe257ade73a58) same as `65fcfa7` but rebased|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.15 / self.VM.sR```|
+|`86d00e12925f4df7\|2022-08-01--20-02-49`|[connect](//connect.comma.ai/86d00e12925f4df7/1659380569445/1659383207658)|[65fcfa7](//github.com/commaai/openpilot/commit/65fcfa7d0017ac35d4eaab71915053ecf27a7f71)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.15 / self.VM.sR```|
+|`86d00e12925f4df7\|2022-07-28--16-19-12`|[connect](//connect.comma.ai/86d00e12925f4df7/1659021552439/1659024117737)|[41c7334](//github.com/commaai/openpilot/commit/41c73346c8eae86353b1eb5a5855ed639e0b061f)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4. / self.VM.sR```|
+|`86d00e12925f4df7\|2022-07-19--15-02-16`|[connect](//connect.comma.ai/86d00e12925f4df7/1658239336498/1658240497990)|[42e9333](//github.com/commaai/openpilot/commit/42e93338f9e0fec7b5cd4d088d45eb7786dd134e)|```path_angle = math.radians(actuators.steeringAngleDeg) * 4.52182 / self.VM.sR```|
+|`86d00e12925f4df7\|2022-06-18--11-45-12`|[connect](//connect.comma.ai/86d00e12925f4df7/1655549112080/1655554981672)|[b8c9893](//github.com/commaai/openpilot/commit/b8c989334a7eae744f01c504b29d0d105678dda1)|```path_angle = math.radians(actuators.steeringAngleDeg) * 0.285```|
 
 # DBC
 
-[`ford_licoln_base_pt.dbc`](https://github.com/commaai/opendbc/blob/master/ford_lincoln_base_pt.dbc)
+[`ford_licoln_base_pt.dbc`](//github.com/commaai/opendbc/blob/master/ford_lincoln_base_pt.dbc)
 
 ```
 # Lane Keep Assist message

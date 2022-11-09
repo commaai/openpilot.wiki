@@ -38,7 +38,7 @@ Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
 Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
-On Volt '16, '17 and '18, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at risk of bricking your car.
+On Volt '16, '17 and '18 trim levels without adaptive cruise control, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at risk of bricking your car.
 
 For the Chevy Bolt, see the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
 

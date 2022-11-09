@@ -38,6 +38,8 @@ Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
 Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
+On Volt '16, '17 and '18, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at risk of bricking your car.
+
 For the Chevy Bolt, see the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
 
 # Capabilities
@@ -48,9 +50,9 @@ Steering is unavailable under 6 MPH(10 KPH).
 
 On Volt '17, initial engage with openpilot must be at speed above 18 mph. Sometimes cuise faults at speed below 18 mph. Auto-resume is supported, which means openpilot will resume following a stopped lead car when the lead car pulls away.
 
-On Volt '18, initial engage starts at 1 mph. Auto-resume is not supported, so you need to either press RES button on control pad or the gas pedal to resume.
+On Volt '18, initial engage starts at 1 mph. Auto-resume is not supported, so you need to either press RES button on control pad or the gas pedal to resume. Auto-resume using a comma pedal is currently WIP.
 
-Volt '19 is not supported.
+On Volt '19, control over steering may be accomplished with the Bolt harness sold in the Comma shop (instead of the OBD-II and ASCM harness combo listed below). As mentioned above, limited longitudinal control may be added using a comma pedal.
 
 ### General experience
 

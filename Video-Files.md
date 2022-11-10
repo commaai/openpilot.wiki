@@ -41,9 +41,10 @@ The segment timestamp identified above will match a subfolder name. Download the
 The output.hevc file can be uploaded to YouTube straight away for processing, or played in VLC.
 
 ### SSH
+
 Requires a Github account, making encryption keys and enabled SSH on the device.
 
-To connect to your comma two with SSH please see [SSH](//github.com/commaai/openpilot/wiki/SSH).
+To connect to your comma device with SSH please see [SSH](//github.com/commaai/openpilot/wiki/SSH).
 
 To download the video files locally to your machine you can use SCP (secure copy protocol.) If your use case is to download all files you could run the following from a terminal on your local machine.
 #### comma three

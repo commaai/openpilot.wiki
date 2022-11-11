@@ -72,12 +72,17 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3|
 |Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 |Ford|Mustang Mach-E 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
+|Lincoln|Aviator 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|
+|Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|
+|Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|
+|Lincoln|Navigator 2022[<sup><strong>[4]</strong></sup>](#footnotes)|All|Ford Q4 (not confirmed)|
 
 ## Footnotes
 
 1. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
 2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
+4. May require additional hardware, but this has not yet been confirmed. See [CAN-FD Vehicles](#can-fd-vehicles).
 
 #### CAN-FD Vehicles
 

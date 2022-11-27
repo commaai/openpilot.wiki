@@ -1,10 +1,9 @@
 This is a work in progress! :)
 
 Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the firmware modifications required to enable Openpilot. Remember, hardware modifications are also required.
-<br>
-<br>
 # **Introduction**
 The Chevrolet Volt (2016-2018) is a popular vehicle to use with OpenPilot and the C2/C3. Out of the box, only the Premier optioned Volt with the Driver Convenience II package is supported. This model includes a radar behind the bow tie on the grille, LKAS, and Adaptive Cruise Control. The LT version is not officially supported, nor is the Premier version without radar Adaptive Cruise Control. But…. There is a way! Either way you have to have a radar which can easily be bought on eBay and wired to the OBDII port, as well as the radar transparent bow tie which is much harder to come by. I believe this is optional if you want to use the very Alpha E2E longitudinal model.
+<br>
 <br>
 All of the main modules in the vehicle are the same between LT and Premier versions. This means that the only limitation is in software, i.e. which commands the ECM (Engine Control Module), BCM (Body Control Module), Brake Module, Power Steering Module, and Cluster are willing to accept/transmit between each other and OpenPilot. This guide is not meant to be all inclusive as it is a work in progress. Also, GM may change their software in the future, breaking the process. As always, do at your own risk. Worst case scenario can leave a vehicle module inoperative if done incorrectly. Firmware modification like this will result in DTC (Diagnostic Trouble Codes) that will be invisible to the user (no dash icons) but WILL be visible if you take the vehicle to the dealer. All codes reference lost communication with Premier modules that do not exist such as Park Assist and Blind Spot Monitoring and do not affect normal operation. All figures are loaded as attachments in this PDF (open in Adobe), along with software, Volt RPO list, and DPS User Guide.
 
@@ -46,8 +45,14 @@ Once purchased you will see your active VINs under “My Subscriptions”. Click
 
 Once TechLine connect is opened (Figure 4), make sure your Premier VIN is selected, then click “Select”.
 
-A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”. (Figure 5)
+A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.
 
+<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png width=400>
+<br>
+<br>
+<br>
+<br>
+<br>
 Ensure Premier VIN is selected at top dropdown box. Click “Next”. (Figure 6) 
 A listing of all the control modules from the Premier VIN is shown (Figure 7). From this point forward, this screen will be where you select the module you would like to program. 
 The system will give you an error at the selection of each module, letting you know the VIN selected does not match your VIN, always select “OVERRIDE”. (Figure 8) 
@@ -127,12 +132,14 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 <br>
 <br>
 <br>
+<br>
 
 Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per say for the cluster firmware. 
 At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, in the PDF!
 
 
 * Copy “XMLFile.xml” to /DPS/Config (Figure 10.0)
+
 * Open “Developmental Programming System” (Figure 10.1)
 * Select “Program” at the top of the window, then “Dev. Programming Tool”
 * Select “1 (33.3KBd)” from the “Diagnostic Pin” dropdown box (Figure 10.2)

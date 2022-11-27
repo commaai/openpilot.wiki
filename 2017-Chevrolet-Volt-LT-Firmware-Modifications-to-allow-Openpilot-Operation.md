@@ -71,7 +71,9 @@ A dialog box will pop up to select the interface with the vehicle, select “VXD
 <br>
 <br>
 <br>
-Ensure Premier VIN is selected at top dropdown box. Click “Next”.<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png width=400>
+Ensure Premier VIN is selected at top dropdown box. Click “Next”.
+<br>
+<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png width=400>
 <br>
 <br>
 <br>

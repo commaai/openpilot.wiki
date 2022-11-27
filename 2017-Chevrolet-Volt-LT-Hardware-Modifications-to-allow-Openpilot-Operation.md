@@ -1,24 +1,32 @@
 Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the hardware modifications required to enable Openpilot. Remember, firmware modifications are still required.
 
-**Radar Module Installation**
+# **Radar Module Installation**
 
-**Parts Required**
+### **Parts Required**
 * Radar x1: 13395934
 * Connector x1: GM 19299773, or CET1259-2 ([connectorexperts.com](https://connectorexperts.com/i-31249334?q=radar))
 * Radar Connector Pins x8: 19300649
 * OBDII Pins x2: J1962 Connector/Pins ([amazon.com](https://www.amazon.com/Fotag-Replacement-Sockets-Connector-Adapter/dp/B01ETRIDUI/ref=sr_1_20?crid=3A5WATSBP4WH4&keywords=J1962+connector&qid=1669511798&s=automotive&sprefix=j1962+connecto,automotive,296&sr=1-20))
 * Radar Grille x1: 84036277
 
-**Introduction**
+### **Introduction**
 
 In order for OpenPilot to work, at this time you must have a radar. Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
 
 To install the radar the front bumper needs to be moved out of the way (only removing wheel-well and top bolts and tilting the bumper down). The LT grille also needs to be removed as it is not radar transparent. This is done by releasing a series of tabs that attach the silver grille to the black base plate.
-<img src="https://user-images.githubusercontent.com/6963660/204149656-78469149-4df6-474d-a5fe-bb824f21fb97.png" width="400">
-<img src="https://user-images.githubusercontent.com/6963660/204149778-e8357203-797e-4804-ac32-e7c5bebc59ef.png" width="400">
-<img src="https://user-images.githubusercontent.com/6963660/204149851-892b231f-0c58-4b0c-9e1c-2bdc7abaa288.png" width="400">
-<img src="https://user-images.githubusercontent.com/6963660/204149924-b7b2e50b-7dfa-4165-97c5-032c90947507.png" width="400">
-<img src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="400">
+<img picture title="Left Wheelhouse Liner" src="https://user-images.githubusercontent.com/6963660/204149656-78469149-4df6-474d-a5fe-bb824f21fb97.png" width="400">
+<br>
+<br>
+<img picture title="Right Wheelhouse Liner" src="https://user-images.githubusercontent.com/6963660/204149778-e8357203-797e-4804-ac32-e7c5bebc59ef.png" width="400">
+<br>
+<br>
+<img picture title="Front Bumper Fascia Removal and Installation" src="https://user-images.githubusercontent.com/6963660/204149851-892b231f-0c58-4b0c-9e1c-2bdc7abaa288.png" width="400">
+<br>
+<br>
+<img picture title="Forward Range Radar Sensor Replacement" src="https://user-images.githubusercontent.com/6963660/204149924-b7b2e50b-7dfa-4165-97c5-032c90947507.png" width="400">
+<br>
+<br>
+<img picture title="Front Upper Grille Replacement" src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="400">
 
 At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. The wiring diagram has the pins used highlighted. Here they are listed for your reference:
 * Pin 6 - 12V ignition power for radar
@@ -26,14 +34,15 @@ At this point we need to build a wire harness for the radar module since the LT 
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
 * Pins 2, 4, 10 - Tied together, connect to OBDII Pin 11
 
-<img width="478" alt="Radar Wiring" src="https://user-images.githubusercontent.com/6963660/204151075-9c73fa0d-fd0b-41da-ac0d-7c3bef6003f0.png">
+<img width="478" picture title="B233B Radar Connector Wiring" src="https://user-images.githubusercontent.com/6963660/204152692-07cab5ac-637f-4ca7-8ff2-e4a4cf89b196.png">
 
-<img width="442" alt="OBDII Wiring" src="https://user-images.githubusercontent.com/6963660/204151084-993cfc5b-02c7-4146-8edd-823d690ccdba.png">
-
-
+<img width="476" picture title="X84 OBDII Connector Wiring" src="https://user-images.githubusercontent.com/6963660/204152724-a541f5d9-cb16-4202-9425-89d0b9e9af77.png">
 
 
-<img src="https://user-images.githubusercontent.com/6963660/204150105-566210e2-92e9-4cc8-bee6-45d6df7b7ed9.jpeg" width="400">
+
+
+
+<img picture title="Tap-A-Fuse Location" src="https://user-images.githubusercontent.com/6963660/204150105-566210e2-92e9-4cc8-bee6-45d6df7b7ed9.jpeg" width="400">
 
 
 
@@ -43,15 +52,15 @@ I chose to solder and heat shrink the wires from the connector to the harness I 
 
 Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port, the stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
 
-**Premier Steering Wheel Installation** _(Optional)_
+# **Premier Steering Wheel Installation** _(Optional)_
 
-**Parts Required**
+### **Parts Required**
 * Clock Spring x1: 39136243
 * Steering Wheel x1: 23365557
 * Clock Spring Connector Pins x3: 13575867
 * BCM Connector Pins x1: 13582297
 
-**Introduction**
+### **Introduction**
 
 The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
 
@@ -63,20 +72,33 @@ Steering Column Lower Trim Cover Replacement
 Steering Wheel Airbag Coil Replacement
 Airbag Steering Wheel Module Coil Centering - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
 
-**Wiring modifications for ACC switches**
+### **Wiring modifications for ACC switches**
 
 One wire is required to be added between the clock spring connector _(Module X85, Connector X1, Pin 15)_ and the BCM _(Module K9, Connector X3, Pin 8)_. The BCM is located under the shifter center console, on the floor. The connectors are towards the drivers side.
 
 <img src="https://user-images.githubusercontent.com/6963660/204151414-fd069aea-d3d4-44bd-8805-69fe25f718a8.jpeg" width="400">
 
-<img src="https://user-images.githubusercontent.com/6963660/204148157-1d1cc9b6-b10e-4127-8377-3e8690e09e64.jpeg" width="400">
+***
+
+
+<img width="477" alt="X1 Connector" src="https://user-images.githubusercontent.com/6963660/204152005-bc58adef-e74c-4bbe-948b-91cac2ab55eb.png">
+
+<br>
+
+<img width="477" picture title="X1 Clock Spring Connector Wiring" src="https://user-images.githubusercontent.com/6963660/204152836-de1cb035-d1f3-4d2d-b7b8-e78c6cf21466.png">
+
+<br>
+<br>
+<br>
 
 <img src="https://user-images.githubusercontent.com/6963660/204151329-68727262-21ce-4226-baba-f77c4f598e85.jpeg" width="400">
+
+<br>
 
 
 _NOTE: The LKAS LED will never light up, but it will turn LKAS off and on if you have a compatible fork of openpilot._
 
-**Wiring modifications for Heated Steering Wheel**
+### **Wiring modifications for Heated Steering Wheel**
 
 Two wires are required to be added between the clock spring connector _(Module X85, Connector X1, Pins 8/21)_ for ignition power and ground. For ground I found a bare bolt behind the steering column, for power I tapped into the same ignition power tap-a-fuse of the radar. See above section for picture of _Clock Spring Connector X1_.
 

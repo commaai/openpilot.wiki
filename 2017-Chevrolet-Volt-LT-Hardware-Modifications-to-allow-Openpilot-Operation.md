@@ -21,12 +21,17 @@ To install the radar the front bumper needs to be moved out of the way (only rem
 <img src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="400">
 
 At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. The wiring diagram has the pins used highlighted. Here they are listed for your reference:
-* Pin 6 - 12V power for radar
+* Pin 6 - 12V ignition power for radar
 * Pin 7 - Ground
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
 * Pins 2, 4, 10 - Tied together, connect to OBDII Pin 11
 
-<img width="345" alt="Radar Sensing Module - Long Range - Wiring Diagram" src="https://user-images.githubusercontent.com/6963660/204150026-4e5e5dcd-479b-41c7-bde7-c9bae3efab6f.png">
+<img width="478" alt="Radar Wiring" src="https://user-images.githubusercontent.com/6963660/204151075-9c73fa0d-fd0b-41da-ac0d-7c3bef6003f0.png">
+
+<img width="442" alt="OBDII Wiring" src="https://user-images.githubusercontent.com/6963660/204151084-993cfc5b-02c7-4146-8edd-823d690ccdba.png">
+
+
+
 
 <img src="https://user-images.githubusercontent.com/6963660/204150105-566210e2-92e9-4cc8-bee6-45d6df7b7ed9.jpeg" width="400">
 
@@ -62,11 +67,12 @@ Airbag Steering Wheel Module Coil Centering - If yellow locking pin was accident
 
 One wire is required to be added between the clock spring connector _(Module X85, Connector X1, Pin 15)_ and the BCM _(Module K9, Connector X3, Pin 8)_. The BCM is located under the shifter center console, on the floor. The connectors are towards the drivers side.
 
-<img src="https://user-images.githubusercontent.com/6963660/204147926-969fcba7-0392-4c30-8fa9-cd3ac7932305.jpeg" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204151414-fd069aea-d3d4-44bd-8805-69fe25f718a8.jpeg" width="400">
 
 <img src="https://user-images.githubusercontent.com/6963660/204148157-1d1cc9b6-b10e-4127-8377-3e8690e09e64.jpeg" width="400">
 
-<img src="https://user-images.githubusercontent.com/6963660/204148139-f4fa5dba-7ff4-41ab-9789-35bc459a8ed7.jpeg" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204151329-68727262-21ce-4226-baba-f77c4f598e85.jpeg" width="400">
+
 
 _NOTE: The LKAS LED will never light up, but it will turn LKAS off and on if you have a compatible fork of openpilot._
 

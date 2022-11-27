@@ -43,41 +43,25 @@ Once purchased you will see your active VINs under “My Subscriptions”. Click
 
 # **Actual Programming**
 
-Once TechLine connect is opened (Figure 4), make sure your Premier VIN is selected, then click “Select”.
+<p align="center" width="100%">
+    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png">
 <br>
-<img align="center" picture title="Figure 4" src=https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png width=400>
+Once TechLine connect is opened, make sure your Premier VIN is selected, then click “Select”.
+</p>
 <br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<p align="center" width="100%">
+    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png">
 <br>
 A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.
+</p>
 <br>
-<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png width=400>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<p align="center" width="100%">
+    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png">
 <br>
 Ensure Premier VIN is selected at top dropdown box. Click “Next”.
+</p>
 <br>
-<img align="right" picture title="Figure 6" src=https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png width=400>
+
 <br>
 <br>
 <br>

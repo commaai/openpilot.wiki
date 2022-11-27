@@ -10,21 +10,29 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 * Radar Grille x1: 84036277
 
 **Introduction**
+
 In order for OpenPilot to work, at this time you must have a radar. Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
 
-To install the radar, see attachments:
-Front Wheelhouse Liner Replacement (Left Side) - Entire liner does not have to be removed, only the three screws that fasten to the front bumper.
-Front Wheelhouse Liner Replacement (Right Side) - Entire liner does not have to be removed, only the three screws that fasten to the front bumper.
-Front Bumper Fascia Removal and Installation - Entire bumper does not have to be removed. Only remove top screws and tilt bumper down.
-Forward Range Radar Sensor Replacement
-Radar Sensing Module - Long Range - Wiring Diagram
-Front Upper Grille Replacement
+To install the radar the front bumper needs to be moved out of the way (only removing wheel-well and top bolts and tilting the bumper down). The LT grille also needs to be removed as it is not radar transparent. This is done by releasing a series of tabs that attach the silver grille to the black base plate.
+<img src="https://user-images.githubusercontent.com/6963660/204149656-78469149-4df6-474d-a5fe-bb824f21fb97.png" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204149778-e8357203-797e-4804-ac32-e7c5bebc59ef.png" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204149851-892b231f-0c58-4b0c-9e1c-2bdc7abaa288.png" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204149924-b7b2e50b-7dfa-4165-97c5-032c90947507.png" width="400">
+<img src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="400">
 
 At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. The wiring diagram has the pins used highlighted. Here they are listed for your reference:
 * Pin 6 - 12V power for radar
 * Pin 7 - Ground
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
 * Pins 2, 4, 10 - Tied together, connect to OBDII Pin 11
+
+<img width="345" alt="Radar Sensing Module - Long Range - Wiring Diagram" src="https://user-images.githubusercontent.com/6963660/204150026-4e5e5dcd-479b-41c7-bde7-c9bae3efab6f.png">
+
+<img src="https://user-images.githubusercontent.com/6963660/204150105-566210e2-92e9-4cc8-bee6-45d6df7b7ed9.jpeg" width="400">
+
+
+
+
 
 I chose to solder and heat shrink the wires from the connector to the harness I made, for something as sensitive as this and as exposed to weather that it is, I wanted very good connections. Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
 
@@ -39,6 +47,7 @@ Once the wires are inside the cabin we will complete the electrical connections.
 * BCM Connector Pins x1: 13582297
 
 **Introduction**
+
 The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
 
 First, disconnect the 12V battery since you will be working with the airbag. Then see the following PDF attachments: 

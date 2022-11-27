@@ -45,7 +45,7 @@ Once purchased you will see your active VINs under “My Subscriptions”. Click
 
 Once TechLine connect is opened (Figure 4), make sure your Premier VIN is selected, then click “Select”.
 <br>
-<img align="right" picture title="Figure 4" src=https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png width=400>
+<img align="center" picture title="Figure 4" src=https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png width=400>
 <br>
 <br>
 <br>

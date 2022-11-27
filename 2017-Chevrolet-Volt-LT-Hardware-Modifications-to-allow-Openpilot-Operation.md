@@ -66,12 +66,19 @@ Once the wires are inside the cabin we will complete the electrical connections.
 The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
 
 <p style="color:blue">First, disconnect the 12V battery since you will be working with the airbag.</p>
-Steering Wheel Airbag Replacement
-Steering Wheel Replacement
-Steering Column Upper Trim Cover Replacement - Just move it up and out of the way, do not completely remove.
-Steering Column Lower Trim Cover Replacement
-Steering Wheel Airbag Coil Replacement
-Airbag Steering Wheel Module Coil Centering - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
+<br>
+<br>
+<img picture title="Steering Wheel Removal" src="https://user-images.githubusercontent.com/6963660/204155478-30dfcef2-af92-4b91-8997-01a708892c82.png" width="400">
+<br>
+<br>
+<img picture title="Steering Column Lower Trim Removal" src="https://user-images.githubusercontent.com/6963660/204155567-14d4c887-e87f-49e5-9fa4-b136d15055e6.png" width="400">
+<br>
+<br>
+<img picture title="Clock Spring Removal"  src="https://user-images.githubusercontent.com/6963660/204155603-4b69ab5b-da8e-471e-97df-c7188d8a423b.png" width="400">
+<br>
+<br>
+[Airbag Steering Wheel Module Coil Centering.pdf](https://github.com/commaai/openpilot/files/10099046/Airbag.Steering.Wheel.Module.Coil.Centering.pdf)
+[Airbag Steering Wheel Module Coil Centering](https://github.com/commaai/openpilot/files/10099046/Airbag.Steering.Wheel.Module.Coil.Centering.pdf) - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
 
 ### **Wiring modifications for ACC switches**
 

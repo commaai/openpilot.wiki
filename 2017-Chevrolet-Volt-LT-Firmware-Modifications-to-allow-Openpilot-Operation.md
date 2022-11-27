@@ -55,6 +55,8 @@ Once TechLine connect is opened (Figure 4), make sure your Premier VIN is select
 <br>
 <br>
 <br>
+<br>
+<br>
 A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png width=400>
 <br>
 <br>
@@ -67,7 +69,11 @@ A dialog box will pop up to select the interface with the vehicle, select “VXD
 <br>
 <br>
 <br>
+<br>
+<br>
 Ensure Premier VIN is selected at top dropdown box. Click “Next”.<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png width=400>
+<br>
+<br>
 <br>
 <br>
 <br>

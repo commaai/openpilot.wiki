@@ -33,7 +33,7 @@ To install the radar the front bumper needs to be moved out of the way (only rem
 <img picture title="Front Upper Grille Replacement" src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="400">
 <br>
 <br>
-At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. The wiring diagram has the pins used highlighted. Here they are listed for your reference:
+At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. Here they are listed for your reference:
 * Pin 6 - 12V ignition power for radar
 * Pin 7 - Ground
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
@@ -51,7 +51,7 @@ At this point we need to build a wire harness for the radar module since the LT 
 <br>
 I chose to solder and heat shrink the wires from the connector to the harness I made, for something as sensitive as this and as exposed to weather that it is, I wanted very good connections. Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
 <br>
-Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port, the stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
+Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
 
 # **Premier Steering Wheel Installation** _(Optional)_
 
@@ -64,8 +64,12 @@ Once the wires are inside the cabin we will complete the electrical connections.
 ### **Introduction**
 
 The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
-
-<p style="color:blue">First, disconnect the 12V battery since you will be working with the airbag.</p>
+<br>
+<br>
+**First, disconnect the 12V battery since you will be working with the airbag.**
+<br>
+<br>
+<a href="https://github.com/commaai/openpilot/files/10099280/Steering_Wheel_Airbag_Replacement.pdf">Airbag Removal</a>
 <br>
 <br>
 <img picture title="Steering Wheel Removal" src="https://user-images.githubusercontent.com/6963660/204155478-30dfcef2-af92-4b91-8997-01a708892c82.png" width="400">
@@ -77,8 +81,7 @@ The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cru
 <img picture title="Clock Spring Removal"  src="https://user-images.githubusercontent.com/6963660/204155603-4b69ab5b-da8e-471e-97df-c7188d8a423b.png" width="400">
 <br>
 <br>
-
-<a href="[url](https://github.com/commaai/openpilot/files/10099263/Airbag_Steering_Wheel_Module_Coil_Centering.pdf)">Airbag Coil Re-Centering</a> - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
+<a href="https://github.com/commaai/openpilot/files/10099263/Airbag_Steering_Wheel_Module_Coil_Centering.pdf">Airbag Coil Re-Centering</a> - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
 
 ### **Wiring modifications for ACC switches**
 

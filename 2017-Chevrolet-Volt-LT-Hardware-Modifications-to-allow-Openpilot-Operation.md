@@ -1,13 +1,15 @@
+This is a work in progress! :)
+
 Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the hardware modifications required to enable Openpilot. Remember, firmware modifications are still required.
 
 # **Radar Module Installation**
 
 ### **Parts Required**
-* Radar x1: 13395934
-* Connector x1: GM 19299773, or CET1259-2 ([connectorexperts.com](https://connectorexperts.com/i-31249334?q=radar))
+* Radar: 13395934
+* Connector: GM 19299773, or CET1259-2 ([connectorexperts.com](https://connectorexperts.com/i-31249334?q=radar))
 * Radar Connector Pins x8: 19300649
-* OBDII Pins x2: J1962 Connector/Pins ([amazon.com](https://www.amazon.com/Fotag-Replacement-Sockets-Connector-Adapter/dp/B01ETRIDUI/ref=sr_1_20?crid=3A5WATSBP4WH4&keywords=J1962+connector&qid=1669511798&s=automotive&sprefix=j1962+connecto,automotive,296&sr=1-20))
-* Radar Grille x1: 84036277
+* OBDII Pins (2): J1962 Connector/Pins ([amazon.com](https://www.amazon.com/Fotag-Replacement-Sockets-Connector-Adapter/dp/B01ETRIDUI/ref=sr_1_20?crid=3A5WATSBP4WH4&keywords=J1962+connector&qid=1669511798&s=automotive&sprefix=j1962+connecto,automotive,296&sr=1-20))
+* Radar Grille: 84036277
 
 ### **Introduction**
 
@@ -54,16 +56,16 @@ Once the wires are inside the cabin we will complete the electrical connections.
 # **Premier Steering Wheel Installation** _(Optional)_
 
 ### **Parts Required**
-* Clock Spring x1: 39136243
-* Steering Wheel x1: 23365557
-* Clock Spring Connector Pins x3: 13575867
-* BCM Connector Pins x1: 13582297
+* Clock Spring: 39136243
+* Steering Wheel: 23365557
+* Clock Spring Connector Pins (3): 13575867
+* BCM Connector Pins: 13582297
 
 ### **Introduction**
 
 The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
 
-First, disconnect the 12V battery since you will be working with the airbag. Then see the following PDF attachments: 
+<p style="color:blue">First, disconnect the 12V battery since you will be working with the airbag.</p>
 Steering Wheel Airbag Replacement
 Steering Wheel Replacement
 Steering Column Upper Trim Cover Replacement - Just move it up and out of the way, do not completely remove.

@@ -139,7 +139,6 @@ Without programming: <img align="right" picture title="LT IPC" src=https://user-
 <br>
 <br>
 <br>
-<br>
 
 With programming: <img align="right" picture title="Premier IPC" src=https://user-images.githubusercontent.com/6963660/204163771-41608e99-308f-4758-acb3-c9d00ed857a8.png  width="400">
 * Cruise Control icons will show premier versions of icons

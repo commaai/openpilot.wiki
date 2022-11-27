@@ -44,69 +44,37 @@ Once purchased you will see your active VINs under “My Subscriptions”. Click
 # **Actual Programming**
 
 <p align="center" width="100%">
-    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png">
 <br>
 Once TechLine connect is opened, make sure your Premier VIN is selected, then click “Select”.
 </p>
 <br>
 <p align="center" width="100%">
-    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png">
 <br>
 A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.
 </p>
 <br>
 <p align="center" width="100%">
-    <img width="400" src="https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png">
 <br>
 Ensure Premier VIN is selected at top dropdown box. Click “Next”.
 </p>
 <br>
-
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204164797-be1b4c9e-44ce-4f1f-a88b-34d1f02dcc20.png">
 <br>
 A listing of all the control modules from the Premier VIN is shown. From this point forward, this screen will be where you select the module you would like to program. 
+</p>
 <br>
-<img align="right" picture title="Figure 7" src=https://user-images.githubusercontent.com/6963660/204164797-be1b4c9e-44ce-4f1f-a88b-34d1f02dcc20.png width=400>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204164847-947d2f83-29f5-4f80-8242-c363a8baeda9.png">
 <br>
 The system will give you an error at the selection of each module, letting you know the VIN selected does not match your VIN, always select “OVERRIDE”.
+</p>
 <br>
-<img align="right" picture title="Figure 8" src=https://user-images.githubusercontent.com/6963660/204164847-947d2f83-29f5-4f80-8242-c363a8baeda9.png width=400>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
+
 Figures 9.0-9.6 show the programming process as well as the ECU list. It will be the same process for each module, although the information displayed will vary.
 
 ### **Body Control Module Programming (K9)**

@@ -77,6 +77,9 @@ The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cru
 <img picture title="Clock Spring Removal"  src="https://user-images.githubusercontent.com/6963660/204155603-4b69ab5b-da8e-471e-97df-c7188d8a423b.png" width="400">
 <br>
 <br>
+
+<a href="[url](https://github.com/commaai/openpilot/files/10099263/Airbag_Steering_Wheel_Module_Coil_Centering.pdf)">Airbag Coil Re-Centering</a>
+
 [Airbag Coil Re-Centering](https://github.com/commaai/openpilot/files/10099263/Airbag_Steering_Wheel_Module_Coil_Centering.pdf) - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
 
 ### **Wiring modifications for ACC switches**

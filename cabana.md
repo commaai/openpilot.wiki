@@ -1,7 +1,7 @@
 cabana is a tool developed to view raw CAN data. One use for this is creating and editing [CAN Dictionaries](http://socialledge.com/sjsu/index.php/DBC_Format) (DBC files), and the tool provides direct integration with [commaai/opendbc](//github.com/commaai/opendbc) (a collection of DBC files), allowing you to load the DBC files direct from source, and save to your fork. In addition, you can load routes from [comma connect](//connect.comma.ai).
 
 ## Opening a Route
-1. Go to the [web page](//cabana.comma.ai)
+1. Go to [cabana](//cabana.comma.ai)
 1. Sign in with one of the providers
     * If you want to save edited DBC files to your fork of opendbc on GitHub, press the *Log in with GitHub* button in the top right
 1. Find a route within [connect](//connect.comma.ai)

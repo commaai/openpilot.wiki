@@ -10,6 +10,7 @@ Term | Abbreviation | Definition
 --- | --- | ---
 Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
 Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
+Developmental Programming System | DPS | Software application that allows direct programming of vehicle modules without an online connection. This allows the possibility of custom programming not otherwise supported by GM.
 Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
 GDS2 | Global Diagnostic System 2 | GM system for advanced diagnostics and firmware flashing
 GMLAN | GM Local Area Network | Single wire propriety interface present on the CAN connector in GM vehicles.

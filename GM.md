@@ -41,6 +41,8 @@ Any GM vehicle 2016+ with front camera and lane keeping. These will only control
 
 On Volt '16, '17 and '18 trim levels without adaptive cruise control, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at risk of bricking your car.
 
+[Hardware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
+
 For the Chevy Bolt, see the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
 
 # Capabilities

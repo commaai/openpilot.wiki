@@ -43,17 +43,42 @@ Once purchased you will see your active VINs under “My Subscriptions”. Click
 
 # **Actual Programming**
 
-Once TechLine connect is opened (Figure 4), make sure your Premier VIN is selected, then click “Select”.
-
-A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.
-
-<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png width=400>
+Once TechLine connect is opened (Figure 4), make sure your Premier VIN is selected, then click “Select”.<img align="right" picture title="Figure 4" src=https://user-images.githubusercontent.com/6963660/204164631-b51cf581-0aa0-4f22-9dab-a6f8631da5ca.png width=400>
 <br>
 <br>
 <br>
 <br>
 <br>
-Ensure Premier VIN is selected at top dropdown box. Click “Next”. (Figure 6) 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+A dialog box will pop up to select the interface with the vehicle, select “VXDIAG”.<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164440-105e80fc-6a6b-4cd2-a496-f3aaea9a85a1.png width=400>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+Ensure Premier VIN is selected at top dropdown box. Click “Next”.<img align="right" picture title="Figure 5" src=https://user-images.githubusercontent.com/6963660/204164682-4a4469ae-ff1a-4435-a057-d848788b4dcb.png width=400>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 A listing of all the control modules from the Premier VIN is shown (Figure 7). From this point forward, this screen will be where you select the module you would like to program. 
 The system will give you an error at the selection of each module, letting you know the VIN selected does not match your VIN, always select “OVERRIDE”. (Figure 8) 
 Figures 9.0-9.6 show the programming process as well as the ECU list. It will be the same process for each module, although the information displayed will vary.

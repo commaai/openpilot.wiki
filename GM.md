@@ -123,6 +123,8 @@ GM dealerships may fix this fault for free - just make sure to remove the OBD-II
 
 This condition is often mis-diagnosed by service centers - their first diagnostic step is usually to re-flash the front camera and/or radar sensor. Politely referencing TSB 16-NA-147 should help guide the service department on the right path.
 
+Aa loose brake pedal affected by this issue could theoretically be a huge issue. Imagine driving around a curve, and openpilot disengages randomly from this issue! Don't try to fix this issue in software, fix the hardware!!!
+
 # Forks that Play Nice with GM Vehicles
 
 * [OPGM](//github.com/opgm/openpilot)

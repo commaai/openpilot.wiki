@@ -210,8 +210,9 @@ Select “Select XML Config File”, choose the file you just copied to /DPS/Con
     <img width="700" src="https://user-images.githubusercontent.com/6963660/204166589-6a19820d-f2f9-4274-8034-33ca18d1e1bc.png">
 <br>
 Ensure the VIN at the top is populated with YOUR VIN. Select options under “RPO Selections”, RPO guide is attached as a reference [here.]
-[2017_Chevy_Volt_RPO_Codes.pdf](https://github.com/commaai/openpilot/files/10100175/2017_Chevy_Volt_RPO_Codes.pdf)
-
+<br>
+[Here](https://github.com/commaai/openpilot/files/10100175/2017_Chevy_Volt_RPO_Codes.pdf)
+<br>
 
 
 </p>

@@ -153,9 +153,7 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 <br>
 
 Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per say for the cluster firmware. 
-At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099538/XMLFile.xml.zip)
-
-
+At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099598/XMLFile.xml.zip) (unzip it). I have also attached an example XMLFile.txt [here.](https://github.com/commaai/openpilot/files/10099615/XMLFile.txt.zip) All you need to do is replace YOUR_VIN with, well, your VIN.
 <br>
 <br>
 ***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying.***
@@ -196,7 +194,6 @@ For an LT Volt:
 * KSG - This corrects cruise control icons
 * UE1 - Onstar
 * UE4 -  This enables the following distance indicator/menu
-* UEU - Forward Collision Alert (for possible future Openpilot use)
 * UHX - This corrects ACC icons
 
 Select “Write RPO Build Data”
@@ -232,7 +229,7 @@ FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on min
 
 ### **Service Front Camera Error Fix**
 
-One of the things that bothered me with this setup is the “Service Front Camera” error that temporarily pops up before Openpilot is fully booted. So I dove down the task of getting rid of it, and sure enough, its possible!
+One of the things that bothered me with this setup is the “Service Front Camera” error that temporarily pops up before Openpilot is fully booted. So I dove down the task of getting rid of it, and sure enough, it's possible! I have loaded the modified XMLFile.xml [here.](https://github.com/commaai/openpilot/files/10099622/XMLFile_CAMERA_FIX.xml.zip)
 <br>
 <br>
 Two RPO codes when applied to the IPC create this DTC/error. KSG (Adaptive Cruise Control), and UHX (Lane Keep Assist). This makes sense as the stock Premium Volt has a camera for both of these systems.
@@ -282,8 +279,8 @@ Then above that, there are DTCs that can be set! For example:
     </Parameter>
 >
 
-The first RPO code that will throw DTCs, as well as the "Service Front Camera" error, is the Adaptive Cruise Control (KSG). Pay attention to the above section. For the “ENABLE_DTC” name, the default value is “00”, meaning this DTC is set to **DISABLED**. *But*, if you have the KSG option, the DTC value is “01”, meaning this DTC is set to **ENABLED** so if the IPC finds an issue with option KSG you will get an error on the display. Changing the "01" to “00” disables the DTC even with this RPO code selected! This will have to be completed on line 969. No more “Service Front Camera”, for Adaptive Cruise Control at least!!!
+The first RPO code that will throw DTCs, as well as the "Service Front Camera" error, is the Adaptive Cruise Control (KSG). Pay attention to the above section. First, you can see that this block of code references setting a DTC if the RPO code of KSG is selected. For the *ParamDefaultValue*, it shows "00" meaning this DTC is set to **DISABLED**. *But*, if you have the KSG option, the DTC value is “01”, meaning this DTC is set to **ENABLED** so if the IPC finds an issue with option KSG you will get an error on the display. Changing the "01" to “00” disables the DTC even with this RPO code selected! This will have to be completed on line 969. No more “Service Front Camera”, for Adaptive Cruise Control!!!
 
-The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the Lane Keep Assist (UHX). Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of UHX. **BUT**… notice that there are two different sections for UHX. One is “P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED” and the other is “P_OPTION_LANE_KEEPER_PRESENT”. So on line 1595, we change the “01” to "00". This enables the *indicator* on the IPC, but tells the IPC not to look for the system on the CANBUS.
+The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the Lane Keep Assist (UHX). Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of UHX. **BUT**… notice that there are two different sections for UHX. One is *P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED* and the other is *P_OPTION_LANE_KEEPER_PRESENT*. So on line 1595, we change the “01” to "00". This tells the IPC not to look for the system on the CANBUS, while the indicator is still enabled.
 
 After editing the XMLFile.xml, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again.

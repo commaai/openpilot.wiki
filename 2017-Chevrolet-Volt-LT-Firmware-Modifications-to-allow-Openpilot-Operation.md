@@ -225,10 +225,10 @@ Go through the process of programming the “Instrument Cluster” just like you
 <br>
 After clicking “Start Programming”, the program will have a spinning circle as it makes connection with the vehicle. As SOON as it gets to the next step of downloading the firmware, pull the VCX Nano out of the OBDII port (to prevent actually programming anything). AT THE SAME TIME there should be a new folder in the “type4” folder. Either open it and drag the XMLFile.xml to the desktop, or drag the entire folder to the desktop. At this point TechLine Connect will report an error (because the precious files are gone). That’s fine. Exit TechLine Connect and use the XMLFile.xml in DPS as described earlier. Even better, open that file in notepad and you can see what each RPO code in the build file does.
 <br>
-Note: Not all ECUs have an XMLFile.xml, I assume the more complicated a module is (with differing options between vehicle models) the more likely to have this file. What’s important is the Instrument Cluster has this file and allows us to cherry pick the features we want and don’t want, allowing an LT Volt to have Premier ACC icons without additional system errors, while at the same time keeping YOUR VIN on the ECU, preventing a VIN mismatch error (dashed out mileage). 
-
-FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on mine, but differing models/years could be different. After programming, you may need to use GDS2 to remove all DTCs, or a code reader to clear out the check engine light. This is normal. Also needed is a window re-calibration (move driver’s window full up and full down to calibrate automatic operation). Last but not least, you may have to accomplish a parking brake re-calibration through GDS2, which basically walks you through setting the electronic parking brake while the system reads it’s position. Viewing all DTCs in GDS2 will let you know if you need to accomplish this. GDS2 will list “Parking Brake Relearn Required” under the full list of DTCs.UPDATES
-
+<br>
+Note: Not all ECUs have an XMLFile.xml, there seems to be no reason an ECU has it vs not. What’s important is the Instrument Cluster has this file and allows us to cherry pick the features we want and don’t want, allowing an LT Volt to have Premier ACC icons without additional system errors, while at the same time keeping YOUR VIN on the ECU, preventing a VIN mismatch error (dashed out mileage).
+<br>
+<br>
 ### **Service Front Camera Error Fix**
 
 One of the things that bothered me with this setup is the “Service Front Camera” error that temporarily pops up before Openpilot is fully booted. So I dove down the task of getting rid of it, and sure enough, it's possible! I have loaded the modified XMLFile.xml [here.](https://github.com/commaai/openpilot/files/10099622/XMLFile_CAMERA_FIX.xml.zip)
@@ -286,3 +286,6 @@ The first RPO code that will throw DTCs, as well as the "Service Front Camera" e
 The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the Lane Keep Assist (UHX). Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of UHX. **BUT**… notice that there are two different sections for UHX. One is *P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED* and the other is *P_OPTION_LANE_KEEPER_PRESENT*. So on line 1595, we change the “01” to "00". This tells the IPC not to look for the system on the CANBUS, while the indicator is still enabled.
 
 After editing the XMLFile.xml, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again.
+<br>
+<br>
+FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on mine, but differing models/years could be different. After programming, you may need to use GDS2 to remove all DTCs, or a code reader to clear out the check engine light. This is normal. Also needed is a window re-calibration (move driver’s window full up and full down to calibrate automatic operation). Last but not least, you may have to accomplish a parking brake re-calibration through GDS2, which basically walks you through setting the electronic parking brake while the system reads it’s position. Viewing all DTCs in GDS2 will let you know if you need to accomplish this. GDS2 will list “Parking Brake Relearn Required” under the full list of DTCs.

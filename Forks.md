@@ -10,7 +10,7 @@ openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used 
 
 If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks.
 
-If you can't make sure or aren't sure a fork's code won't ban you from comma servers, you should evaluate the creator of your fork's presence/reputation in the [comma.ai Discord](https://discord.comma.ai). If they aren't there, they may not be following safety.
+If you can't make sure or aren't sure a fork's code won't ban you from comma servers, you should evaluate the creator of your fork's presence/reputation in the [comma.ai Discord](https://discord.comma.ai). If they aren't there, they may not be following safety and your device may be banned if it runs their fork.
 
 Fork installation options from a subjective easiest to harder:
 

@@ -39,13 +39,14 @@ To install the radar the front bumper needs to be moved out of the way (only rem
     <img picture title="Front Upper Grille Replacement" src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="700">
 </p>
 <br>
+
 At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. Here they are listed for your reference:
 * Pin 6 - 12V ignition power for radar
 * Pin 7 - Ground
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
 * Pins 2, 4, 10 - Tied together, connect to OBDII Pin 11
 <br>
-<br>
+
 <p align="center" width="100%">
     <img picture title="B233B Radar Connector Wiring" src="https://user-images.githubusercontent.com/6963660/204152692-07cab5ac-637f-4ca7-8ff2-e4a4cf89b196.png" width="700">
 </p>
@@ -59,6 +60,7 @@ At this point we need to build a wire harness for the radar module since the LT 
 </p>
 <br>
 I chose to solder and heat shrink the wires from the connector to the harness I made, for something as sensitive as this and as exposed to weather that it is, I wanted very good connections. Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
+<br>
 <br>
 Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
 

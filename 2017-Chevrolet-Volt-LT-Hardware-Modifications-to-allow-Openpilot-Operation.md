@@ -142,6 +142,21 @@ Two wires are required to be added at the clock spring connector _(Module X85, C
 </p>
 <br>
 <p align="center" width="100%">
-    <img src="https://user-images.githubusercontent.com/6963660/204148463-d29eb2bc-6456-44ee-94cd-eee39869d5c6.jpeg" width="700">
+    <img picture title="Stock Volt LT Steering Wheel" src="https://user-images.githubusercontent.com/6963660/204214815-6ba13c26-39bc-45cf-96a5-0c49b6d81e73.jpg" width="700">
+<br>
+Stock Volt LT Steering Wheel
 </p>
+<br>
+<p align="center" width="100%">
+    <img picture title="Upgraded Volt Premier Steering Wheel" src="https://user-images.githubusercontent.com/6963660/204148463-d29eb2bc-6456-44ee-94cd-eee39869d5c6.jpeg" width="700">
+<br>
+Upgraded Volt Premier Steering Wheel
+</p>
+<br>
+
+
+
+
+
+
 

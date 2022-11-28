@@ -228,11 +228,11 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 * [Video showing vehicle startup with LT Firmware with no XMLFile.xml manipulation, only showing camera error which is taken care of by openpilot](https://youtu.be/NcPMh6xoZBc)
 * [Video showing vehicle startup with LT Firmware with XMLFile.xml manipulation, camera error gone!!](https://youtu.be/MSKRhWLxasY)\
 <br>
-<br>
-Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per say for the cluster firmware. 
+
+Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per se for the cluster firmware. 
 At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099598/XMLFile.xml.zip) (unzip it). I have also attached an example XMLFile.txt [here.](https://github.com/commaai/openpilot/files/10099615/XMLFile.txt.zip) All you need to do is replace YOUR_VIN with, well, your VIN.
-<br>
-<br>
+
+
 ***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying. [Video showing "Service Front Camera" error, which is eventually eliminated by Openpilot (once it boots).](https://youtu.be/NcPMh6xoZBc)***
 <br>
 <p align="center" width="100%">

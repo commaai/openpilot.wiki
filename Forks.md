@@ -2,7 +2,7 @@
 
 **comma does not validate custom forks for safety. Install them at your own risk.**
 
-*Unsafe forks will get you banned from comma servers and their associated services.*
+*[Unsafe forks will get you banned from comma servers and their associated services.](#bad-forks)*
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
@@ -46,7 +46,6 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's
 
 If you just want something to help you SSH into your device, check out [Utilities for Developers](//github.com/commaai/openpilot/wiki/Utilities-for-developers)
 
-
 Owner(s)       | Link                                                                | Description
 ------------- | ------------------------------------------------------------------- | -----------------------
 @spektor56        | [spektor56](//github.com/spektor56/openpilot)                 | For Honda/Toyota and a small subset of Hyundai vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.
@@ -63,6 +62,12 @@ Owner(s)       | Link                                                           
 @afa              | [Afa](//github.com/Rming/openpilot)                          | Honda fork for Chinese users who like customization
 @Ponzu       | [Ponzu07](//github.com/ponzu07/openpilot)                       | Japanese?
 @PaulLee       | [cebu13](//github.com/cebu13/openpilot)                       | Korean version
+
+## Bad Forks
+
+These are bad forks that do not document that they will get you banned. Don't install them and your device will never be able to use comma services. 
+
+* neokii/npilot
 
 # Development
 

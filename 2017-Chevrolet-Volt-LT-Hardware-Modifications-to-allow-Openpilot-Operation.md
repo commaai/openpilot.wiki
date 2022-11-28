@@ -81,8 +81,9 @@ The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cru
 **First, disconnect the 12V battery since you will be working with the airbag.**
 <br>
 <br>
-<a href="https://github.com/commaai/openpilot/files/10099280/Steering_Wheel_Airbag_Replacement.pdf">Airbag Removal</a>
-<br>
+<p align="center" width="100%">
+    <img picture title="Airbag Removal" src="https://user-images.githubusercontent.com/6963660/204211527-18c8bd56-a62d-46eb-a668-1ae1aa4700cc.png" width="700">
+</p>
 <br>
 <p align="center" width="100%">
     <img picture title="Steering Wheel Removal" src="https://user-images.githubusercontent.com/6963660/204155478-30dfcef2-af92-4b91-8997-01a708892c82.png" width="700">
@@ -95,7 +96,12 @@ The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cru
 <p align="center" width="100%">
     <img picture title="Clock Spring Removal"  src="https://user-images.githubusercontent.com/6963660/204155603-4b69ab5b-da8e-471e-97df-c7188d8a423b.png" width="700">
 </p>
-<a href="https://github.com/commaai/openpilot/files/10099263/Airbag_Steering_Wheel_Module_Coil_Centering.pdf">Airbag Coil Re-Centering</a> - If yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
+<br>
+<p align="center" width="100%">
+    <img picture title="Clock Spring Re-Centering" src="https://user-images.githubusercontent.com/6963660/204212303-c2e6ccf4-4de3-490b-91b8-8c21f21458ae.png" width="700">
+<br>
+Only required if yellow locking pin was accidentally removed prior to install, or there is any doubt whether the new clock spring is centered.
+</p>
 <br>
 <br>
 

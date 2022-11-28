@@ -224,6 +224,8 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 * ACC icon will show selected following distance
 * ACC icon will show an Openpilot vehicle lead is targeted
 * “Following Distance” menu on the cluster will be visible. 
+[Video showing vehicle startup with Premier Firmware (before XMLFile.xml manipulation), notice all the errors.](https://youtu.be/Pirj2Py8oFk)
+[Video showing vehicle startup with LT Firmware (after XMLFile.xml manipulation), no errors!](https://youtu.be/MSKRhWLxasY)
 
 <br>
 <br>
@@ -365,7 +367,7 @@ The first RPO code that will throw DTCs, as well as the "Service Front Camera" e
 
 The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the Lane Keep Assist (UHX). Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of UHX. **BUT**… notice that there are two different sections for UHX. One is *P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED* and the other is *P_OPTION_LANE_KEEPER_PRESENT*. So on line 1595, we change the “01” to "00". This tells the IPC not to look for the system on the CANBUS, while the indicator is still enabled.
 
-After editing the XMLFile.xml, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again.
+After editing the XMLFile.xml, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again. [See final video here.](https://youtu.be/MSKRhWLxasY)
 <br>
 <br>
 FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on mine, but differing models/years could be different. After programming, you may need to use GDS2 to remove all DTCs, or a code reader to clear out the check engine light. This is normal. Also needed is a window re-calibration (move driver’s window full up and full down to calibrate automatic operation). Last but not least, you may have to accomplish a parking brake re-calibration through GDS2, which basically walks you through setting the electronic parking brake while the system reads it’s position. Viewing all DTCs in GDS2 will let you know if you need to accomplish this. GDS2 will list “Parking Brake Relearn Required” under the full list of DTCs.

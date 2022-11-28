@@ -190,6 +190,19 @@ Electronic Brake Control Module programming is required to enable longitudinal o
 * Programming will finish properly
 * DONE!
 
+
+### **Brake Booster Control Module Programming (K177)**
+
+Brake Booster Control Module programming is required to enable longitudinal operation of Openpilot
+* Select “Brake Booster Control Module” under the ECU list in TechLine Connect
+* “Override” VIN mismatch
+* Click “Next”
+* Click “Next”
+* Click “Ok” for the warning on reprogramming with same calibration
+* Programming will finish properly
+* DONE!
+
+
 ### **Instrument Cluster Programming (P16)**
 
 Instrument Cluster programming is not required for Openpilot operation, although it does offer a more streamlined user experience.

@@ -98,9 +98,50 @@ The system will give you an error at the selection of each module, letting you k
 </p>
 <br>
 
+The following photos show the programming process as well as the ECU list. It will be the same process for each module, although the information displayed will vary.
 
-Figures 9.0-9.6 show the programming process as well as the ECU list. It will be the same process for each module, although the information displayed will vary.
-
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189446-0c0d7981-910e-469b-87d9-b1de6a5a427f.png">
+<br>
+ECU List Page 1.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189548-6720f303-cf06-4957-a5bc-045dbe05d7e5.png">
+<br>
+ECU List Page 2.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189597-d3295cb9-540a-45c9-89cd-0f6682bf9684.png">
+<br>
+ECU List Page 3.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189699-1f4b2add-aba5-4491-905d-ccd615a85a57.png">
+<br>
+ECU Programming Page 1.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189739-34cfac8b-56a1-41f8-949f-abfbc04002ed.png">
+<br>
+ECU Programming Page 2.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189785-a16bf6a9-ae3f-4553-9059-7879a4915be9.png">
+<br>
+ECU Programming Page 3.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204189822-f400031f-454d-4af6-8543-873a3ec3d1b8.png">
+<br>
+ECU Programming Page 4.
+</p>
+<br>
 ### **Body Control Module Programming (K9)**
 
 Body control module programming is required to allow lateral/longitudinal operation of Openpilot. This module may not need to be programmed if you already have lateral control with Openpilot and are currently using a Pedal for longitudinal control.

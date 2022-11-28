@@ -188,7 +188,7 @@ Electronic Brake Control Module programming is required to enable longitudinal o
 * Click “Next”
 * Click “Ok” for the warning on reprogramming with same calibration
 * Programming will finish properly
-* DONE!
+* DONE!
 
 
 ### **Brake Booster Control Module Programming (K177)**
@@ -224,13 +224,13 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 * ACC icon will show selected following distance
 * ACC icon will show an Openpilot vehicle lead is targeted
 * “Following Distance” menu on the cluster will be visible. 
-* [Video showing vehicle startup with Premier Firmware (before XMLFile.xml manipulation), notice all the errors.](https://youtu.be/Pirj2Py8oFk)
-* [Video showing vehicle startup with LT Firmware with no XMLFile.xml manipulation, only showing camera error which is taken care of by openpilot](https://youtu.be/NcPMh6xoZBc)
-* [Video showing vehicle startup with LT Firmware with XMLFile.xml manipulation, camera error gone!!](https://youtu.be/MSKRhWLxasY)\
+* [Video showing vehicle startup with Premier Firmware (before `XMLFile.xml` manipulation), notice all the errors.](https://youtu.be/Pirj2Py8oFk)
+* [Video showing vehicle startup with LT Firmware with no `XMLFile.xml` manipulation, only showing camera error which is taken care of by openpilot](https://youtu.be/NcPMh6xoZBc)
+* [Video showing vehicle startup with LT Firmware with `XMLFile.xml` manipulation, camera error gone!!](https://youtu.be/MSKRhWLxasY)\
 <br>
 
 Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per se for the cluster firmware. 
-At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099598/XMLFile.xml.zip) (unzip it). I have also attached an example XMLFile.txt [here.](https://github.com/commaai/openpilot/files/10099615/XMLFile.txt.zip) All you need to do is replace YOUR_VIN with, well, your VIN.
+At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099598/XMLFile.xml.zip) (unzip it). I have also attached an example `XMLFile.txt` [here.](https://github.com/commaai/openpilot/files/10099615/XMLFile.txt.zip) All you need to do is replace YOUR_VIN with, well, your VIN.
 
 
 ***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying. [Video showing "Service Front Camera" error, which is eventually eliminated by Openpilot (once it boots).](https://youtu.be/NcPMh6xoZBc)***
@@ -289,33 +289,33 @@ To quickly verify correct execution, try to turn on cruise control on the steeri
 <br>
 
 ### **Explanation**
-In short, the firmware is a generic cake (could be chocolate, could be vanilla) lol. The. XMLFile.xml is the recipe to make any generic cake minus the flavor. The build file that we create (XMLFile.txt) tells the recipe (XMLFile.xml) to make a chocolate cake vs a vanilla cake. Make sense?
+In short, the firmware is a generic cake (could be chocolate, could be vanilla) lol. The `XMLFile.xml` is the recipe to make any generic cake minus the flavor. The `XMLFile.txt` file that we create tells the recipe `XMLFile.xml` to make a chocolate cake vs a vanilla cake. Make sense?
 <br>
 <br>
-GMs intention is to make this process seamless, and for most users this is fine. But when we want to modify the firmware we have to do this manually. Timing is important for this, the XMLFile.xml is temporary while the firmware is being downloaded and is immediately deleted. We have to copy the file at JUST the right moment. 
+GMs intention is to make this process seamless, and for most users this is fine. But when we want to modify the firmware we have to do this manually. Timing is important for this, the `XMLFile.xml` is temporary while the firmware is being downloaded and is immediately deleted. We have to copy the file at JUST the right moment. 
 <br>
 <br>
-In Windows File Explorer, navigate to /USERNAME/sps/type4, if this folder does not exist, create and open it. Keep it visible alongside the TechLine Connect software.
+In Windows File Explorer, navigate to `/USERNAME/sps/type4`, if this folder does not exist, create and open it. Keep it visible alongside the TechLine Connect software.
 <br>
 <br>
 Go through the process of programming the “Instrument Cluster” just like you would any of the other modules, get to the point where you select “Start Programming”
 <br>
 <br>
-After clicking “Start Programming”, the program will have a spinning circle as it makes connection with the vehicle. As SOON as it gets to the next step of downloading the firmware, pull the VCX Nano out of the OBDII port (to prevent actually programming anything). AT THE SAME TIME there should be a new folder in the “type4” folder. Either open it and drag the XMLFile.xml to the desktop, or drag the entire folder to the desktop. At this point TechLine Connect will report an error (because the precious files are gone). That’s fine. Exit TechLine Connect and use the XMLFile.xml in DPS as described earlier. Even better, open that file in notepad and you can see what each RPO code in the build file does.
+After clicking “Start Programming”, the program will have a spinning circle as it makes connection with the vehicle. As SOON as it gets to the next step of downloading the firmware, pull the VCX Nano out of the OBDII port (to prevent actually programming anything). AT THE SAME TIME there should be a new folder in the `type4` folder. Either open it and drag the `XMLFile.xml` to the desktop, or drag the entire folder to the desktop. At this point TechLine Connect will report an error (because the precious files are gone). That’s fine. Exit TechLine Connect and use the `XMLFile.xml` in DPS as described earlier. Even better, open that file in notepad and you can see what each RPO code in the build file does.
 <br>
 <br>
-Note: Not all ECUs have an XMLFile.xml, there seems to be no reason an ECU has it vs not. What’s important is the Instrument Cluster has this file and allows us to cherry pick the features we want and don’t want, allowing an LT Volt to have Premier ACC icons without additional system errors, while at the same time keeping YOUR VIN on the ECU, preventing a VIN mismatch error (dashed out mileage).
+Note: Not all ECUs have an `XMLFile.xml`, there seems to be no reason an ECU has it vs not. What’s important is the Instrument Cluster has this file and allows us to cherry pick the features we want and don’t want, allowing an LT Volt to have Premier ACC icons without additional system errors, while at the same time keeping YOUR VIN on the ECU, preventing a VIN mismatch error (dashed out mileage).
 <br>
 <br>
 ### **Service Front Camera Error Fix**
 
-One of the things that bothered me with this setup is the “Service Front Camera” error that temporarily pops up before Openpilot is fully booted. So I dove down the task of getting rid of it, and sure enough, it's possible! I have loaded the modified XMLFile.xml [here.](https://github.com/commaai/openpilot/files/10099622/XMLFile_CAMERA_FIX.xml.zip)
+One of the things that bothered me with this setup is the “Service Front Camera” error that temporarily pops up before Openpilot is fully booted. So I dove down the task of getting rid of it, and sure enough, it's possible! I have loaded the modified `XMLFile.xml` [here.](https://github.com/commaai/openpilot/files/10099622/XMLFile_CAMERA_FIX.xml.zip)
 <br>
 <br>
-Two RPO codes when applied to the IPC create this DTC/error. KSG (Adaptive Cruise Control), and UHX (Lane Keep Assist). This makes sense as the stock Premium Volt has a camera for both of these systems.
+Two RPO codes when applied to the IPC create this DTC/error. `KSG: CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO`, and `UHX: LANE ACTIVE SAFETY-KEEP ASSIST`. This makes sense as the stock Premium Volt has a camera for both of these systems.
 <br>
 <br>
-The file that will be edited for this is the XMLFile.xml
+The file that will be edited for this is the `XMLFile.xml`
 <br>
 <br>
 This file has several sections that are important. DPS looks at the XMLFile.txt on how to build the instruction set to the IPC. So everything is based solely off RPO codes.
@@ -359,11 +359,11 @@ Then above that, there are DTCs that can be set! For example:
     </Parameter>
 >
 
-The first RPO code that will throw DTCs, as well as the "Service Front Camera" error, is the Adaptive Cruise Control (KSG). Pay attention to the above section. First, you can see that this block of code references setting a DTC if the RPO code of KSG is selected. For the *ParamDefaultValue*, it shows "00" meaning this DTC is set to **DISABLED**. *But*, if you have the KSG option, the DTC value is “01”, meaning this DTC is set to **ENABLED** so if the IPC finds an issue with option KSG you will get an error on the display. Changing the "01" to “00” disables the DTC even with this RPO code selected! This will have to be completed on line 969. No more “Service Front Camera”, for Adaptive Cruise Control!!!
+The first RPO code that will throw DTCs, as well as the "Service Front Camera" error, is `KSG: CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO`. Pay attention to the above section. First, you can see that this block of code references setting a DTC if the RPO code of `KSG` is selected. For the `ParamDefaultValue`, it shows `00` meaning this DTC is set to **DISABLED**. *But*, if you have the `KSG` option, the DTC value is `01`, meaning this DTC is set to **ENABLED** so if the IPC finds an issue with option `KSG` you will get an error on the display. Changing the `01` to `00` disables the DTC even with this RPO code selected! This will have to be completed on line 969. No more “Service Front Camera”, for Adaptive Cruise Control!!!
 
-The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the Lane Keep Assist (UHX). Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of UHX. **BUT**… notice that there are two different sections for UHX. One is *P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED* and the other is *P_OPTION_LANE_KEEPER_PRESENT*. So on line 1595, we change the “01” to "00". This tells the IPC not to look for the system on the CANBUS, while the indicator is still enabled.
+The second RPO code that will throw DTCs, as well as the “Service Front Camera” error, is the `UHX: LANE ACTIVE SAFETY-KEEP ASSIST`. Notice in the DTC list of XMLFile.xml, there is no DTC item matching up to the RPO code of `UHX`. **BUT**… notice that there are two different sections for `UHX`. One is `P_LANE_KEEPER_ASSIST_INDICATOR_ENABLED` and the other is `P_OPTION_LANE_KEEPER_PRESENT`. So on line 1595, we change the `01` to `00`. This tells the IPC not to look for the system on the CANBUS, while the indicator is still enabled.
 
-After editing the XMLFile.xml, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again. [See final video here.](https://youtu.be/MSKRhWLxasY)
+After editing the `XMLFile.xml`, load it into DPS as the instructions dictate, and flash the IPC. You will never receive “Service Front Camera” ever again. [See final video here.](https://youtu.be/MSKRhWLxasY)
 <br>
 <br>
 FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on mine, but differing models/years could be different. After programming, you may need to use GDS2 to remove all DTCs, or a code reader to clear out the check engine light. This is normal. Also needed is a window re-calibration (move driver’s window full up and full down to calibrate automatic operation). Last but not least, you may have to accomplish a parking brake re-calibration through GDS2, which basically walks you through setting the electronic parking brake while the system reads it’s position. Viewing all DTCs in GDS2 will let you know if you need to accomplish this. GDS2 will list “Parking Brake Relearn Required” under the full list of DTCs.

@@ -22,7 +22,7 @@ All of the main modules in the vehicle are the same between LT and Premier versi
 * If using a laptop, ensure sufficient battery charge or keep it plugged in.
 * I have found most success programming with the car in maintenance mode (hold start button down with foot off brake for about 5 seconds). * If you have issues with this, try with vehicle fully on or off.
 * When completed with programming, use extreme caution when testing Openpilot for the first time, it may or may not work correctly (no longitudinal or no lateral control). Once you confirm everything works as expected, it’s just like a Premier Volt!
-* Throughout programming, various chimes/lights will turn on and off/relays will chatter, this is normal.Software Installation
+* Throughout programming, various chimes/lights will turn on and off/relays will chatter, this is normal.
 
 ***If you do not disable Anti-Virus and firewall you will have issues! VX Manager is highlighted as a virus for some reason. I installed on a fresh Windows install out of caution.***
 
@@ -30,16 +30,40 @@ All of the main modules in the vehicle are the same between LT and Premier versi
 * Install VX Manager. Only install “PASSTHROUGH - J2534”. The GM packages will be handled by GM’s installation.
 * Install GM TechLine Connect
 * Install GM Developmental Programming System / Patches
-ACDelcoTDS
 
+# **ACDelcoTDS**
 ACDelcoTDS is GM’s online portal to vehicle diagnostics and programming. A single VIN costs $45 for a year.
-
+<br>
+<br>
 Sign into https://www.acdelcotds.com/subscriptions, or create an account if needed.
-
+<br>
+<br>
 When purchasing a VIN through the system, you will need to find a VIN that has the software you desire. i.e. a Premier with Driver Confidence II package (make sure it has a flat plastic trim where the bow tie is on the grille). Also, ensure the VIN you select is the same year as your vehicle. 
+<br>
+<br>
 Optionally purchase another VIN that is the actual vehicle that you own, in case things don’t work you can flash the original firmware back to the car (or if you sell the car and wish to return to stock). 
-Once purchased you will see your active VINs under “My Subscriptions”. Click “View”, then select the Premier VIN. This will bring you to a page to download and install TechLine Connect if you have not already. If TechLine Connect is installed, you will see an option to start it. Before running/installing TechLine Connect, open VX Manager, your VCX Nano will beep to verify connection, if it does not, select reconnect on the main screen. (Figures 1, 2, & 3)
+<br>
+<br>
+Once purchased you will see your active VINs under “My Subscriptions”. Click “View”, then select the Premier VIN. This will bring you to a page to download and install TechLine Connect if you have not already. If TechLine Connect is installed, you will see an option to start it. Before running/installing TechLine Connect, open VX Manager, your VCX Nano will beep to verify connection, if it does not, select reconnect on the main screen.
 
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204171222-69f6a540-5e0c-4719-8297-ecf902bac459.png">
+<br>
+ACDelcoTDS Website.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204171354-36ca2156-e050-45d1-bfa0-374b09acff93.png">
+<br>
+VIN Subscriptions.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204171387-3d4a2975-0d40-4b11-a50b-8ba840cb44b0.png">
+<br>
+VXManager Reconnect if needed.
+</p>
+<br>
 
 # **Actual Programming**
 

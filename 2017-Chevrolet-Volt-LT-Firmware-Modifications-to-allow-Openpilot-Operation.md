@@ -1,6 +1,6 @@
 This is a work in progress! :)
 
-Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the firmware modifications required to enable Openpilot. Remember, hardware modifications are also required.
+Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the firmware modifications required to enable Openpilot. Remember, hardware modifications are also required. This write-up and associated files can also be found in this [PDF](https://drive.google.com/file/d/1-nBQKfotjD0c3wR4T1cVyfqapGiRcE-O/view?usp=share_link)
 # **Introduction**
 The Chevrolet Volt (2016-2018) is a popular vehicle to use with OpenPilot and the C2/C3. Out of the box, only the Premier optioned Volt with the Driver Convenience II package is supported. This model includes a radar behind the bow tie on the grille, LKAS, and Adaptive Cruise Control. The LT version is not officially supported, nor is the Premier version without radar Adaptive Cruise Control. But…. There is a way! Either way you have to have a radar which can easily be bought on eBay and wired to the OBDII port, as well as the radar transparent bow tie which is much harder to come by. I believe this is optional if you want to use the very Alpha E2E longitudinal model.
 <br>
@@ -9,7 +9,7 @@ All of the main modules in the vehicle are the same between LT and Premier versi
 
 ### **Required**
 * GM TechLine Connect (included in when purchased against a VIN)
-* GM Developmental Programming System (DPS)
+* GM Developmental Programming System (DPS) 
 * Windows 10 or 11 computer with at least 8GB of RAM and modern specs (see specifications list on GMs website)
 * VX Manager
 * VCX Nano GM OBDII Programmer (or equivalent product/official MDI from GM)

@@ -29,7 +29,7 @@ All of the main modules in the vehicle are the same between LT and Premier versi
 # **Software Preparation**
 * Install VX Manager. Only install “PASSTHROUGH - J2534”. The GM packages will be handled by GM’s installation.
 * Install GM TechLine Connect
-* Install GM Developmental Programming System / Patches
+* Install GM Developmental Programming System / Patches [(User Guide for reference)](https://github.com/commaai/openpilot/files/10099730/DPS.User.Guide.pdf)
 
 # **ACDelcoTDS**
 ACDelcoTDS is GM’s online portal to vehicle diagnostics and programming. A single VIN costs $45 for a year.

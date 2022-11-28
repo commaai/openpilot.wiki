@@ -154,18 +154,38 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 
 Instrument Cluster programming is a bit more involved. If you flash with the Premier firmware, you will fix the above issues, but the cluster will also display errors for ECUs that your vehicle does not have (for an LT Volt you will receive “Service Park Assist” and “Service Blind Spot Monitor” errors EVERY TIME YOU START THE VEHICLE. It will also dash out the mileage after an undetermined amount of time due to a VIN MISMATCH. We need to tell the Instrument Cluster that we do not have these systems installed so we no longer receive these errors AND keep our original VIN. This is done using an XML/RPO Build File. A “recipe” per say for the cluster firmware. 
 At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, in the PDF!
+<br>
+<p align="center" width="100%">
+    <img width="700" src="placeholder">
+<br>
+Copy “XMLFile.xml” to /DPS/Config.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204166335-72da7237-d5ac-412d-8e67-02e61bfcb378.png">
+<br>
+Open “Developmental Programming System”. Select “Program” at the top of the window, then “Dev. Programming Tool”
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204166411-39847b66-63e1-4f2c-966f-faf74047f58f.png">
+<br>
+Select “1 (33.3KBd)” from the “Diagnostic Pin” dropdown box. Select “ECU Configuration”.
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204166524-26b21ce8-d7e6-4850-9b65-4386747c6728.png">
+<br>
+Select “Select XML Config File”, choose the file you just copied to /DPS/Config. Select “Create Build Data File .TXT”
+</p>
+<br>
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204166589-6a19820d-f2f9-4274-8034-33ca18d1e1bc.png">
+<br>
+Ensure the VIN at the top is populated with YOUR VIN. Select options under “RPO Selections”, RPO guide is attached as a reference.
+</p>
+<br>
 
-
-* Copy “XMLFile.xml” to /DPS/Config (Figure 10.0)
-
-* Open “Developmental Programming System” (Figure 10.1)
-* Select “Program” at the top of the window, then “Dev. Programming Tool”
-* Select “1 (33.3KBd)” from the “Diagnostic Pin” dropdown box (Figure 10.2)
-* Select “ECU Configuration”
-* Select “Select XML Config File”, choose the file you just copied to /DPS/Config (Figure 10.3)
-* Select “Create Build Data File .TXT”
-* Ensure the VIN at the top is populated with YOUR VIN (Figure 10.4)
-* Select options under “RPO Selections”, RPO guide is attached as a reference
 For an LT Volt:
 * EF7 - United States (or change to your country accordingly)
 * KSG - This corrects cruise control icons
@@ -173,12 +193,28 @@ For an LT Volt:
 * UE4 -  This enables the following distance indicator/menu
 * UEU - Forward Collision Alert (for possible future Openpilot use)
 * UHX - This corrects ACC icons
+
 Select “Write RPO Build Data”
+
 Ensure “Build Data File” box has been populated with the file you just created.
+
 Double check Data File is correct. File is located at /DPS/Config. Open it in notepad and you will see your VIN at the top, a model code, and then all the RPO codes you selected.
+
 Once verified the file is correct proceed to next step
-Select “Execute”, do not interrupt process until it finishes or errors out. (Figure 10.5)
+
+<p align="center" width="100%">
+    <img width="700" src="https://user-images.githubusercontent.com/6963660/204166828-516b87bd-8c73-414a-9e38-918362ed29aa.png">
+<br>
+Select “Execute”, do not interrupt process until it finishes or errors out.
+</p>
+<br>
+
 To quickly verify correct execution, try to turn on cruise control on the steering wheel, you will see the new icons!
+
+
+
+
+
 DONE!XML / DPS Explanation
 
 In short, the firmware is a generic cake (could be chocolate, could be vanilla) lol. The. XMLFile.xml is the recipe to make any generic cake minus the flavor. The build file that we create (XMLFile.txt) tells the recipe (XMLFile.xml) to make a chocolate cake vs a vanilla cake. Make senses?

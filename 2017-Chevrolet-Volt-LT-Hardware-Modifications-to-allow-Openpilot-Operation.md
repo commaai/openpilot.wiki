@@ -1,5 +1,3 @@
-This is a work in progress! :)
-
 Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the hardware modifications required to enable Openpilot. Remember, firmware modifications are still required.
 
 # **Radar Module Installation**

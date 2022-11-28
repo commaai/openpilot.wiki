@@ -224,8 +224,8 @@ With programming: <img align="right" picture title="Premier IPC" src=https://use
 * ACC icon will show selected following distance
 * ACC icon will show an Openpilot vehicle lead is targeted
 * “Following Distance” menu on the cluster will be visible. 
-[Video showing vehicle startup with Premier Firmware (before XMLFile.xml manipulation), notice all the errors.](https://youtu.be/Pirj2Py8oFk)
-[Video showing vehicle startup with LT Firmware (after XMLFile.xml manipulation), no errors!](https://youtu.be/MSKRhWLxasY)
+* [Video showing vehicle startup with Premier Firmware (before XMLFile.xml manipulation), notice all the errors.](https://youtu.be/Pirj2Py8oFk)
+* [Video showing vehicle startup with LT Firmware (after XMLFile.xml manipulation), no errors!](https://youtu.be/MSKRhWLxasY)
 
 <br>
 <br>

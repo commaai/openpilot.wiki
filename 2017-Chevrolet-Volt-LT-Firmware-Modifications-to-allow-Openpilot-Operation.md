@@ -237,7 +237,7 @@ Instrument Cluster programming is a bit more involved. If you flash with the Pre
 At the end of this document, I will document how these files are acquired. For your enjoyment I have attached this file, for a 2017 Volt, [here.](https://github.com/commaai/openpilot/files/10099598/XMLFile.xml.zip) (unzip it). I have also attached an example XMLFile.txt [here.](https://github.com/commaai/openpilot/files/10099615/XMLFile.txt.zip) All you need to do is replace YOUR_VIN with, well, your VIN.
 <br>
 <br>
-***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying.[Video showing "Service Front Camera" error, which is eventually eliminated by Openpilot (once it boots).](https://www.youtube.com/watch?v=tFUkskEbt7E)***
+***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying. [Video showing "Service Front Camera" error, which is eventually eliminated by Openpilot (once it boots).](https://youtu.be/NcPMh6xoZBc)***
 <br>
 <p align="center" width="100%">
     <img width="700" src="https://user-images.githubusercontent.com/6963660/204190751-002e69c3-1b4e-4caa-929a-4b5c8c598dd0.png">

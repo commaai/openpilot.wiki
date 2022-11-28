@@ -238,7 +238,7 @@ At the end of this document, I will document how these files are acquired. For y
 ***NOTE: Using the following directions, you will temporarily receive a "Service Front Camera" error anytime Openpilot is disconnected or not fully booted. Go to the next section to see how to fix this issue if you find it to be annoying.***
 <br>
 <p align="center" width="100%">
-    <img width="700" src="placeholder">
+    <img width="700" src="[placeholder](https://user-images.githubusercontent.com/6963660/204190751-002e69c3-1b4e-4caa-929a-4b5c8c598dd0.png)">
 <br>
 Copy “XMLFile.xml” to /DPS/Config.
 </p>

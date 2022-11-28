@@ -5,7 +5,7 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 The Chevrolet Volt (2016-2018) is a popular vehicle to use with OpenPilot and the C2/C3. Out of the box, only the Premier optioned Volt with the Driver Convenience II package is supported. This model includes a radar behind the bow tie on the grille, LKAS, and Adaptive Cruise Control. The LT version is not officially supported, nor is the Premier version without radar Adaptive Cruise Control. But…. There is a way! Either way you have to have a radar which can easily be bought on eBay and wired to the OBDII port, as well as the radar transparent bow tie which is much harder to come by. I believe this is optional if you want to use the very Alpha E2E longitudinal model.
 <br>
 <br>
-All of the main modules in the vehicle are the same between LT and Premier versions. This means that the only limitation is in software, i.e. which commands the ECM (Engine Control Module), BCM (Body Control Module), Brake Module, Power Steering Module, and Cluster are willing to accept/transmit between each other and OpenPilot. This guide is not meant to be all inclusive as it is a work in progress. Also, GM may change their software in the future, breaking the process. As always, do at your own risk. Worst case scenario can leave a vehicle module inoperative if done incorrectly. Firmware modification like this will result in DTC (Diagnostic Trouble Codes) that will be invisible to the user (no dash icons) but WILL be visible if you take the vehicle to the dealer. All codes reference lost communication with Premier modules that do not exist such as Park Assist and Blind Spot Monitoring and do not affect normal operation. All figures are loaded as attachments in this PDF (open in Adobe), along with software, Volt RPO list, and DPS User Guide.
+All of the main modules in the vehicle are the same between LT and Premier versions. This means that the only limitation is in software, i.e. which commands the ECM (Engine Control Module), BCM (Body Control Module), Brake Module, Power Steering Module, and Cluster are willing to accept/transmit between each other and OpenPilot. GM may change their software in the future, breaking the process. As always, do at your own risk. Worst case scenario can leave a vehicle module inoperative if done incorrectly. Firmware modification like this will result in DTC (Diagnostic Trouble Codes) that will be invisible to the user (no dash icons) but *will* be visible if you take the vehicle to the dealer. All codes reference lost communication with Premier modules that do not exist such as Park Assist and Blind Spot Monitoring and do not affect normal operation.
 
 ### **Required**
 * GM TechLine Connect (included in when purchased against a VIN)
@@ -200,10 +200,6 @@ Select “Write RPO Build Data”
 
 Ensure “Build Data File” box has been populated with the file you just created.
 
-Double check Data File is correct. File is located at /DPS/Config. Open it in notepad and you will see your VIN at the top, a model code, and then all the RPO codes you selected.
-
-Once verified the file is correct proceed to next step
-
 <p align="center" width="100%">
     <img width="700" src="https://user-images.githubusercontent.com/6963660/204166828-516b87bd-8c73-414a-9e38-918362ed29aa.png">
 <br>
@@ -215,14 +211,20 @@ To quickly verify correct execution, try to turn on cruise control on the steeri
 <br>
 
 ### **Explanation**
-In short, the firmware is a generic cake (could be chocolate, could be vanilla) lol. The. XMLFile.xml is the recipe to make any generic cake minus the flavor. The build file that we create (XMLFile.txt) tells the recipe (XMLFile.xml) to make a chocolate cake vs a vanilla cake. Make senses?
+In short, the firmware is a generic cake (could be chocolate, could be vanilla) lol. The. XMLFile.xml is the recipe to make any generic cake minus the flavor. The build file that we create (XMLFile.txt) tells the recipe (XMLFile.xml) to make a chocolate cake vs a vanilla cake. Make sense?
+<br>
 <br>
 GMs intention is to make this process seamless, and for most users this is fine. But when we want to modify the firmware we have to do this manually. Timing is important for this, the XMLFile.xml is temporary while the firmware is being downloaded and is immediately deleted. We have to copy the file at JUST the right moment. 
 <br>
+<br>
 In Windows File Explorer, navigate to /USERNAME/sps/type4, if this folder does not exist, create and open it. Keep it visible alongside the TechLine Connect software.
+<br>
+<br>
 Go through the process of programming the “Instrument Cluster” just like you would any of the other modules, get to the point where you select “Start Programming”
+<br>
+<br>
 After clicking “Start Programming”, the program will have a spinning circle as it makes connection with the vehicle. As SOON as it gets to the next step of downloading the firmware, pull the VCX Nano out of the OBDII port (to prevent actually programming anything). AT THE SAME TIME there should be a new folder in the “type4” folder. Either open it and drag the XMLFile.xml to the desktop, or drag the entire folder to the desktop. At this point TechLine Connect will report an error (because the precious files are gone). That’s fine. Exit TechLine Connect and use the XMLFile.xml in DPS as described earlier. Even better, open that file in notepad and you can see what each RPO code in the build file does.
-
+<br>
 Note: Not all ECUs have an XMLFile.xml, I assume the more complicated a module is (with differing options between vehicle models) the more likely to have this file. What’s important is the Instrument Cluster has this file and allows us to cherry pick the features we want and don’t want, allowing an LT Volt to have Premier ACC icons without additional system errors, while at the same time keeping YOUR VIN on the ECU, preventing a VIN mismatch error (dashed out mileage). 
 
 FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on mine, but differing models/years could be different. After programming, you may need to use GDS2 to remove all DTCs, or a code reader to clear out the check engine light. This is normal. Also needed is a window re-calibration (move driver’s window full up and full down to calibrate automatic operation). Last but not least, you may have to accomplish a parking brake re-calibration through GDS2, which basically walks you through setting the electronic parking brake while the system reads it’s position. Viewing all DTCs in GDS2 will let you know if you need to accomplish this. GDS2 will list “Parking Brake Relearn Required” under the full list of DTCs.UPDATES

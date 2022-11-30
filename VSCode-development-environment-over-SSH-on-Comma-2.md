@@ -5,7 +5,18 @@ Setup instructions
 
 1. Follow instructions to setup a ssh connection to the comma device. Test your connection by running `ssh root@<ip_address>` in command promt, terminal or powershell, ect.
 2. Install the ssh fs extension in vscode. Its good to setup the IDE extensions that you want for python, c/c++ ect for code highlighting and enable autosave.
-3. Configure the ssh fs extension. See the images below.
+3. Configure the ssh fs extension. See the images below. Or add my settings to your settings.json file under %AppData%\Roaming\Code\User\settings.json (Windows)
+
+`"sshfs.configs": [`
+    `{`
+        `"name": "c2",`
+        `"host": "192.168.1.168",`
+        `"username": "root",`
+        `"privateKeyPath": "c:\\Users\\<username>\\.ssh\\id_ed25519",`
+        `"root": "/data/openpilot/"`
+    `}`
+`], `
+
 
 ![image](https://user-images.githubusercontent.com/104254025/204697050-60202ad9-640e-45f1-a477-fc725529fdc1.png)
 

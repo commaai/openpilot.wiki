@@ -89,6 +89,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * If you change or add new SSH keys on GitHub, you should repeat this step to pull down and refresh the authorized SSH keys data on the device from GitHub.
 7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
+   * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 2.Mac - Pre-installed OpenSSH client on macOS
@@ -118,6 +119,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
    * If you change or add new SSH keys on GitHub, you should repeat this step to pull down and refresh the authorized SSH keys data on the device from GitHub.
 7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
+   * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
 
 ## Option 3 - Github's official instructions

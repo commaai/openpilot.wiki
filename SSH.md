@@ -71,7 +71,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
    * You can copy and paste commands from this document by copying, and then "right-clicking" on the PowerShell window to "paste". Try _copying_ and running this command: `echo hello`. The PowerShell window should print out "hello".
    * Command Prompt is not the same as PowerShell! Do not substitute Command Prompt in place of PowerShell.
 2. You'll need to have an SSH key on your PC that is added to GitHub to proceed.  For instructions on how to create a key and upload it to GitHub, please follow these steps.  If you have already created a key and uploaded it to GitHub, skip to the next step.
-   1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Enter.
+   1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Enter for no passphrase.
          * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
    2. Run `Get-Content $HOME\.ssh\id_ed25519.pub | Set-Clipboard`
          * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.
@@ -99,7 +99,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 1. Open Terminal. You can find Terminal by opening Spotlight in the top-right corner and typing "Terminal".
    * You can copy and paste commands from this document by copying, and then pasting with paste from the Edit menu. Try _copying_ and running this command: `echo hello`. The Terminal window should print out "hello".
 2. You'll need to have an SSH key on your Mac that is added to GitHub to proceed.  For instructions on how to create a key and upload it to GitHub, please follow these steps.  If you have already created a key and uploaded it to GitHub, skip to the next step.
-   1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Return.
+   1. Run `ssh-keygen -t ed25519 -f $HOME/.ssh/id_ed25519`. When there is a prompt to "`Enter passphrase (empty for no passphrase):`", just press Return for no passphrase.
        * This will generate a private key and public key and store them in a ".ssh" folder in your home directory folder on your machine.
    2. Run `cat $HOME/.ssh/id_ed25519.pub | pbcopy`
        * This will copy the contents of the file `id_ed25519.pub`, the public key counterpart to the private key generated in the previous step, to your clipboard.

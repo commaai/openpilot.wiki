@@ -79,6 +79,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
+   * If you get an "authenticity of host cannot be determined message", answer `yes`.
 4. Make sure your EON/C2/C3 and your computer connect to the same WiFi or network.
 5.
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.
@@ -107,6 +108,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 3. Run `ssh -T git@github.com` to check if GitHub is able to successfully identify you with the private key on your local system.
    * You should get "Hi \<your github username here\>! You've successfully authenticated, but GitHub does not provide shell access."
       * If you do not get this message, do/redo the key creation and upload instructions in the previous step.
+   * If you get an "authenticity of host cannot be determined message", answer `yes`.
 4. Make sure your EON/C2/C3 and your computer connect to the same WiFi or network.
 5.
    * Get the IP address of your EON/C2 in settings under `Settings [⚙️ icon] > Network > WiFi Settings > Three Dots in Top Right > Advanced` and scroll to the bottom.

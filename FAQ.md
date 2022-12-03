@@ -48,7 +48,7 @@ Video of getting the Segment ID:
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
 
-A Screenshot of #openpilot-experience on Discord:
+Screenshot of #openpilot-experience on Discord (Be like Hubblesphere in this screenshot!) :
 
 <img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 

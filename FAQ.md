@@ -41,17 +41,21 @@ Table of Contents
 
 Use the search functionality of the [comma.ai community Discord](https://discord.comma.ai) and of [this GitHub Repository](https://github.com/commaai/openpilot/) to confirm the strange behavior you noticed was already reported or not. Either way, continue to collect a segment ID for a comment, reply, or a new report.
 
-To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment ID with a description of the issue.
+To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment ID with a description of the issue. 
 
-Video of getting the Segment ID:
+You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well.
+
+Video of getting the Segment ID from comma connect:
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
-
-Screenshot of #openpilot-experience on Discord (Be like Hubblesphere in this screenshot!) :
+Screenshot of #openpilot-experience on Discord (Be like Hubblesphere in this screenshot!):
 
 <img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 
+Screenshot of menu to click to upload all files of a drive. Click on `upload ## files` under "All files":
+
+![](https://user-images.githubusercontent.com/5363/188815682-6694c2f8-1d77-468e-9152-75a709477c9a.png)
 
 ### What is lateral control?
 In openpilot, lateral control means that openpilot can control your steering wheel.

@@ -45,7 +45,8 @@ To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of inte
 
 Video of getting the Segment ID:
 
-![Screen Recording 2022-12-03 at 2 17 32 PM](https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif)
+<img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
+
 
 A Screenshot of #openpilot-experience on Discord:
 

@@ -38,7 +38,19 @@ Table of Contents
 # openpilot
 
 ### How do I report a bug?
-Search Discord and this wiki to confirm anomalous behavior. Find the [segment](//api.comma.ai/#definitions) of interest in [comma connect](//connect.comma.ai), then click More info and copy the segment id. Go to [#openpilot-experience](//discord.comma.ai) and share the segment with a description of the issue.
+
+Use the search functionality of the [comma.ai community Discord](https://discord.comma.ai) and of [this GitHub Repository](https://github.com/commaai/openpilot/) to confirm the strange behavior you noticed was already reported or not. Either way, continue to collect a segment ID for a comment, reply, or a new report.
+
+To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment id with a description of the issue.
+
+Video of getting the Segment ID:
+
+![Screen Recording 2022-12-03 at 2 17 32 PM](https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif)
+
+A Screenshot of #openpilot-experience on Discord:
+
+<img width="961" alt="image" src="https://user-images.githubusercontent.com/5363/205464381-0a367fb2-c37f-4162-8be0-2ca9de18e51e.png">
+
 
 ### What is lateral control?
 In openpilot, lateral control means that openpilot can control your steering wheel.

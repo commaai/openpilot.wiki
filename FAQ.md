@@ -41,11 +41,11 @@ Table of Contents
 
 Use the search functionality of the [comma.ai community Discord](https://discord.comma.ai) and of [this GitHub Repository](https://github.com/commaai/openpilot/) to confirm the strange behavior you noticed was already reported or not. Either way, continue to collect a segment ID for a comment, reply, or a new report.
 
-To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment id with a description of the issue.
+To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment ID with a description of the issue.
 
 Video of getting the Segment ID:
 
-<img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
 
 A Screenshot of #openpilot-experience on Discord:

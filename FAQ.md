@@ -51,11 +51,11 @@ Video of getting the Segment ID from comma connect:
 
 Screenshot of #openpilot-experience on Discord (Be like Hubblesphere in this screenshot!):
 
-<img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 
 Screenshot of menu to click to upload all files of a drive. Click on `upload ## files` under "All files":
 
-![](https://user-images.githubusercontent.com/5363/188815682-6694c2f8-1d77-468e-9152-75a709477c9a.png)
+<img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/188815682-6694c2f8-1d77-468e-9152-75a709477c9a.png">
 
 ### What is lateral control?
 In openpilot, lateral control means that openpilot can control your steering wheel.

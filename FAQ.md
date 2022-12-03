@@ -49,7 +49,7 @@ Video of getting the Segment ID:
 
 A Screenshot of #openpilot-experience on Discord:
 
-<img width="961" alt="image" src="https://user-images.githubusercontent.com/5363/205464381-0a367fb2-c37f-4162-8be0-2ca9de18e51e.png">
+<img height="500" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 
 
 ### What is lateral control?

@@ -43,7 +43,7 @@ Use the search functionality of the [comma.ai community Discord](https://discord
 
 To do that, find and scrub to the [segment](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment ID with a description of the issue. 
 
-You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well.
+You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well. You can initiate that by clicking on the `Files` button and selecting `upload ## files` under "All files".
 
 Video of getting the Segment ID from [comma connect](https://connect.comma.ai):
 
@@ -53,7 +53,7 @@ Screenshot of #openpilot-experience on the [comma.ai community Discord](https://
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 
-Screenshot of menu to click to upload all files of a drive. Click on `upload ## files` under "All files":
+Screenshot of `Files` menu to click to upload all files of a drive. Click on `upload ## files` under "All files":
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/188815682-6694c2f8-1d77-468e-9152-75a709477c9a.png">
 

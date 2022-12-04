@@ -66,7 +66,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)
   * Not applicable to Thailand or Brazil.
 * (EUDM/JDM/MXDM) 2021+ Yaris Cross Hybrid
-* (EUDM/JDM/MXDM) 2020+ Yaris Hybrid (Speculated from TechInfo lookup)
+* (EUDM/JDM/MXDM) 2020+ Yaris Hybrid 
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 * 2022+ Tundra (Speculated from TechInfo lookup)
 * 2023+ Sequoia (Speculated from Being a Tundra With a SUV Body)

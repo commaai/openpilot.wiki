@@ -3,12 +3,9 @@
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
 # Overview
-comma.ai currently has official support for a number of VAG Vehicles and it's quite easy to add a new one based on the MQB platform. Check the Vehicle Support section for details and caveats. For more detailed information ask at #volkswagen-audi-skoda on comma.ai Discord.
-
-This article is about MQB platform (2014-2021). There is a development going on for the PQ platform (2005-2014) - for more information see [Volkswagen PQ](//github.com/commaai/openpilot/wiki/Volkswagen-PQ).
+openpilot currently has official support for a number of Volkswagen family vehicles, and unofficial support for many more. Check the [list of Supported Cars](https://github.com/commaai/openpilot/blob/master/docs/CARS.md) for details and caveats. If you have questions, ask in the #volkswagen-audi-skoda channel on [comma.ai Discord](https://discord.comma.ai).
 
 # Supported Vehicles
-
 
 Current openpilot releases should be able to support most VAG MQB vehicles (2014-2021) .
 

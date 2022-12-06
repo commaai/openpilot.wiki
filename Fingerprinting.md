@@ -57,7 +57,10 @@ Search the page for `carFw = [`
 If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
 
 ## Step 4 : Add new firmware versions
-[SSH](../wiki/SSH/) into the comma device and navigate to `/data/openpilot/selfdrive/car/<car make>`. You want to edit the `values.py` file here.
+
+Go to the [OpenPilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner).
+
+In your OpenPilot fork, browse to `/data/openpilot/selfdrive/car/<car make>`.
 
 In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 
@@ -111,15 +114,12 @@ Try to add it lexicographically and make sure the list is sorted. This isn't nec
 ```
 Ensure that every single ecu has its firmware in this file.
 
-Save the file and reboot
+Commit your change to your repo.
 
-### To add your car to future openpilot release
+Test your changes by installing your forked OpenPilot branch. On the C3 device, uninstall OpenPilot and reinstall with the following url.
+`https://installer.comma.ai/<github username>/<branch name>
 
-1. Fork openpilot into your own GitHub account
-2. Clone the repo on your computer
-3. Navigate to `/selfdrive/car/<car make>/values.py` and add the firmware from step #4
-4. After changes are made, push to your repo
-5. Create a pull request to ensure the car is supported in the next release
+Once you've confirmed OpenPilot works, create a pull request to upstream your changes to the official OpenPilot code. Once your pull request has been merged, usually within a day or two, your car will be included in the next OpenPilot release and you'll be able to run the official code again.
 
 ## Fingerprinting 2.0 (Alternative for banned, non-official, or non-comma.ai devices)
 

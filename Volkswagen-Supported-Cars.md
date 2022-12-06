@@ -2,17 +2,17 @@
 
 # Officially Supported
 
-These vehicles are fully supported by openpilot, and should have a good "out of the box" experience for novice users. If applicable, both automatic and manual transmissions are supported. The vehicle must have ACC (radar-based adaptive cruise control) and Lane Assist (camera-based Lane Keeping Assist). openpilot provides full lateral control, and when using a gateway (J533) harness, may optionally provide experimental longitudinal control.
-
-The complete list of supported vehicles is frequently updated, and not repeated here. Consult these pages for a current list:
+The complete list of officially supported Volkswagen family (including Volkswagen, Audi, SEAT, and Škoda) supported vehicles is frequently updated, and not repeated here. Consult these pages for a current list:
 
 https://comma.ai/vehicles
 
 https://github.com/commaai/openpilot/blob/master/docs/CARS.md
 
+These vehicles should have a good "out of the box" experience for novice users. Both automatic and manual transmissions are supported. The vehicle must have ACC (radar-based adaptive cruise control) and Lane Assist (camera-based Lane Keeping Assist). openpilot provides full lateral control, and when using a gateway (J533) harness, may optionally provide [experimental longitudinal control](https://blog.comma.ai/090release/).
+
 # Unofficially Supported
 
-For technically proficient users, these vehicles can be made compatible with openpilot. They don't appear in the official supported list because they may not have been tested yet, or they may need minor configuration changes to the car, or may have known caveats or limitations that make them unsuitable for novice users.
+For technically proficient users, these vehicles can be made compatible with openpilot. They may not appear in the official supported list because they simply haven't been tested yet, or they may need minor configuration changes to the car, or may have known caveats or limitations that may make them unsuitable for novice users or otherwise not provide a quality openpilot experience.
 
 ## MQB
 
@@ -33,7 +33,7 @@ Radar-based adaptive cruise control is required; basic (non-adaptive) cruise con
 ## MEB
 The Volkswagen ID.3, ID.4 and other similar [MEB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MEB_platform) vehicles use a new network topology with a mix of Automotive Ethernet with SecOC and traditional CAN. A port has not yet been attempted. Based on information we have to date, it's likely we could get lateral (steering) control with a highly custom harness adapter, but longitudinal (acceleration/braking) control to replace stock ACC may not be possible because of designed-in security measures implemented by Volkswagen.
 
-If you have one of these vehicles, you're willing purchase a comma three, and you're an advanced user with the skills to build the necessary custom wiring harness with limited hints and guidance, contact jyoung8607 on Discord for next steps.
+If you have one of these vehicles, and you're an advanced user with the skills to build the necessary custom wiring harness with limited hints and guidance, contact jyoung8607 on Discord for next steps.
 
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
@@ -49,7 +49,7 @@ If you have one of these vehicles, you're willing purchase a comma three, and yo
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Not yet supported, but based on the information we have to date, they should be supportable. All [MQBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_Evo_(2019)) vehicles now use CAN-FD (an upgrade from traditional CAN) so they will require a comma three with an additional Red Panda for CAN-FD support. Contact jyoung8607 on Discord if you have one of these vehicles, and I can work with you on harness development and testing.
+Not yet tested or supported, but based on the information we have to date, they should be supportable. All [MQBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_Evo_(2019)) vehicles now use CAN-FD (an upgrade from traditional CAN) so they will require a comma three with an additional Red Panda for CAN-FD support. Contact jyoung8607 on Discord if you have one of these vehicles, for next steps on what to purchase and how to move forward with testing.
 
 * Audi A3 Mk4, 2020–present
 * Audi Q6, 2022–present

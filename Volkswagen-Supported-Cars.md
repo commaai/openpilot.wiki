@@ -16,7 +16,7 @@ For technically proficient users, these vehicles can be made compatible with ope
 
 ## MQB
 
-Almost all vehicles based on the [Volkswagen MQB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform) (not including MQBevo) can be made compatible with openpilot, provided they have ACC. If your vehicle falls in this category, but isn't yet on the officially supported list, it's easy to add! Follow [this example](https://github.com/commaai/openpilot/pull/22967), or reach out in #volkswagen-audi-skoda for assistance.
+If you have a MQB vehicle that doesn't yet appear on the officially supported list, it's easy to add! Follow [this example](https://github.com/commaai/openpilot/pull/22967), or reach out in #volkswagen-audi-skoda for assistance. Radar-based Adaptive Cruise Control is required; basic (non-adaptive) cruise control is not sufficient.
 
 For vehicles without factory Lane Assist, on most MQBs it can be enabled in the EPS using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/), [OBDeleven](https://obdeleven.com/en/), or with a [script included with openpilot](https://github.com/commaai/openpilot/blob/master/selfdrive/debug/vw_mqb_config.py). A known exception are early [MQB-A0](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_A0) vehicles, before about MY2018, that seem to ignore HCA commands even if enabled.
 
@@ -26,7 +26,7 @@ Certain vehicles based on [PQ35/PQ46](https://en.wikipedia.org/wiki/Volkswagen_G
 
 Various workarounds are available in the community, most notably a [flash update](https://github.com/pd0wm/pq-flasher) for certain PQ EPS which effectively removes the time limit and reduces the minimum steering speed to zero. The flash update is not supported by comma and should be done by advanced users only, at their own risk.
 
-Radar-based adaptive cruise control is required. For vehicles without factory Lane Assist, on third-generation EPS it can be enabled using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/) in Adaptation Blocks.
+Radar-based adaptive cruise control is required; basic (non-adaptive) cruise control is not sufficient. For vehicles without factory Lane Assist, on third-generation EPS it can be enabled using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/) in Adaptation Blocks.
 
 # Potential Future Support
 

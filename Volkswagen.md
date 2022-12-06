@@ -2,12 +2,19 @@
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
-# Overview
-openpilot currently has official support for a number of Volkswagen family vehicles, and unofficial support for many more. After reading through this page, if you have more questions, ask in the #volkswagen-audi-skoda channel on [comma.ai Discord](https://discord.comma.ai).
+# Frequently Asked Questions
 
-# Supported Vehicles
+### Is my vehicle (or this vehicle I'm planning to purchase) supported by openpilot?
 
-Not sure if your Volkswagen family vehicle is supported by openpilot? See [Volkswagen Supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details.
+See the [Volkswagen supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) page for more info on currently supported Volkswagen family vehicles, vehicles we hope and plan to support in the future, and vehicles we have reason to believe can't be supported.
+
+### What if my vehicle doesn't have Lane Assist?
+
+On many vehicles, you can still use openpilot with a gateway (J533) harness after making a config change with a diagnostic tool. See the [Volkswagen supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) page for more info on which cars this applies to.
+
+### What if my vehicle doesn't have Adaptive Cruise Control?
+
+At this time, cars without radar-based Adaptive Cruise Control aren't supported. Please note you might have a radar for FCW/AEB only that doesn't support Adaptive Cruise Control. Long-term, we hope to provide openpilot longitudinal control of these cars, but there is no specific timeline.
 
 # Integration into VAG MQB vehicles
 Purchasing the comma two (c2) or comma three (c3) is the easiest way to get started.

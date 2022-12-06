@@ -1,124 +1,116 @@
 [◄ Home](//github.com/commaai/openpilot/wiki) / [◄ Volkswagen](//github.com/commaai/openpilot/wiki/Volkswagen) / Volkswagen Supported Cars
 
-This page details vehicle support for the Volkswagen community port.
-***
+# Officially Supported
 
-# Fully Tested and Supported
+These vehicles are fully supported by openpilot, and should have a good "out of the box" experience for novice users. If applicable, both automatic and manual transmissions are supported. The vehicle must have ACC (radar-based adaptive cruise control) and Lane Assist (camera-based Lane Keeping Assist). openpilot provides full lateral control, and when using a gateway (J533) harness, may optionally provide experimental longitudinal control.
 
-These vehicles are confirmed supported by the community Volkswagen port, because they have been tested on at least one representative car in the wild. Both automatic and manual transmissions are supported.
-The vehicle must have ACC (radar-based cruise control).
-For vehicles without factory Lane Assist, a custom harness (Dream Harness - integrates at J533) will be required to use modern comma two hardware, and a diagnostic tool (VCDS/OBD11/etc.) will be needed to make minor coding changes to the steering rack in order for OP to steer, and coding changes to the instrument cluster will be needed to receive feedback and status information.
+The complete list of supported vehicles is frequently updated, and not repeated here. Consult these pages for a current list:
 
-### Audi
-- 2012-2019 Mk3 **Audi A3** (tested variants only)
-	- A3
-	- A3 e-tron
-- 2014-current Mk3 **Audi TT** / TTRS
-- 2017-current Mk1 **Audi Q2**
-- 2018-current Mk2 **Audi Q3**
+https://comma.ai/vehicles
 
-### SEAT
-- 2016-current Mk1 **SEAT Ateca**
-- 2014-current Mk3/Mk4 **SEAT León**
+https://github.com/commaai/openpilot/blob/master/docs/CARS.md
 
-### Škoda
-- 2013-current Mk3 **Škoda Octavia**
-- 2019-current Mk1 **Škoda Scala**
-- 2015-current B8 **Škoda Superb**
-- 2017-current Mk1 **Škoda Kodiaq**
+# Unofficially Supported
 
-### Volkswagen
-- 2018-2019 Mk1 Volkswagen **Atlas** (Teramont in some markets)
-- 2012-2019 Mk7 and Mk7.5 Volkswagen **Golf** (tested variants only)
-	- _Please note the MY changeover from Mk6 to Mk7 varied by market, USA did not get Golf 7 until MY 2014!_
-	- **e-Golf**
-	- **Golf**
-	- **Golf GTE** (sport hybrid)
-	- **Golf GTI**
-	- Golf **Sportsvan** / SV
-	- **Golf R**
-- 2019-current Volkswagen **Jetta** and **Sagitar**(Mk7)
-	- **Jetta GLI** (MY 2021 only, earlier years did not have factory ACC/LKA)
-- 2015-current B8 Volkswagen **Passat**
-	- _This is NOT the Passat currently available in North America, which is based on the currently unsupported NMS platform_
-- 2015-current Mk2 Volkswagen **Touran**
+For technically proficient users, these vehicles can be made compatible with openpilot. They don't appear in the official supported list because they may not have been tested yet, or they may need minor configuration changes to the car, or may have known caveats or limitations that make them unsuitable for novice users.
 
-# Supportable but Untested
+## MQB
 
-These vehicle-classes should work fine with openpilot, to the best of our information, but have not yet been tested. Minor tweaks or other support may be needed. Be cautious if making an openpilot or vehicle purchase decision based on this information. If in doubt, ask on Discord.
-## All MQB vehicles not listed above, with ACC radar
-### Audi
-- 2012-current Mk3 Audi A3 variants not explicitly tested so far
-	- Audi **S3**
-	- Audi **RS3**
-### SEAT
-- 2012-2013 Mk3 SEAT **León**
-- 2019-current Mk1 SEAT **Tarraco**
-- 2019-current SEAT **Mii** / **Mii electric**
+Almost all vehicles based on the [Volkswagen MQB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform) (not including MQBevo) can be made compatible with openpilot, provided they have ACC. If your vehicle falls in this category, but isn't yet on the officially supported list, it's easy to add! Follow [this example](https://github.com/commaai/openpilot/pull/22967), or reach out in #volkswagen-audi-skoda for assistance.
 
-### Škoda
-- 2019-current Mk1 Škoda **Kamiq**
-- 2017-current Mk1 Škoda **Karoq**
-- 2019-current Škoda **Citigo** / **Citigo e iV**
+For vehicles without factory Lane Assist, on most MQBs it can be enabled in the EPS using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/), [OBDeleven](https://obdeleven.com/en/), or with a [script included with openpilot](https://github.com/commaai/openpilot/blob/master/selfdrive/debug/vw_mqb_config.py). A known exception are early [MQB-A0](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_A0) vehicles, before about MY2018, that seem to ignore HCA commands even if enabled.
 
-### Volkswagen
-- 2018-current Mk1 Volkswagen **Arteon**
-- 2018-current Mk4 Volkswagen **Bora**
-- 2013-2019 Volkswagen Golf variants not explicitly tested so far (Mk7 and Mk7.5)
-	- Golf **Alltrack**
-	- Golf **GTD** (sport diesel)
-	- Golf **GTI TCR**
-	- Golf **SportWagen**
-- 2017-current Mk2 Volkswagen **Crafter**
-- 2015-current Mk1 Volkswagen **Lamando**
-	- _Made in China, limited info available, unable to fully verify_
-- 2018-current Mk3 Volkswagen **Lavida**
-	- _Made in China, limited info available, unable to fully verify_
-- 2018-current Mk1 Volkswagen **Tayron**
-	- _Made in China, limited info available, unable to fully verify_
-- 2016-current Mk2 Volkswagen **Tiguan**
-	- _In North America, all 2016-2017 Tiguans and the 2018 Tiguan "Limited" are still Mk1 PQ46 Mk1 (see PQ46 below); all other 2018 and all 2019-forward are MQB Mk2_
-- 2018-current Mk1 Volkswagen **Tharu** / **Tarek**
-	- _Made in China, limited info available, unable to fully verify_
-- 2019-current Volkswagen **Up!** / **e-Up!**
+## PQ35/PQ46/NMS
 
-# Long Term Roadmap
+Certain vehicles based on [PQ35/PQ46](https://en.wikipedia.org/wiki/Volkswagen_Group_A_platform#PQ35_(A5)/PQ46_(A6)) or [NMS](https://en.wikipedia.org/wiki/Volkswagen_Passat_(North_America_and_China)) have support code in openpilot, but are disabled by default and don't appear in the list of supported cars, because the factory EPS will force a disengagement after six uninterrupted minutes of steering control.
 
-We think these vehicles can be supported at some point, but they are not supported just yet. Code changes will be required. There are no firm dates for any of these items. If you have a vehicle in this section and are interested in testing with openpilot, please ask on Discord before proceeding.
-- Longitudinal control using visiond to drive known ACC messaging, for vehicles without radar. It's not yet known specifically what retrofits we'll need for vehicles with cruise control only, but we'll probably need to change out the steering wheel buttons or control stalk as applicable.
+Various workarounds are available in the community, most notably a [flash update](https://github.com/pd0wm/pq-flasher) for certain PQ EPS which effectively removes the time limit and reduces the minimum steering speed to zero. The flash update is not supported by comma and should be done by advanced users only, at their own risk.
 
-### MQB-A0
-All MQB-A0 vehicles. We think these SHOULD work, but ran into unknown issues with the ones we tested and were not able to complete troubleshooting with the owners. Contact us on Discord if you have access to a legitimate VCDS interface for diagnostics and are interested in trying. Especially if you have factory LKAS.
-- 2018-current Mk2 **Audi A1**
-- 2017-current **SEAT Arona**
-- 2017-current **SEAT Ibiza**
-- 2018-current Mk6 **Volkswagen Polo**
-- 2019-current Mk1 **Volkswagen T-Cross**
+Radar-based adaptive cruise control is required. For vehicles without factory Lane Assist, on third-generation EPS it can be enabled using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/) in Adaptation Blocks.
 
-### PQ35/PQ46/NMS
-All PQ35/PQ46/NMS vehicles. We hope and plan to provide some level of official support in the long-term future, and we are having good success in early testing. Vehicles in this set may or may not be supportable. Most if not all should have electric power steering racks, but earlier vehicles may or may not have configurable support for Lane Assist commands. Do not purchase a vehicle based solely on this list.
-- PQ35: https://en.wikipedia.org/wiki/Volkswagen_Group_A_platform#PQ35_(A5)
-- PQ46, including New Midsize Sedan (NMS): https://en.wikipedia.org/wiki/Volkswagen_Group_B_platform#PQ46_(A6)
+# Potential Future Support
 
-### MLB/MLBevo
-All MLB and MLBevo vehicles (requires FlexRay support, VERY long term future)
-- 2018-current **Volkswagen Touareg**
-- All modern Audi not listed as MQB: **A4, A5, A6, A7, A8, R8, Q5, Q7, Q8, e-Tron SUV** and all variants thereof
+## MEB
+The Volkswagen ID.3, ID.4 and other similar [MEB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MEB_platform) vehicles use a new network topology with a mix of Automotive Ethernet with SecOC and traditional CAN. A port has not yet been attempted. Based on information we have to date, it's likely we could get lateral (steering) control with a highly custom harness adapter, but longitudinal (acceleration/braking) control to replace stock ACC may not be possible because of designed-in security measures implemented by Volkswagen.
 
-### MEB
-All MEB (new electric mass-market platform **ID3,ID4**,...) vehicles, big question marks here until we see one, but we have cautious optimism.
+If you have one of these vehicles, you're willing purchase a comma three, and you're an advanced user with the skills to build the necessary custom wiring harness with limited hints and guidance, contact jyoung8607 on Discord for next steps.
 
-### MQBevo
-All MQBevo vehicles (the** new Golf Mk8 **and all future refreshed MQBs), big question marks here until we see one, but we have cautious optimism.
+* Audi Q4 e-tron, 2021–present
+* Audi Q4 Sportback e-tron
+* Audi Q5 e-tron, 2021–present
+* Cupra Born, 2021–present
+* Škoda Enyaq iV, 2020–present
+* Škoda Enyaq Coupé iV, 2021–present
+* Volkswagen ID.3, 2019–present
+* Volkswagen ID.4, 2020–present
+* Volkswagen ID.5, 2021–present
+* Volkswagen ID.6, 2021–present
+* Volkswagen ID. Buzz, 2022–present
+* Volkswagen ID. Buzz Cargo, 2022–present
 
-# Unsupportable
+## MQBevo
+Not yet supported, but based on the information we have to date, they should be supportable. All [MQBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_Evo_(2019)) vehicles now use CAN-FD (an upgrade from traditional CAN) so they will require a comma three with an additional Red Panda for CAN-FD support. Contact jyoung8607 on Discord if you have one of these vehicles, and I can work with you on harness development and testing.
 
-These vehicles either don't have electric power steering, or we don't have a known control channel, or there is no factory option or ability to retrofit the necessary ACC and steering components. Support could be reexamined if new information comes to light, but at this time we have no plans to investigate further.
-- **Volkswagen Touareg** prior to 2018 (hydraulic power steering, lane departure warning only via steering wheel haptic)
-- **Volkswagen Phaeton** (hydraulic power steering, lane departure warning only via steering wheel haptic)
-- **NSF** prior to 2019 (New Small Family) supermini models
-- **Volkswagen Crafter Mk1**(-2017) uses hydraulic power steering.
-- **Transporter T6** and down use hydraulic power steering. T6.1 might be supportable in the future as it uses electric power steering.
+* Audi A3 Mk4, 2020–present
+* Audi Q6, 2022–present
+* SEAT León Mk4, 2020–present
+* Škoda Octavia Mk4, 2020–present
+* Volkswagen Caddy Mk4, 2020–present
+* Volkswagen Golf Mk8, 2019–present
+* Volkswagen Talagon, 2021–present
+* Volkswagen Tavendor, 2022–present
+* Volkswagen Transporter T7, 2022—present
+* Cupra Formentor, 2021–present
+* Ford Tourneo Connect/Transit Connect Mk3, 2022–present
+* Volkswagen Lamando L, 2022–present
 
+## MLB
 
-***
+Certain vehicles based on the [MLB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MLB_platform) are supportable but not finished. A community member successfully ported an [older version of openpilot](https://github.com/SBieger/openpilot) to work on Audi A5/S5, which should be extensible to other MLBs, but it isn't fully finished and isn't yet integrated into upstream openpilot. We are currently looking for a volunteer who wants to work with us to support MLB on current comma hardware! Contact jyoung8607 on Discord if you have one of these vehicles, with Adaptive Cruise Control:
+
+* Audi A5/S5 (Typ 8T/8F), 2007–2016
+* Audi Q5 (Typ 8R), 2008–2017
+* Audi A4/S4 (B8) (Typ 8K), 2007–2016
+* Audi A8 (D4) (Typ 4H), 2010–2017
+* Audi A7 (Typ 4G), 2010–2017
+* Audi A6 (C7) (Typ 4G), 2011–2018
+* Porsche Macan (Type 95B), 2013–present
+* Volkswagen Phideon (Typ 3E), 2016–present
+
+## NSF
+
+The [New Small Family (NSF)](https://en.wikipedia.org/wiki/Volkswagen_Group_New_Small_Family_platform) vehicles use the same fundamental network topology and language as PQ35/PQ46/NMS, and at least some of their EPS seem to support the necessary commands for steering. However, none of them seem to be equipped with ACC from the factory, so there is no known means for true longitudinal control. Some community members are successfully driving them with lateral-only openpilot control, but due to the poor overall driving experience with basic non-adaptive cruise, they are not eligible for support in upstream mainline openpilot. This could change if reasonable means are found for braking control; acceleration could be handled by comma pedal.
+
+* Volkswagen up!
+* SEAT Mii
+* Škoda Citigo
+
+# Not Supportable
+
+## MLBevo
+All [MLBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MLB_platform#Modularer_L%C3%A4ngsbaukasten_Evo) vehicles appear to use [FlexRay](https://en.wikipedia.org/wiki/FlexRay) for communication from both the Lane Assist camera and Adaptive Cruise Control radar. FlexRay is a different kind of in-vehicle network technology which is much more technically challenging to intercept and modify than traditional CAN. A [proof-of-concept intercept device](https://blog.comma.ai/hacking-an-audi-performing-a-man-in-the-middle-attack-on-flexray/) has been built, but not brought to market. At this time, there are no known plans for comma to market such a device, or known successful community efforts to do so.
+
+Please note the prior generation MLB (non-evo) vehicles may be supportable (see the MLB section above).
+
+* Audi Q7 (Typ 4M), 2015–present
+* Bentley Bentayga (Typ 4V), 2015–present
+* Audi A4 (Typ 8W), 2016–present
+* Audi A5 (Typ 8W6), 2016–present
+* Audi Q5 (Typ 80A), 2017–present
+* Audi A7 (Typ 4K8), 2017–present
+* Audi A8 (Typ 4N), 2017–present
+* Audi A6 (Typ 4K), 2018–present
+* Audi Q8 (Typ 4MN), 2018–present
+* Volkswagen Touareg (Typ CR), 2018–present
+* Audi e-tron (Typ GE), 2018–present
+* Lamborghini Urus, 2018–present
+* Porsche Cayenne (third generation) (Type 9YA), 2018–present
+
+## Miscellaneous
+
+These vehicles either don't have electric power steering, or we don't have a known control channel, or there is no factory option or ability to retrofit the necessary ACC and steering components. Support could be reexamined if new information comes to light, but at this time there are no plans to investigate further.
+
+* Volkswagen Touareg prior to 2018 (hydraulic power steering, lane departure warning only via steering wheel haptic)
+* Volkswagen Phaeton (hydraulic power steering, lane departure warning only via steering wheel haptic)
+* Volkswagen Crafter Mk1 prior to 2018 uses hydraulic power steering
+* Transporter T6 and older use hydraulic power steering

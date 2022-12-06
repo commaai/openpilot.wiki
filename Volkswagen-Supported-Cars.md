@@ -79,7 +79,9 @@ Certain vehicles based on the [MLB platform](https://en.wikipedia.org/wiki/Volks
 
 ## NSF
 
-The [New Small Family (NSF)](https://en.wikipedia.org/wiki/Volkswagen_Group_New_Small_Family_platform) vehicles use the same fundamental network topology and language as PQ35/PQ46/NMS, and at least some of their EPS seem to support the necessary commands for steering. However, none of them seem to be equipped with ACC from the factory, so there is no known means for true longitudinal control. Some community members are successfully driving them with lateral-only openpilot control, but due to the poor overall driving experience with basic non-adaptive cruise, they are not eligible for support in upstream mainline openpilot. This could change if reasonable means are found for braking control; acceleration could be handled by comma pedal.
+The [New Small Family (NSF)](https://en.wikipedia.org/wiki/Volkswagen_Group_New_Small_Family_platform) vehicles use the same fundamental network topology and language as PQ35/PQ46/NMS, and at least some of their EPS seem to support the necessary commands for steering. However, none of them seem to be equipped with ACC from the factory, so there is no known means for true longitudinal control.
+
+Some community members are successfully driving them with lateral-only openpilot control, but due to the poor overall driving experience with basic non-adaptive cruise, they are not eligible for support in upstream mainline openpilot. This could change if reasonable means are found for braking control; acceleration could be handled by comma pedal.
 
 * Volkswagen up!
 * SEAT Mii

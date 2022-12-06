@@ -2,7 +2,7 @@
 
 # Officially Supported
 
-The complete list of officially supported Volkswagen family (including Volkswagen, Audi, SEAT, and Škoda) supported vehicles is frequently updated, and not repeated here. Consult these pages for a current list:
+The complete list of officially supported Volkswagen, Audi, SEAT, and Škoda vehicles is frequently updated, and not repeated here. Consult these pages for a current list:
 
 https://comma.ai/vehicles
 

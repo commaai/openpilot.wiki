@@ -3,20 +3,14 @@
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
 # Overview
-openpilot currently has official support for a number of Volkswagen family vehicles, and unofficial support for many more. Check the [list of Supported Cars](https://github.com/commaai/openpilot/blob/master/docs/CARS.md) for details and caveats. If you have questions, ask in the #volkswagen-audi-skoda channel on [comma.ai Discord](https://discord.comma.ai).
+openpilot currently has official support for a number of Volkswagen family vehicles, and unofficial support for many more. After reading through this page, if you have more questions, ask in the #volkswagen-audi-skoda channel on [comma.ai Discord](https://discord.comma.ai).
 
 # Supported Vehicles
 
-Current openpilot releases should be able to support most VAG MQB vehicles (2014-2021) .
-
-
-See [Volkswagen Supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details.
-
-Vehicles on the PQ platform (2005-2014) should check out the [Volkswagen PQ](//github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
+Not sure if your Volkswagen family vehicle is supported by openpilot? See [Volkswagen Supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) for details.
 
 # Integration into VAG MQB vehicles
 Purchasing the comma two (c2) or comma three (c3) is the easiest way to get started.
-
 
 The comma relay box 'harness box' connects to the vehicle through the _Driver Assistance Systems Front Camera R242_ (the LKAS camera at the top center of the front windscreen). Vehicles without LKAS (Lane Assist) will not have an R242 and will be connected to the _Data Bus on Board Diagnostic Interface J533_ Gateway, located underneath the dash, normally above the brake pedal on MQB vehicles.
 
@@ -140,6 +134,7 @@ Edgy | Edgy | First to make OP long work in VW PQ (2005-2014)
 
 * [Adaptive Cruise Control retrofit – ACC on MQB](//mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)
 * [Tutorial – Retrofiting Lane Assist | Sign Assist | Light Assist – 5Q0980653](//mqb.pl/en/tutorial-retrofiting-lane-assist-sign-assist-light-assist-5q0980653/)
+* Vehicles on the PQ platform (2005-2014) should check out the [Volkswagen PQ](//github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
 
 # Known issues / FAQ
 

@@ -117,7 +117,7 @@ Ensure that every single ecu has its firmware in this file.
 Commit your change to your repo.
 
 Test your changes by installing your forked OpenPilot branch. On the C3 device, uninstall OpenPilot and reinstall with the following url.
-`https://installer.comma.ai/<github username>/<branch name>
+`https://installer.comma.ai/<github username>/<branch name>`
 
 Once you've confirmed OpenPilot works, create a pull request to upstream your changes to the official OpenPilot code. Once your pull request has been merged, usually within a day or two, your car will be included in the next OpenPilot release and you'll be able to run the official code again.
 

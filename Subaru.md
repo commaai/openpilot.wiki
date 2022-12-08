@@ -75,9 +75,9 @@ Drives
 # Work in progress
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
-| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | [car harness pin swap](#harness-pin-swap), ACC disengage on gas press does not work |
+| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | Subaru B harness, ACC disengage on gas press does not work |
 | Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open |
-| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | New Subaru C harness required, ACC disengage on gas press does not work |
+| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, ACC disengage on gas press does not work |
 | Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
 
 WIP models support is incomplete and untested

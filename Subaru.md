@@ -21,6 +21,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Impreza 2017-22               | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |
 
 Supported models are available in stock openpilot https://github.com/commaai/openpilot

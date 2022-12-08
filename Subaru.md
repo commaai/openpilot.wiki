@@ -77,7 +77,7 @@ Drives
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
 | Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | Subaru B harness, ACC disengage on gas press does not work |
 | Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open |
-| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, ACC disengage on gas press does not work |
+| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
 | Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
 
 WIP models support is incomplete and untested

@@ -18,7 +18,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
 | Subaru    | Ascent 2019-21                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Crosstrek 2018-21             | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Impreza 2017-21               | EyeSight          | Stock            | 0mph               | 0mph         |
 
@@ -28,8 +28,8 @@ Supported models are available in stock openpilot https://github.com/commaai/ope
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
 | Subaru    | Forester 2017-18              | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Legacy 2015-18                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Levorg 2016                   | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | Legacy 2015-19                | EyeSight          | Stock            | 0mph               | 0mph         |
+| Subaru    | Levorg 2016-20                | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |
 | Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |
 

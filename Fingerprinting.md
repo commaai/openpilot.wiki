@@ -38,11 +38,11 @@ Login to the same account you paired your comma device with.
 
 Click the most recent drive:
 
-![Screen Shot 2020-06-02 at 11 20 22 AM](//user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
+![zz](https://user-images.githubusercontent.com/37757984/83562716-e3c86200-a4ce-11ea-9960-91bf334b7a8f.png)
 
 Click the first segment (segment 0)
 
-![Screen Shot 2020-06-02 at 11 20 49 AM](//user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
+![zz](https://user-images.githubusercontent.com/37757984/83562744-f2167e00-a4ce-11ea-952d-c3a9404e0626.png)
 
 ## Step 3 : Find the firmware
 

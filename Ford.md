@@ -55,12 +55,13 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Make|Model|Required Package|Harness|Current Port State|
 |---|---|---|:---:|:---:|
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
-|Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
-|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Waiting for steering fixes|
-|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Requires CAN-FD changes|
-|Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Waiting for steering fixes|
+|Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
+|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
+|Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Needs some work for CAN-FD platform|
+|Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
 |Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|See Escape|
-|Ford|Maverick 2022|Lariat Luxury Package and Co-Pilot360|Ford Q3|Waiting for steering fixes|
+|Ford|Maverick 2022|Lariat Luxury Package and Co-Pilot360|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
+|Lincoln|Aviator 2022|Co-Pilot360 1.5 Plus|Ford Q3|Working on fixes|
 
 ## Looking for testers
 
@@ -72,7 +73,6 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3|
 |Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
 |Ford|Mustang Mach-E 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|
-|Lincoln|Aviator 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|
 |Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|
 |Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|
 |Lincoln|Navigator 2022[<sup><strong>[4]</strong></sup>](#footnotes)|All|Ford Q4 (not confirmed)|

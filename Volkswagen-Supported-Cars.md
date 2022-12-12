@@ -66,15 +66,20 @@ Not yet tested or supported, but based on the information we have to date, they 
 
 ## MLB
 
-Certain vehicles based on the [MLB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MLB_platform) are supportable but not finished. A community member successfully ported an [older version of openpilot](https://github.com/SBieger/openpilot) to work on Audi A5/S5, which should be extensible to other MLBs, but it isn't fully finished and isn't yet integrated into upstream openpilot. We are currently looking for a volunteer who wants to work with us to support MLB on current comma hardware! Contact jyoung8607 on Discord if you have one of these vehicles, with Adaptive Cruise Control:
+Some vehicles based on the [MLB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MLB_platform) are supportable, but the port is not yet upstreamed. A community member successfully ported an [older version of openpilot](https://github.com/SBieger/openpilot) to work on Audi A5/S5, which should be extensible with other MLBs which use CAN networking (as opposed to FlexRay). We are currently looking for a volunteer who wants to work with us to support MLB on current comma hardware! Contact jyoung8607 on Discord if you have one of these vehicles, with Adaptive Cruise Control:
 
-* Audi A5/S5 (Typ 8T/8F), 2007–2016
-* Audi Q5 (Typ 8R), 2008–2017
+Probably compatible:
 * Audi A4/S4 (B8) (Typ 8K), 2007–2016
-* Audi A8 (D4) (Typ 4H), 2010–2017
-* Audi A7 (Typ 4G), 2010–2017
-* Audi A6 (C7) (Typ 4G), 2011–2018
+* Audi A5/S5 (Typ 8T/8F), 2007–2016
 * Porsche Macan (Type 95B), 2013–present
+
+Probably not compatible (separate Image Processing Control Unit J851 on FlexRay):
+* Audi A6 (C7) (Typ 4G), 2011–2018
+* Audi A7 (Typ 4G), 2010–2017
+* Audi A8 (D4) (Typ 4H), 2010–2017
+
+Unknown:
+* Audi Q5 (Typ 8R), 2008–2017
 * Volkswagen Phideon (Typ 3E), 2016–present
 
 ## NSF

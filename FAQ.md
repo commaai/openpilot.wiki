@@ -45,11 +45,11 @@ To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#
 
 You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well. You can initiate uploading by clicking on the `Files` button and selecting `upload ## files` under "All files".
 
-Video of getting the Segment ID from [comma connect](https://connect.comma.ai):
+Video of getting the segment ID from [comma connect](https://connect.comma.ai):
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
-Screenshot of a #openpilot-experience bug report on the [comma.ai community Discord](https://discord.comma.ai) (Be like Hubblesphere in this screenshot!):
+Screenshot of a #openpilot-experience bug report on the [comma.ai community Discord](https://discord.comma.ai) (Be like Hubblesphere in this screenshot and include the segment ID and description of the problem!):
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
 

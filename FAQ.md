@@ -41,7 +41,7 @@ Table of Contents
 
 Use the search functionality of the [comma.ai community Discord](https://discord.comma.ai) and of [this GitHub Repository](https://github.com/commaai/openpilot/) to confirm the strange behavior you noticed was already reported or not. Either way, continue to collect a segment ID for a comment, reply, or a new report of when this bug occured.
 
-To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and share the segment ID with a description of the issue. 
+To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
 
 You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well. You can initiate uploading by clicking on the `Files` button and selecting `upload ## files` under "All files".
 

@@ -61,7 +61,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Focus 2019-22[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
 |Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|See Escape|
 |Ford|Maverick 2022|Lariat Luxury Package and Co-Pilot360|Ford Q3|[Port in progress](https://github.com/commaai/openpilot/pull/26236)|
-|Lincoln|Aviator 2022|Co-Pilot360 1.5 Plus|Ford Q3|Working on fixes|
+|Lincoln|Aviator 2021-22|Co-Pilot360 1.5 Plus|Ford Q3|Working on fixes|
 
 ## Looking for testers
 

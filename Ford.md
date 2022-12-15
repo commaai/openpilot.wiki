@@ -224,6 +224,17 @@ Lane Keep Assist (LKA) is the driver assist system on Ford vehicles which applie
 
 The lockout is triggered either after 10 seconds of operation, or immediately after operation ceases. Operation cannot be resumed for approximately 200-300ms. This makes steering control very uncomfortable, especially when approaching a curve or at highway speeds, and there is no workaround to allow for steering events which last more than 10 seconds.
 
+**Technical Details**
+
+- 10 second lockout (<code>LaActAvail_D_Actl</code>)
+  - <code>3 "LKA_LCA_LDW_Avail" 2 "LCA_LKA_Avail_LDW_Suppress" 1 "LCA_LKA_Suppress_LDW_Avail" 0 "LCA_LKA_LDW_Suppress"</code>
+  - <code>LaActAvail_D_Actl</code> must be 2 or 3 to send command
+  - If <code>LaActAvail_D_Actl</code> is 0 or 1 then LKA is locked out, and sending a command will prevent the PSCM from leaving the lockout state
+  - LKA is locked out immediately after you stop sending a command, too
+  - <code>LaActAvail_D_Actl</code> returns to 2 or 3 after not sending a command for approx 200ms
+- min speed (10mph in F-150, 35mph in Focus Mk4)
+- almost all PSCMs can be configured to accept this message
+
 It may be possible to develop a workaround, either through CAN messages or by modifying the PSCM firmware. Prior work has determined the lockout applies regardless of driver input torque so wheel weights are not a solution.
 
 **Minimum speeds**

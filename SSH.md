@@ -91,6 +91,7 @@ Windows 10 already comes with a SSH client and has everything you need to SSH in
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
+   * C3 is compatible with [Visual Studio Code Remote - SSH](https://code.visualstudio.com/docs/remote/ssh). See page for details. 
 
 ## Option 2.Mac - Pre-installed OpenSSH client on macOS
 
@@ -121,6 +122,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
+   * C3 is compatible with [Visual Studio Code Remote - SSH](https://code.visualstudio.com/docs/remote/ssh). See page for details. 
 
 ## Option 3 - Github's official instructions
 

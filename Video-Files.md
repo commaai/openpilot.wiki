@@ -87,7 +87,7 @@ To fix the playback speed and put it in a usable container without re-encoding:
 
 #### Rendering with UI
 
-It's a bit hardware intensive, but a tool like this can use comma/OP's internal route replay tools inside a Docker container to render and record short clips for posting. If you don't have a setup that can run it, you can run the tool for cheap on DigitalOcean for ~10 cents for a 30 second clip.
+It's a bit hardware intensive, but a tool like this can use comma/OP's internal route replay tools inside a Docker container to render and record short clips for posting. The primary platform for this is GitHub Codespaces which is free, but it can be run on a local computer that has more power if desired.
 
 https://github.com/nelsonjchen/op-replay-clipper/
 

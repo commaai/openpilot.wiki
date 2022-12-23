@@ -73,11 +73,11 @@ or this Windows command
 copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 ```
 
-To fix the playback speed and put it in a usable container without re-encoding:
+To fix the playback speed and put it in a usable container without re-encoding/transcoding:
 
 #### Making the `.hevc` file more consumable in other applications that support H.265/HEVC .MP4 files.
 
-These steps will produce a .MP4 file that can be played in many video players or uploaded to a web service at the correct 20 FPS if they support .H265/HEVC.
+These steps will produce a .MP4 file that can be played in many video players or uploaded to a web service at the correct 20 FPS if they support .H265/HEVC. 
 
 ##### Local
 
@@ -96,7 +96,7 @@ It may be complicated to install ffmpeg or you just don't want to. You can use a
 1. Visit https://ffmpeg-online.vercel.app/
 
 2. "Upload" the `.hevc` file. 
-   * Technically it never gets uploaded to a server, but it is loaded into the web page running on your computer to be processed .
+   * Technically it never gets uploaded to a server, but the file is loaded into the web page running on your computer to be processed .
 
 3. Set the settings to what is below, with some changes to the input file names of the 2nd and 4th fields as you desire.
 

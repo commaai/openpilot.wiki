@@ -103,10 +103,12 @@ It may be complicated to install ffmpeg or you just don't want to. You can use a
    Field 1: `-r 20 -i`
 
    Field 3: `-c copy -map 0 -vtag hvc1`
+
+   It should look somewhat similar to this:
    
    <img width="604" alt="image" src="https://user-images.githubusercontent.com/5363/209357264-457f969d-7e6e-402b-b538-b060d4b67271.png">
 
-4. Click the `run` button and then click the `download file` link that appears below.
+4. Click the `run` button, let it process, and then click the `download file` link that appears below.
 
 
 #### Rendering with UI

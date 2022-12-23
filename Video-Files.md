@@ -57,8 +57,8 @@ scp -r -i ~/.ssh/<your_private_key> comma@<your_commas_ip_address>:/data/media/0
 scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realdata/ ~/<desired_destination>
 ```
 
-
 ### Playback
+
 Very few apps can play these files, and the ones which can, will default to a playback at 25 fps instead of 20 fps, speeding up the footage.
 
 To combine multiple segments (if needed), use this linux command:
@@ -75,7 +75,11 @@ copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 
 To fix the playback speed and put it in a usable container without re-encoding:
 
-#### Making the HEVC more consumable in other applications that support HEVC mp4s.
+#### Making the `.hevc` file more consumable in other applications that support H.265/HEVC .MP4 files.
+
+These steps will produce a .MP4 file that can be played in many video players or uploaded to a web service at the correct 20 FPS if they support .H265/HEVC.
+
+##### Local
 
 1. [download ffmpeg](//ffmpeg.org/download.html)
 
@@ -84,6 +88,26 @@ To fix the playback speed and put it in a usable container without re-encoding:
    ```
    ffmpeg -r 20 -i input.hevc -c copy -map 0 -vtag hvc1 output.mp4
    ```
+
+##### Browser (ffmpeg-online)
+
+It may be complicated to install ffmpeg or you just don't want to. You can use an online tool to perform the conversion then.
+
+1. Visit https://ffmpeg-online.vercel.app/
+
+2. "Upload" the `.hevc` file. 
+   * Technically it never gets uploaded to a server, but it is loaded into the web page running on your computer to be processed .
+
+3. Set the settings to what is below, with some changes to the input file names of the 2nd and 4th fields as you desire.
+
+   Field 1: `-r 20 -i`
+
+   Field 3: `-c copy -map 0 -vtag hvc1`
+   
+   <img width="604" alt="image" src="https://user-images.githubusercontent.com/5363/209357264-457f969d-7e6e-402b-b538-b060d4b67271.png">
+
+4. Click the `run` button and then click the `download file` link that appears below.
+
 
 #### Rendering with UI
 

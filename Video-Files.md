@@ -98,7 +98,7 @@ It may be complicated to install ffmpeg or you just don't want to. You can use a
 2. "Upload" the `.hevc` file. 
    * Technically it never gets uploaded to a server, but the file is loaded into the web page running on your computer to be processed .
 
-3. Set the settings to what is below, with some changes to the input file names of the 1st and 3rd fields as you desire.
+3. Set the settings to what is below, with some changes to the input/output file names and the 1st and 3rd fields as you desire.
 
    Field 1: `-r 20 -i`
 

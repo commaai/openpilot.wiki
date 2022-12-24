@@ -12,14 +12,14 @@ Active Safety Control Module | ASCM | Car computer/module that does sensor fusio
 Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
 Developmental Programming System | DPS | Software application that allows direct programming of vehicle modules without an online connection. This allows the possibility of custom programming not otherwise supported by GM.
 Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
-GDS2 | Global Diagnostic System 2 | GM system for advanced diagnostics and firmware flashing
-GMLAN | GM Local Area Network | Single wire propriety interface present on the CAN connector in GM vehicles.
-MDI | Multiple Diagnostic Interface | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
+Global Diagnostic System 2  | GDS2 | GM system for advanced diagnostics and firmware flashing
+GM Local Area Network | GMLAN | Single wire propriety interface present on the CAN connector in GM vehicles.
+Multiple Diagnostic Interface | MDI | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
 Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.
-SPS | Service Programming System | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
-Tech2Win | Tech2 for Windows | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
-TIS2Web | Techline Information System | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
-VIP | Vehicle Intelligence Platform | VIP, which has also been referred to as Global B, is a new electrical architecture that has a fivefold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
+Service Programming System | SPS | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
+Tech2 for Windows | Tech2Win | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
+Techline Information System | TIS2Web | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
+Vehicle Intelligence Platform | VIP | VIP, which has also been referred to as Global B, is a new electrical architecture that has a fivefold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
 
 # Vehicle Requirements
 

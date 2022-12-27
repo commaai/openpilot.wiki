@@ -19,7 +19,7 @@ Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure
 Service Programming System | SPS | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
 Tech2 for Windows | Tech2Win | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
 Techline Information System | TIS2Web | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
-Vehicle Intelligence Platform | VIP | VIP, which has also been referred to as Global B, is a new electrical architecture that has a fivefold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
+Vehicle Intelligence Platform | VIP | VIP, which has also been referred to as Global B, is a new electrical architecture that has a five-fold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
 
 # Vehicle Requirements
 
@@ -31,7 +31,7 @@ Look for the smooth Chevy logo on the grill, which is transparent to radar. Car 
 
 <img src="https://media.discordapp.net/attachments/524611823090008065/572962897202774029/Cf8RfUjUkAEfliS.png" width="400">
 
-Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
+Volt ASCM is the trunk, on the driver's side, behind the storage cabinet:
 
 <img src="https://media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
 
@@ -39,7 +39,7 @@ Volt ASCM is the trunk, on the driver side, behind the storage cabinet:
 
 Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
-On Volt '16, '17 and '18 trim levels without adaptive cruise control, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at risk of bricking your car.
+On Volt '16, '17, and '18 trim levels without adaptive cruise control, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at the risk of bricking your car.
 
 [Hardware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
 
@@ -53,7 +53,7 @@ Steering is unavailable under 6 MPH(10 KPH).
 
 ### Model year differences
 
-On Volt '17, initial engage with openpilot must be at speed above 18 mph. Sometimes cuise faults at speed below 18 mph. Auto-resume is supported, which means openpilot will resume following a stopped lead car when the lead car pulls away.
+On Volt '17, initial engage with openpilot must be at a speed above 18 mph. Sometimes cruise faults at speeds below 18 mph. Auto-resume is supported, which means openpilot will resume following a stopped lead car when the lead car pulls away.
 
 On Volt '18, initial engage starts at 1 mph. Auto-resume is not supported, so you need to either press RES button on control pad or the gas pedal to resume. Auto-resume using a comma pedal is currently WIP.
 
@@ -123,7 +123,7 @@ GM dealerships may fix this fault for free - just make sure to remove the OBD-II
 
 This condition is often mis-diagnosed by service centers - their first diagnostic step is usually to re-flash the front camera and/or radar sensor. Politely referencing TSB 16-NA-147 should help guide the service department on the right path.
 
-Aa loose brake pedal affected by this issue could theoretically be a huge issue. Imagine driving around a curve, and openpilot disengages randomly from this issue! Don't try to fix this issue in software, fix the hardware!!!
+A loose brake pedal affected by this issue could theoretically be a huge issue. Imagine driving around a curve, and openpilot disengages randomly from this issue! Don't try to fix this issue in software, fix the hardware!!!
 
 # Forks that Play Nice with GM Vehicles
 

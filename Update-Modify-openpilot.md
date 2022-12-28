@@ -30,15 +30,17 @@ Switching branches is primarily the realm of developers.  However, there are two
 
 SSH is more traditional but Comma's Installer / Shane's Fork Installer doesn't require SSH access and may be easier.
 
-### Shane's Fork Installer
+### Comma URL Installer
 
 1. Ensure you can "Factory Reset" the device.
   * See https://youtu.be/0MPv_hSH3hk?t=218 and do a factory reset from recovery for C2 and https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for C3's factory reset.
 2. Factory Reset the device.
-3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "smiskol.com/fork/commaai/master-ci".
+3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "installer.comma.ai/commaai/master-ci".
   * The startup time for `master-ci` can be slower.
 
 Factory Reset can also be done through "Uninstall openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall openpilot" button. The preferred instructions above ensure the reader has visited Recovery.
+
+Additionally, you may encounter a "No Panda" Error. Please see the "[Panda Flashing](https://github.com/commaai/openpilot/wiki/panda-Flashing)" page for details on addressing that.
 
 ### SSH
 

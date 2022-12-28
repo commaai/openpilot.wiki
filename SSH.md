@@ -18,7 +18,7 @@ Table of Contents
 
    * [Beginner](#beginner)
       * [Option 1 - Putty SSH Client](#option-1---putty-ssh-client)
-      * [Option 2 - Preinstalled OpenSSH Client on Windows 10](#option-2---pre-installed-openssh-client-on-windows-10)
+      * [Option 2 - Preinstalled OpenSSH Client on Windows 10 and up](#option-2---pre-installed-openssh-client-on-windows-10-and-up)
       * [Option 2.Mac - Preinstalled OpenSSH Client on macOS](#option-2mac---pre-installed-openssh-client-on-macos)
       * [Option 3 - Github's official instructions](//github.com/commaai/openpilot/wiki/SSH#option-3---githubs-official-instructions)
    * [Advanced](#advanced)
@@ -61,11 +61,11 @@ Putty is a simple beginner friendly way to connect to a comma device via SSH.
 
 9. Finally, click `Open` on the bottom of the program, and if all works correctly, an SSH connection will be created. You will see a prompt with "comma@localhost:/data/openpilot$"
 
-## Option 2 - Pre-installed OpenSSH client on Windows 10
+## Option 2 - Pre-installed OpenSSH client on Windows 10 and up
 
 (✨ Instructions are updated for 0.8.3+)
 
-Windows 10 already comes with a SSH client and has everything you need to SSH into an EON/C2/C3. No additional software download or installation required.
+Windows 10 and up already comes with a SSH client and has everything you need to SSH into an EON/C2/C3. No additional software download or installation required.
 
 1. Open PowerShell. You can find PowerShell by pressing the Start Menu and typing "PowerShell".
    * You can copy and paste commands from this document by copying, and then "right-clicking" on the PowerShell window to "paste". Try _copying_ and running this command: `echo hello`. The PowerShell window should print out "hello".

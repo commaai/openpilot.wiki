@@ -28,7 +28,7 @@ Switching branches is primarily the realm of developers.  However, there are two
 
 ## How to Switch to `master-ci` (Non-Developers)
 
-SSH is more traditional but Comma's Installer / Shane's Fork Installer doesn't require SSH access and may be easier.
+SSH is more traditional but Comma's Installer doesn't require SSH access and may be easier.
 
 ### Comma URL Installer
 

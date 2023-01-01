@@ -93,12 +93,12 @@ These steps will produce a .MP4 file that can be played in many video players or
 
 It may be complicated to install ffmpeg or you just don't want to. You can use an online tool to perform the conversion then.
 
-1. Visit https://ffmpeg-online.vercel.app/
+1. Visit https://ffmpeg-online.vercel.app/?inputOptions=-r%2020%20-i&outputOptions=-c%20copy%20-map%200%20-vtag%20hvc1
 
 2. "Upload" the `.hevc` file. 
    * Technically it never gets uploaded to a server, but the file is loaded into the web page running on your computer to be processed .
 
-3. Set the settings to what is below, with some changes to the input/output file names and the 1st and 3rd fields as you desire.
+3. Ensure the settings are what it is below, with changes to the output file name as you desire.
 
    Field 1: `-r 20 -i`
 

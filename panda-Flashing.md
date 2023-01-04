@@ -11,14 +11,22 @@ See [SSH](../wiki/SSH) for more information.
 `cd /data/openpilot/panda/board`
 
 ### Flash the panda (car should be off)
+
 On newer code...
 
-```
-./recover_h7.sh  # for Red panda only
-./recover.sh     # for all other pandas
+#### Internal/Most Pandas
+
+```sh
+./recover.sh
 ```
 
-On older code...
+#### Red Panda
+
+```sh
+./recover_h7.sh
+```
+
+#### On older code...
 
 `pkill -f boardd; cd /data/openpilot/panda/board; make; reboot`
 

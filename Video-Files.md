@@ -1,13 +1,16 @@
 There are a few methods for accessing video files.
 
 Files remain on the comma device until they are uploaded or automatically deleted.
+
 Use the following links to gain an understanding of what video segment(s) are needed:
+
 * [comma connect](//connect.comma.ai)
-* [comma useradmin](//useradmin.comma.ai)   (for preserving segments)
+* [comma useradmin](//useradmin.comma.ai)   
+
 Use the Download Camera Segment and/or Copy Current Segment buttons to identify the segment timestamp info.
 The timestamp is copied to your clipboard as text.
 
-Direct Download, for if for some reason you want to access the Comma 3 dashcam footage without going through comma connect (dropped from view, banned, or etc.) .
+Direct Download, for if for some reason you want to access the Comma Device dashcam footage without going through comma connect (dropped from view, banned, or etc.) .
 
 * [SFTP](#SFTP)
 * [SSH](#SSH)

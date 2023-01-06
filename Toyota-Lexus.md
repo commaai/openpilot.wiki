@@ -69,6 +69,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * (EUDM/JDM/MXDM) 2020+ Yaris Hybrid 
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 * 2022+ Tundra (Speculated from TechInfo lookup)
+* (EUDM) 2022+ Aygo X (Speculated from Toyota Tech EU lookup)
 * 2023+ Sequoia (Speculated from Being a Tundra With a SUV Body)
 * 2023+ bz4x (Speculated from TechInfo lookup, also probably the same for sister rebranded Subaru Solterra)
 * 2023+ TMC/JP-made Corolla (Speculated from TechInfo lookup)

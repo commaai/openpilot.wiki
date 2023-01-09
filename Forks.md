@@ -65,7 +65,7 @@ Owner(s)       | Link                                                           
 
 ## Bad Forks
 
-These are bad forks that do not document that they will get you banned. Don't install them and your device will never be able to use comma services. 
+These are bad forks that do not document that they will get you banned. Don't install them as  your device will never be able to use comma services again. 
 
 * neokii/npilot
 

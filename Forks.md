@@ -49,7 +49,7 @@ If you just want something to help you SSH into your device, check out [Utilitie
 Owner(s)       | Link                                                                | Description
 ------------- | ------------------------------------------------------------------- | -----------------------
 @spektor56        | [spektor56](//github.com/spektor56/openpilot)                 | For Honda/Toyota and a small subset of Hyundai vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.
-@sunnyhaibin       | [sunnyhaibin](//github.com/sunnyhaibin/openpilot)                       | Hyundai/Kia/Genesis (HKG), Honda, Subaru, Toyota cars. Equipped with community-loved Modified Assistive Driving Safety (MADS) Mode for supported cars. Optimized and enhanced openpilot driving experience with rich features.
+@sunnyhaibin       | [sunnyhaibin](//github.com/sunnyhaibin/openpilot)                       | Hyundai/Kia/Genesis (HKG), Honda, Subaru, Toyota, and GM cars. Equipped with community-loved Modified Assistive Driving Safety (MADS) Mode for supported cars. Optimized and enhanced openpilot driving experience with rich features.
 @kegman       | [kegman](//github.com/kegman/openpilot)                       | Largely supports Honda. Has many various customization options.
 @zorrobyte        | [zorrobyte](//github.com/zorrobyte/openpilot)                 | Close to stock, automatically learns your curvature factor for better curve handling. Also supports the highly-accurate Zorro Steering Sensor (ZSS).
 @ErichMoraga      | [ErichMoraga](//github.com/ErichMoraga/openpilot)             | Toyota / ZSS
@@ -59,6 +59,7 @@ Owner(s)       | Link                                                           
 @ShaneSmiskol     | [Stock Additions](//github.com/ShaneSmiskol/openpilot)        | Close to stock, has an implementation of following distance profiles similar to the stock Toyota cruise control system. Supports Prius w/ ZSS
 @bugsy924         | [bugsy924](//github.com/bugsy924/openpilot)                   | Subaru (Recommended to use use mlp's fork which contains Bugsy's work).
 @mlp              | [martinl](//github.com/martinl/openpilot)                     | Subaru (In progress PR supporting both Global and Pre-Global models).
+@twilsonco       | [twilsonco](//github.com/twilsonco/openpilot)                       | GM (spec. Chevy Volt) fork with improved controls and many other features. Also includes a fork of SunnyPilot with improved GM controls while we work on upstreaming the improvements
 @afa              | [Afa](//github.com/Rming/openpilot)                          | Honda fork for Chinese users who like customization
 @Ponzu       | [Ponzu07](//github.com/ponzu07/openpilot)                       | Japanese?
 @PaulLee       | [cebu13](//github.com/cebu13/openpilot)                       | Korean version

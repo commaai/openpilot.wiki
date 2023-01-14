@@ -13,7 +13,7 @@ cabana is a tool developed to view raw CAN data. One use for this is creating an
 
 ## Sharing cabana Links
 If you need to share a link to a route in cabana, do the following:
-1. In [useradmin](//useradmin.comma.ai), log in and open the route
+1. In [useradmin](//useradmin.comma.ai), log in, click on your dongle ID, and open the route you want to share
     * You may want to **preserve** the route, which will make sure it isn't deleted. On useradmin homepage, click *preserve* next a route.
 1. Click *make public*
 

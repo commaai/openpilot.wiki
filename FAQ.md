@@ -43,7 +43,7 @@ Use the search functionality of the [comma.ai community Discord](https://discord
 
 To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#openpilot-experience](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
 
-You are also advised to tell your device to upload all related files, but if you forget, comma staff can initiate that as well. You can initiate uploading by clicking on the `Files` button and selecting `upload ## files` under "All files".
+You are also advised to tell your device to upload all related files, especially if you have a 32GB C3, but if you forget, comma staff can initiate that as well. You can initiate uploading by clicking on the `Files` button and selecting `upload ## files` under "All files". 
 
 Video of getting the segment ID from [comma connect](https://connect.comma.ai):
 

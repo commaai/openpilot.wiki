@@ -6,39 +6,41 @@
 
 For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 
-Term | Abbreviation | Definition
---- | --- | ---
-Honda Sensing | Sensing | What Honda calls their ADAS system which provides things such as adaptive cruise control, lane keeping assist, road departure mitigation, and lane departure warning.
-Honda Bosch | Bosch | Bosch is a company Honda uses to provide their ADAS systems. Bosch cars don't support openpilot longitudinal, but can sometimes (depending on model) steer down to a lower mph then Honda Nidec vehicles.
-Honda Nidec | Nidec | Nidec is a company Honda uses to provide their ADAS systems. Nidec cars support openpilot longitudinal, and are considered a better option for openpilot. Nidec hardware is being phased out company-wide in favor of the Bosch system.
-Rewrite Honda EPS | RWD | Part of the Honda Diagnostic System (HDS) software is a tool to flash firmware updates (J2534 Rewrite application) and a set of firmware update files. See https://github.com/gregjhogan/rwd-xray/blob/master/README.md
+| Term              | Abbreviation | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+|-------------------|--------------|------------|
+| Honda Sensing     | Sensing      | What Honda calls their ADAS system which provides things such as adaptive cruise control, lane keeping assist, road departure mitigation, and lane departure warning.                                                                                                                                                                                                                                                                                                                         |
+| Honda Bosch       | Bosch        | Bosch is a company Honda uses to provide their ADAS systems. Experimental mode, when enabled on a branch such as [`devel`](https://github.com/commaai/openpilot/tree/devel) or [`master-ci`](https://github.com/commaai/openpilot/tree/master-ci), does support Bosch cars, but the experience is less-than-perfect (0.9.1). Release versions of openpilot do not support openpilot longitudinal, but can sometimes (depending on model) steer down to a lower mph than Honda Nidec vehicles. |
+| Honda Nidec       | Nidec        | Nidec is a company Honda uses to provide their ADAS systems. Nidec cars support openpilot longitudinal and are considered a better option for openpilot. Nidec hardware is being phased out company-wide in favor of the Bosch system.                                                                                                                                                                                                                                                        |
+| Rewrite Honda EPS | RWD          | Part of the Honda Diagnostic System (HDS) software is a tool to flash firmware updates (J2534 Rewrite application) and a set of firmware update files. See https://github.com/gregjhogan/rwd-xray/blob/master/README.md              
 
 # openpilot Capabilities
 
-## Lateral Control - steering
+## Lateral Control (Steering)
 
 
 ### Torque
-Honda vehicles suffer from a low amount of steering torque that can be applied by openpilot. Hondas with openpilot are best suited to highways and generally straight roads. They can typically make gradual turns at high speeds, but may require reduced speed to successfully navigate sharper turns.
+Honda vehicles suffer from a low amount of steering torque that can be applied by openpilot. Hondas with openpilot are best suited to highways and generally straight roads. They can typically make gradual turns at high speeds but may require reduced speed to successfully navigate sharper turns.
 
 ### Minimum Speeds
 Depending on the vehicle model, openpilot cannot steer the car at speeds below 3mph or 12mph. When traveling below the minimum steering speed, the driver must take control of the steering wheel.
 
-## Longitudinal Control - gas and brakes
+## Longitudinal Control (Gas and Brakes)
 
 ### Honda Bosch
-openpilot doesn't yet control acceleration on Bosch ADAS based vehicles. The radar accepts commands and visual information from the factory windshield mounted camera assembly which then commands the vehicle's steering and acceleration accordingly. The factory Bosch radar does not output object data like other makes/models (including Honda Nidec).
+With experimental mode enabled on a branch like [`devel`](https://github.com/commaai/openpilot/tree/devel) or [`master-ci`](https://github.com/commaai/openpilot/tree/master-ci), acceleration and braking can be controlled on Bosch ADAS-based vehicles. Using 0.9.1, this experience is rather jerky, and [this message](https://discord.com/channels/469524606043160576/469532500335656972/1045525064805777478) on the Discord provides some more details into the experience.
+
+Release versions of openpilot don't yet control acceleration on Bosch ADAS-based vehicles. The radar accepts commands and visual information from the factory windshield-mounted camera assembly which then commands the vehicle's steering and acceleration accordingly. The factory Bosch radar does not output object data like other makes/models (including Honda Nidec).
 
 ### Honda Nidec
-Depending on the model, openpilot will not support stop and go (titled "Low Speed Follow" by Honda). openpilot does not have direct control over forward acceleration like other models, so it instead uses the factory built-in control system by commanding the desired vehicle speed. If improved acceleration or acceleration control are desired, the community-only supported comma pedal interceptor is required (see below. Not sold or built by comma.ai). openpilot, however, does have full braking control on these cars.
+Depending on the model, openpilot will not support stop and go (titled "Low-Speed Follow" by Honda). openpilot does not have direct control over forward acceleration like other models, so it instead uses the factory built-in control system by commanding the desired vehicle speed. If improved acceleration or acceleration control is desired, the community-only supported comma pedal interceptor is required (see below. Not sold or built by comma.ai). openpilot, however, does have full braking control on these cars.
 
 # Community Features
 
 ## comma pedal
 
-Allows Nidec Hondas without cruise control capable of Low Speed Follow to gain stop-and-go functionality by using openpilot with a device plugged into the accelerator pedal.
+Allows Nidec Hondas without cruise control capable of Low-Speed Follow to gain stop-and-go functionality by using openpilot with a device plugged into the accelerator pedal.
 
-# Community Supported Models
+# Community-Supported Models
 
 ## Honda Clarity
 

@@ -7,10 +7,11 @@ Use the following links to gain an understanding of what video segment(s) are ne
 * [comma connect](//connect.comma.ai)
 * [comma useradmin](//useradmin.comma.ai)   
 
-Use the Download Camera Segment and/or Copy Current Segment buttons to identify the segment timestamp info.
-The timestamp is copied to your clipboard as text.
+Use the Files dropdown to queue raw camera video file segments for upload and to download them and/or copy current segment ID buttons download raw video files or to identify the segment IDs.
 
-Direct Download, for if for some reason you want to access the Comma Device dashcam footage without going through comma connect (dropped from view, banned, or etc.) .
+The Segment ID is copied to your clipboard as text.
+
+Alternatively, direct download, for if for some reason you want to access the Comma Device dashcam footage without going through comma connect (dropped from view, banned, or etc.) .
 
 * [SFTP](#SFTP)
 * [SSH](#SSH)
@@ -18,14 +19,17 @@ Direct Download, for if for some reason you want to access the Comma Device dash
 [Playback and processing](#Playback)
 
 ### SFTP
+
 Requires a Github account, making encryption keys, enabled SSH on the device, and installing a SFTP client on your computer
 
 Software SFTP Clients:
+
 * [Filezilla](//filezilla-project.org/)
 * [WinSCP](//sourceforge.net/projects/winscp/)
 
 
 ##### comma three
+
 Host Name: IP Address, Port: 22, Username: comma
 
 Once connected, start in path:

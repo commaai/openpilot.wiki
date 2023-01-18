@@ -14,6 +14,6 @@
 ## Improved software
 * Navigation: Use the device to show the shortest path
 * Better model performance due to camera improvements
-* 3 months of free comma prime
+* 1 month of free comma prime
 * 8 core CPU will enable more features in the future
 * Runs on Ubuntu 20.04 making it a much better development environment, apt, sudo and other nice tools just work

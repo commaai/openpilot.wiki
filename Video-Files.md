@@ -7,7 +7,7 @@ Use the following links to gain an understanding of what video segment(s) are ne
 * [comma connect](//connect.comma.ai)
 * [comma useradmin](//useradmin.comma.ai)   
 
-Use the Files dropdown to queue raw camera video file segments for upload and to download them and/or copy current segment ID buttons download raw video files or to identify the segment IDs.
+Use the Files dropdown to queue raw camera video file HEVC segments for upload and to download them and/or copy current segment ID buttons download raw video files or to identify the segment IDs.
 
 The Segment ID is copied to your clipboard as text.
 

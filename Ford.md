@@ -8,14 +8,6 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 
 -----
 
-## Getting Started
-
-If you want to help add support for your vehicle then you should buy a [comma three devkit](//comma.ai/shop/products/three) (there is also the option of buying second hand!). Make sure to choose the correct harness for your vehicle. See [Supported vehicles](#supported-vehicles) for more information, and keep in mind some vehicles require extra hardware.
-
-If you need help, ask on [Discord][discord]! Keep in mind that you have 30 days to [return your hardware](//comma.ai/shipping) from the comma shop if you are not happy with it.
-
----
-
 **Table of Contents**
 
 - [Overview](#overview)
@@ -82,17 +74,13 @@ Currently there are no known users of these vehicles with comma hardware, howeve
 1. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
 2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
-4. May require additional hardware, but this has not yet been confirmed. See [CAN-FD Vehicles](#can-fd-vehicles).
+4. May require additional hardware, but this has not yet been confirmed. See [CAN FD Vehicles](#can-fd-vehicles).
 
-#### CAN-FD Vehicles
+#### CAN FD Vehicles
 
-These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN-FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN-FD bus.
+These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN FD bus.
 
-Required hardware for a CAN-FD vehicle:
-
-- [comma three (select Ford Q4 harness kit)](//comma.ai/shop/products/three)
-- a [red panda](//comma.ai/shop/products/panda)
-- an additional [harness box](//comma.ai/shop/products/harness-box)
+The [CAN FD panda kit](https://comma.ai/shop/can-fd-panda-kit) can be purchased from the comma shop. You can choose to include it with a purchase of the comma three and Ford Q4 harness.
 
 ## Is my car compatible?
 

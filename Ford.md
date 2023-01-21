@@ -11,7 +11,6 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 **Table of Contents**
 
 - [Overview](#overview)
-  - [Getting Started](#getting-started)
 - [Supported vehicles](#supported-vehicles)
   - [Looking for testers](#looking-for-testers)
   - [Footnotes](#footnotes)

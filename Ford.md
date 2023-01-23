@@ -1,4 +1,4 @@
-![Ford](https://user-images.githubusercontent.com/37757984/82703102-25801f80-9c28-11ea-9072-212f93180e14.png)
+![Ford / Lincoln](https://user-images.githubusercontent.com/4038174/214177114-a52800df-ce96-43ed-bfd8-516cfe72846b.jpg)
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 

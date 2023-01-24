@@ -26,6 +26,7 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
     - [Older vehicles](#older-vehicles)
 - [Harnesses](#harnesses)
   - [Old style (14-pin)](#old-style-14-pin)
+  - [CGEA 1.2 Style (16-pin)](#cgea-12-style-16-pin)
   - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
   - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
 - [Useful links](#useful-links)
@@ -245,6 +246,7 @@ Stop and Go vehicles can be intercepted, but this has not been tested.
 In order to intercept the CAN messages from the IPMA we need to use a harness. There are a few known variants of the IPMA as Ford introduced new features.
 
 - [Old style (14-pin)](#old-style-14-pin)
+- [CGEA 1.2 Style (16-pin)](#cgea-12-style-16-pin)
 - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
 - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
 
@@ -259,6 +261,33 @@ The CAN bus from the car should be connected to panda CAN0, the CAN bus from the
 This connector is present on the original IPMA which is not believed to support "Lane Centering".
 
 It has a 14-pin connector from [Western Diversified Plastics](//westerndp.com/), who do not sell the part to individuals. However, STL files exist which can be used to 3D print the connectors. These have kindly been provided by Wahzoo#3094 on Discord. [Download on Google Drive](//drive.google.com/drive/folders/1KMZJm5itM5BHovFmsQgb-5v-LCQgb995?usp=sharing).
+
+## CGEA 1.2 Style (16-pin)
+
+This connector is found on the 2013-2019 Ford Explorer, Ford Taurus, Lincoln MKS, or Lincoln MKT with Lane Keep Assist and is for CGEA 1.2 based systems. 
+
+<details>
+  <summary><strong>Click here to reveal pinout</strong></summary>
+
+|Pin|Function|Colour|
+|---|--------|------|
+|1  |12V (IGNITION/ACCESSORY)|Violet-Brown|
+|2  |-       |      |
+|3  |-       |      |
+|4  |-       |      |
+|5  |-       |      |
+|6  |-       |      |
+|7  |-       |      |
+|8  |GROUND|Black|
+|9  |-       |      |
+|10 |ENABLE/DISABLE SWITCH|      |
+|11 |-       |      |
+|12 |-       |      |
+|13 |-       |      |
+|14 |HS CAN+|White-Blue|
+|15 |HS CAN-|White|
+|16 |-       |      |
+</details>
 
 ## Ford Q3 / Lane Centering (12-pin)
 

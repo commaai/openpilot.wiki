@@ -2,11 +2,13 @@
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
-### Less drastic steps first.
+### Less drastic steps first
 
 With the ignition off but the device on, reboot the device through the Settings menu.
 
-Give it a minute or two after it's done booting and see if the `No Panda` message goes away.
+Set a timer for two minutes after it's done booting to the startup screen and see if the `No Panda` message goes away at the end of it. 
+
+Sometimes giving the device time to flash itself with no CAN traffic can work. If not, continue with the rest of this.
 
 ### SSH into your device
 

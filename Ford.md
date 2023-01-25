@@ -171,6 +171,8 @@ Manual|-|20mph|12mph
 Automatic|No|20mph|12mph
 Automatic|Yes|0mph|-
 
+(this may be out of date - there is no automatic without stop and go on modern platform)
+
 ## Lateral Control
 
 Control over the steering wheel.

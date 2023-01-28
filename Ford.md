@@ -38,7 +38,7 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 
 Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet implemented, although it is expected to be implemented in the future.
 
-If you have a Ford which you think may be compatible, and you're interested in helping us add support, let us know [on the discussion page](//github.com/commaai/openpilot/discussions/25600)!
+If you have a Ford which you think may be compatible, and you're interested in helping us add support, join the [comma.ai discord server][discord]!
 
 [empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
 [half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg

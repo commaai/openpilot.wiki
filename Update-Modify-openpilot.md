@@ -51,7 +51,7 @@ This command will replace whatever version of openpilot you are currently runnin
 
 For comma2/EON:
 
-`cd /data && rm -rf openpilot && git clone -b master-ci https://github.com/commaai/openpilot && reboot`
+`cd /data && rm -rf openpilot && git clone -b commatwo_master https://github.com/commaai/openpilot && reboot`
 
 For comma3:
 
@@ -69,7 +69,7 @@ Alternatively, switching to another branch can be done without pulling the entir
 
 For comma2/EON:
 
-`cd /data; rm -rf ./openpilot; git clone -b master-ci --depth 1 --single-branch --recurse-submodules --shallow-submodules https://github.com/commaai/openpilot.git openpilot; cd openpilot; pkill -f thermald; rm -f prebuilt && reboot`
+`cd /data; rm -rf ./openpilot; git clone -b commatwo_master --depth 1 --single-branch --recurse-submodules --shallow-submodules https://github.com/commaai/openpilot.git openpilot; cd openpilot; pkill -f thermald; rm -f prebuilt && reboot`
 
 For comma3:
 

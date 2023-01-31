@@ -37,11 +37,6 @@ Supported models are available in upstream openpilot https://github.com/commaai/
 
 Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
 
-## Harness pinouts
-- https://github.com/commaai/neo/blob/master/car_harness/Subaru_A_Harness.sch.pdf
-- https://github.com/commaai/neo/blob/master/car_harness/Subaru_B_Harness.sch.pdf
-- https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf
-
 # openpilot capabilities
 
 ## Lateral control
@@ -89,6 +84,11 @@ Drives
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community
 - open issues https://github.com/martinl/openpilot/issues
+
+## Harness pinouts
+- [Subaru A](https://github.com/commaai/neo/blob/master/car_harness/Subaru_A_Harness.sch.pdf)
+- [Subaru B](https://github.com/commaai/neo/blob/master/car_harness/Subaru_B_Harness.sch.pdf)
+- [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf)
 
 ## Subaru D harness pinout
  - 2023+ Outback

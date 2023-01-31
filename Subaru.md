@@ -21,10 +21,10 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Impreza 2017-22               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
-| Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
-| Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |    B    |
+| Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |    B    |
 
-Supported models are available in stock openpilot https://github.com/commaai/openpilot
+Supported models are available in upstream openpilot https://github.com/commaai/openpilot
 
 ## Pre-global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Harness |
@@ -36,6 +36,11 @@ Supported models are available in stock openpilot https://github.com/commaai/ope
 | Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 
 Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
+
+## Harness pinouts
+- https://github.com/commaai/neo/blob/master/car_harness/Subaru_A_Harness.sch.pdf
+- https://github.com/commaai/neo/blob/master/car_harness/Subaru_B_Harness.sch.pdf
+- https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf
 
 # openpilot capabilities
 
@@ -84,9 +89,6 @@ Drives
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community
 - open issues https://github.com/martinl/openpilot/issues
-
-## Subaru A, B, C harness pinouts
-- https://github.com/commaai/neo/tree/master/car_harness
 
 ## Subaru D harness pinout
  - 2023+ Outback

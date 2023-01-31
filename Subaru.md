@@ -15,25 +15,25 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 # Supported Models
 
 ## Global
-| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
-| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
-| Subaru    | Ascent 2019-21                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Impreza 2017-22               | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |
+| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Harness |
+| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| --------|
+| Subaru    | Ascent 2019-21                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Impreza 2017-22               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 
 Supported models are available in stock openpilot https://github.com/commaai/openpilot
 
 ## Pre-global
-| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below |
-| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------|
-| Subaru    | Forester 2017-18              | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Legacy 2015-19                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Levorg 2016-20                | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |
-| Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |
+| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Harness |
+| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| --------|
+| Subaru    | Forester 2017-18              | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Legacy 2015-19                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Levorg 2016-20                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 
 Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
 
@@ -85,18 +85,10 @@ WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community
 - open issues https://github.com/martinl/openpilot/issues
 
-## Harness pin swap
+## Subaru A, B, C harness pinouts
+- https://github.com/commaai/neo/tree/master/car_harness
 
-Following models need a pin swap on 26-pin comma Car Harness connector if using "Subaru A Harness" converting it into "Subaru B Harness"
- - 2020+ Outback
- - 2020+ Legacy
- - Crosstrek Hybrid
+## Subaru D harness pinout
+ - 2023+ Outback
 
-### Pin swap guide
-
-<img width="408" alt="subaru-outback-2020-pin-swap" src="https://user-images.githubusercontent.com/148686/115105836-19046400-9f6a-11eb-9bbd-3d14309861d2.png">
-
-- 4 <> 8, Can0 High with Can1 High
-- 6 <> 10, Can0 Low with Can1 Low
-- 18 <> 22, Can1 High with Can2 High
-- 20 <> 24, Can1 Low with Can2 Low
+![2023_Subaru_Outback_harness](https://user-images.githubusercontent.com/148686/215840160-5fe97cde-a2b4-40a1-9165-f38902deb56d.png)

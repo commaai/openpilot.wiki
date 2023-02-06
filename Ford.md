@@ -52,7 +52,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Needs some work for CAN-FD platform|
 |Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Working|
 |Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|Working|
-|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|Working in development branch|
+|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|Working|
 
 Newer model years should be compatible but have not been tested.
 

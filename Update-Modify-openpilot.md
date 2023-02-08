@@ -28,7 +28,7 @@ Switching branches is primarily the realm of developers.  However, there are two
 
 ## How to Switch to `master-ci` (Non-Developers)
 
-SSH is more traditional but Comma's Installer doesn't require SSH access and may be easier.
+Comma's URL Installer is easier but SSH may be a fallback if that doesn't work.
 
 ### Comma URL Installer
 

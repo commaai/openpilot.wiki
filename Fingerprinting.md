@@ -14,7 +14,7 @@ If openpilot detects a firmware version not previously logged, it will need to b
 
 ### Check `master-ci` first
 
-[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch of openpilot **already has your fingerprint**](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers). If it works, the next stable release of openpilot will likely successfully identify your vehicle and you should consider going back to stable release of openpilot when the new version of the stable release is released.
+[You may want to run and check if the latest, unstable, cutting edge, and developer `master-ci` branch of openpilot **already has your fingerprint**](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers). If it works, the next stable release of openpilot will likely successfully identify your vehicle and you should consider going back to stable release of openpilot when the new version of the stable release is released. If this still doesn't identify your vehicle, keep going through the page.
 
 # Fingerprinting 2.0
 

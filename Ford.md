@@ -280,17 +280,17 @@ This connector is found on the 2013-2019 Ford Explorer, Ford Taurus, Lincoln MKS
 |3  |-       |      |
 |4  |-       |      |
 |5  |-       |      |
-|6  |-       |      |
-|7  |-       |      |
+|6  |ELECTROCHROMATIC DOOR MIRROR DRIVE|      |
+|7  |ELECTROCHROMATIC DOOR MIRROR GROUND|      |
 |8  |GROUND|Black|
 |9  |-       |      |
 |10 |ENABLE/DISABLE SWITCH|      |
 |11 |-       |      |
-|12 |-       |      |
+|12 |CAMERA DEFROST HEATER +|      |
 |13 |-       |      |
 |14 |HS CAN+|White-Blue|
 |15 |HS CAN-|White|
-|16 |-       |      |
+|16 |CAMERA DEFROST HEATER -|      |
 </details>
 
 ## Ford Q3 / Lane Centering (12-pin)

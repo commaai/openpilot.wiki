@@ -268,7 +268,7 @@ It has a 14-pin connector from [Western Diversified Plastics](//westerndp.com/),
 
 ## CGEA 1.2 Style (16-pin)
 
-This connector is found on the 2013-2019 Ford Explorer, Ford Taurus, Lincoln MKS, or Lincoln MKT with Lane Keep Assist and is for CGEA 1.2 based systems. 
+This connector is found on the 2013-2019 Ford Explorer, Ford Fusion, Ford Taurus, Lincoln MKS, or Lincoln MKT with Lane Keep Assist. Some models (mainly Fusion) received a refreshed camera past 2016 with a different pinout.
 
 <details>
   <summary><strong>Click here to reveal pinout</strong></summary>

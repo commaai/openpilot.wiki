@@ -52,9 +52,9 @@ Video of getting the segment ID from [comma connect](https://connect.comma.ai):
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
-Screenshot of a #openpilot-experience bug report on the [comma.ai community Discord](https://discord.comma.ai) (Be like Hubblesphere in this screenshot and include the segment ID and description of the problem! Note: You do not need to include a video clip, but the peanut gallery does appreciate it.):
+Screenshot of a #driving-feedback bug report on the [comma.ai community Discord](https://discord.comma.ai):
 
-<img height="600" alt="image" src="https://user-images.githubusercontent.com/5363/205464723-63c8120d-aaa5-4e8d-ac33-86e46a53bda8.png">
+![image](https://user-images.githubusercontent.com/5363/223794623-4465e413-110e-414b-88de-a7debfed4c43.png)
 
 Screenshot of `Files` menu to click to upload all files of a drive. Click on `upload ## files` under "All files":
 

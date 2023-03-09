@@ -129,3 +129,4 @@ It's a bit hardware intensive, but a tool like this can use comma/OP's internal 
 
 https://github.com/nelsonjchen/op-replay-clipper/
 
+https://user-images.githubusercontent.com/5363/219708673-4673f4ff-9b47-4c57-9be3-65f3ea703f3f.mp4

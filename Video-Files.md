@@ -123,7 +123,7 @@ Note: If you need H.264 in a pinch, you can also remove all the contents of Fiel
 
 https://github.com/mifi/lossless-cut is a cool way to trim/cut videos without any loss in quality.
 
-#### Rendering with UI
+#### Rendering with UI (Comma 3 + Comma Connect Required)
 
 It's a bit hardware intensive, but a tool like this can use comma/OP's internal route replay tools inside a Docker container to render and record short clips for posting. The primary platform for this is GitHub Codespaces which is free, but it can be run on a local computer that has more power if desired.
 

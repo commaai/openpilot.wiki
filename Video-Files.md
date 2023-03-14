@@ -1,6 +1,6 @@
 There are a few methods for accessing video files.
 
-Files remain on the comma device until they are uploaded or automatically deleted.
+Files remain on the comma device until they are automatically deleted due to space pressure.
 
 Use the following links to gain an understanding of what video segment(s) are needed:
 

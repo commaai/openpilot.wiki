@@ -33,20 +33,23 @@ Software SFTP Clients:
 Host Name: IP Address, Port: 22, Username: comma
 
 Once connected, start in path:
+
 ```
 /data/media/0/realdata
 ```
+
 ##### comma two
+
 Host Name: IP Address, Port: 8022, Username: root
 
 Once connected, start in path:
 ```
 /sdcard/realdata/
 ```
-The segment timestamp identified above will match a subfolder name. Download the target .hevc file, and surrounding .hevc files as desired. Name them in some sensical manner. They can be drag-and-dropped into a VLC window to play, but each file's timestamps/tracking may be incorrect until processed.
 
+The segment timestamp identified above will match a subfolder name. Download the target .hevc file, and surrounding .hevc files as desired. Name them in some sensical manner. They can be drag-and-dropped into a VLC window to play, but each file's timestamps/FPS/tracking may be incorrect until processed.
 
-The output.hevc file can be uploaded to YouTube straight away for processing, or played in VLC.
+The output.hevc file can be uploaded to YouTube straight away for processing, or played in VLC. However, without correcting the FPS as mentioned later in this page, the video will look sped up.
 
 ### SSH
 

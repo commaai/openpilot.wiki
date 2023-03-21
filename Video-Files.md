@@ -122,9 +122,9 @@ It may be complicated to install ffmpeg or you just don't want to. You can use a
 
 Note: If you need H.264 in a pinch, you can also remove all the contents of Field 3 and let the ffmpeg tool re-encode to H.264. This will take a few minutes depending on the capabilities of the hardware your browser is running on.
 
-###### Discord H264 and < 50 MB
+###### Discord H.264 and < 50 MB
 
-Discord only inlines <50 MB h264 mp4s. If you just have an HEVC and want to post it, you can use this alternative preset link to transcode. It will take a few minutes.
+Discord only inlines <50 MB H.264 MP4 files for playback. If you just have an .HEVC file and want to post it, you should use this alternative preset link to correct the FPS, transcode, and recompress. It will take about 10 minutes or more depending on your processor speed.
 
 https://ffmpeg-online.vercel.app/?inputOptions=-r%2020%20-i&output=output.mp4&outputOptions=-b%3Av%206M
 

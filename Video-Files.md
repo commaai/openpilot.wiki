@@ -49,7 +49,7 @@ Once connected, start in path:
 
 The segment timestamp identified above will match a subfolder name. Download the target .hevc file, and surrounding .hevc files as desired. Name them in some sensical manner. They can be drag-and-dropped into a VLC window to play, but each file's timestamps/FPS/tracking may be incorrect until processed.
 
-The output.hevc file can be uploaded to YouTube straight away for processing (**with an incorrect FPS**), or played in VLC. However, without correcting the FPS as mentioned later in this page, the video will look sped up.
+The output.hevc file can be uploaded to YouTube straight away for processing (**with an incorrect FPS**), or played in [VLC](https://www.videolan.org/vlc/). However, without correcting the FPS as mentioned later in this page, the video will look sped up.
 
 ### SSH
 

@@ -36,7 +36,7 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 [ford-q3]: #ford-q3--lane-centering-12-pin
 [ford-q4]: #ford-q4--bluecruise--can-fd
 
-Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which allows for steering down to 0mph. Currently, ACC is using the stock system and OP long is not yet implemented, although it is expected to be implemented in the future.
+Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which enables steering with no timeout. Currently, ACC is using the stock system and OP long is not yet implemented, although it is expected to be implemented in the future.
 
 If you have a Ford which you think may be compatible, and you're interested in helping us add support, join the [comma.ai discord server][discord]!
 

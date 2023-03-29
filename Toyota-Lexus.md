@@ -78,6 +78,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2023+ Lexus RX (Speculated from TechInfo lookup)
 * 2022+ Lexus LX (Speculated from TechInfo lookup)
 * 2023+ Aygo X (Euro tech info Lookup).
+* 2023+ Lexus ES (From anecdote in RP Discord's #toyota)
 
 TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $20) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 

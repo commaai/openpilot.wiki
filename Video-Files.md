@@ -75,7 +75,7 @@ scp -r -i ~/.ssh/<your_private_key> root@<your_commas_ip_address>:/sdcard/realda
 
 ### Playback
 
-Very few apps can play these files, and the ones which can, will default to a playback at 25 fps instead of 20 fps, speeding up the footage.
+Very few apps such as VLC can play these files, and the ones which can, will default to a playback at 25 fps instead of 20 fps, speeding up the footage.
 
 To combine multiple segments (if needed), use this linux command:
 

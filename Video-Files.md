@@ -2,6 +2,12 @@ There are a few methods for accessing video files.
 
 Files remain on the comma device until they are automatically deleted due to space pressure.
 
+* 1TB stores approximately 60 hours of data/footage
+
+* 250GB stores approximately 15 hours of data/footage
+
+* 32GB stores approximately 1 hour of data/footage
+
 Use the following links to gain an understanding of what video segment(s) are needed:
 
 * [comma connect](//connect.comma.ai)

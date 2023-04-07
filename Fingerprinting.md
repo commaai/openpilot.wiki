@@ -32,7 +32,7 @@ Ensure your comma power v2 is hooked up to your car harness. Drive around your n
 
 https://my.comma.ai/useradmin
 
-Login to the same account you paired your comma device with.
+Login to the same account you paired your comma device with. Google Login / Google Login, GitHub Login / GitHub Login, Apple Login / Apple Login. Otherwise, you'll see nothing.
 
 Click the most recent drive:
 

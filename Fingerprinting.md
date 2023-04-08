@@ -48,11 +48,11 @@ In the log dropdown select **carParams**
 
 <img width="216" alt="useradmin-carParams" src="https://user-images.githubusercontent.com/148686/116000203-e4427d80-a5f7-11eb-9d91-64dc6a3440d0.png">
 
-Search the page for `carFw = [`
+Search the page for `carFw`
 
 <img width="693" alt="Screen Shot 2022-08-31 at 8 03 24 PM" src="https://user-images.githubusercontent.com/5363/187823201-afd4ddd3-d6d9-4544-9fe1-09715f28dc43.png">
 
-If "`carFw = [`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
+If "`carFw`" is empty, please check your harness's CAT5 connection to the comma power that is on the OBD-II port. If it is still empty after another drive, then try reseating and/or flipping the USB-C/ODB-C cable between the harness and your comma device. If the connections look good and it is still empty after yet another drive, check fuses. If that looks good, try a known good CAT5 cable. If that looks good but the entry is still empty and it is after another drive, maybe ask your make's Discord channel for guidance.
 
 ## Step 4 : Add new firmware versions
 

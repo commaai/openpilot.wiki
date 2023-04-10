@@ -67,3 +67,6 @@ The information needed to build one is located in comma's [//github.com/commaai/
 
 ==== Volkswagen ====
 * Golf MK6
+
+==== Ford ====
+* F150, Fusion

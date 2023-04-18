@@ -2,6 +2,8 @@ cabana is a tool developed to view raw CAN data. One use for this is creating an
 
 ## Usage instructions
 
+Follow [`tools/README.md`](https://github.com/commaai/openpilot/blob/master/tools/README.md) to setup your development environment.
+
 See the [README.md](https://github.com/commaai/openpilot/blob/master/tools/cabana/README.md)
 
 ## Reverse Engineering Your Car

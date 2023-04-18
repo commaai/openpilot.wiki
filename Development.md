@@ -12,7 +12,6 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Update/Modify openpilot](../wiki/Update-Modify-openpilot)
 * [Fingerprint Your Car](../wiki/Fingerprinting)
 * [Share a cabana Link](../wiki/cabana#sharing-cabana-links)
-* [Debug openpilot](../wiki/Debuggingopenpilot) - **TODO**
 
 # Advanced (Developers Only)
 

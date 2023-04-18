@@ -28,7 +28,7 @@ Arguments:
                                  connect.comma.ai
 ```
 
-See the [README.md](https://github.com/commaai/openpilot/blob/master/tools/cabana/README.md)
+See also [`tools/cabana/README.md`](https://github.com/commaai/openpilot/blob/master/tools/cabana/README.md)
 
 ## Reverse Engineering Your Car
 One big purpose of cabana is to discover new CAN messages and signals.

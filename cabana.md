@@ -4,30 +4,6 @@ cabana is a tool developed to view raw CAN data. One use for this is creating an
 
 See the [README.md](https://github.com/commaai/openpilot/blob/master/tools/cabana/README.md)
 
-# ⚠️ web cabana has been deprecated
-
-## Opening a Route
-1. Go to [cabana](//cabana.comma.ai)
-1. Sign in with one of the providers
-    * If you want to save edited DBC files to your fork of opendbc on GitHub, press the *Log in with GitHub* button in the top right
-1. Find a route within [connect](//connect.comma.ai)
-1. With a route open, click *More info* in the middle right
-  1. If it says "missing logs", click *upload*. This will make the comma device upload the respective log files.
-1. Click *View in cabana*
-
-    ![image](https://user-images.githubusercontent.com/2822945/168487944-7cc32906-288e-46f5-bc8a-61bd5328de50.png)
-
-## Sharing cabana Links
-If you need to share a link to a route in cabana, do the following:
-1. In [useradmin](//useradmin.comma.ai), log in, click on your dongle ID, and open the route you want to share
-    * You may want to **preserve** the route, which will make sure it isn't deleted. On useradmin homepage, click *preserve* next a route.
-1. Click *make public*
-
-    ![image](https://user-images.githubusercontent.com/2822945/168488185-02500496-6b6c-434f-a55a-21e1d6482e60.png)
-
-1. Open the route in [connect](//connect.comma.ai) (there is a link to do this right next to *make public*)
-1. Follow the above instructions to [Open a Route](open-a-route)
-
 ## Reverse Engineering Your Car
 One big purpose of cabana is to discover new CAN messages and signals.
 

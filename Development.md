@@ -30,6 +30,7 @@ Community guides that help you contribute to openpilot, or make your own modific
   ## Flashing
   * [panda Flashing](//github.com/commaai/openpilot/wiki/panda-Flashing)
   * [Flashing NEOS](//github.com/commaai/openpilot/wiki/Flash-NEOS)
+  * [Flashing AGNOS](//flash.comma.ai)
 
 ## Simulation
 * [CARLA](//github.com/commaai/openpilot/wiki/CARLA)

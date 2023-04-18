@@ -2,6 +2,10 @@
 
 Last supported release: 0.8.13.1
 
+### Miscellaneous resources
+* [comma two GPS fix PDF](//github.com/commaai/openpilot/files/4789621/comma_two_GPS_fix.1.pdf)
+
+
 ## white panda
 
 Last supported op version: 0.7.6.1

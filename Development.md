@@ -29,8 +29,8 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Retired Hardware](../wiki/Retired-Hardware)
   ## Flashing
   * [panda Flashing](//github.com/commaai/openpilot/wiki/panda-Flashing)
-  * [Flashing NEOS](//github.com/commaai/openpilot/wiki/Flash-NEOS)
   * [Flashing AGNOS](//flash.comma.ai)
+  * [Flashing NEOS](//github.com/commaai/openpilot/wiki/Flash-NEOS)
 
 ## Simulation
 * [CARLA](//github.com/commaai/openpilot/wiki/CARLA)

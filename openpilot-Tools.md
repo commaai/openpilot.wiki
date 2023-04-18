@@ -2,6 +2,8 @@
 
 This wiki page is an aggregated list of helpful tips to make you a Tools master in no time.
 
+* [Tools setup](//github.com/commaai/openpilot/blob/master/tools/README.md)
+
 ## Developers
 
 *Important!* Follow the set up instructions here: [Tools Setup](//github.com/commaai/openpilot/blob/master/tools/README.md)

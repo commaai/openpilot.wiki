@@ -40,4 +40,3 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Building and deploying a release branch](//github.com/commaai/openpilot/wiki/Packaging-a-Release)
 * [Requirements](//github.com/commaai/openpilot/wiki/Requirements)
 * [OP Customizations](../wiki/openpilot-Customizations)
-* [comma two GPS fix PDF](//github.com/commaai/openpilot/files/4789621/comma_two_GPS_fix.1.pdf)

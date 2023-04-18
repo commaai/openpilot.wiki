@@ -5,6 +5,7 @@ Community guides that help you contribute to openpilot, or make your own modific
 * [Introduction to openpilot](//github.com/commaai/openpilot/wiki/Introduction-to-openpilot)
 * [openpilot Tools](//github.com/commaai/openpilot/wiki/openpilot-Tools)
 * [comma API](//api.comma.ai/)
+* [Simulation](//github.com/commaai/openpilot/wiki/Simulation)
 
 
 ## Common procedures
@@ -31,10 +32,6 @@ Community guides that help you contribute to openpilot, or make your own modific
   * [panda Flashing](//github.com/commaai/openpilot/wiki/panda-Flashing)
   * [Flashing AGNOS](//flash.comma.ai)
   * [Flashing NEOS](//github.com/commaai/openpilot/wiki/Flash-NEOS)
-
-## Simulation
-* [CARLA](//github.com/commaai/openpilot/wiki/CARLA)
-* [Simulation](//github.com/commaai/openpilot/wiki/Simulation)
 
 ## Other
 * [Building and deploying a release branch](//github.com/commaai/openpilot/wiki/Packaging-a-Release)

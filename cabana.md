@@ -4,7 +4,7 @@ cabana is a tool developed to view raw CAN data. One use for this is creating an
 
 Follow [`tools/README.md`](https://github.com/commaai/openpilot/blob/master/tools/README.md) to setup your development environment.
 
-You can find the route name in [comma connect](//connect.comma.ai)
+You can find the route name in [comma connect](//connect.comma.ai).
 
 ```bash
 $ ./cabana -h

@@ -3,23 +3,22 @@ Community guides that help you contribute to openpilot, or make your own modific
 
 ## Getting Started
 * [Introduction to openpilot](//github.com/commaai/openpilot/wiki/Introduction-to-openpilot)
-* [Tools Setup](//github.com/commaai/openpilot/blob/master/tools/README.md)
-* [API](//api.comma.ai/)
-* [openpilot Tools Tips](//github.com/commaai/openpilot/wiki/openpilot-Tools)
+* [openpilot Tools](//github.com/commaai/openpilot/wiki/openpilot-Tools)
+* [comma API](//api.comma.ai/)
+
 
 ## Common procedures
-* [SSH Into Your comma two](../wiki/SSH)
-* [Update/Modify openpilot](../wiki/Update-Modify-openpilot)
-* [Fingerprint Your Car](../wiki/Fingerprinting)
+* [SSH into your device](../wiki/SSH)
+* [Update/modify openpilot](../wiki/Update-Modify-openpilot)
+* [Fingerprint your car](../wiki/Fingerprinting)
 * [Using cabana](../wiki/cabana)
 
 # Advanced (Developers Only)
 
 ## Software
-* [Custom Forks](//github.com/commaai/openpilot/wiki/Forks)
+* [Custom forks](//github.com/commaai/openpilot/wiki/Forks)
   * [How to pull branches from multiple forks](//github.com/commaai/openpilot/wiki/Forks#fork-management)
 * [Tuning](//github.com/commaai/openpilot/wiki/Tuning)
-* [Utilities for developers](//github.com/commaai/openpilot/wiki/Utilities-for-developers)
 
 ## Hardware
 * [comma pedal](//github.com/commaai/openpilot/wiki/comma-pedal)

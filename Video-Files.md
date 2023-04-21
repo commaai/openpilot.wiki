@@ -135,7 +135,7 @@ https://ffmpeg-online.vercel.app/?inputOptions=-r%2020%20-i&output=output.mp4&ou
 
 #### Cutting
 
-https://github.com/mifi/lossless-cut is a cool way to trim/cut videos without any loss in quality.
+https://github.com/mifi/lossless-cut is a cool way to join/trim/cut videos without any loss in quality.
 
 #### Rendering with UI (Comma 3 + Comma Connect Required)
 

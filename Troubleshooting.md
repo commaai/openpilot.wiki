@@ -75,7 +75,7 @@ Cables below are recommended and confirmed to work. We ship with a 1.5ft cable f
 * [7ft Ethernet Cable](//www.amazon.com/Monoprice-Cat5e-Ethernet-Patch-Cable/dp/B00ACR5P60)
 * [10ft Ethernet Cable](//www.amazon.com/Monoprice-Cat5e-Ethernet-Patch-Cable/dp/B00ACR5JOI)
 
-If none of this resolves the issue, it is most likely a bad harness box. Email support@comma.ai for further assistance, listing the things you tried.
+If none of this resolves the issue, it is most likely a bad harness box. [Contact support](//comma.ai/support) for further assistance, listing the things you tried.
 
 ## comma three "Fan Malfunction Likely Hardware Issue"
 
@@ -87,7 +87,7 @@ https://blog.comma.ai/0816release/#improved-fan-control
 
 Very rarely, the comma device can get corrupted during an update or by being unplugged without proper shut down.
 
-If these don't work, or if the device continues to reboot while in 'fastboot' mode, email support@comma.ai with your troubleshooting steps.
+If these don't work, or if the device continues to reboot while in 'fastboot' mode, [contact support](//comma.ai/support) with your troubleshooting steps.
 
 ### comma two
 

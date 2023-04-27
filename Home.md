@@ -16,6 +16,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 ## Supported Brands
 * [Chevrolet / Buick / GMC / Cadillac](../wiki/GM)
 * [Chrysler / Jeep / Dodge](../wiki/FCA)
+* [Ford](../wiki/Ford)
 * [Honda / Acura](../wiki/Honda-Acura)
 * [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
 * [Mazda](../wiki/Mazda)
@@ -25,7 +26,6 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Volkswagen](../wiki/Volkswagen)
 
 ### Dashcam Mode Only
-* [Ford](../wiki/Ford)
 * [Tesla](../wiki/Tesla)
 
 # [Development with openpilot](//github.com/commaai/openpilot/wiki/Development)

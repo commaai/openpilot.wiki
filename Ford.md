@@ -4,7 +4,7 @@
 
 # Overview
 
-Work is underway to provide official support for Ford/Lincoln vehicles in openpilot. Support is currently provided through community maintained forks. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
+Work is underway to expand official support for Ford/Lincoln vehicles in openpilot, however some newer vehicles are now supported in `master`/`master-ci`/`nightly` branches. Some community maintained forks provide support additional vehicles. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering].
 
 -----
 
@@ -36,23 +36,19 @@ Work is underway to provide official support for Ford/Lincoln vehicles in openpi
 [ford-q3]: #ford-q3--lane-centering-12-pin
 [ford-q4]: #ford-q4--bluecruise--can-fd
 
-Support for these vehicles is being _actively developed_. Lateral control is implemented using the TJA/LCA messages which enables steering with no timeout. Currently, the stock ACC is still controlling speed (longitudinal).
+These vehicles are supported in the `master`/`master-ci`/`nightly` branches. Lateral control is implemented using the TJA/LCA messages which enables steering with no timeout. Currently, the stock ACC is still controlling speed (longitudinal), but OP long will soon be available with a toggle.
 
 If you have a Ford which you think may be compatible, and you're interested in helping us add support, join the [comma.ai discord server][discord]!
 
-[empty-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-empty.svg
-[half-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-half.svg
-[full-star]: https://github.com/commaai/openpilot/blob/master/docs/assets/icon-star-full.svg
-
 |Make|Model|Required Package|Harness|Current Port State|
 |---|---|---|:---:|:---:|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|Working|
-|Ford|Escape 2020-21|Co-Pilot360 Assist+ or Assist 2.0|Ford Q3|Working|
-|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Working|
+|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|Supported|
+|Ford|Escape 2020-21|Co-Pilot360 Assist+ or Assist 2.0|Ford Q3|Supported|
+|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|Supported|
 |Ford|F-150 Lightning 2022[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|Needs some work for CAN-FD platform|
-|Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Working|
-|Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|Working|
-|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|Working|
+|Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|Supported|
+|Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|Supported|
+|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|Supported|
 
 Newer model years should be compatible but have not been tested.
 

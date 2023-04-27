@@ -4,7 +4,7 @@
 
 # Overview
 
-Newer Ford vehicles (excluding those with CAN-FD) are now supported in openpilot. Work is underway to expand official support for Ford/Lincoln vehicles in openpilot. Some community maintained forks provide support additional vehicles. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering]. If your car is not listed in the compatibility table, but has **Lane Centering**, it may be possible to add support.
+A range of Ford vehicles are now supported in openpilot. Work is underway to expand official support for Ford/Lincoln vehicles, particularly those with CAN-FD. Some community maintained forks provide support additional vehicles. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering]. If your car is not listed in the compatibility table, but has **Lane Centering**, it may be possible to add support.
 
 -----
 

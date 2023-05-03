@@ -57,7 +57,7 @@ Newer model years should be compatible but have not been tested.
 Currently there are no known users of these vehicles with comma hardware, however, they are still believe to be compatible, they will just require some more time to add support.
 
 |Make|Model|Supported Package|Harness|
-|---|---|---|:---:|
+|---|---|---|---|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|
 |Ford|Expedition 2023[<sup><strong>[4]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)|
 |Ford|F-150 2021-22[<sup><strong>[1]</strong></sup>](#footnotes)|Co-Pilot360 Assist 2.0|Ford Q4|

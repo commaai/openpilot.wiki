@@ -46,7 +46,7 @@ Lateral control is implemented using the TJA/LCA messages which enables steering
 If you have a Ford which you think may be compatible, and you're interested in helping us add support, join the [comma.ai discord server][discord]!
 
 |Make|Model|Required Package|Harness|Supported?|Comment|
-|:---|:---|:---|:---|:---|:---|
+|:---|:---|:---|:---|---|:---|
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|✔️|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|❓|Need testers|
 |Ford|Escape 2020-21|Co-Pilot360 Assist+ or Assist 2.0|Ford Q3|✅|Need test route|

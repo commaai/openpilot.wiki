@@ -56,7 +56,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|✔️|
 |Ford|F-150 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
 |Ford|F-150 Lightning 2022|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
-|Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
+|Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
 |Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
 |Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|✅|Need test route|
 |Ford|Mustang Mach-E 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|

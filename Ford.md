@@ -50,7 +50,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|✔️|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|❓|Need testers|
 |Ford|Escape 2020-21|Co-Pilot360 Assist+ or Assist 2.0|Ford Q3|✅|Need test route|
-|Ford|Escape 2023|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
+|Ford|Escape 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3 (not confirmed)|❓|Need testers|
 |Ford|Expedition 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|✔️|

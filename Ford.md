@@ -50,19 +50,20 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|✔️|
 |Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|❓|Need testers|
 |Ford|Escape 2020-21|Co-Pilot360 Assist+ or Assist 2.0|Ford Q3|✅|Need test route|
+|Ford|Escape 2023|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 |Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3 (not confirmed)|❓|Need testers|
-|Ford|Expedition 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|CAN FD port|
+|Ford|Expedition 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 |Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|✔️|
+|Ford|F-150 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
 |Ford|F-150 Lightning 2022|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
 |Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[2]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
-|Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|✅|Need test route|
-|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|✔️|
-|Ford|F-150 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
 |Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
+|Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|✅|Need test route|
 |Ford|Mustang Mach-E 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
+|Lincoln|Aviator 2021|Co-Pilot360 1.5 Plus|Ford Q3|✔️|
 |Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|❓|Need testers|
 |Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|❓|Need testers|
-|Lincoln|Navigator 2022|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|CAN FD port|
+|Lincoln|Navigator 2022|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 
 Newer model years within the same generation are usually compatible. Model refreshes may include a change in vehicle architecture (e.g. CAN -> CAN FD) and could mean support is not trivial.
 

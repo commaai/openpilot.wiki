@@ -58,7 +58,7 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 Go to the [OpenPilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner).
 
-In your OpenPilot fork, browse to `/data/openpilot/selfdrive/car/<car make>`.
+In your OpenPilot fork, browse to `selfdrive/car/<car make>`.
 
 In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 

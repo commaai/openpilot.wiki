@@ -5,6 +5,8 @@ The Chevrolet Volt (2016-2018) is a popular vehicle to use with OpenPilot and th
 <br>
 All of the main modules in the vehicle are the same between LT and Premier versions. This means that the only limitation is in software, i.e. which commands the ECM (Engine Control Module), BCM (Body Control Module), Brake Module, Power Steering Module, and Cluster are willing to accept/transmit between each other and OpenPilot. GM may change their software in the future, breaking the process. As always, do at your own risk. Worst case scenario can leave a vehicle module inoperative if done incorrectly. Firmware modification like this will result in DTC (Diagnostic Trouble Codes) that will be invisible to the user (no dash icons) but *will* be visible if you take the vehicle to the dealer. All codes reference lost communication with Premier modules that do not exist such as Park Assist and Blind Spot Monitoring and do not affect normal operation.
 
+After programming, stock cruise control will cease to exist, you must always use Openpilot.
+
 ### **Required**
 * GM TechLine Connect (included in when purchased against a VIN)
 * GM Developmental Programming System (DPS) 

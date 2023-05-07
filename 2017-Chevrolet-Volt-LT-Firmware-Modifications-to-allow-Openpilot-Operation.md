@@ -369,4 +369,20 @@ FINAL NOTES: Like I said earlier, do all this AT YOUR OWN RISK. It worked on min
 
 **Troubleshooting**
 
-If you're getting a "Cruise Fault" and unable to enable openpilot control after confirming all firmware has flashed correctly, try recalibrating the brake pedal position sensor through SPS. 
+If you're getting a "Cruise Fault" and unable to enable openpilot control after confirming all firmware has flashed correctly, try recalibrating the brake pedal position sensor through SPS.
+
+**Lessons Learned**
+
+The below information was provided by "chblust" as feedback from following these instructions.
+
+Over the past week @VirtuallyChris and I got openpilot working on my radarless 2017 volt LT. Special thanks to @kyle11111, @nworby ('18 radarless Volt), @brianbri6, and others for helping out with this. My process was a bit different from the wiki so here's some extra stuff I had to do. I plan on updating the wiki with these considerations soon.
+
+1. Getting GM techline connect to work required me to use the acdelcotds website each time I opened it. I had to download TLC through the website, then close it, and go back to the website to open it with the selected VIN. To get to this page I had to select "view" under my subscriptions and then "add vin". The "add vin" button changes to an actual VIN once you successfully program a module. Getting TLC to install successfully is a bit of a crap shoot and I had to cancel the install process when it hung up a couple times before I had a successful install. Additionally, sometimes TLC would just stop opening and I had to reinstall it. I just hope GM doesn't use the same engineers to write their ECU firmware 🙂
+
+2. The wiki states that the ECM will report a failed programming status but actually programs, and all other ECUs report a successful programming status. I found that for me the BCM was the only one that "failed programming". You can manually check the versions of the different programs/calibrations using the TLC tool before reprogramming. I programmed with the vehicle in maintenance mode.
+
+3. The PSCM wouldn't send the PSCM status CAN message for a bit. I'm not sure what fixed this because I changed multiple things at once, but it was likely either turning the car fully off then back on, running the PSCM "setup" routine using TLC, or clearing DTCs.
+
+4. The next issue encountered was a cruise fault caused by the ECM reporting a faulted "CruiseState" over CAN. This turned out to be solved by running the brake pedal position (BPP) sensor calibration routine for the BCM. In order to do this, I needed to use GDS2 since SPS can't do this. I have no idea why this is, but to run GDS2 you need to open TLC from your desktop instead of through the website and select "standalone mode". You then need to load a zip file referred to as a "deliverable". I used the 2022 "gm global" one found through this website: https://blog.obdii.shop/gds2-download-for-gm-mdi-gds2-software-free-download/. You load the zip, restart TLC, then click through the BCM options until you find the "recalibrate BPP released brake position" routine, or something of the like. This should clear the DTC in the BCM and subsequently the faulted CruiseState in the ECM.
+
+In general Openpilot works pretty well and I'm excited to improve it over time! I'll probably end up getting a radar since the E2E based follow distance is basically infinite, but this branch seems to make it a bit better: https://github.com/commaai/openpilot/pull/27493

@@ -33,9 +33,25 @@ Supported models are available in upstream openpilot https://github.com/commaai/
 | Subaru    | Legacy 2015-19                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Levorg 2016-20                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
-| Subaru    | WRX 2018                      | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | WRX 2016-2018                 | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 
 Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
+
+# Work in progress
+| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
+| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
+| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | Subaru B harness, ACC disengage on gas press does not work |
+| Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open, needs better Cruise_Activated signal |
+| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
+| Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
+
+WIP models support is incomplete and untested
+- current state https://github.com/martinl/openpilot/tree/subaru-community
+- open issues https://github.com/martinl/openpilot/issues
+
+# Not supported models
+- BRZ - does not have LKAS
+- Solterra - LKAS is using [Toyota security|https://comma.ai/shop#toyota-security] digital signatures
 
 # openpilot capabilities
 
@@ -72,18 +88,6 @@ Subaru harness install
 Drives
 - [2018 Subaru Crosstrek City Drive Timelapse](//www.youtube.com/watch?v=1iNOc3cq8cs)
 - [2018 Subaru Impreza City Drive Timelapse](//www.youtube.com/watch?v=LMCTiQE_Ado)
-
-# Work in progress
-| Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |
-| ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| ---------|
-| Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | Subaru B harness, ACC disengage on gas press does not work |
-| Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open, needs better Cruise_Activated signal |
-| Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
-| Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
-
-WIP models support is incomplete and untested
-- current state https://github.com/martinl/openpilot/tree/subaru-community
-- open issues https://github.com/martinl/openpilot/issues
 
 ## Harness pinouts
 - [Subaru A](https://github.com/commaai/neo/blob/master/car_harness/Subaru_A_Harness.sch.pdf)

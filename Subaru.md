@@ -51,7 +51,7 @@ WIP models support is incomplete and untested
 
 # Not supported models
 - BRZ - does not have LKAS
-- Solterra - LKAS is using [Toyota security|https://comma.ai/shop#toyota-security] digital signatures
+- Solterra - LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support
 
 # openpilot capabilities
 
@@ -99,7 +99,7 @@ Drives
 
 ![2023_Subaru_Outback_harness](https://user-images.githubusercontent.com/148686/215840160-5fe97cde-a2b4-40a1-9165-f38902deb56d.png)
 
-### Convert Subaru A to Subaru B car harness
+### Subaru A to Subaru B car harness conversion
 
 <img width="408" alt="subaru-outback-2020-pin-swap" src="https://user-images.githubusercontent.com/148686/115105836-19046400-9f6a-11eb-9bbd-3d14309861d2.png">
 

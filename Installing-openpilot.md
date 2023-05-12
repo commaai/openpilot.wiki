@@ -5,7 +5,7 @@
 # On comma two or three
 
 ## Prerequisite
-Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures at [comma.ai/setup](//comma.ai/setup/) or the [device installation guide](../Installation-Guides).
+Your comma device must be setup in your car prior to installing openpilot. Please follow the official setup procedures at [comma.ai/setup](//comma.ai/setup) or the [device installation guide](../Installation-Guides).
 
 Upon first boot of the comma device, do _not_ tap "Dashcam software" and instead proceed to the installation paragraph below. If you already have, read the paragraph on removing the Dashcam software.
 

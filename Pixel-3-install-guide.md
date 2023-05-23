@@ -83,7 +83,6 @@ scons -j4
 # phone will reboot after this
 
 # enter the new userspace again
-mkdir -p tmp && mount -t tmpfs -o size=2048M tmpfs /tmp
 su -c 'HOME=/data/data/com.termux/files/home PATH="/data/data/com.termux/files/usr/bin:/bin" LD_LIBRARY_PATH="/data/data/com.termux/files/usr/lib" bash'
 mkdir -p tmp && mount -t tmpfs -o size=2048M tmpfs /tmp
 cd ~

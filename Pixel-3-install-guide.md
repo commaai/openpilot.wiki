@@ -62,8 +62,6 @@ chown root:root /data/data/com.termux/files/home/.ssh/config
 # this takes about 45 minutes
 # TODO: the binutils this builds is broken
 # ! add 'export MATHLIB="m"' before line 143 in install.sh
-# ! change scons="*" to 'scons = "4.4.0"' on line 46 of Pipfile
-# ! add '--ignore-pipfile' after pipenv install in install.sh
 ./install.sh
 
 # enable ssh (optional)
@@ -78,6 +76,8 @@ touch /EON
 cd /data
 git clone https://github.com/commaai/openpilot.git --recurse-submodules -b pixel3
 cd openpilot
+pip uninstall scons
+pip install scons==4.4.0
 scons -j4
 # two things currently don't build, the model and panda (binutils issue)
 # phone will reboot after this

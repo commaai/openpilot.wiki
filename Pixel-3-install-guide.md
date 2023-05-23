@@ -24,7 +24,7 @@ adb reboot bootloader
 fastboot flash boot magisk_patched-24200_V7Jgg.img
 fastboot reboot
 
-# your phone is now rooted, this builds and installs the userspace
+# your phone is now rooted, this builds and installs the userspace on ubuntu pc
 # TODO: factor build_usr out of this repo
 git clone git@github.com:commaai/eon-neos-builder.git
 cd eon-neos-builder/devices/eon/build_usr/

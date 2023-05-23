@@ -58,9 +58,12 @@ chmod 644 /data/data/com.termux/files/home/.ssh/config
 chown root:root /data/data/com.termux/files/home/.ssh/config
 
 # build and install extra packages
-# comment out line 9 from install.sh with the mount
+# ! comment out line 9 from install.sh with the mount
 # this takes about 45 minutes
 # TODO: the binutils this builds is broken
+# ! add 'export MATHLIB="m"' before line 143 in install.sh
+# ! change scons="*" to 'scons = "4.4.0"' on line 46 of Pipfile
+# ! add 'pipenv lock' after line 144 on install.sh after changing Pipfile
 ./install.sh
 
 # enable ssh (optional)

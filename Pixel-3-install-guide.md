@@ -26,7 +26,7 @@ fastboot reboot
 
 # your phone is now rooted, this builds and installs the userspace on ubuntu pc
 # TODO: factor build_usr out of this repo
-git clone git@github.com:commaai/eon-neos-builder.git
+git clone https://github.com/commaai/eon-neos-builder
 cd eon-neos-builder/devices/eon/build_usr/
 ./install.py
 ./finish.sh

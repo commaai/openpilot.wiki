@@ -1,4 +1,4 @@
-# instructions to install openpilot on a pixel 3 (very experimental)
+## Instructions to install openpilot on a pixel 3 (very experimental)
 
 ```
 # enter fastboot with power + volume down

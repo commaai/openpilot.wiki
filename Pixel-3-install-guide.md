@@ -93,6 +93,7 @@ tmux
 cp /data/openpilot/third_party/qt-plugins/aarch64/libqeglfs-surfaceflinger-integration.so /usr/libexec/qt/egldeviceintegrations/
 
 # launch!
+cd /data/openpilot
 ./launch_openpilot.sh
 ```
 

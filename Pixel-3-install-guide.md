@@ -77,6 +77,14 @@ git clone https://github.com/commaai/openpilot.git --recurse-submodules -b pixel
 cd openpilot
 scons -j4
 # two things currently don't build, the model and panda (binutils issue)
+# phone will reboot after this
+
+# enter the new userspace again
+mkdir -p tmp && mount -t tmpfs -o size=2048M tmpfs /tmp
+su -c 'HOME=/data/data/com.termux/files/home PATH="/data/data/com.termux/files/usr/bin:/bin" LD_LIBRARY_PATH="/data/data/com.termux/files/usr/lib" bash'
+mkdir -p tmp && mount -t tmpfs -o size=2048M tmpfs /tmp
+cd ~
+tmux
 
 # HACK: for qt to talk to android 9 surfaceflinger and for locked rotation landscape
 cp /data/openpilot/third_party/qt-plugins/aarch64/libqeglfs-surfaceflinger-integration.so /usr/libexec/qt/egldeviceintegrations/

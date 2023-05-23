@@ -63,7 +63,7 @@ chown root:root /data/data/com.termux/files/home/.ssh/config
 # TODO: the binutils this builds is broken
 # ! add 'export MATHLIB="m"' before line 143 in install.sh
 # ! change scons="*" to 'scons = "4.4.0"' on line 46 of Pipfile
-# ! add 'pipenv lock' after line 144 on install.sh after changing Pipfile
+# ! add '--ignore-pipfile' after pipenv install in install.sh
 ./install.sh
 
 # enable ssh (optional)

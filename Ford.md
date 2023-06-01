@@ -118,9 +118,10 @@ Co-Pilot360 Assist+ or an equivalent package is not available on these vehicles.
 - Ford Bronco
 - Ford Ecosport
 - Ford F-250/F-350/F-450
-- Ford Fiesta/Puma
+- Ford Fiesta
 - Ford Fusion/Mondeo/Taurus
 - Ford Mustang
+- Ford Puma
 - Ford Ranger
 - Ford Transit
 

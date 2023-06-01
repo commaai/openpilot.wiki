@@ -4,7 +4,7 @@
 
 # Overview
 
-A range of Ford vehicles are now supported in openpilot. Work is underway to expand official support for Ford/Lincoln vehicles, particularly those with CAN-FD. Some community maintained forks provide support additional vehicles. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering]. If your car is not listed in the compatibility table, but has **Lane Centering**, it may be possible to add support.
+A range of Ford vehicles are now supported in openpilot. Work is underway to expand official support for Ford/Lincoln vehicles, particularly those with CAN FD. Some community maintained forks provide support additional vehicles. Safety code is not always working properly and these forks should **NOT** be used without fully understanding the ramifications of such. Make sure to read [Safer Control of Steering]. If your car is not listed in the compatibility table, but has **Lane Centering**, it may be possible to add support.
 
 -----
 
@@ -14,7 +14,7 @@ A range of Ford vehicles are now supported in openpilot. Work is underway to exp
 - [Supported vehicles](#supported-vehicles)
   - [Looking for testers](#looking-for-testers)
   - [Footnotes](#footnotes)
-      - [CAN-FD Vehicles](#can-fd-vehicles)
+      - [CAN FD Vehicles](#can-fd-vehicles)
   - [Is my car compatible?](#is-my-car-compatible)
     - [Likely unsupported vehicles](#likely-unsupported-vehicles)
 - [Make-Specific Terms](#make-specific-terms)
@@ -28,7 +28,7 @@ A range of Ford vehicles are now supported in openpilot. Work is underway to exp
   - [Old style (14-pin)](#old-style-14-pin)
   - [CGEA 1.2 Style (16-pin)](#cgea-12-style-16-pin)
   - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
-  - [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
+  - [Ford Q4 / BlueCruise / CAN FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
 - [Useful links](#useful-links)
 
 # Supported vehicles
@@ -69,7 +69,7 @@ Newer model years within the same generation are usually compatible. Model refre
 
 ## Footnotes
 
-1. Requires additional hardware. See [CAN-FD Vehicles](#can-fd-vehicles).
+1. Requires additional hardware. See [CAN FD Vehicles](#can-fd-vehicles).
 2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
 4. May require additional hardware, but this has not yet been confirmed. See [CAN FD Vehicles](#can-fd-vehicles).
@@ -249,7 +249,7 @@ In order to intercept the CAN messages from the IPMA we need to use a harness. T
 - [Old style (14-pin)](#old-style-14-pin)
 - [CGEA 1.2 Style (16-pin)](#cgea-12-style-16-pin)
 - [Ford Q3 / Lane Centering (12-pin)](#ford-q3--lane-centering-12-pin)
-- [Ford Q4 / BlueCruise / CAN-FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
+- [Ford Q4 / BlueCruise / CAN FD (20-pin)](#ford-q4--bluecruise--can-fd-20-pin)
 
 comma now sells [Ford Q3][ford-q3] and [Ford Q4][ford-q4] development harnesses at [comma.ai/shop](//comma.ai/shop).
 
@@ -341,9 +341,9 @@ This is a Molex Mini50 Series 12-pin connector.
 |CONN SOCKET 24AWG CRIMP TIN|5600230421|Molex|[WM8745CT-ND at DigiKey](//www.digikey.com/en/products/detail/molex/5600230421/3178487)|Pins for harness connector|
 </details>
 
-## Ford Q4 / BlueCruise / CAN-FD (20-pin)
+## Ford Q4 / BlueCruise / CAN FD (20-pin)
 
-The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN-FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F-150 2021+ and the new Ford F-150 Lightning 2022+.
+The latest IPMA with Mobileye Q4 chip for BlueCruise on the [CAN FD platform](#can-fd-vehicles) (extra hardware required). The only vehicles using this platform are the Ford Mustang Mach-E 2021+, Ford F-150 2021+ and the new Ford F-150 Lightning 2022+.
 
 Not all of the connectors sources have been identified for this harness. If you are building it yourself, 3D printed parts are required. Otherwise, it can be purchased on the comma shop.
 

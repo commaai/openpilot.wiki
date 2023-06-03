@@ -95,7 +95,7 @@ Drives
 - [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf)
 
 ## Subaru D harness pinout
- - 2023+ Outback
+ - 2023+ Outback, Legacy and Ascent
 
 ![2023_Subaru_Outback_harness](https://user-images.githubusercontent.com/148686/215840160-5fe97cde-a2b4-40a1-9165-f38902deb56d.png)
 

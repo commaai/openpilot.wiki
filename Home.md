@@ -16,7 +16,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 ## Supported Brands
 * [Chevrolet / Buick / GMC / Cadillac](../wiki/GM)
 * [Chrysler / Jeep / Dodge](../wiki/FCA)
-* [Ford](../wiki/Ford)
+* [Ford / Lincoln](../wiki/Ford)
 * [Honda / Acura](../wiki/Honda-Acura)
 * [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
 * [Mazda](../wiki/Mazda)

@@ -36,34 +36,35 @@ A range of Ford vehicles are now supported in openpilot. Work is underway to exp
 [ford-q3]: #ford-q3--lane-centering-12-pin
 [ford-q4]: #ford-q4--bluecruise--can-fd
 
-- ✔️ are supported in the `master`/`master-ci`/`nightly` branches.
-- ✅ are working but are in dashcam mode until tested.
-- ❓ are thought to be compatible but need testing.
-- ❌ need work to add support for the CAN FD platform.
+Lateral control is implemented using the TJA/LCA messages which enables steering with **no timeout**.
 
-Lateral control is implemented using the TJA/LCA messages which enables steering with no timeout. Currently, the stock ACC is still controlling speed (longitudinal), but OP long will soon be available with a toggle.
+[openpilot Longitudinal Control (Alpha)](//blog.comma.ai/090release/#experimental-longitudinal-control) is available for Ford and can be enabled when running `master-ci`/`nightly`/`devel` or another development branch. Enable it to use [Experimental Mode](//blog.comma.ai/090release/#experimental-mode), which includes alpha features like stopping for red lights and stop signs.
+
+- ✔️ is supported in the `master-ci`/`nightly`/`devel` and `release3` branches.
+- ✅ is supported, but is in dashcam mode until a user supplies a route.
+- 🧪 works on a development branch, but is not yet officially supported.
+- ❓ is thought to be compatible but needs a user to test. Take advantage of [comma's 30 day money back trial](//www.comma.ai/support#money-back-trial).
 
 If you have a Ford which you think may be compatible, and you're interested in helping us add support, join the [comma.ai discord server][discord]!
 
 |Make|Model|Required Package|Harness|Supported?|Comment|
 |:---|:---|:---|:---|---|:---|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|✔️|
-|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|❓|Need testers|
+|Ford|Bronco Sport 2021-23|Co-Pilot360 Assist+|Ford Q3|✔️|
+|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|❓|Needs testers|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|✔️|
-|Ford|Escape 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
-|Ford|Expedition 2022|Co-Pilot360 Assist+|Ford Q3 (not confirmed)|❓|Need testers|
-|Ford|Expedition 2023|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
-|Ford|Explorer 2020-22|Co-Pilot360 Assist+|Ford Q3|✔️|
-|Ford|F-150 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
-|Ford|F-150 Lightning 2022|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
-|Ford|Focus 2019[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|Need test route|
-|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✔️|
-|Ford|Maverick 2022|Co-Pilot360 Assist|Ford Q3|✅|Need test route|
-|Ford|Mustang Mach-E 2021-22|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❌|CAN FD port|
+|Ford|Escape 2023|Co-Pilot360 Assist 2.0||❓|Unknown harness|
+|Ford|Expedition 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❓|Needs testers|
+|Ford|Explorer 2020-23|Co-Pilot360 Assist+|Ford Q3|✔️|
+|Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❓|Needs testers|
+|Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|`f150` branch|
+|Ford|Focus 2019-23[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|Waiting for route|
+|Ford|Kuga 2019-23|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✔️|
+|Ford|Maverick 2022-23|Co-Pilot360 Assist|Ford Q3|✔️|
+|Ford|Mustang Mach-E 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|❓|Needs testers|
 |Lincoln|Aviator 2021|Co-Pilot360 Plus|Ford Q3|✔️|
 |Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|❓|Need testers|
 |Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|❓|Need testers|
-|Lincoln|Navigator 2022|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
+|Lincoln|Navigator 2022-23|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
 
 Newer model years within the same generation are usually compatible. Model refreshes may include a change in vehicle architecture (e.g. CAN -> CAN FD) and could mean adding support is not trivial.
 
@@ -78,7 +79,7 @@ Newer model years within the same generation are usually compatible. Model refre
 
 These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN FD bus.
 
-The [CAN FD panda kit](https://comma.ai/shop/can-fd-panda-kit) can be purchased from the comma shop. You can choose to include it with a purchase of the comma three and Ford Q4 harness.
+The [CAN FD panda kit](//comma.ai/shop/can-fd-panda-kit) can be purchased from the comma shop. You can choose to include it with a purchase of the comma three and Ford Q4 harness.
 
 ## Is my car compatible?
 
@@ -199,7 +200,7 @@ The IPMA is responsible for calculating the characteristics of the lane and send
 
 The feature can be enabled on supported vehicles which did not come equipped with the required package from the factory by changing the TJA/LCA Enable bit in the PSCM as-built data using diagnostic tools such as Forscan.
 
-There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](https://youtu.be/dz7sbCy344U), [[2]](//youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
+There are some videos online of apparent "continuous lane centering" functionality on older vehicles ([[1]](//youtu.be/dz7sbCy344U), [[2]](//youtu.be/C3Np-7hl1E0)), which suggests that firmware may exist to support these features on the old platform.
 
 **Minimum speeds**
 

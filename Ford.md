@@ -64,7 +64,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Lincoln|Aviator 2021|Co-Pilot360 Plus|Ford Q3|✔️|
 |Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|❓|Need testers|
 |Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|❓|Need testers|
-|Lincoln|Navigator 2022-23|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❌|Possible CAN FD port|
+|Lincoln|Navigator 2022-23|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|❓|Need testers|
 
 Newer model years within the same generation are usually compatible. Model refreshes may include a change in vehicle architecture (e.g. CAN -> CAN FD) and could mean adding support is not trivial.
 

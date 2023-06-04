@@ -1,6 +1,6 @@
 There are a few methods for accessing video files.
 
-Files remain on the comma device until they are automatically deleted due to space pressure.
+Files remain on the comma three device until they are automatically deleted due to space pressure.
 
 * 1TB stores approximately 60 hours of data/footage
 

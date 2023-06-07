@@ -152,7 +152,7 @@ BO_ 970 Lane_Assist_Data1: 8 IPMA_ADAS
  SG_ LdwActvStats_D_Req : 4|3@0+ (1,0) [0|7] "SED"  PSCM
  SG_ LdwActvIntns_D_Req : 1|2@0+ (1,0) [0|3] "SED"  PSCM
 
-# Lane Centering message
+# Lane Centering message (not present on CAN FD platform)
 BO_ 979 LateralMotionControl: 8 IPMA_ADAS
  SG_ LatCtlRng_L_Max : 63|6@0+ (2,0) [0|126] "meter"  PSCM
  SG_ HandsOffCnfm_B_Rq : 51|1@0+ (1,0) [0|1] "SED"  PSCM
@@ -164,7 +164,7 @@ BO_ 979 LateralMotionControl: 8 IPMA_ADAS
  SG_ LatCtlCurv_NoRate_Actl : 12|13@0+ (2.5E-007,-0.001024) [-0.001024|0.00102375] "1/meter"  PSCM
  SG_ LatCtlCurv_No_Actl : 7|11@0+ (2E-005,-0.02) [-0.02|0.02094] "1/meter"  PSCM
 
-# BlueCruise (or CAN-FD platform) Lane Centering message
+# alternative Lane Centering message (not present on CAN platform)
 BO_ 982 LateralMotionControl2: 8 IPMA_ADAS
  SG_ LatCtlCrv_NoRate2_Actl : 55|11@0+ (1E-006,-0.001024) [-0.001024|0.001023] "meter^2"  PSCM
  SG_ LatCtlPath_No_Cnt : 60|4@0+ (1,0) [0|15] "Unitless"  PSCM

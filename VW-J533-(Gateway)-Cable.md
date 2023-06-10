@@ -2,19 +2,24 @@
 # Introduction
 If you don't have LKAS (lane keeping assist/lane departure warning) or want to replace your ACC with OP, then you need to interface with your car at the J533 CAN Gateway under the steering wheel and above the pedals. J533 is the standard connection for all VAG cars which have the necessary gateway. The role of the Gateway (also known J533) is the exchange of data between the CAN databus systems ('powertrain CAN databus,' 'convenience CAN databus' and 'infotainment CAN databus') and the conversion of diagnostic data from CAN databus systems. This is a central point where openpilot can intercept data to understand the car's state, and manipulate and insert data to impersonate the lane departure warning system to provide lateral control.
 
-# J533 Gateway location/Installation
+# J533 Gateway location
 ![j533 cable location](https://cdn.discordapp.com/attachments/534359517836607488/667975270749306890/image0.jpg)
 ![J533 with red plug](https://media.discordapp.net/attachments/534359517836607488/1117100018277556295/W9ix_4rvxqAId77-AzCOatcGhNmW96a9wocCxHn7aZXPhR331LmmxK6P7GG7fEeuJegreZGKHlpYhyiWBQSziekQkH1C0hq8CDv_N1zkkadB8w9jrnXFlunHP4IEzlg6ldUwZcv0fREB9xIqQIy0KZX55jRyOFvnxfPeHonCUwOKj53ouZakmrDmTbuIdRGXYGeK3uOHoZtFfbmVWuFZwdQz4Abp1wULmrtqeNtitGYcjXzksLqCNW93_ig33_Whg2tVmZS6HXWC-5rDI9iRxUWyzG61yEkkzuJEt54z1HUDAWo5ASOE5LmntKFhM9jPLIOOKl_Oe5hJt6sX2ZBy6E7HBKMgSozSzx6r0z08YvWZrwz0VlSYbg8ob37jtBLWyOZkgRCTag9n8BnurWxORDcyUdACRpgCeU3kiQ8rj_44VL-g13sjuoSFvD9-MCdTDIgv8RGZHIchojVpCl1JiuPRX5w1-rEANZzzTf6sP2LBAx-rCclU7zECkmb9..png)
 Lay on your back in the driver's footwell with a torch. Get as close to the firewall as possible. Look up. You will see a usually red and sometimes black connector. This is the J533 connector. It is plugged into the J533 CAN gateway.
 In some cars it's necessary to remove some stuff which is in the way, but often it can be directly accessed.
 If you are unsure, lay down your phone under the pedals in the middle of the footwell as far back as the flat are goes, point some light upwards and take a picture directly upwards. Post that picture in the [#volkswagen-audi-skoda channel of the comma.ai discord](https://discord.com/channels/469524606043160576/534359517836607488).
 
-#Installation
+# Installation
 The j533 harness has everything necessary for the connection to the car integrated. There's NO need to access the LKAS camera or OBD2 port. For this purpose, the J533 harness has 4 Plugs:
-2 x J533 plugs, male and female, which go between the gateway and the j533 plug of your car
+
+2 x J533 plugs, male and female, which go between the gateway and the j533 plug of your car. Make sure to really press down the latch when removing the plug.
+
 1 x white Molex connector which plugs into the relay (small black box)
+
 1 x Rj45 connector which HAS to be plugged into the other side of the relay
 
+It should look like this:
+![J533 connection to relay](https://media.discordapp.net/attachments/534359517836607488/1117111965182066709/IMG_4768.jpg)
 To connect the relay to the C2/C3, you plug the long USB-C cable into the relay, route it along the A pillar to the headliner while making sure to stay behind the curtain airbag, and use the C to C coupler to connect to the straight plug of the smaller USB-C cable. The angled part of that cable goes into the C3. The long USB-C cable and the coupler are only included if you order a C3 with J533 harness. You can also provide your own cable. Make sure it is at least USB 3.1 gen2. 2 meters are just enough on a Golf. For a C3 you need an angled cable like the original one.
 
 # Technical Information

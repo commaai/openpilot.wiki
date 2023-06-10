@@ -19,6 +19,8 @@ At this time, cars without radar-based Adaptive Cruise Control aren't officially
 Purchasing the comma two (c2) or comma three (c3) is the easiest way to get started. Most VAG cars use the [J533](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) harness nowadays which connects at the gateway in the drivers footwell. This is mandatory for cars without LKAS and if you want OP to control the speed (OP long) in the future. The harness comes with the relay box 'harness box' that you will need as well. The cheaper connector is only usable with an existing relay.
 There are a few MQB-A0 cars which don't have a gateway and have to use the camera harness. This will take up your OBD2 port as well and will not allow longitudinal control through openpilot in the future.
 
+For installation of the J533 harness, follow the instructions on the [J533](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) page.
+
 
 
 ### If your car only has Adaptive Cruise Control (ACC)

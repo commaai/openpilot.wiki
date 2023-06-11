@@ -4,7 +4,8 @@
 
 The goal of this introduction is to introduce you to the moving pieces of openpilot and help you understand how they work together to create these outputs.
 
-![conceptual_schematic](https://user-images.githubusercontent.com/1314752/136187022-13181eeb-cb06-44dd-a85e-31c0f541c117.png)
+![conceptual_schematic](https://github.com/commaai/openpilot/assets/9328458/fc182aa4-1cab-4358-9588-b6caed38fed0)
+
 
 ## CAN Messages
 

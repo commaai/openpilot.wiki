@@ -40,7 +40,7 @@ Lateral control is implemented using the TJA/LCA messages which enables steering
 
 [openpilot Longitudinal Control (Alpha)](//blog.comma.ai/090release/#experimental-longitudinal-control) is available for Ford and can be enabled when running `master-ci`/`nightly`/`devel` or another development branch. Enable it to use [Experimental Mode](//blog.comma.ai/090release/#experimental-mode), which includes alpha features like stopping for red lights and stop signs.
 
-- ✅ is supported in the `master-ci`/`nightly`/`devel` and `release3` branches.
+- ✅ is supported.
 - ⏰ is supported, but is in dashcam mode until a user supplies a route.
 - 🧪 works on a development branch, but is not yet officially supported.
 - 🔜 is thought to be compatible but needs a user to test. Take advantage of [comma's 30 day money back trial](//www.comma.ai/support#money-back-trial).
@@ -57,7 +57,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Explorer 2020-23|Co-Pilot360 Assist+|Ford Q3|✅|
 |Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
 |Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|`f150` branch|
-|Ford|Focus 2019-23[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|⏰|Waiting for route|
+|Ford|Focus 2019-23[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
 |Ford|Kuga 2019-23|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
 |Ford|Maverick 2022-23|Co-Pilot360 Assist|Ford Q3|✅|
 |Ford|Mustang Mach-E 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|

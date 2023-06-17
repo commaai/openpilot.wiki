@@ -55,8 +55,8 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Ford|Escape 2023|Co-Pilot360 Assist 2.0||🔜|Unknown harness|
 |Ford|Expedition 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
 |Ford|Explorer 2020-23|Co-Pilot360 Assist+|Ford Q3|✅|
-|Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
-|Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|`f150` branch|
+|Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|`f150` branch|
+|Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
 |Ford|Focus 2019-23[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
 |Ford|Kuga 2019-23|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
 |Ford|Maverick 2022-23|Co-Pilot360 Assist|Ford Q3|✅|

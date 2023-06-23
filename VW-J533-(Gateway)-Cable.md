@@ -9,11 +9,11 @@ Lay on your back in the driver's footwell with a torch. Get as close to the fire
 In some cars it's necessary to remove some stuff which is in the way, but often it can be directly accessed.
 If you are unsure, lay down your phone under the pedals in the middle of the footwell as far back as the flat are goes, point some light upwards and take a picture directly upwards. Post that picture in the [#volkswagen-audi-skoda channel of the comma.ai discord](https://discord.com/channels/469524606043160576/534359517836607488).
 
-## VW Transporter / California JB33 gateway location
+## VW Transporter / California J533 gateway location
 
 On Volkswagen transporter, the gateway is behind the clocks of the instrument panel. [Here is a video](https://www.youtube.com/watch?v=QXYOKnhd_JQ) on how to remove it.
 
-![jb55 location on Transporter / California](https://cdn.discordapp.com/attachments/534359517836607488/1121851569449734174/IMG_0820.jpg)
+![J555 location on Transporter / California](https://cdn.discordapp.com/attachments/534359517836607488/1121851569449734174/IMG_0820.jpg)
 
 ![Transporter connector](https://cdn.discordapp.com/attachments/534359517836607488/1121934441263136788/image.png)
 

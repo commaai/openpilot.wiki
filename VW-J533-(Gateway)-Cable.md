@@ -14,7 +14,8 @@ If you are unsure, lay down your phone under the pedals in the middle of the foo
 On Volkswagen transporter, the gateway is behind the clocks of the instrument panel. [Here is a video](https://www.youtube.com/watch?v=QXYOKnhd_JQ) on how to remove it.
 
 ![J555 location on Transporter / California](https://cdn.discordapp.com/attachments/534359517836607488/1121851569449734174/IMG_0820.jpg)
-[!J535 location on Transporter / California](https://cdn.discordapp.com/attachments/1021669152844427274/1021869967102193714/unknown.png)
+
+![J535 location on Transporter / California](https://cdn.discordapp.com/attachments/1021669152844427274/1021869967102193714/unknown.png)
 
 ![Transporter connector](https://cdn.discordapp.com/attachments/534359517836607488/1121934441263136788/image.png)
 

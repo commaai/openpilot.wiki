@@ -99,6 +99,8 @@ Drives
 
 ![2023_Subaru_Outback_harness](https://user-images.githubusercontent.com/148686/215840160-5fe97cde-a2b4-40a1-9165-f38902deb56d.png)
 
+- [Subaru D harness build info](https://github.com/commaai/openpilot/issues/26288)
+
 ### Subaru A to Subaru B car harness conversion
 
 <img width="408" alt="subaru-outback-2020-pin-swap" src="https://user-images.githubusercontent.com/148686/115105836-19046400-9f6a-11eb-9bbd-3d14309861d2.png">

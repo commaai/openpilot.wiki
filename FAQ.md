@@ -76,7 +76,7 @@ Lane Change Assist only works at or above 30 mph/49 km/h. Activate the turn sign
 See the instructions for how to [checkout a specific release](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-checkout-a-specific-release).
 
 ### When are my videos uploaded to the cloud?
-With comma prime, low quality videos and condensed logs are uploaded constantly, but at a maximum rate of 512kbps.  When your device connects to Wi-Fi and the vehicle is stopped, it will upload the full logs and high quality videos.
+With comma prime, low quality videos and condensed logs are uploaded constantly. When your device connects to Wi-Fi and the vehicle is stopped, it can upload the full logs and high quality videos if they are queued to upload from comma connect, or requested for training.
 
 ### Where is my dashcam video footage stored? How can I stitch the segments together?
 

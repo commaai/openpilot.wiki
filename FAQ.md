@@ -157,7 +157,7 @@ What aren't they for? Same thing as Reddit karma.
 Read [this Medium post on Externalization](//medium.com/@comma_ai/a-2020-theme-externalization-13b33326d8b3).
 
 ### What do the LED colors mean?
-The LED indicates the status of the inbuilt panda (UNO).
+The LED indicates the status of the panda.
 
 ```
 * White: CAN send enabled

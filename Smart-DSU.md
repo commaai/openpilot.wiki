@@ -41,7 +41,7 @@ There are 2 versions around the community:
     * Purchase item from taobao.com
     * Wait 2-3 days for item to ship to an intermediary.  Navigate to the taobao page to pay the intermediary ~$15 for them to ship item to the US.
   * This is also available from a Canadian seller on Etsy: https://www.etsy.com/listing/1505938755/sdsu-smartdsu-for-toyota-openpilot
-* Another developed by community member @erich named [Smartened DSU](//discord.com/channels/469524606043160576/532179801474203649/687669433145229385).  This is definitely slicker, as the SDSU is integrated into the DSU casing, thus maintaining a stock appearance. See Discord message for current pricing and availability. This SDSU everything that the Chinese one has plus the following:
+* Another developed by community member @erich named Smartened DSU [Link to Discord post](//discord.com/channels/469524606043160576/532179801474203649/687669433145229385).  This is definitely slicker, as the SDSU is integrated into the DSU casing, thus maintaining a stock appearance. See Discord message for current pricing and availability. This SDSU everything that the Chinese one has plus the following:
   * Switch mode to change between regular DSU & SDSU mode (for when the car goes to the dealer)
   * Soldered on cat6 cable for comma-pedal & Zorro Steering Sensor installation.
 

@@ -8,6 +8,12 @@ Files remain on the comma three device until they are automatically deleted due 
 
 * 32GB stores approximately 1 hour of data/footage
 
+Here's a WolframAlpha link for a calculator: 
+
+Adjust the first factor to 2 if driver video recording is disabled.
+
+https://www.wolframalpha.com/input?i=%28%28%28%283*76MB%29%2B12MB%2B3MB%2B1MB%29%29%2Fminute%29*1+hour
+
 Use the following links to gain an understanding of what video segment(s) are needed:
 
 * [comma connect](//connect.comma.ai)

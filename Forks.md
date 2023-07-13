@@ -6,13 +6,13 @@
 
 *[Unsafe forks will get you banned from comma servers and their associated services.](#bad-forks)*
 
-comma as a policy does not use or debug data from forks! Their changes may be unclear or non-straightforward to them. They will only debug or train on data from their repositories.
-
 openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 
 If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks.
 
 If you can't make sure or aren't sure a fork's code won't ban you from comma servers, you should evaluate the creator of your fork's presence/reputation in the [comma.ai Discord](https://discord.comma.ai). If they aren't there, they may not be following safety and your device may be banned if it runs their fork.
+
+comma as a policy does not use or debug data from forks! Their changes may be unclear or non-straightforward to them. They will only debug or train on data from their repositories.
 
 Fork installation options from a subjective easiest to harder:
 

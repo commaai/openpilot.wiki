@@ -6,7 +6,7 @@
 
 *[Unsafe forks will get you banned from comma servers and their associated services.](#bad-forks)*
 
-comma as a policy does not use data from forks! Their changes may be unclear or non-straightforward. They only debug or train on data from their codebase.
+comma as a policy does not use data from forks! Their changes may be unclear or non-straightforward. They only debug or train on data from their repositories.
 
 openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 

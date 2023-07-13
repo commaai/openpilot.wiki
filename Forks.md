@@ -1,10 +1,12 @@
 ![custom forks](https://user-images.githubusercontent.com/37757984/82701890-d2a56880-9c25-11ea-8ed8-fc287b7ae883.png)
 
+[◄ Home](//github.com/commaai/openpilot/wiki)
+
 **comma does not validate custom forks for safety. Install them at your own risk.**
 
 *[Unsafe forks will get you banned from comma servers and their associated services.](#bad-forks)*
 
-[◄ Home](//github.com/commaai/openpilot/wiki)
+comma as a policy does not use data from forks! Their changes may be unclear or non-straightforward. They only debug or train on data from their codebase.
 
 openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 

@@ -70,7 +70,7 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 
 ### Level 9000 recovery (GPIO)
 
-If your comma three's internal panda needs to be reflashed, and the other methods above do not work. Attempt the following
+If your comma three's internal panda needs to be reflashed, and the other methods above do not work, attempt the following:
 
 To fix the internal panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
 

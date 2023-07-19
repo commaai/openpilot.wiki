@@ -36,7 +36,7 @@ These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's
   * Maintained
   * You get a nice GUI and more to walk you through setting up SSH and so on.
   * Currently only runs on Windows and Android
-### Fork manager at [emu-sh/.oh-my-comma](//github.com/emu-sh/.oh-my-comma) see: [demo](//emu.sh/demo.gif)
+### Fork manager at [emu-sh/.oh-my-comma](//github.com/emu-sh/.oh-my-comma) see: [demo](//imgur.com/Bbr1sPX)
   * Requires [SSH-ing][ssh] and setup.
   * Requires some knowledge of Linux shell behavior.
   * Maintained

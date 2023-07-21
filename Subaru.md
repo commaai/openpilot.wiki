@@ -9,7 +9,8 @@ For general terms, [go here](//github.com/commaai/openpilot/wiki/General-Terms).
 Term | Abbreviation | Definition
 --- | --- | ---
 EyeSight | ES | Subaru's vision based adaptive cruise / emergency braking / lane keeping system
-Global Platform | Global | Subaru's current unified platform, allowing a consistent core between different models. Lowering cost, and improving ease of development. Models using Global Platform include 2017+ Impreza, 2018+ Crosstrek, 2020+ Legacy and 2020+ Outback
+Global Platform | Global / gen1 | Subaru's current unified platform, allowing a consistent core between different models. Lowering cost, and improving ease of development. Models using Global Platform include 2017+ Impreza, 2018+ Crosstrek
+gen2 | Global gen2 | 2020+ Legacy and 2020+ Outback, Same as global gen1, except moved some messages to bus1, especially ones required for long control. Requires eyesight to be disabled to have long control (POC done).
 Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Platform, for example 2015-2019 Outback, 2015-2019 Legacy, 2017-2018 Forester
 
 # Supported Models

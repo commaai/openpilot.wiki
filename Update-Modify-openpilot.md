@@ -33,7 +33,7 @@ Comma's URL Installer is easier but SSH may be a fallback if that doesn't work.
 ### Comma URL Installer
 
 1. Ensure you can "Factory Reset" the device.
-  * See https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for Comma 3's factory reset.
+  * See https://www.youtube.com/watch?v=gNnRmEyVSVQ 's 1st part for Comma 3's factory reset. Mind the YouTube comments re: newer OSes on Comma 3.
 2. Factory Reset the device.
 3. In place of the "openpilot.comma.ai" URL for Custom Software during installation, use "installer.comma.ai/commaai/master-ci".
   * The startup time for `master-ci` can be slower.

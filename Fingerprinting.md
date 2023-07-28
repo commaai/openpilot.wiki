@@ -169,7 +169,7 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 ## Creating Fingerprint 1.0 (deprecated)
 
-1. Turn off car, connect panda to car (normally via giraffe or car harness) and connect panda to comma device running openpilot.
+1. Turn off car, connect panda to car (normally via giraffe or car harness) and connect panda to comma device running openpilot. Note that if you have a C2 or C3 device, the panda is built-in and you do not need to purchase one separately.
 
 2. If you have the car harness, disable openpilot in UI settings so that your car is using the stock system. If you have a giraffe, set the switches so that the stock system is enabled. For this procedure you want to collect the messages sent by the stock system, not openpilot.
 

@@ -1,4 +1,4 @@
-![comma three Image](https://user-images.githubusercontent.com/37757984/127420744-89ca219c-8f8e-46d3-bccf-c1cb53b81bb1.png)
+![openpilot on the comma 3X](https://github.com/commaai/openpilot/assets/4038174/ad977b79-51bb-4b3c-9dca-deeb97bc9a7d)
 
 # Quick Start
 * [Installing Physical Device](../wiki/Installation-Guides)
@@ -8,7 +8,7 @@
 * [Frequently Asked Questions](../wiki/FAQ)
 * [Troubleshooting](../wiki/Troubleshooting)
 * [General Terms](../wiki/General-Terms)
-* [comma three](../wiki/comma-three)
+* [comma three and 3X](../wiki/comma-three)
 
 # Vehicle Information
 Find out specific vehicle limitations and modifications that members of the community make to their cars for a better openpilot experience.

@@ -4,9 +4,9 @@ Files remain on the comma three device until they are automatically deleted due 
 
 * 1TB stores approximately 60 hours of data/footage
 
-* 128GB stores approximately 7 hours of data/footage
-
 * 250GB stores approximately 15 hours of data/footage
+
+* 128GB stores approximately 7 hours of data/footage
 
 * 32GB stores approximately 1 hour of data/footage
 

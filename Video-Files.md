@@ -14,6 +14,13 @@ Here's a WolframAlpha link for a storage size calculator (Adjust the first facto
 
 https://www.wolframalpha.com/input?i=%28%28%28%283*76MB%29%2B12MB%2B3MB%2B1MB%29%29%2Fminute%29*1+hour
 
+Per minute:
+
+* 76 MB for forward/tele camera, extended/wide camera, and driver camera (if enabled)
+* 12 MB for low bitrate h264 encoding forward camera
+* 3 MB for Full Raw Logs
+* 1 MB for Trimmed Lite Logs
+
 Use the following links to gain an understanding of what video segment(s) are needed:
 
 * [comma connect](//connect.comma.ai)

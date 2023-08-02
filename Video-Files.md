@@ -16,8 +16,8 @@ https://www.wolframalpha.com/input?i=%28%28%28%283*76MB%29%2B12MB%2B3MB%2B1MB%29
 
 Per minute:
 
-* 76 MB for forward/tele camera, extended/wide camera, and driver camera (if enabled)
-* 12 MB for low bitrate h264 encoding forward camera
+* 76 MB each for forward/tele camera, extended/wide camera, and driver camera (if enabled). All HEVC/H.265.
+* 12 MB each for low bitrate H.264 encoding forward camera for preview purposes.
 * 3 MB for Full Raw Logs
 * 1 MB for Trimmed Lite Logs
 

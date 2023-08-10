@@ -35,12 +35,12 @@ Use Chrome, Edge, or any other Chromium-based browser.
 
 Choose the following platforms in order of ease of use and setup:
 
-* Mac (Chrome/Edge)
+* Mac
   * It just works. There are no driver or permissions issues.
   * If the screen on the C3X is dead, you can confirm if it's plugged in correctly by opening "System Information" and looking at USB. You should see a device similar to the screenshot below.
     * <img width="1009" alt="Screenshot 2023-08-09 at 9 32 35 PM" src="https://github.com/commaai/openpilot/assets/5363/11b59779-3f61-4626-894e-fcaa94cbb1ed">
-* Windows (Chrome/Edge)
-  * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver so it can boot and stay in fastboot mode once you plug it in like in the video above.
+* Windows
+  * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver before you plug anything in so it can boot and stay in "fastboot" mode once you plug it in like in the video above.
     * Run [Zadig](https://zadig.akeo.ie/).
     * Under Device in the menu bar, select "Create New Device"
       * ![image](https://github.com/commaai/openpilot/assets/5363/d2ab24c4-4764-4d0a-9b18-e3e2e0f1fef4)

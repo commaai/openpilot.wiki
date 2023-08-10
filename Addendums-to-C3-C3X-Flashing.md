@@ -20,7 +20,7 @@ https://youtu.be/gNnRmEyVSVQ?t=200
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.
 
-The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a thicker tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a more involved, but is more reliable.
+The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a thicker tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a quite a bit more involved for setup and installation, but has a longer track record.
 
 Workstation recommendations are in order of ease of use and setup:
 
@@ -61,7 +61,7 @@ Once you have the workstation setup, simply visit the web flasher and follow the
 
 ### [AGNOS Repository](https://github.com/commaai/agnos)
 
-This option requires running commands in a terminal. It is more involved, but is more reliable.
+This option requires running commands in a terminal. It is more involved, but it is a good alternative if the web flasher doesn't work. It also has existed longer than the web flasher.
 
 You are to copy _all_ of the files of the repository down to a folder. Here's a link to make it simple:
 

@@ -61,7 +61,9 @@ Once you have the workstation setup, simply visit the web flasher and follow the
 
 ### [AGNOS Repository](https://github.com/commaai/agnos)
 
-This option requires running commands in a terminal. It is more involved, but it is a good alternative if the web flasher doesn't work. It also has existed longer than the web flasher.
+This option requires running commands in a terminal. It is more involved, but it is a good alternative if the web flasher doesn't work. It also has existed longer than the web flasher. 
+
+The requirement for your computer to see the device in "fastboot" mode is still present. See the Web Flasher instructions above as a reference on how to make sure that is the case.
 
 You are to copy _all_ of the files of the repository down to a folder. Here's a link to make it simple:
 

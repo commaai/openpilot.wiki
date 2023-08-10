@@ -37,6 +37,8 @@ Choose the following platforms in order of ease of use and setup:
 
 * Mac (Chrome/Edge)
   * It just works. There are no driver or permissions issues.
+  * If the screen on the C3X is dead, you can confirm if it's plugged in correctly by opening "System Information" and looking at USB. You should see a device similar to the screenshot below.
+    * <img width="1009" alt="Screenshot 2023-08-09 at 9 32 35 PM" src="https://github.com/commaai/openpilot/assets/5363/11b59779-3f61-4626-894e-fcaa94cbb1ed">
 * Windows (Chrome/Edge)
   * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver so it can boot and stay in fastboot mode once you plug it in like in the video above.
     * Run [Zadig](https://zadig.akeo.ie/).
@@ -49,6 +51,7 @@ Choose the following platforms in order of ease of use and setup:
       * This is one way to visually confirm it is plugged in correctly if the screen is broken.
 * Linux
   * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you are not familiar with Linux, you may want to try the repository option instead.
+  * You can confirm fastboot by running `lsusb` and seeing if it has similar product and vendor IDs to the above.
 
 Once you have the workstation setup, simply visit the web flasher and follow the instructions. Sometimes it may fail and you may need to try again.
 

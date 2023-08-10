@@ -67,4 +67,4 @@ Python does not come pre-installed on any of the platforms. You will need to ins
 
 For all platforms, running `python download.py` is a usable instruction to run the script.
 
-You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell.
+You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell (You may have an error saying you can't run unsigned scripts; Google that and fix it).

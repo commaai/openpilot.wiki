@@ -42,7 +42,7 @@ Choose the following platforms in order of ease of use and setup:
     * Run [Zadig](https://zadig.akeo.ie/).
     * Under Device in the menu bar, select "Create New Device"
       * ![image](https://github.com/commaai/openpilot/assets/5363/d2ab24c4-4764-4d0a-9b18-e3e2e0f1fef4)
-    * Fill in three fields. The first field is just a description and you can fill in anything. In the example image, I've put in "C3 Fastboot". The next two fields are very important. Fill them in with 18D1 and D00D respectively. Press "Install Driver" and .
+    * Fill in three fields. The first field is just a description and you can fill in anything. In the example image, I've put in "C3 Fastboot". The next two fields are very important. Fill them in with `18D1`` and `D00D`` respectively. Press "Install Driver" and give it a few minutes to install.
       * ![image2](https://github.com/commaai/openpilot/assets/5363/8dbc2883-4634-452f-9330-4956b9dd282e)
     * Once you plug your device in following the demonstration video and instructions above, you should see this in device manager:
       * ![image](https://github.com/commaai/openpilot/assets/5363/87759297-8e20-4344-81ea-82fc68af9910)
@@ -58,7 +58,7 @@ This option requires running commands in a terminal. It is more involved, but is
 
 You are to copy _all_ of the files of the repository down to a folder. Here's a link to make it simple:
 
-https://github.com/commaai/agnos/archive/refs/heads/master.zip 
+https://github.com/commaai/agnos/archive/refs/heads/master.zip
 
 Python does not come pre-installed on any of the platforms. You will need to install it. Install any of the offerings from https://python.org for your platform. If Linux, install it from your package manager.
 

@@ -62,6 +62,6 @@ https://github.com/commaai/agnos/archive/refs/heads/master.zip
 
 Python does not come pre-installed on any of the platforms. You will need to install it. Install any of the offerings from https://python.org for your platform. If Linux, install it from your package manager.
 
-The `download.py` instructions on the repo's readme work for Linux and Mac. For Windows, you will need to run `python download.py` instead.
+For all platforms, running `python download.py` is a usable instruction to run the script.
 
 You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell.

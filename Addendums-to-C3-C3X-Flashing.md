@@ -1,0 +1,67 @@
+This is a document of addenums to https://flash.comma.ai and https://github.com/commaai/agnos, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
+
+These instructions are very much a work in progress. They may eventually be merged into the documentations of the web flasher and the repository. The addenums are here because people are running into this situation, need help now, and might not be able to wait.
+
+## What a can't start screen C3/C3X looks like
+
+https://github.com/commaai/openpilot/assets/5363/597e960a-bb42-4c53-aec2-4fca496ab34b
+
+## Visual Demonstration of plugging in the cables in the right order and how fast you should do It
+
+The instructions in the web flasher and the repository say to "plug it in fast", but what does that mean or look like? Here's a video demonstration of what that means.
+
+https://youtu.be/gNnRmEyVSVQ?t=200
+
+## Flashing Choices and Recommendations
+
+The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.
+
+The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a thicker tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a more involved, but is more reliable.
+
+Workstation recommendations are in order of ease of use and setup:
+
+* [Web Flasher](https://flash.comma.ai)
+  * Mac
+  * Windows
+  * Linux
+* [AGNOS Repository](https://github.com/commaai/agnos)
+  * Mac
+  * Linux
+  * Windows
+
+### [Web flasher](https://flash.comma.ai)
+
+Use Chrome, Edge, or any other Chromium-based browser.
+
+Choose the following platforms in order of ease of use and setup:
+
+* Mac (Chrome/Edge)
+  * It just works. There are no driver or permissions issues.
+* Windows (Chrome/Edge)
+  * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver so it can boot and stay in fastboot mode once you plug it in like in the video above.
+    * Run [Zadig](https://zadig.akeo.ie/).
+    * Under Device in the menu bar, select "Create New Device"
+      * ![image](https://github.com/commaai/openpilot/assets/5363/d2ab24c4-4764-4d0a-9b18-e3e2e0f1fef4)
+    * Fill in three fields. The first field is just a description and you can fill in anything. In the example image, I've put in "C3 Fastboot". The next two fields are very important. Fill them in with 18D1 and D00D respectively. Press "Install Driver" and .
+      * ![image2](https://github.com/commaai/openpilot/assets/5363/8dbc2883-4634-452f-9330-4956b9dd282e)
+    * Once you plug your device in following the demonstration video and instructions above, you should see this in device manager:
+      * ![image](https://github.com/commaai/openpilot/assets/5363/87759297-8e20-4344-81ea-82fc68af9910)
+      * This is one way to visually confirm it is plugged in correctly if the screen is broken.
+* Linux
+  * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you are not familiar with Linux, you may want to try the repository option instead.
+
+Once you have the workstation setup, simply visit the web flasher and follow the instructions. Sometimes it may fail and you may need to try again.
+
+### [AGNOS Repository](https://github.com/commaai/agnos)
+
+This option requires running commands in a terminal. It is more involved, but is more reliable.
+
+You are to copy _all_ of the files of the repository down to a folder. Here's a link to make it simple:
+
+https://github.com/commaai/agnos/archive/refs/heads/master.zip 
+
+Python does not come pre-installed on any of the platforms. You will need to install it. Install any of the offerings from https://python.org for your platform. If Linux, install it from your package manager.
+
+The `download.py` instructions on the repo's readme work for Linux and Mac. For Windows, you will need to run `python download.py` instead.
+
+You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell.

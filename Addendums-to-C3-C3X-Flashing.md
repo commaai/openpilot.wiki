@@ -6,6 +6,10 @@ These additional instructions are very much a work in progress. They may eventua
 
 https://github.com/commaai/openpilot/assets/5363/597e960a-bb42-4c53-aec2-4fca496ab34b
 
+Courtesy of marsh#0820 on Discord. 
+
+If you see half a comma before it goes black, this is it.
+
 ## Visual Demonstration of plugging in the cables in the right order and how fast you should do It
 
 The instructions in the web flasher and the repository say to "plug it in fast", but what does that mean or look like? Here's a video demonstration of what that means.

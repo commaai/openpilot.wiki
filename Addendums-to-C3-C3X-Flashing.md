@@ -16,6 +16,8 @@ The instructions in the web flasher and the repository say to "plug it in fast",
 
 https://youtu.be/gNnRmEyVSVQ?t=200
 
+Obviously, if your screen is busted, you can't confirm it on the device. The instructions provide some hints on what it looks like on the attached workstation if you got this action done right.
+
 ## Flashing Choices and Recommendations
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.

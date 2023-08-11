@@ -78,3 +78,10 @@ Python does not come pre-installed on any of the platforms. You will need to ins
 For all platforms, running `python download.py` is a usable instruction to run the script.
 
 You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell (You may have an error saying you can't run unsigned scripts; Google that and fix it).
+
+
+## Misc Notes
+
+* You can flash from Android. So far, this works on a Pixel 6A (abeit it crashed once and the reloaded page works) connected to a C3X with a Thunderbolt 4 USB-C cable.
+  * ![IMG_0989](https://github.com/commaai/openpilot/assets/5363/80dcaea6-63f7-4925-a076-1627b5805420)
+* Comma says there is a known bug with USB 3 to kick something to fastboot. If you use a USB 2.0 cable, or put a USB 2.0 hub in between to make it USB 2.0, you may have a better chance of success.

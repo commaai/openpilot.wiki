@@ -1,5 +1,7 @@
 This is a document of addenums to https://flash.comma.ai and https://github.com/commaai/agnos, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
 
+This post is currently being developed in Discord in this thread: https://discord.com/channels/469524606043160576/1138960979384881212
+
 These additional instructions are very much a work in progress. They may eventually be merged into the documentations of the web flasher and the repository. The addenums are here because people are running into this situation, need help now, and might not be able to wait.
 
 ## What a can't start screen C3/C3X looks like

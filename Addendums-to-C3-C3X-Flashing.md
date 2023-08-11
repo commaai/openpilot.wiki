@@ -84,4 +84,4 @@ You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, yo
 
 * You can flash from Android. So far, this has been confirmed to work on a Pixel 6A (abeit it crashed once and the reloaded page works) or a Pixel 6 connected to a C3X with a Thunderbolt 4 USB-C cable. Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
   * ![IMG_0989](https://github.com/commaai/openpilot/assets/5363/80dcaea6-63f7-4925-a076-1627b5805420)
-* Comma says there is a known bug with USB 3 to kick something to fastboot. If you use a USB 2.0 cable, or put a USB 2.0 hub in between to make it USB 2.0, you may have a better chance of success.
+* Comma says there is a known bug with USB 3 to kick something to fastboot and stay in fastboot. If you use a USB 2.0 cable, or put a USB 2.0 hub in between to make it USB 2.0, you may have a better chance of success.

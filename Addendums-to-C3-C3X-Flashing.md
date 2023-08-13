@@ -93,5 +93,4 @@ You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, yo
 * When after a successful flash to try to resolve a screen bricked c3x, the screen will still be black. Unplug everything, let it drain, and then provide power again.
   * ![PXL_20230812_000600254](https://github.com/commaai/openpilot/assets/5363/b3a57f51-1c31-40b3-944e-85e1df6c92e7)
   * ![PXL_20230812_000759374](https://github.com/commaai/openpilot/assets/5363/f99727f8-e81e-48b1-aff5-8f849f54aa03)
-aea6-63f7-4925-a076-1627b5805420)
 * Comma says there is a known bug with USB 3 to kick something to fastboot and stay in fastboot. If you use a USB 2.0 cable, or put a USB 2.0 hub in between to make it USB 2.0, you may have a better chance of success.

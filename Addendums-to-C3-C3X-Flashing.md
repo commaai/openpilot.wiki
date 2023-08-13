@@ -48,6 +48,10 @@ Choose the following platforms in order of ease of use and setup:
   * It just works. There are no driver or permissions issues.
   * If the screen on the C3X is dead, you can confirm if it's plugged in correctly by opening "System Information" and looking at USB. You should see a device similar to the screenshot below.
     * <img width="1009" alt="Screenshot 2023-08-09 at 9 32 35 PM" src="https://github.com/commaai/openpilot/assets/5363/11b59779-3f61-4626-894e-fcaa94cbb1ed">
+* Android
+  * Pixel 6 with 8GB of RAM: No problem
+  * Pixel 6a with 6GB of RAM: May need a page refresh as it crashes from RAM exhaustion? Just try again and don't open other apps.
+  * Failed with "samsung budget tab"
 * Windows
   * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver before you plug anything in so it can boot and stay in "fastboot" mode once you plug it in like in the video above.
     * Run [Zadig](https://zadig.akeo.ie/).

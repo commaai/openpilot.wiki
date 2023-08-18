@@ -91,9 +91,9 @@ You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, yo
 
 * You can flash from Android. So far, this has been confirmed to work on a Pixel 6A (abeit it crashed once and the reloaded page works) or a Pixel 6 connected to a C3X with a Thunderbolt 4 USB-C cable. Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
   * Working/Known
-    * Pixel 6
-    * Pixel 6A - needs two tries
-    * Galaxy Z Fold 3 
+    * Pixel 6, 8GB RAM
+    * Pixel 6A, 6GB RAM - needs two tries
+    * Galaxy Z Fold 3, 12GB RAM 
   * No
     * Crap Galaxy Tab tablet
 * When after a successful flash to try to resolve a screen bricked c3x, the screen will still be black. Unplug everything, let it drain, and then provide power again.

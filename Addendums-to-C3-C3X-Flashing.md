@@ -49,6 +49,7 @@ Choose the following platforms in order of ease of use and setup:
   * If the screen on the C3X is dead, you can confirm if it's plugged in correctly by opening "System Information" and looking at USB. You should see a device similar to the screenshot below.
     * <img width="1009" alt="Screenshot 2023-08-09 at 9 32 35 PM" src="https://github.com/commaai/openpilot/assets/5363/11b59779-3f61-4626-894e-fcaa94cbb1ed">
 * Android
+  * Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
   * Select "Android" as the device when picking a device to flash at the flasher. This isn't the device you're flashing from, the C3/C3X itself is calling itself "Android".
   * Androids can come in many shapes and sizes unfortunately and their tendency for budget might be an issue:
     * Pixel 6 with 8GB of RAM: No problem

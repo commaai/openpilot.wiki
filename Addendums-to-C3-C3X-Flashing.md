@@ -53,8 +53,10 @@ Choose the following platforms in order of ease of use and setup:
   * Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
   * Select "Android" as the device when picking a device to flash at the flasher. This isn't the device you're flashing from, the C3/C3X itself is calling itself "Android".
   * Androids can come in many shapes and sizes unfortunately and their tendency for budget might be an issue:
-    * Pixel 6 with 8GB of RAM: No problem
-    * Pixel 6a with 6GB of RAM: May need a page refresh as it crashes from RAM exhaustion? Just try again and don't open other apps.
+    * Pixel 6, 8GB RAM - Thunderbolt 4 cable
+    * Pixel 6A, 6GB RAM - needs two tries, may need a page refresh as it crashes from RAM exhaustion? Just try again and don't open other apps. Thunderbolt 4 cable.
+    * Galaxy Z Fold 3, 12GB RAM 
+    * Pixel 7, 8GB RAM
     * Failed with "samsung budget tab"
 * Windows
   * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver before you plug anything in so it can boot and stay in "fastboot" mode once you plug it in like in the video above.
@@ -91,13 +93,6 @@ You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, yo
 
 ## Misc Notes
 
-* You can flash from Android. So far, this has been confirmed to work on a Pixel 6A (abeit it crashed once and the reloaded page works) or a Pixel 6 connected to a C3X with a Thunderbolt 4 USB-C cable. Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
-  * Working/Known
-    * Pixel 6, 8GB RAM
-    * Pixel 6A, 6GB RAM - needs two tries
-    * Galaxy Z Fold 3, 12GB RAM 
-  * No
-    * Crap Galaxy Tab tablet
 * When after a successful flash to try to resolve a screen bricked c3x, the screen will still be black. Unplug everything, let it drain, and then provide power again.
   * ![PXL_20230812_000600254](https://github.com/commaai/openpilot/assets/5363/b3a57f51-1c31-40b3-944e-85e1df6c92e7)
   * ![PXL_20230812_000759374](https://github.com/commaai/openpilot/assets/5363/f99727f8-e81e-48b1-aff5-8f849f54aa03)

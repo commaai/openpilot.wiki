@@ -32,11 +32,12 @@ Workstation recommendations are in order of ease of use and setup with easiest b
   * Mac
   * A **decent/recent** Android phone/device with 6GB+ of RAM. The closer to stock/Pixel, the better.
   * Windows
-  * Linux  
 * [AGNOS Repository](https://github.com/commaai/agnos)
   * Mac
   * Linux
   * Windows
+* [Web Flasher](https://flash.comma.ai)
+  * Linux
 
 ### [Web flasher](https://flash.comma.ai)
 

@@ -10,7 +10,7 @@ https://github.com/commaai/openpilot/assets/5363/597e960a-bb42-4c53-aec2-4fca496
 
 Courtesy of marsh#0820 on Discord. 
 
-If you see half a comma before it goes black, this is it.
+If you see half a comma before it goes black, this is it. This particular failure is usually caused by installing an old fork with an old OS on the last generations of C3 and the C3X.
 
 ## Visual Demonstration of plugging in the cables in the right order and how fast you should do It
 

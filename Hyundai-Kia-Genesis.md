@@ -100,6 +100,12 @@ This harness is currently only used for the Kia EV6 (HDA2 only)
 This harness is currently only used for the Hyundai IONIQ 5
 
 ---
+![Hyundai R](https://github.com/commaai/openpilot/assets/31773928/bbc5adf3-0665-476e-92f3-de791eeac820)
+
+
+This harness is currently only used for the 2023 Palisade/Telluride HDA2 and Hona EV 2nd Gen HDA2
+
+---
 
 # Make-Specific Terms
 

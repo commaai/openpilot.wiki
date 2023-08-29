@@ -6,6 +6,8 @@
 
 *[Unsafe forks will get you banned from comma servers and their associated services.](#bad-forks)*
 
+*Forks are not **apps**. They can change the OS, device, and/or more permanently.*
+
 openpilot [forks](//en.wikipedia.org/wiki/Fork_(software_development)) are used for various purposes, often for use on a certain vehicle or for the development and testing of new features.
 
 If you are starting out and are a beginner, do not use forks. Start with stock openpilot until you gather enough expertise to evaluate and discuss forks.

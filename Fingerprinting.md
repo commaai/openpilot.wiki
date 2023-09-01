@@ -56,9 +56,9 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 ## Step 4 : Add new firmware versions
 
-Go to the [OpenPilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner).
+Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner).
 
-In your OpenPilot fork, browse to `selfdrive/car/<car make>`.
+In your openpilot fork, browse to `selfdrive/car/<car make>`.
 
 In your `values.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x.
 
@@ -114,10 +114,11 @@ Ensure that every single ecu has its firmware in this file.
 
 Commit your change to your repo.
 
-Test your changes by installing your forked OpenPilot branch. On the C3 device, uninstall OpenPilot and reinstall with the following url.
+Test your changes by installing your forked openpilot branch. On the C3 device, uninstall openpilot and reinstall with the following url with your GitHub username and branch name subsituted:
+
 `https://installer.comma.ai/<your github username>/<branch name>`
 
-Once you've confirmed OpenPilot works, create a pull request to upstream your changes to the official OpenPilot code. Once your pull request has been merged, usually within a day or two, your car will be included in the next OpenPilot release and you'll be able to run the official code again.
+Once you've confirmed openpilot works, create a pull request to upstream your changes to the official openpilot code. Once your pull request has been merged, usually within a day or two, your car will be included in the next openpilot release and you'll be able to run the official code again.
 
 ## Fingerprinting 2.0 (Alternative for banned, non-official, or non-comma.ai devices)
 

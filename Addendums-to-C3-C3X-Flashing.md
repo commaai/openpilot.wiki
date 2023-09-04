@@ -100,4 +100,4 @@ You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, yo
   * ![PXL_20230812_000759374](https://github.com/commaai/openpilot/assets/5363/f99727f8-e81e-48b1-aff5-8f849f54aa03)
 * Comma says there is a known bug with USB 3 to kick something to fastboot and stay in fastboot. If you use a USB 2.0 cable, or put a USB 2.0 hub in between to make it USB 2.0, you may have a better chance of success.
 * Flashing using Chrome on Android device - what may happen: "Comma device shows up as android, I click connect. It says connect to Chrome, I click OK. Then I'm back at the green flash button. I click it, then it brings up the device list again, but now it says no compatible devices."
-  * In this case try swapping cables. Use Comma's cable for flashing and the unofficial cable for the power.
+  * In this case try swapping cables. Use Comma's cable for flashing and the unofficial or worse cable for the power. 

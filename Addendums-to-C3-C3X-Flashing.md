@@ -59,6 +59,7 @@ Choose the following platforms in order of ease of use and setup:
     * Pixel 7, 8GB RAM
     * Asus Zenfone 9 - Unknown RAM
     * Failed with "samsung budget tab"
+    * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM
 * Windows
   * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver before you plug anything in so it can boot and stay in "fastboot" mode once you plug it in like in the video above.
     * Run [Zadig](https://zadig.akeo.ie/).

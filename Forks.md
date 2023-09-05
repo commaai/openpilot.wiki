@@ -68,11 +68,12 @@ Owner(s)       | Link                                                           
 @Ponzu       | [Ponzu07](//github.com/ponzu07/openpilot)                       | Japanese?
 @PaulLee       | [cebu13](//github.com/cebu13/openpilot)                       | Korean version
 
-## Bad Forks
+## Known Bad Forks
 
-These are bad forks that do not document that they will get you banned. Don't install them as  your device will never be able to use comma services again. 
+These are bad forks that do not document that they will get you banned. Don't install them as your device will never be able to use comma online services again. For obvious reasons, this list and reasons are not exhaustive.
 
-* neokii/npilot
+* neokii/npilot - dm disabling
+* OPKR - dm disabling is an option
 
 # Development
 

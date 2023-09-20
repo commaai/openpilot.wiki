@@ -22,7 +22,7 @@ Getting firmware versions with these instructions requires an official device. [
 
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai, Volkswagen and Ford.
 
-🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out.
+🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out. If they deem it necessary hardcode the fingerprint, let them know about the [Hardcoded Fingerprint comma.ai openpilot Continuous Micro-Fork Generator branches](https://github.com/hardcoded-fp/openpilot/).
 
 ## Step 1 : Record a Drive
 

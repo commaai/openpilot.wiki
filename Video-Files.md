@@ -6,7 +6,7 @@ Files remain on the comma three device until they are automatically deleted due 
 
 * 250GB stores approximately 15 hours of data/footage
 
-* 128GB stores approximately 7 hours of data/footage
+* 128GB (C3X) stores approximately 7 hours of data/footage
 
 * 32GB stores approximately 1 hour of data/footage
 

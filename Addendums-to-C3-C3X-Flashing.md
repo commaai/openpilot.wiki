@@ -72,7 +72,7 @@ Choose the following platforms in order of ease of use and setup:
       * ![image](https://github.com/commaai/openpilot/assets/5363/87759297-8e20-4344-81ea-82fc68af9910)
       * This is one way to visually confirm it is plugged in correctly if the screen is broken.
 * Linux
-  * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you are not familiar with Linux, you may want to try the repository option instead.
+  * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you want something more surgical, look at the product and device IDs above and google `WebUSB Chrome Linux`. If you are not familiar with Linux, you may want to try the repository option instead.
   * You can confirm fastboot by running `lsusb` and seeing if it has similar product and vendor IDs to the above.
 
 Once you have the workstation setup, simply visit the web flasher and follow the instructions. Sometimes it may fail, and you may need to try again. Try to not disturb your C3/C3X and workstation while this is all happening.

@@ -80,7 +80,7 @@ With comma prime, low quality videos and condensed logs are uploaded constantly.
 
 ### Where is my dashcam video footage stored? How can I stitch the segments together?
 
-Videos are stored on the device in `/sdcard/realdata` as 1 minute segment directories.  Each directory contains the log data and video in `hevc` form.  You can stitch these videos together using this Linux command:
+Videos are stored on the device in `/data/media/0/realdata` as 1 minute segment directories.  Each directory contains the log data and video in `hevc` form.  You can stitch these videos together using this Linux command:
 
 ```
 cat fcamera1.hevc fcamera2.hevc fcamera3.hevc > output.hevc

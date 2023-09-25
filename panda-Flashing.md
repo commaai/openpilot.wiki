@@ -28,12 +28,6 @@ On newer code...
 ./recover.sh
 ```
 
-#### Red Panda
-
-```sh
-./recover_h7.sh
-```
-
 #### On older code...
 
 `pkill -f boardd; cd /data/openpilot/panda/board; make; reboot`

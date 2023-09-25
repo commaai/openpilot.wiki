@@ -50,6 +50,8 @@ Run the command, `lsusb` and look for a line like the following to see if the pa
 
 ```Bus 001 Device 005: ID bbaa:ddcc```
 
+Note: Does not work on 3X
+
 If you see that line among the five lines of output; good. Try the above recovery steps, but try harder.
 
 If not, power down your c3 and wait at least 20 minutes for the power to fully drain. The panda should start on the next boot, perhaps into DFU mode, and connect.
@@ -67,6 +69,8 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 If your comma three's internal panda needs to be reflashed, and the other methods above do not work, attempt the following:
 
 To fix the internal panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
+
+Note: Not for comma 3X
 
 ```sh
 echo 124 > /sys/class/gpio/export

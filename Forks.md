@@ -74,6 +74,7 @@ These are bad forks that do not document that they will get you banned. Don't in
 
 * neokii/npilot - dm disabling
 * OPKR - dm disabling is an option
+* Spacepilot - lots of unsafe code.
 
 # Development
 

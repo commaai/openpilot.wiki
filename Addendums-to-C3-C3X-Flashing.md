@@ -59,6 +59,7 @@ Choose the following platforms in order of ease of use and setup:
     * Pixel 7, 8GB RAM
     * Asus Zenfone 9 - Unknown RAM
     * Galaxy S10 - Unknown RAM, 6GB+
+    * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab"
     * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM
 * Windows

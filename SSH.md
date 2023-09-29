@@ -162,6 +162,7 @@ The instructions on [ssh.comma.ai](//ssh.comma.ai/) for a saved connection are s
 ```
 Host comma-*
   Port 22
+  User comma
   IdentityFile ~/.ssh/my_github_key
   ProxyCommand ssh ${%h}@ssh.comma.ai -W ${%h}:%p
 
@@ -176,6 +177,7 @@ Better yet, if you just want to connect directly to your vehicle without memoriz
 ```
 Host comma-rav4
   Port 22
+  User comma
   IdentityFile ~/.ssh/my_github_key
   ProxyCommand ssh <DongleID>@ssh.comma.ai -W <DongleID>:%p
 

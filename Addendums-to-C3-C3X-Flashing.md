@@ -29,8 +29,7 @@ The web flasher is great as it's easy to use and works on all platforms. However
 Workstation recommendations are in order of ease of use and setup with easiest being on top:
 
 * [Web Flasher](https://flash.comma.ai)
-  * Mac
-  * A **decent/recent** Android phone/device with 6GB+ of RAM. The closer to stock/Pixel, the better.
+  * **Decent/recent** Android phone/device with 6GB+ of RAM or Mac
   * Windows
 * [AGNOS Repository](https://github.com/commaai/agnos)
   * Mac

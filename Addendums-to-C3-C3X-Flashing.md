@@ -36,6 +36,12 @@ Workstation/Platform recommendations are in order of ease of use and setup with 
 * [AGNOS Repository](https://github.com/commaai/agnos) + Windows
 * [Web Flasher](https://flash.comma.ai) + Linux
 
+### Cable Choices
+
+Use the comma provided right angle harness USB-C/OBD-C cable between your workstation/platform and the comma device's port 2. Use *your* cable just for power to the comma device. 
+
+Comma's cable is known to have all wires/pins necessary for trouble-free flashing. Your cable from "somewhere" might not.
+
 ### [Web flasher](https://flash.comma.ai)
 
 Use Chrome, Edge, or any other Chromium-based browser.

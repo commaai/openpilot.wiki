@@ -38,7 +38,7 @@ Workstation/Platform recommendations are in order of ease of use and setup with 
 
 ### Cable Choices
 
-Use the comma provided right angle harness USB-C/OBD-C cable between your workstation/platform and the comma device's port 2. Use *your* cable just for power to the comma device. 
+Use the comma's provided right angle harness USB-C/OBD-C cable between your workstation/platform and the comma device's port 2. Use *your* cable just for power to the comma device to port 1. 
 
 Comma's cable is known to have all wires/pins necessary for trouble-free flashing. Your cable from "somewhere" might not.
 

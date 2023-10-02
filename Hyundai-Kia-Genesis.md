@@ -120,7 +120,7 @@ Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harne
 ![Hyundai R](https://github.com/commaai/openpilot/assets/31773928/bbc5adf3-0665-476e-92f3-de791eeac820)
 
 
-This harness is currently only used for the 2023 Palisade/Telluride HDA2 and Hona EV 2nd Gen HDA2
+This harness is currently only used for the 2023 Palisade/Telluride HDA2 and Kona EV 2nd Gen HDA2
 Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/EV6_Harness.sch.pdf) 
 
 ---

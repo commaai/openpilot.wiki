@@ -56,7 +56,7 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 ## Step 4 : Add new firmware versions
 
-Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner).
+Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner). Please make sure your repository name is "openpilot" which is default, don't change it.
 
 In your openpilot fork, browse to `selfdrive/car/<car make>`.
 

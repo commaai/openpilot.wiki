@@ -64,6 +64,7 @@ Choose the following platforms in order of ease of use and setup:
     * Galaxy Z Fold 4, 12GB RAM 
     * Pixel 7, 8GB RAM
     * Asus Zenfone 9 - Unknown RAM
+    * Asus Zenfone 9 - 8GB+ 
     * Galaxy S10 - Unknown RAM, 6GB+
     * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab"

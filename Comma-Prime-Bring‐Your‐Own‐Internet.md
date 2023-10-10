@@ -15,15 +15,17 @@ With the vehicle off, the following functionality requires a SIM card and carrie
 * Live GPS tracking
 * Take pictures remotely
 
-Comma Connect currently two options. One is where comma handles the internet connectivity and gives you the SIM card. This is the simplest but is quite expensive. A typically cheaper alternative is "Bring Your Own Internet". You can tether or provide your own SIM card. 
+Comma Connect currently has two options for subscriptions. One is where comma handles the internet connectivity and gives you the SIM card. This is the simplest but is quite expensive. The other is "Lite" where you "Bring Your Own Internet". You can tether to your phone or provide your own SIM card. 
 
-This page keeps track of those options as experienced by the greater community. Carrier/Internet offerings are a chaotic and evolving landscape. You could pay comma to handle this chaos for you but if you are willing to brave that yourself, you can save quite a lot. 
+This page keeps track of the bring your own SIM card options as experienced by the greater community. Carrier/Internet offerings are a chaotic and evolving landscape. You could pay comma to handle this chaos for you but if you are willing to brave that yourself, you can save quite a lot. 
 
 # Desirable Features
 
 * Cheaper than $20
 * Provides 1-6GB of data.
 * Provides a physical SIM. The C3/C3X do not support ESIM. 
+* Internet of Things Friendly
+  * Account completely manageable through web interface and does not require an app.
 
 # Carrier Experiences/Compatibility
 
@@ -33,29 +35,32 @@ This page keeps track of those options as experienced by the greater community. 
 
 ## Unverified
 
-Pricing is rounded to nearest $. Taxes Unknown.
+Stuff here has unknown compatibility.
+
+Pricing is rounded to nearest $. Order is random.
 
 * Tello
   * URLs
     * https://tello.com/buy/custom_plans
   * Pricing
     * $6/mo 1GB
-    * $10/mo 10GB
+    * $10/mo 2GB
     * $2 SIM
+  * Setup Notes
+    * TBD
 * MobileX
   * URLs
     * https://mymobilex.com/plans/
   * Pricing
     * $2/mo + $2/GB
     * $10 SIM
-* T-Mobile Tablet Plan
-  * URLs
-    * 
-  * Pricing
-    * $10/mo, but $5/mo if you pay with a bank account
-    * SIM cost unknown
   * Setup Notes
     * TBD
-
-
-***
+* T-Mobile Tablet Plan
+  * URLs
+    * https://www.t-mobile.com/cell-phone-plans/affordable-data-plans
+  * Pricing
+    * $10/mo, but $5/mo if you pay with a bank account
+    * $Unknown SIM
+  * Setup Notes
+    * TBD

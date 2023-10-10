@@ -1,8 +1,9 @@
 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
- WIP: still needs comma low data mode
+ WIP: still needs comma low data mode and page is supppppper rough
 
 ---
 ***
+
 
 Comma Prime is a subscription service that enhances parts of the openpilot experience. Part of this experience requires internet connectivity to the backend.
 

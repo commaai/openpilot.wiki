@@ -1,5 +1,8 @@
-WIP: still needs comma low data mode
+🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
+ WIP: still needs comma low data mode
+
 ---
+***
 
 Comma Prime is a subscription service that enhances parts of the openpilot experience. Part of this experience requires internet connectivity to the backend.
 
@@ -54,3 +57,5 @@ Pricing is rounded to nearest $. Taxes Unknown.
   * Setup Notes
     * TBD
 
+
+***

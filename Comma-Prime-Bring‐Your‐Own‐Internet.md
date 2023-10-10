@@ -30,15 +30,23 @@ This page keeps track of the bring your own SIM card options as experienced by t
 
 # Carrier Experiences/Compatibility
 
+# Canada
+
 ## Verified
 
 * None at the moment
 
 ## Unverified
 
-Stuff here has unknown compatibility.
+* None at the moment
 
-Pricing is rounded to nearest $. Order is random.
+# United States
+
+## Verified
+
+* None at the moment
+
+## Unverified
 
 * Tello
   * URLs

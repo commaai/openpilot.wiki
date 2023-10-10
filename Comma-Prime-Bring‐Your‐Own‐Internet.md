@@ -16,7 +16,7 @@ With the vehicle off, the following functionality requires a SIM card and carrie
 * Live GPS tracking
 * Take pictures remotely
 
-Comma Connect currently has two options for subscriptions. One is where comma handles the internet connectivity and gives you the SIM card. This is the simplest but is quite expensive. The other is "Lite" where you "Bring Your Own Internet". You can tether to your phone or provide your own SIM card. 
+Comma Connect currently has two options for subscriptions. One is where comma handles the internet connectivity and gives you the SIM card. This is the simplest but is quite expensive and US-only. The other is "Lite" where you "Bring Your Own Internet". You can tether to your phone or provide your own SIM card. 
 
 This page keeps track of the bring your own SIM card options as experienced by the greater community. Carrier/Internet offerings are a chaotic and evolving landscape. You could pay comma to handle this chaos for you but if you are willing to brave that yourself, you can save quite a lot. 
 

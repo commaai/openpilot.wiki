@@ -40,6 +40,8 @@ This page keeps track of the bring your own SIM card options as experienced by t
 
 * None at the moment
 
+## Incompatible
+
 # United States
 
 ## Verified
@@ -73,3 +75,5 @@ This page keeps track of the bring your own SIM card options as experienced by t
     * $Unknown SIM
   * Setup Notes
     * TBD
+
+## Incompatible

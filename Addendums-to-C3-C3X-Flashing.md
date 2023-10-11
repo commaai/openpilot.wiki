@@ -28,7 +28,7 @@ The quick summary is that the instructions above put your device in "fastboot" m
 
 The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a thicker tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a quite a bit more involved for setup and installation, but has a longer track record.
 
-Workstation/Platform recommendations are in order of ease of use and setup with easiest being on top:
+Workstation/Platform recommendations are in order of ease of use, setup, and observed reliability with the best being on top:
 
 * [Web Flasher](https://flash.comma.ai) + **Decent** Android Phone with 6GB+ of RAM
 * [Web Flasher](https://flash.comma.ai) + Mac

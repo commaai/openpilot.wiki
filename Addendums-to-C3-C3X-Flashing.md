@@ -30,8 +30,8 @@ The web flasher is great as it's easy to use and works on all platforms. However
 
 Workstation/Platform recommendations are in order of ease of use, setup, and observed reliability with the best being on top:
 
-* [Web Flasher](https://flash.comma.ai) + **Decent** Android Phone with 6GB+ of RAM
 * [Web Flasher](https://flash.comma.ai) + Mac
+* [Web Flasher](https://flash.comma.ai) + **Decent** Android Phone with 6GB+ of RAM
 * [Web Flasher](https://flash.comma.ai) + ChromeOS
 * [Web Flasher](https://flash.comma.ai) + Windows
 * [AGNOS Repository](https://github.com/commaai/agnos) + Mac
@@ -70,6 +70,8 @@ Choose the following platforms in order of ease of use and setup:
     * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab"
     * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM
+* ChromeOS
+  * Unknown on how to confirm if plugged in correctly. TODO: Some about://chrome pages?
 * Windows
   * You will need to install [Zadig](https://zadig.akeo.ie/) to install the driver for the "fastboot" mode of the device. It is important to "pre-install" the driver before you plug anything in so it can boot and stay in "fastboot" mode once you plug it in like in the video above.
     * Run [Zadig](https://zadig.akeo.ie/).

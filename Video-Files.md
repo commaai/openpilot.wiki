@@ -136,6 +136,8 @@ The Segment ID is copied to your clipboard as text. You can paste it into a text
 
 Later, when we're looking for files, you'll need to know the segment ID. As an example, the above segment ID folder would be `2023-10-06--21-30-05--1`. You'll need to know the segment IDs of all you want to download from the device. If you wanted minutes 1 through 4, you would need to know the segment IDs of 1, 2, 3, and 4 which as an example would be `2023-10-06--21-30-05--1`, `2023-10-06--21-30-05--2`, `2023-10-06--21-30-05--3`, and `2023-10-06--21-30-05--4`.
 
+Now that you have this, setup/get the software needed to download the files.
+
 ##### Openpilot Toolkit
 
 ![image](https://camo.githubusercontent.com/b4b5277e40b8a6e0542b6487549ea76565457943a1016183cd153e10dcef4026/68747470733a2f2f692e696d6775722e636f6d2f474147353237512e706e67)

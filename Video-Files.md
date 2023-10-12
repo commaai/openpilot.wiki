@@ -122,6 +122,8 @@ Use the Files dropdown and select Upload All Files to queue up all the segments 
 
 Use the Files dropdown to queue raw camera video file HEVC segments for upload and to download them after they have been uploaded. You'll have to click on the timeline in each segment before clicking the necessary action in the Files dropdown.
 
+Note that Connect doesn't show *all* the files that are on your device. Routes older than a certain time disappear from view. That means a route that hasn't been pruned for space but falls past the 3 days old mark could still be on your device. To retrieve that you must use the below:
+
 #### Openpilot Toolkit/SSH/SFTP
 
 Use the Files dropdown in connect to get a copy of the segment ID. 

@@ -106,7 +106,7 @@ Unfortunately, this is a bit more complicated.
 
 ### Identifying the needed segments to retrieve
 
-Every time you click on the timeline, you will also be browsing segments as well. You will see that as you hover over the timeline, there is a number after the timestamp. That is the segment number for the route. As a reminder, segments are 1 minute long video and data files of the same timeframe. 
+Every time you click on the timeline, you will also be browsing segments as well. You will see that as you hover over the timeline, there is a number before the timestamp. That is the segment number for the route. As a reminder, segments are 1 minute long video and data files of the same timeframe. 
 
 The best way to use connect to get the needed footage is to contract the timeline to the time period you want, and then hover your mouse across the entire timeline to find all the segment numbers of the segments you want.
 

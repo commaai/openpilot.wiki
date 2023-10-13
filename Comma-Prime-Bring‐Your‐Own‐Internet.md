@@ -88,4 +88,6 @@ Apparently there's a Quectel modem in there. It is insanely easy to find answers
 
 ## ESIM, Remote SIM Provisioning
 
-https://www.digikey.com/en/products/detail/truphone-limited/SIM-S-IO3-TRI-2-LP/11568181 + https://github.com/Truphone/LPAdesktop + https://forums.quectel.com/uploads/short-url/cBnrTmjnCg7OGnqRsk8dIpbHuVX.pdf might be a path. Very under-investigated.
+Underinvestigated, unimplemented. Need to bring your own ESIM. Hey, maybe comma could bundle someone makes it work.
+
+ST33G1M2 chip , https://www.digikey.com/en/products/detail/truphone-limited/SIM-S-IO3-TRI-2-LP/11568181 + https://github.com/Truphone/LPAdesktop + https://forums.quectel.com/uploads/short-url/cBnrTmjnCg7OGnqRsk8dIpbHuVX.pdf might be a path. Very under-investigated. 

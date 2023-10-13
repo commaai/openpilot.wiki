@@ -1,8 +1,10 @@
 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
- WIP: still needs comma low data mode and page is supppppper rough
+
+WIP: still needs comma low data mode and page is supppppper rough
+
+WIP! Forks like Sunnypilot have an option to disable on-road uploads. Stock comma does not though they will accept/help develop changes to do so.
 
 ---
-***
 
 
 Comma Prime is a subscription service that enhances parts of the openpilot experience. Part of this experience requires internet connectivity to the backend.

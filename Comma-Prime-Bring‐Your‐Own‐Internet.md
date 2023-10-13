@@ -46,10 +46,6 @@ This page keeps track of the bring your own SIM card options as experienced by t
 
 ## Verified
 
-* None at the moment
-
-## Unverified
-
 * Tello
   * URLs
     * https://tello.com/buy/custom_plans
@@ -58,7 +54,10 @@ This page keeps track of the bring your own SIM card options as experienced by t
     * $10/mo 2GB
     * $2 SIM
   * Setup Notes
-    * TBD
+    * Recommended and used by SunnyHarbin of Sunnypilot.
+
+## Unverified
+
 * MobileX
   * URLs
     * https://mymobilex.com/plans/
@@ -66,7 +65,8 @@ This page keeps track of the bring your own SIM card options as experienced by t
     * $2/mo + $2/GB
     * $10 SIM
   * Setup Notes
-    * TBD
+    * Might be too PITA; app only management.
+    * Rather expensive SIM.
 * T-Mobile Tablet Plan
   * URLs
     * https://www.t-mobile.com/cell-phone-plans/affordable-data-plans
@@ -75,5 +75,9 @@ This page keeps track of the bring your own SIM card options as experienced by t
     * $Unknown SIM
   * Setup Notes
     * TBD
+
+## IMEI
+
+Apparently there's a Quectel modem in there. It is insanely easy to find answers on changing the IMEI. You are responsible for respecting the laws though and not commiting fraud with the IMEI changing abilities. Make sure you record your old IMEI. 
 
 ## Incompatible

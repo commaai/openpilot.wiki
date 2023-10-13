@@ -78,8 +78,14 @@ This page keeps track of the bring your own SIM card options as experienced by t
   * Setup Notes
     * TBD
 
+## Incompatible
+
+# Misc. Topics
+
 ## IMEI
 
 Apparently there's a Quectel modem in there. It is insanely easy to find answers on changing the IMEI. You are responsible for respecting the laws though and not commiting fraud with the IMEI changing abilities. Make sure you record your old IMEI. 
 
-## Incompatible
+## ESIM, Remote SIM Provisioning
+
+https://www.digikey.com/en/products/detail/truphone-limited/SIM-S-IO3-TRI-2-LP/11568181 + https://github.com/Truphone/LPAdesktop + https://forums.quectel.com/uploads/short-url/cBnrTmjnCg7OGnqRsk8dIpbHuVX.pdf might be a path. Very under-investigated.

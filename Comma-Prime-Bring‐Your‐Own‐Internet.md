@@ -45,7 +45,7 @@ This page keeps track of the bring your own SIM card options as experienced by t
 
 ## Incompatible
 
-* Bell
+# Bell
 * Unlimited Share Mobility Plan + $10 Unlimited Share Tablet plan: Doesn't work. It has to be a tablet purchased from Bell.
 
 

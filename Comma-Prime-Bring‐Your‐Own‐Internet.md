@@ -45,8 +45,8 @@ This page keeps track of the bring your own SIM card options as experienced by t
 
 ## Incompatible
 
-# Bell
-* Unlimited Share Mobility Plan + $10 Unlimited Share Tablet plan: Doesn't work. It has to be a tablet purchased from Bell.
+* Bell
+  * Unlimited Share Mobility Plan + $10 Unlimited Share Tablet plan: Doesn't work. It has to be a tablet purchased from Bell.
 
 
 Note: Bell has a IMEI lock on all tablet plans. You can find your IMEI of your C3/C3X on logs found on your https://useradmin.comma.ai , and update the IMEI of your plan on Bell's web portal as of 2023-Oct-03.

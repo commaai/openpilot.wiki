@@ -1,6 +1,6 @@
 # Consider another device for serious "dashcam" purposes
 
-If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/). 
+If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/).
 
 * Comma devices can lose and have lost up to a minute of footage in the event of a crash and power-cutout due to the way the comma device records video.
 * Getting the video off the comma device in a suitable and digestible format is a bit of a pain.
@@ -30,10 +30,9 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
   * High bitrate video is uploaded to comma connect when you press the "Upload Video" button for each video segment/minute you are looking at or pressing "Upload All Files" when looking at a series of segments/minutes.
   * If the data doesn't exist on the device, such as being deleted from space pressure, it cannot be uploaded to comma connect.
   * You can download high bitrate video from comma connect that have manually uploaded.
-  * "Routes" 3 days old are deleted unless you have Comma Prime, otherwise a year.  
+  * "Routes" 3 days old are deleted unless you have Comma Prime, otherwise a year.
   * You can preserve 10 "routes" to keep them from being deleted after the time limit. More than 10 routes can be preserved with Comma Prime.
   * Setting up SSH/SFTP access to your comma device is not required to use comma connect.
-  * Prime users can use a built-in clipping functionality to export video clips up to 5 minutes from comma connect in an easily digestable format.
 * comma Device
   * _Your_ device, a comma device that records data to its local storage and uploads it to comma connect.
   * Old data is deleted when the device runs out of space, not by time limits like in comma connect.
@@ -41,7 +40,7 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
   * You can download your own data over and store it however you want.
   * Tools such as Openpilot Toolkit for Windows/Android can assist with this.
   * Some custom forks may include built-in webservers.
-  
+
 # Retention
 
 It is imperative that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you.
@@ -86,27 +85,13 @@ Finally, let's get to the meat of the matter. How do you get video off the devic
 
 Access comma connect at https://connect.comma.ai/. Log in with the same account and account login type you paired your device with.
 
-Click on a route to view it. You will see a timeline. 
+Click on a route to view it. You will see a timeline.
 
 Click on the timeline to view the video. Drag on the timeline to contract the timeline to a specific time period. Press the X to re-expand the timeline away from a specific time period.
 
-## Comma Connect (Prime)
-
-So, this is easy, but it is not free.
-
-Click and drag contract the timeline to the time period you want.
-
-Press Create Clip and follow the instructions. 
-
-Comma Connect will completely handle the upload and processing of the video on the server side. It will be available for download in the Clips section. 
-
-## Retrieving this yourself without Comma Prime
-
-Unfortunately, this is a bit more complicated.
-
 ### Identifying the needed segments to retrieve
 
-Every time you click on the timeline, you will also be browsing segments as well. You will see that as you hover over the timeline, there is a number before the timestamp. That is the segment number for the route. As a reminder, segments are 1 minute long video and data files of the same timeframe. 
+Every time you click on the timeline, you will also be browsing segments as well. You will see that as you hover over the timeline, there is a number before the timestamp. That is the segment number for the route. As a reminder, segments are 1 minute long video and data files of the same timeframe.
 
 The best way to use connect to get the needed footage is to contract the timeline to the time period you want, and then hover your mouse across the entire timeline to find all the segment numbers of the segments you want.
 
@@ -114,19 +99,21 @@ With this information, you can identify the segments you want to upload/download
 
 ### Retrieving the raw files
 
-#### Comma Connect (Free)
+#### Comma Connect
 
-Click and drag contract the timeline to the time period you want. 
+Click and drag contract the timeline to the time period you want.
 
 Use the Files dropdown and select Upload All Files to queue up all the segments in the time period you want to upload.
 
 Use the Files dropdown to queue raw camera video file HEVC segments for upload and to download them after they have been uploaded. You'll have to click on the timeline in each segment before clicking the necessary action in the Files dropdown.
 
-Note that Connect doesn't show *all* the files that are on your device. Routes older than a certain time disappear from view. That means a route that hasn't been pruned for space but falls past the 3 days old mark could still be on your device. To retrieve that you must use the below:
+Note that Connect doesn't show *all* the files that are on your device. Routes older than a certain time disappear from view. That means a route that hasn't been pruned for space but falls past the 3 days old mark could still be on your device. If you have Prime, that time limit is a year.
+
+To retrieve that you must use the below:
 
 #### Openpilot Toolkit/SSH/SFTP
 
-Use the Files dropdown in connect to get a copy of the segment ID. 
+Use the Files dropdown in connect to get a copy of the segment ID.
 
 A segment ID looks like this:
 
@@ -134,7 +121,7 @@ A segment ID looks like this:
 
 The first part is the device ID. The second part is the date, time, and segment ID number of the route. You only need the second part.
 
-The Segment ID is copied to your clipboard as text. You can paste it into a text editor for your reference. 
+The Segment ID is copied to your clipboard as text. You can paste it into a text editor for your reference.
 
 Later, when we're looking for files, you'll need to know the segment ID. As an example, the above segment ID folder would be `2023-10-06--21-30-05--1`. You'll need to know the segment IDs of all you want to download from the device. If you wanted minutes 1 through 4, you would need to know the segment IDs of 1, 2, 3, and 4 which as an example would be `2023-10-06--21-30-05--1`, `2023-10-06--21-30-05--2`, `2023-10-06--21-30-05--3`, and `2023-10-06--21-30-05--4`.
 
@@ -209,13 +196,13 @@ copy /b fcamera1.hevc+fcamera2.hevc+fcamera3.hevc output.hevc
 
 ## Making the `.hevc` file more consumable in other applications that support H.265/HEVC .MP4 files.
 
-These steps will produce a .MP4 file that can be played in many video players or uploaded to a web service at the correct 20 FPS if they support .H265/HEVC. 
+These steps will produce a .MP4 file that can be played in many video players or uploaded to a web service at the correct 20 FPS if they support .H265/HEVC.
 
 ### Browser (ffmpeg-online)
 
 1. Visit https://ffmpeg-online.vercel.app/?inputOptions=-r%2020%20-i&outputOptions=-c%20copy%20-map%200%20-vtag%20hvc1
 
-2. "Upload" the `.hevc` file. 
+2. "Upload" the `.hevc` file.
    * Technically it never gets uploaded to a server, but the file is loaded into the web page running on your computer to be processed .
 
 3. Ensure the settings are what it is below, with changes to the output file name as you desire.
@@ -225,7 +212,7 @@ These steps will produce a .MP4 file that can be played in many video players or
    Field 3: `-c copy -map 0 -vtag hvc1`
 
    It should look somewhat similar to this:
-   
+
    <img width="604" alt="image" src="https://user-images.githubusercontent.com/5363/209357264-457f969d-7e6e-402b-b538-b060d4b67271.png">
 
 4. Click the `run` button, let it process, and then click the `download file` link that appears below.
@@ -259,7 +246,7 @@ https://github.com/mifi/lossless-cut is a free cool way to join/trim/cut videos 
 
 https://user-images.githubusercontent.com/5363/219708673-4673f4ff-9b47-4c57-9be3-65f3ea703f3f.mp4
 
-Video files do not include the UI. You'll need to re-render the video with the UI. 
+Video files do not include the UI. You'll need to re-render the video with the UI.
 
 The primary platform for this is Replicate which is extremely cheap and pay as you go. Please see the README of the project for more information:
 

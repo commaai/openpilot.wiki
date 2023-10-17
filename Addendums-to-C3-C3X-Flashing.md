@@ -67,6 +67,7 @@ Choose the following platforms in order of ease of use and setup:
     * Asus Zenfone 9 - Unknown RAM
     * Asus Zenfone 9 - 8GB+ 
     * Galaxy S10 - Unknown RAM, 6GB+
+    * Galaxy S22 - 8GB RAM
     * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab" - who knows, probably low ram amount
     * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM

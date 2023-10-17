@@ -71,6 +71,7 @@ Choose the following platforms in order of ease of use and setup:
     * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab" - who knows, probably low ram amount
     * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM
+  * Some Android devices even with 6GB or 8GB of RAM may still fail to flash. Symptoms of this can include Chrome crashing at the unpacking step. In this situation, try quitting/force quitting other apps/services, setting processor performance to maximum, increasing virtual memory, or any other adjustments on your Android device you can make to free up RAM.
 * ChromeOS
   * Unknown on how to confirm if plugged in correctly. TODO: Some about://chrome pages?
 * Windows

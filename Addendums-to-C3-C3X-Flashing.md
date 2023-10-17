@@ -22,6 +22,14 @@ https://youtu.be/gNnRmEyVSVQ?t=200
 
 Obviously, if your screen is busted, you can't confirm it on the device. The instructions below provide some hints on what it looks like on the attached workstation if you got this action done right.
 
+### Video Notes
+
+The video is a bit old and some of it can be outdated.
+
+* The video was produced before the web flasher's availability.
+* If your battery/charger/cable/setup powers up your C3 on port 1, you're good. A USB-A to USB-C setup has a higher chance to work than a USB-C to USB-C setup but if you have a working USB-C to USB-C setup working anyway on port 1 powering, you're good. Port 2 can be C to C as well.
+* The video does not go into the scenario where fastboot doesn't show up on the screen as that scenario had not encountered.
+
 ## Flashing Choices and Recommendations
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.

@@ -26,7 +26,7 @@ Obviously, if your screen is busted, you can't confirm it on the device. The ins
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.
 
-The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a thicker tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a quite a bit more involved for setup and installation, but has a longer track record.
+The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a more opaque tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a quite a bit more involved for setup and installation has a longer track record, but is quite down the list for the painful setup and installation issue; also, the AGNOS flasher's historical track record is quickly being overtaken by the web flasher's record.
 
 Workstation/Platform recommendations are in order of ease of use, setup, and observed reliability with the best being on top:
 

@@ -63,17 +63,20 @@ Note: Bell has a IMEI lock on all tablet plans. You can find your IMEI of your C
     * $10/mo 2GB
     * $2 SIM
   * Setup Notes
-    * Was previously used by SunnyHarbin of Sunnypilot.
+    * Was previously used by SunnyHaibin of Sunnypilot.
 * MobileX
   * URLs
     * https://mymobilex.com/plans/
   * Pricing
     * $2/mo + $2/GB
+    * $15/mo 5GB unlimited plan, throttled to 512kbps after 5GB
     * $10 SIM
   * Setup Notes
     * App Only Management.
     * Needs a valid IMEI from anything.
     * SIM is ~$8 after 1st month credit
+    * Use `mx5g.vzwentp` for APN, does not autoconfigure, then reboot
+    * May take 10+ minutes to connect for the first time 
 
 ## Unverified
 

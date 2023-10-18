@@ -63,7 +63,7 @@ Note: Bell has a IMEI lock on all tablet plans. You can find your IMEI of your C
     * $10/mo 2GB
     * $2 SIM
   * Setup Notes
-    * Recommended and was previously used by SunnyHarbin of Sunnypilot.
+    * Was previously used by SunnyHarbin of Sunnypilot.
 * MobileX
   * URLs
     * https://mymobilex.com/plans/

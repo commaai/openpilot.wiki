@@ -96,8 +96,8 @@ Apparently there's a Quectel modem in there. It is insanely easy to find answers
 
 ## ESIM, Remote SIM Provisioning
 
-Underinvestigated, unimplemented. Need to bring your own ESIM. Hey, maybe comma could bundle someone makes it work.
+Underinvestigated, unimplemented. Need to bring your own eSIM card. Hey, maybe comma could bundle one in the future.
 
 ST33G1M2 chip , https://www.digikey.com/en/products/detail/truphone-limited/SIM-S-IO3-TRI-2-LP/11568181 + https://github.com/Truphone/LPAdesktop + https://forums.quectel.com/uploads/short-url/cBnrTmjnCg7OGnqRsk8dIpbHuVX.pdf APDU channel might be a path. Very under-investigated. 
 
-Comma's adeeb did confirm an esim.me device works. Programming is still done via another phone though.
+Comma's adeeb did confirm an esim.me device works. Programming is still done via another phone though. very primordial hello world pr: https://github.com/commaai/openpilot/pull/30262 

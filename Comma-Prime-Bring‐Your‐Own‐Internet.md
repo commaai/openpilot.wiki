@@ -1,6 +1,6 @@
 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
 
-WIP: **Still needs comma openpilot low data mode implemented**
+WIP: **Still needs comma openpilot low data mode implemented for non-unlimited plans**
 
 WIP! Forks like Sunnypilot have an option to disable on-road uploads. Stock comma does not though they will accept/help develop changes to do so.
 

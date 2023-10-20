@@ -1,6 +1,6 @@
 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
 
-WIP: still needs comma openpilot low data mode and page is supppppper rough
+WIP: **Still needs comma openpilot low data mode implemented**
 
 WIP! Forks like Sunnypilot have an option to disable on-road uploads. Stock comma does not though they will accept/help develop changes to do so.
 
@@ -37,7 +37,8 @@ This page keeps track of the bring your own SIM card options as experienced by t
 ## Verified
 
 * Bell has a $10 for 1GB Tablet plan, works for me connection wise. But C3/C3X will likely use more than that, if you are not tethered to your phone hotspot while you drive. Maybe try the Flex plan but that gets expensive.
-
+* Telus
+  * Strange issue where forcing an APN via SSH is required to get the device to *not* try to use m2m.telus.iot as the APN. Unknown exact incantations. Reference: https://discord.com/channels/469524606043160576/1164776282689642567/1164795860467585044
 
 ## Unverified
 

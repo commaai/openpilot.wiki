@@ -16,13 +16,17 @@ If openpilot detects a firmware version not previously logged, it will need to b
 
 [You should run and check if the latest, unstable, cutting edge, and developer `master-ci` branch of openpilot **already has your fingerprint**](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers). If it works, **you won't need to do much of this guide**, the next stable release of openpilot will likely successfully identify your vehicle, and you should consider going back to stable release of openpilot when the new version of the stable release is released. If this still doesn't identify your vehicle, keep going through the page.
 
+### "Check Connections" is not the same as "Car Unrecognized"
+
+If it says check connections, that's likely not a fingerprint issue, that is a connection issue. Check all cabling. If it says "Car Unrecognized", then you're in the right place.
+
 # Fingerprinting 2.0
 
 Getting firmware versions with these instructions requires an official device. [Users without an official device can get firmware versions by running some scripts with alternative instructions and then use the car firmware retrieved in place of the instructions for official devices.](//github.com/commaai/openpilot/wiki/Fingerprinting#fingerprinting-20-alternative-for-banned-non-official-or-non-commaai-devices)
 
 Used for all officially supported makes such as Honda, Toyota, and is also supported for Hyundai, Volkswagen and Ford.
 
-🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out. If they deem it necessary hardcode the fingerprint, let them know about the [Hardcoded Fingerprint comma.ai openpilot Continuous Micro-Fork Generator branches](https://github.com/hardcoded-fp/openpilot/).
+🙋: Hey! If you need help, consult your make's channel at the [comma.ai community discord](//discord.comma.ai). Try to at least get to Step 3 on your own though but if you can't, that's OK, go reach out. If the make's community deems it necessary hardcode the fingerprint, let them know about the [Hardcoded Fingerprint comma.ai openpilot Continuous Micro-Fork Generator branches](https://github.com/hardcoded-fp/openpilot/).
 
 ## Step 1 : Record a Drive
 

@@ -76,6 +76,7 @@ Choose the following platforms in order of ease of use and setup:
     * Asus Zenfone 9 - 8GB+ 
     * Galaxy S10 - Unknown RAM, 6GB+
     * Galaxy S22 - 8GB RAM - A user with a heavy number of apps running had crashing issues on the flasher's unpacking step. Killing apps and setting processor performance to maximum allowed completion.
+    * Galaxy S23u - 8GB RAM
     * OnePlus 8 - 8GB RAM
     * Failed with "samsung budget tab" - who knows, probably low ram amount
     * Failed with "samsung galaxy a32 5g" - this thing only has 4GB of RAM

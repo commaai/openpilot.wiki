@@ -34,6 +34,8 @@ The video is a bit old and some of it can be outdated.
 
 Port 2 is underneath a rubber stopper below Port 1. Pull it out.
 
+![IMG_6282](https://github.com/commaai/openpilot/assets/5363/a8b5f620-f1f2-48ee-9b7b-e9384f3e9ddd)
+
 ## Flashing Choices and Recommendations
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.

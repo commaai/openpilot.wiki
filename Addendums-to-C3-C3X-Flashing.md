@@ -30,6 +30,10 @@ The video is a bit old and some of it can be outdated.
 * If your battery/charger/cable/setup powers up your C3 on port 1, you're good. A USB-A to USB-C setup has a higher chance to work than a USB-C to USB-C setup but if you have a working USB-C to USB-C setup working anyway on port 1 powering, you're good. Port 2 can be C to C as well.
 * The video does not go into the scenario where fastboot doesn't show up on the screen as that scenario had not yet been encountered.
 
+## I only see one port on my C3/C3X!
+
+Port 2 is underneath a rubber stopper below Port 1. Pull it out.
+
 ## Flashing Choices and Recommendations
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.
@@ -60,7 +64,8 @@ Use Chrome, Edge, or any other Chromium-based browser.
 Choose the following platforms in order of ease of use and setup:
 
 * Mac
-  * It just works. There are no driver or permissions issues.
+  * It just works. There are usually no driver or permissions issues.
+  * Well, not exactly. If your Mac asks if you want to let the accessory connect or not in a notification, make sure to permit it.
   * If the screen on the C3X is dead, you can confirm if it's plugged in correctly by opening "System Information" and looking at USB. You should see a device similar to the screenshot below.
     * <img width="1009" alt="Screenshot 2023-08-09 at 9 32 35 PM" src="https://github.com/commaai/openpilot/assets/5363/11b59779-3f61-4626-894e-fcaa94cbb1ed">
 * Android

@@ -66,7 +66,7 @@ Longitudinal control is not supported by OP with Mazda. OP relies on the stock M
 
 
 # Custom solutions:
-Note: Mazda harness is now available at comma shop. Look for "Mazda Development" when you select a vehicle. 
+Note: Mazda harness is available at comma shop. Look for "Mazda Harness" when you select a vehicle if your exact Mazda model is not listed.
  
 ## Harness Connector parts:
 * [OP connector](//www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)

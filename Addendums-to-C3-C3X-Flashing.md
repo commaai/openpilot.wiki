@@ -26,11 +26,14 @@ Obviously, if your screen is busted, you can't confirm it on the device. The ins
 
 The video is a bit old and some of it can be outdated.
 
-* The video was produced before the web flasher's availability.
+* The full video was produced before the web flasher's availability; use it for guidance on cable plug-in order.
+* You cannot cheat and have port 2 plugged in before power to port 1. It must be plugged in after port 1 quickly. 
 * If your battery/charger/cable/setup powers up your C3 on port 1, you're good. A USB-A to USB-C setup has a higher chance to work than a USB-C to USB-C setup but if you have a working USB-C to USB-C setup working anyway on port 1 powering, you're good. Port 2 can be C to C as well.
 * The video does not go into the scenario where fastboot doesn't show up on the screen as that scenario had not yet been encountered.
 
 ## I only see one port on my C3/C3X!
+
+Flashing requires two cables and ports. Port 1 is power. Port 2 is data. 
 
 Port 2 is underneath a rubber stopper below Port 1. Pull it out.
 
@@ -57,7 +60,7 @@ Workstation/Platform recommendations are in order of ease of use, setup, and obs
 
 Use the comma's provided right angle harness USB-C/OBD-C cable between your workstation/platform and the comma device's port 2. Use *your* cable just for power to the comma device to port 1. 
 
-Comma's cable is known to have all wires/pins necessary for trouble-free flashing. Your cable from "somewhere" might not.
+Comma's cable is known to have all wires/pins necessary for trouble-free flashing. Your cable from "somewhere" might not but it'll usually at least provide power.
 
 ### [Web flasher](https://flash.comma.ai)
 

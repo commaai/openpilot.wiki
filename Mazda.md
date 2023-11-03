@@ -76,7 +76,7 @@ Note: Mazda harness is now available at comma shop. Look for "Mazda Development"
 
 Harness wiring:
 
-  ![Mazda harness](https://github.com/commaai/openpilot/assets/83676301/c46cec59-3c8b-4bf5-b800-eab3f676fc96)
+  ![Mazda harness](https://github.com/commaai/openpilot/assets/83676301/8770dac4-89dc-4ccb-896a-0f016ac5f9fe)
 
 ## Steering Lockout Mitigation
 * [Steering Cover](//www.amazon.com/gp/product/B07465843H/)

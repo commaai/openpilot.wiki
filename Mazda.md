@@ -66,7 +66,7 @@ Longitudinal control is not supported by OP with Mazda. OP relies on the stock M
 
 
 # Custom solutions:
-Note: Mazda harness is now available at comma shop. Look for "Mazda Development" when you select a vehicle.
+Note: Mazda harness is now available at comma shop. Look for "Mazda Development" when you select a vehicle. Power is supplied to the Comma device via the OBD port from the [Comma Power](https://www.comma.ai/shop/comma-power) and [RJ45 cable](https://www.comma.ai/shop/rj-45-cable). 
 ## Harness Connector parts:
 * [OP connector](//www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)
 * [Camera side](//www.digikey.com/product-detail/en/molex/0348240124/WM10324-ND/4504597)

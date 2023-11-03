@@ -89,7 +89,7 @@ Harness wiring:
 # Developer TODOs
 * Steer down to zero
 * Steer without lockout
-* openpilot longitudinal control
+* openpilot longitudinal control (without intercepting the front radar)
 
 # See Also
 

@@ -20,7 +20,7 @@ On Volkswagen transporter, the gateway is behind the clocks of the instrument pa
 ![Transporter connector](https://cdn.discordapp.com/attachments/534359517836607488/1121934441263136788/image.png)
 
 ![Transporter connector plug](https://cdn.discordapp.com/attachments/534359517836607488/1121934441762275459/image.png)
-
+Caution: This picture shows the RJ45 plug disconnected. It needs to be plugged into the relay!
 
 # Installation
 The j533 harness has everything necessary for the connection to the car integrated. There's NO need to access the LKAS camera or OBD2 port. For this purpose, the J533 harness has 4 Plugs:

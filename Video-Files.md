@@ -89,6 +89,16 @@ Click on a route to view it. You will see a timeline.
 
 Click on the timeline to view the video. Drag on the timeline to contract the timeline to a specific time period. Press the X to re-expand the timeline away from a specific time period.
 
+### op-replay-clipper
+
+If you're not interested in the raw files, you can cut and get high quality clips from this tool and its guidance:
+
+https://replicate.com/nelsonjchen/op-replay-clipper
+
+Please make sure you read the README.
+
+If you are interested in the raw files, please continue to read.
+
 ### Identifying the needed segments to retrieve
 
 Every time you click on the timeline, you will also be browsing segments as well. You will see that as you hover over the timeline, there is a number before the timestamp. That is the segment number for the route. As a reminder, segments are 1 minute long video and data files of the same timeframe.

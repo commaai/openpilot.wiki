@@ -73,7 +73,6 @@ Owner(s)       | Link                                                           
 These are bad forks that do not document that they will get you banned. Don't install them as your device will never be able to use comma online services again. For obvious reasons, this list and reasons are not exhaustive.
 
 * neokii/npilot - dm disabling
-* OPKR - dm disabling is an option
 * Spacepilot - lots of unsafe code.
 
 # Development

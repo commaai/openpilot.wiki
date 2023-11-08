@@ -77,6 +77,7 @@ Choose the following platforms in order of ease of use and setup:
   * Make sure you set the display timeout to 30 minutes and have enough battery on the Android phone or wireless charging to keep it going.
   * Select "Android" as the device when picking a device to flash at the flasher. This isn't the device you're flashing from, the C3/C3X itself is calling itself "Android".
   * Androids can come in many shapes and sizes unfortunately and their tendency for budget might be an issue. Known good and known bad:
+    * Pixel 5, 8GB RAM
     * Pixel 6, 8GB RAM
     * Pixel 6A, 6GB RAM - needs two tries, may need a page refresh as it crashes from RAM exhaustion? Just try again and don't open other apps. 
     * Galaxy Z Fold 3, 12GB RAM 

@@ -63,7 +63,7 @@ Owner(s)       | Link                                                           
 @ShaneSmiskol     | [Stock Additions](//github.com/ShaneSmiskol/openpilot)        | Close to stock, has an implementation of following distance profiles similar to the stock Toyota cruise control system. Supports Prius w/ ZSS
 @bugsy924         | [bugsy924](//github.com/bugsy924/openpilot)                   | Subaru (Recommended to use use mlp's fork which contains Bugsy's work).
 @mlp              | [martinl](//github.com/martinl/openpilot)                     | Subaru (In progress PR supporting both Global and Pre-Global models).
-@twilsonco       | [twilsonco](//github.com/twilsonco/openpilot)                       | GM (spec. Chevy Volt) fork with improved controls and many other features. Also includes a fork of SunnyPilot with improved GM controls while we work on upstreaming the improvements
+@twilsonco       | [twilsonco](//github.com/twilsonco/openpilot)                       | (C3X and some newer C3 units not supported!) GM (spec. Chevy Volt) fork with improved controls and many other features.
 @afa              | [Afa](//github.com/Rming/openpilot)                          | Honda fork for Chinese users who like customization
 @Ponzu       | [Ponzu07](//github.com/ponzu07/openpilot)                       | Japanese?
 @PaulLee       | [cebu13](//github.com/cebu13/openpilot)                       | Korean version

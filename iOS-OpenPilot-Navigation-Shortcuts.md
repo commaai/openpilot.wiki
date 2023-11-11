@@ -14,6 +14,7 @@ A set of iOS (and macOS) Shortcuts that let you quickly set the [OpenPilot navig
    * by tapping the shortcut/widget/home screen icon
 4. **Go to favorite** by saying "*(Hey) Siri, OpenPilot go to favorite*", then selecting a favorite from the list by voice or by tapping
 5. **Go to recent** by saying "*(Hey) Siri, OpenPilot go to recent*", then selecting one of the recent locations in the list
+6. **Go to next event** by saying "*(Hey) Siri, OpenPilot go to next event*", then *perhaps* selecting one of the recent locations in the list
 
 ## Installation
 
@@ -86,3 +87,7 @@ A set of iOS (and macOS) Shortcuts that let you quickly set the [OpenPilot navig
 * Similar to *Go to favorites*, but you'll choose from a list of recent locations
 * This shortcut just calls *Navigate with OpenPilot* without providing a location, causing it to run in recent location mode
 * *Inspired by BitNotFound#5466 on Discord*
+
+## Go to next event
+
+* This shortcut fetches your next calendar event that has a location specified, and sets OpenPilot and phone navigation to its location

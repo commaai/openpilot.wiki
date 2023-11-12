@@ -194,40 +194,4 @@ Forks can change many of the fundamental pieces of openpilot software. Because o
 
 *NOTE: To fork maintainers. Disabling or nerfing safety features may get you and your users banned from our servers. comma.ai strongly discourages the use of openpilot forks with safety code either missing or not fully meeting the requirements defined in [SAFETY.md](//github.com/commaai/openpilot/blob/master/SAFETY.md).*
 
-
-# Fork Management
-## How do I pull branches from multiple forks since GitHub only allows one fork per origin repo?
-Instead of forking multiple fork repositories based on [commaai/openpilot](/commaai/openpilot), you can choose specific branches you want to bring over to your own repository from other fork maintainers.
-
-There's an easy way to do this which only involves using the GitHub website, and a more involved way which requires a local clone of your own fork as well as executing a few Git commands.
-
-- The Easy Way
-
-  This way takes advantage of GitHub's edit & PR (pull request) functionality.
-  - Find the branch you want to bring to your own fork from another user.
-  - Click on a file that isn't important to openpilot, such as the [README.md file](//github.com/commaai/openpilot/blob/master/README.md) (click to use as an
-example). Or you can edit a file you want to change in the first place.
-  - Then find the edit button above the file and click it. Make a small change and click the green "Propose changes" button.
-  - The name outlined in red is the new name of the branch on your repo you copied over:
-
-  ![](https://i.imgur.com/EJVURTk.png)
-  - Exit the pull request page and you can now go into your branches to rename it.
-
-- The Git Way
-
-  Use this method if you know a bit of Git already and would like more control over pulling branches from other users. Prerequisites: You've cloned your fork locally and have Git set up to push and pull from your fork.
-
-  Variables defined:
-  - `USERNAME`: The GitHub username of the fork maintainer you would like to copy a branch from.
-  - `THEIR_BRANCH`: The branch on `USERNAME`'s fork you want to copy over to yours.
-  - `ANY_NAME_FOR_BRANCH`: Can be identical to `THEIR_BRANCH` (as long as it doesn't already exist on your fork!), or a new name you want their branch to be called once uploaded (pushed) to your fork on GitHub.
-
-  Now let's get started:
-  - `git remote add USERNAME https://github.com/USERNAME/openpilot` - This adds a Git remote pointing to `USERNAME`'s repository on GitHub to your local repository so you can pull from it.
-  - `git fetch USERNAME` - This fetches all of the fork maintainer's branches and tags. Re-run this every time you want to pull a new branch from this fork.
-  - `git checkout -b ANY_NAME_FOR_BRANCH USERNAME/THEIR_BRANCH` - Checks out a local branch called `ANY_NAME_FOR_BRANCH` that tracks branch `THEIR_BRANCH` from `USERNAME`.
-
-  To push to your fork:
-  - `git push -u origin` - This will push the fork's branch you just pulled and checked out to your own fork with the name `ANY_NAME_FOR_BRANCH` by default.
-
 [ssh]: //github.com/commaai/openpilot/wiki/SSH

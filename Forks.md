@@ -85,9 +85,7 @@ If you just want something to help you SSH into your device, check out [Utilitie
 
 ### Known Bad/Unsafe Forks
 
-⚠️ These are bad forks that do not meet comma safety guidelines and/or do not document that they will get you banned.
-
-They do not follow [comma safety guidelines](https://github.com/commaai/openpilot/blob/master/docs/SAFETY.md) and you should not use them.
+⚠️ These are bad forks that do not meet comma safety guidelines and/or do not document that they will get you banned. You should not use them.
 
 Installing them on your device may lead it to permanently never be able to upload to comma connect online services again.
 Some of these forks disable uploading to comma servers but they do it for ban evasion reasons.

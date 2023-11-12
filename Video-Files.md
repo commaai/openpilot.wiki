@@ -227,9 +227,9 @@ These steps will produce a .MP4 file that can be played in many video players or
 
 4. Click the `run` button, let it process, and then click the `download file` link that appears below.
 
-#### Discord's H.264 requirement and < 25/50 MB limit
+#### Discord's H.264 requirement and Free < 25 MB limit
 
-Discord only inlines <50 MB H.264 MP4 files for playback and free accounts can only upload 25MB. If you just have an .HEVC file and want to post it on Discord, you should use this alternative preset link to correct the FPS, transcode, and recompress. It will take about 10 minutes or more depending on your processor speed.
+Discord only inlines H.264 MP4 files for playback and free accounts can only upload 25MB. If you just have an .HEVC file and want to post it on Discord, you should use this alternative preset link to correct the FPS, transcode, and recompress. It will take about 10 minutes or more depending on your processor speed.
 
 https://ffmpeg-online.vercel.app/?inputOptions=-r%2020%20-i&output=output.mp4&outputOptions=-b%3Av%203M
 

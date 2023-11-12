@@ -83,14 +83,24 @@ If you just want something to help you SSH into your device, check out [Utilitie
 
 ## Fork Directory
 
-### Known Bad Forks
+### Known Bad/Unsafe Forks
 
-⚠️ These are bad forks that do not document that they will get you banned.
-Don't install them as your device will permanently never be able to upload to comma connect online services again.
+⚠️ These are bad forks that do not meet comma safety guidelines and/or do not document that they will get you banned.
+
+They do not follow [comma safety guidelines](https://github.com/commaai/openpilot/blob/master/docs/SAFETY.md) and you should not use them.
+
+Installing them on your device may lead it to permanently never be able to upload to comma connect online services again.
+Some of these forks disable uploading to comma servers but they do it for ban evasion reasons.
+
+Do not confuse "not being bannable" with "being safe".
+
 This list and reasons are not exhaustive.
 
+* apilot - Unsafe options that can lead to banning.
 * arnepilot - brake does not disengage openpilot
 * neokii/npilot - dm disabling
+* OPKR - Re-engages gas after brake is let off is an option.
+  * Uploads disabled for ban evasion.
 * Spacepilot - lots of unsafe code, just everywhere.
 
 ### Forks
@@ -108,7 +118,6 @@ The order in this list is purely alphabetical.
 | @ErichMoraga     | ![](https://img.shields.io/github/stars/ErichMoraga/openpilot) ![](https://img.shields.io/github/last-commit/ErichMoraga/openpilot/812)                              | [README](https://github.com/ErichMoraga/openpilot)             | Firmware Backports, Toyota / ZSS                                                                                                                                                                                                                                                                                                                           |
 | FrogPilot        | ![](https://img.shields.io/github/stars/FrogAi/FrogPilot) ![](https://img.shields.io/github/last-commit/FrogAi/FrogPilot/FrogPilot)                                  | [README](https://github.com/FrogAi/FrogPilot)                  | FrogPilot is my personal openpilot fork based around my 2019 Lexus ES. Use at your own discretion. FrogPilot offers a wide range of customizable features that can be easily toggled on or off to suit your preferences. Whether you want a completely stock openpilot experience or want to add some fun and personal touches, FrogPilot has you covered! |
 | @martinl / mlp   | ![](https://img.shields.io/github/stars/martinl/openpilot) ![](https://img.shields.io/github/last-commit/martinl/openpilot/subaru-community)                         | [README](https://github.com/martinl/openpilot)                 | Subaru (In progress PR supporting both Global and Pre-Global models).                                                                                                                                                                                                                                                                                      |
-| OPKR             | ![](https://img.shields.io/github/stars/openpilotkr/openpilot) ![](https://img.shields.io/github/last-commit/openpilotkr/openpilot/OPKR)                             | [README](https://github.com/openpilotkr/openpilot)             | Primary focus on HKG and Comma 2 support. This fork is specifically focused on Hyundai, Kia, and Genesis Vehicles, and is the ideal choice for enthusiasts seeking extreme customization and comprehensive control over the openpilot environment.                                                                                                         |
 | OPGM             | ![](https://img.shields.io/github/stars/opgm/openpilot) ![](https://img.shields.io/github/last-commit/opgm/openpilot/build)                                          | [README](https://github.com/opgm/openpilot)                    | Primary focus on adding support and qol improvements for GM vehicles.                                                                                                                                                                                                                                                                                      |
 | sunnypilot       | ![](https://img.shields.io/github/stars/sunnyhaibin/openpilot) ![](https://img.shields.io/github/last-commit/sunnyhaibin/openpilot/master)                           | [README](https://github.com/sunnyhaibin/openpilot)             | Hyundai/Kia/Genesis (HKG), Honda, Subaru, Toyota, and GM cars. Equipped with community-loved Modified Assistive Driving Safety (MADS) Mode for supported cars. Optimized and enhanced openpilot driving experience with rich features.                                                                                                                     |
 | @twilsonco       | ![](https://img.shields.io/github/stars/twilsonco/openpilot) ![](https://img.shields.io/github/last-commit/twilsonco/openpilot/master)                               | [README](https://github.com/twilsonco/openpilot)               | (C3X and some newer C3 units not supported!) GM (spec. Chevy Volt) fork with improved controls and many other features. Notable for being the NNFF-initiative testbed-development that some other forks are starting to integrate and explicit comma.ai interest in a possible NNFF approach.                                                              |

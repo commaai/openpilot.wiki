@@ -89,9 +89,9 @@ If you just want something to help you SSH into your device, check out [Utilitie
 Don't install them as your device will permanently never be able to upload to comma connect online services again.
 This list and reasons are not exhaustive.
 
+* arnepilot - brake does not disengage openpilot
 * neokii/npilot - dm disabling
 * Spacepilot - lots of unsafe code, just everywhere.
-
 
 ### Forks
 
@@ -133,7 +133,7 @@ If it doesn't belong here, move it back up. Likewise, if it doesn't belong "ther
 | @pfeiferj        | ![](https://img.shields.io/github/stars/pfeiferj/openpilot) ![](https://img.shields.io/github/last-commit/pfeiferj/openpilot/master)               | [README](https://github.com/pfeiferj/openpilot)                   | Personal Workshop. A collection of patch sets of common unsupported/unofficial community features. This repo is primarily intended for developers.                                                                                                      |
 | @Ponzu           | ![](https://img.shields.io/github/stars/Ponzu07/openpilot) ![](https://img.shields.io/github/last-commit/Ponzu07/openpilot/master)                 | [README](https://github.com/ponzu07/openpilot)                    | Signs of abandonment. Original Description: Japanese?                                                                                                                                                                                                   |
 | @spektor56       | ![](https://img.shields.io/github/stars/spektor56/openpilot) ![](https://img.shields.io/github/last-commit/spektor56/openpilot/0.8.12-devel-honda) | [README](https://github.com/spektor56/openpilot)                  | Based on ancient openpilot for C2; Will not work on current comma devices. Original Description: For Honda/Toyota and a small subset of Hyundai vehicles only.  Replicates the behaviour of Honda Safety Sense.  Supports Bosch, Nidec, and pedal.      |
-| @ShaneSmiskol    | ![](https://img.shields.io/github/stars/sshane/openpilot) ![](https://img.shields.io/github/last-commit/sshane/openpilot/SA-master)                | [README](https://github.com/ShaneSmiskol/openpilot)               | Shane works at comma.ai now and his current work is in comma openpilot. Original Description: Close to stock, has an implementation of following distance profiles similar to the stock Toyota cruise control system. Supports Prius w/ ZSS             |
+| Shane's Fork     | ![](https://img.shields.io/github/stars/sshane/openpilot) ![](https://img.shields.io/github/last-commit/sshane/openpilot/SA-master)                | [README](https://github.com/ShaneSmiskol/openpilot)               | Shane works at comma.ai now and his current work is in comma openpilot. Original Description: Close to stock, has an implementation of following distance profiles similar to the stock Toyota cruise control system. Supports Prius w/ ZSS             |
 | @xx979xx         | ![](https://img.shields.io/github/stars/xx979xx/openpilot) ![](https://img.shields.io/github/last-commit/xx979xx/openpilot/master)                 | [README](https://github.com/xx979xx/openpilot/tree/HKG_community) | Signs of abandonment. Original Description: Hyundai / Kia / Genesis                                                                                                                                                                                     |
 | @zorrobyte       | ![](https://img.shields.io/github/stars/zorrobyte/openpilot) ![](https://img.shields.io/github/last-commit/zorrobyte/openpilot/master)             | [README](https://github.com/zorrobyte/openpilot)                  | Personal Workshop / More focused on "retropilot" than "openpilot" interests. Original Description: Close to stock, automatically learns your curvature factor for better curve handling. Also supports the highly-accurate Zorro Steering Sensor (ZSS). |
 

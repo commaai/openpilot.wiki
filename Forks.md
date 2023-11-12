@@ -95,7 +95,9 @@ This list and reasons are not exhaustive.
 
 While there is a _short_ description here, **READ their READMEs**.
 
-These forks may have their own communities and support channels. Check their READMEs for details. 
+These forks may have their own communities and support channels. You should join them if interested.
+
+The order in this list is purely alphabetical.
 
 | Name or Owner(s) | Vitals Signs                                                                                                                                                         | README                                                              | Description                                                                                                                                                                                                                                                                                                                                                |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

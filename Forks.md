@@ -33,9 +33,11 @@ Please keep this in mind if you're reporting issues in the comma.ai Discord.
 
 ## Comma Hardware is not fully backwards compatible
 
+If the fork does not make this information clear, that should be considered a demerit.
+
 Incomplete list of hardware compatibility:
 
-* Late-model 3, 3X must use codebases that are based on 0.9.4 or newer.
+* Late-model 3, 3X must use codebases that are based on 0.9.4 or newer. 
 
 ## Fork Installation
 

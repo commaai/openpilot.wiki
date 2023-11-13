@@ -94,7 +94,8 @@ Do not confuse "not being bannable" with "being safe".
 
 This list and reasons are not exhaustive.
 
-* apilot - Unsafe options that can lead to banning.
+* ajouatom/apilot - Unsafe options that can lead to banning.
+  * Not to be confused with ntegan1's apilot.
 * arnepilot - brake does not disengage openpilot
 * neokii/npilot - dm disabling
 * OPKR - Re-engages gas after brake is let off is an option.

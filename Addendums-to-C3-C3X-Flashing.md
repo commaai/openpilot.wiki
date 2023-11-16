@@ -1,6 +1,3 @@
-# The web flasher is currently broken. Please use the AGNOS repo options until https://github.com/commaai/flash/issues/27 is cleared up.
-
-
 This is a document of addenums to https://flash.comma.ai and https://github.com/commaai/agnos, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
 
 This post is currently being developed in Discord in this thread: https://discord.com/channels/469524606043160576/1138960979384881212 . If something here doesn't work, hit up that thread. 

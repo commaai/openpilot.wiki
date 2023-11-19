@@ -37,7 +37,7 @@ The video is a bit old and some of it can be outdated.
 
 Flashing requires two cables and ports. Port 1 is power. Port 2 is data. 
 
-Port 2 is underneath a rubber stopper below Port 1. Pull it out.
+Port 2 is underneath a rubber stopper below Port 1. Pull it out. Your fingers may be unsuitable for the task so you might need a tweezer.
 
 ![IMG_6282](https://github.com/commaai/openpilot/assets/5363/a8b5f620-f1f2-48ee-9b7b-e9384f3e9ddd)
 

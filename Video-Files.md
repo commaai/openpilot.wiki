@@ -43,7 +43,7 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
 
 # Retention
 
-It is imperative that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you.
+⚠️ It is imperative that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you. 
 
 ## Comma Connect
 

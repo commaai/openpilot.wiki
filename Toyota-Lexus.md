@@ -74,13 +74,17 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2023+ bz4x (Speculated from TechInfo lookup, also probably the same for sister rebranded Subaru Solterra)
 * 2023+ TMC/JP-made Corolla (Speculated from TechInfo lookup)
   * It is also unknown what form, if any amount of TSK there is on US-made 2023 Corollas. Maybe they just don't do the pairing thing but hardcode a key. No one knows.
+* 2024+ Toyota Corolla, All origins.
 * 2023+ Prius and Prius Prime (Speculated from TechInfo lookup)
 * 2023+ Lexus RX (Speculated from TechInfo lookup)
 * 2022+ Lexus LX (Speculated from TechInfo lookup)
 * 2023+ Aygo X (Euro tech info Lookup).
 * 2023+ Lexus ES (From anecdote in RP Discord's #toyota) [Disputed](https://discord.com/channels/660951518014341124/744908622013661204/1155212167927320616)
-* 2024 Grand Highlander ICE and Hybrid (Speculated from TechInfo lookup)
 * 2023+ Toyota Crown
+* 2024+ Grand Highlander ICE and Hybrid (Speculated from TechInfo lookup)
+* 2024+ Highlander ICE and Hybrid (Speculated from TechInfo lookup)
+
+
 
 TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $20) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 

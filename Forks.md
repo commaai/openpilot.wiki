@@ -14,7 +14,7 @@ Start with comma's openpilot until you gather enough openpilot expertise like af
 You can re-install comma's openpilot with `openpilot.comma.ai` as the Custom Software URL.
 
 Certain forks may [make changes that are unsafe](https://github.com/commaai/openpilot/blob/master/docs/SAFETY.md).
-These changes may get your device banned from uploading diagnostics data to comma connect servers.
+These changes may get your device banned from uploading diagnostics and camera data to comma connect servers. 
 This is a serious issue if you're looking to get help from the community or comma as developers from comma or the community will be unable and even unwilling to diagnose any issues on that device via comma servers.
 Comma will under no circumstances unban your device if it is banned for running an unsafe fork, even if the device is sold to a new owner.
 If you don't care, you don't care, but that's a choice with **permanent** consequences.

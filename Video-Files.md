@@ -45,6 +45,8 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
 
 ⚠️ It is imperative that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you. 
 
+This section is more of an expansion of the above bullet list.
+
 ## Comma Connect
 
 * Unlimited space in terms of MB/GB/etc. for all users. Primarily limited by time.
@@ -261,6 +263,18 @@ Video files do not include the UI. You'll need to re-render the video with the U
 The primary platform for this is Replicate which is extremely cheap and pay as you go. Please see the README of the project for more information:
 
 https://github.com/nelsonjchen/op-replay-clipper/
+
+# Rendering 360
+
+Guess what? 
+
+https://github.com/nelsonjchen/op-replay-clipper/
+
+does it too.
+
+Example:
+
+https://www.youtube.com/watch?v=dbObmLBRzc4
 
 # Comma Two Errata
 

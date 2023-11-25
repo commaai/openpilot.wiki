@@ -1,6 +1,8 @@
-Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the hardware modifications required to enable Openpilot. [Firmware modifications are also required.](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation)
+# Introduction
+Several people have successfully enabled Openpilot operation on 2017 LT Volts without stock Premier features. This section will cover the hardware modifications required to enable Openpilot. [Firmware modifications](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation) are required for OpenPilot.
 
-# **Radar Module Installation**
+
+# **Radar Module Installation (Optional, for LT and LKAS-Only Premier without Stock ACC Radar)**
 
 ### **Parts Required**
 * Radar: 13395934
@@ -11,7 +13,7 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 
 ### **Introduction**
 
-In order for OpenPilot to work, at this time you must have a radar. Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
+~~In order for OpenPilot to work, at this time you must have a radar.~~ (Vision-Only Longitudinal Control (VOACC) support in custom forks now makes radar optional). Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar-compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
 
 To install the radar the front bumper needs to be moved out of the way (only removing wheel-well and top bolts and tilting the bumper down). The LT grille also needs to be removed as it is not radar transparent. This is done by releasing a series of tabs that attach the silver grille to the black base plate.
 <br>
@@ -62,7 +64,7 @@ I chose to solder and heat shrink the wires from the connector to the harness I 
 <br>
 Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
 
-# **Premier Steering Wheel Installation** _(Optional)_
+# **Premier Steering Wheel Installation** _(For LT Only)_
 
 ### **Parts Required**
 * Clock Spring: 39136243
@@ -72,7 +74,7 @@ Once the wires are inside the cabin we will complete the electrical connections.
 
 ### **Introduction**
 
-The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control) switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
+The LT Volt does not have LKAS (Lane Keeping Assist System) or ACC (Adaptive Cruise Control)/Collision Warning Distance switches. The premier wheel does, and it also has a steering wheel heater! So how do we get this functionality on the LT? It’s a rather simple procedure. The wheel can be found for about $70 on ebay. You will also need a new clock spring that has the contacts required for these options. That, in addition to a few wire terminals and you have the full functionality of a Premier steering wheel. This modification is optional, as it has no real functionality on the stock fork of Openpilot. Certain forks, such as Twilsonco's, allow use of the LKAS and ACC switches to turn on and off Lateral control and change following distance.
 <br>
 <br>
 **First, disconnect the 12V battery since you will be working with the airbag.**
@@ -151,3 +153,43 @@ Stock Volt LT Steering Wheel
 Upgraded Volt Premier Steering Wheel
 </p>
 <br>
+
+# **LKAS Camera Bypass Plug (Only for LKAS-Only Premier without Stock ACC Radar)**
+
+### **Parts Required**
+* LKAS Camera Connector: 12-pin Molex 34825 Female Connector [digikey](https://www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599)
+* Two wires (probably thinner than 20awg for ease of soldering)
+
+### **Introduction**
+
+If your Premier has a stock LKAS camera but not ACC radar, you might only need minimal hardware modifications to use OpenPilot by relying on Vision-Only ACC (VOACC) and disconnecting stock camera. In any case, you need to make [Firmware modifications](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation) to allow OpenPilot to control acceleration and braking of your car.
+
+With flashed firmware, if you try to plug in Comma using OBD-II harness (the USB C one from comma.ai), you probably will get a **Harness Relay Malfunction** error at the end (assuming it's already running compatible forks). This is because the OpenPilot detects the stock LKAS camera is still active on one of CAN bus ([code](https://github.com/commaai/openpilot/blob/master/selfdrive/controls/lib/events.py#L923)), which might interfere OP's normal operation. You will need to unplug the LKAS camera to make this go away.
+
+However, there is a CAN bus routing through the LKAS camera, and unplugging the connector will cut off this CAN bus, disrupting many critical modules (BCM, ECM, PSCM, braking booster), raising engine light, and crippling your car. What we need to do is to bridge two pairs of CAN bus pins to resume normal operation of other modules.
+
+
+Some materials came from [ZoneOS Volt Guide](https://zoneos.com/volt/)
+
+### **LKAS Camera Bypass Plug**
+The pinout of the LKAS camera is shown below. We need to connect one CAN_H to another CAN_H, CAN_L to another CAN_L.
+
+![camera-pinout](https://github.com/commaai/openpilot/assets/23631323/8b609160-a660-4567-b03c-5447b9a90e6c)
+
+1. Ready a Molex 34825 female connector, Use a soldering iron to carefully solder wires to connect two pairs of CAN buses, like in the picture shown below (The picture also has radar_enable soldered, you only need to deal with four CAN pins).
+
+
+![CAN_L_connection](https://github.com/commaai/openpilot/assets/23631323/b393372e-f905-4a1b-8b9b-81e0a28bad2f)
+![CAN_H_connection](https://github.com/commaai/openpilot/assets/23631323/e9730d60-c10f-40d1-94cb-148c84fa55af)
+![radar-plug](https://github.com/commaai/openpilot/assets/23631323/16a84940-b0d1-4c65-9450-cbb61d4f9a90)
+
+2. Carefully inspect the continuity and robustness of the soldered wires, use hot glues or other means to solidly insulate and fix the pins.
+
+> [!Warning]  
+> PLEASE ensure the connections are ROBUST and INSULATED. Broken (H-H, L-L) or shorted (H<->L) CAN connection WILL cause you to LOSE CONTROL of the car (power-steering, accelerator, engine, traction control, gear shifting), and potentially DEADLY INJURY.
+
+
+3. Plug the LKAS camera connector into the finished Bypass Plug, start the car, and confirm you can steer and move the car. OpenPilot should no longer complain Harness Relay Malfunction.
+The engine light might raise and that's expected because other modules had a brief lost of communication and stored a DTC into their memory.
+
+4. (Optional) Clear the DTC (Diagnosis Trouble Code) using GDS2 or other means. This will clear all lost of communication history DTC and unlit your engine light.

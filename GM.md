@@ -43,6 +43,7 @@ Need to have front camera and lane keeping. These will only control steering, no
 
 ### Volt '16, '17, and '18 without Adaptive Cruise Control
 On Volt LT and Premier (No Radar and ACC), the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at the risk of bricking your car.
+
 [Firmware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation)
 
 There are also a few hardware modification necessary or optional depending on your car.

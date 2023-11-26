@@ -15,7 +15,7 @@ If you want to share a drive with someone you have a few options, you can mark t
 ![image](https://github.com/commaai/openpilot/assets/83676301/fa0d3f4d-b3bb-456e-8e65-0399d76711eb)
 
 
-To add another user to your account you can click the gear icon next to your device name on the left panel and paste in the comma connect username that you want to add.
+To add another user to your account you can click the gear icon next to your device name on the left panel and paste in the comma connect username that you want to add. It's helpful if you change your device name to your discord handle.
 ![image](https://github.com/commaai/openpilot/assets/83676301/502407a3-b073-412e-8702-657a9053a5f4)
 
 You can find your comma connect username by clicking the profile icon in the top right corner.

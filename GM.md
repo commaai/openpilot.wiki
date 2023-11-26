@@ -2,15 +2,17 @@
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
-# GM Terms
+# Terms
+## OpenPilot General Terms
+See [General-Terms](//github.com/commaai/openpilot/wiki/General-Terms).
 
-[See general terms](//github.com/commaai/openpilot/wiki/General-Terms).
-
+## GM Specific Terms
 Term | Abbreviation | Definition
 --- | --- | ---
 Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
 Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
 Developmental Programming System | DPS | Software application that allows direct programming of vehicle modules without an online connection. This allows the possibility of custom programming not otherwise supported by GM.
+Diagnosis Trouble Code | DTC | DTC, General Motors OBD-II Trouble Codes
 Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
 Global Diagnostic System 2  | GDS2 | GM system for advanced diagnostics and firmware flashing
 GM Local Area Network | GMLAN | Single wire propriety interface present on the CAN connector in GM vehicles.
@@ -36,16 +38,23 @@ Volt ASCM is the trunk, on the driver's side, behind the storage cabinet:
 <img src="https://media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
 
 ## Unofficial Vehicles
+### Any GM vehicle 2016+
+Need to have front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
-Any GM vehicle 2016+ with front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
+### Volt '16, '17, and '18 without Adaptive Cruise Control
+On Volt LT and Premier (No Radar and ACC), the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at the risk of bricking your car.
+[Firmware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation)
 
-On Volt '16, '17, and '18 trim levels without adaptive cruise control, the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at the risk of bricking your car.
+There are also a few hardware modification necessary or optional depending on your car.
+* Radar: Optional if you want to use Vision-Only ACC from OP
+* Premier Steering Wheel Replacement: Required for LT, not for Premier with LKAS
+* LKAS Camera Bypass Plug: Required for Premier with LKAS, not for LT
 
 [Hardware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
 
-[Firmware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation)
 
-For the Chevy Bolt, see the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
+### Bolt
+See the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
 
 # Capabilities
 
@@ -64,21 +73,22 @@ On Volt '19, control over steering may be accomplished with the Bolt harness sol
 No steering under 6 MPH is barely noticeable unless you do a lot of gridlock traffic, since it is slow and does not take long to reach. Some curves are too tight to steer unless vision braking is enabled (see Twilsonco's fork). Highway to highway merges are generally fine. Lane changing is fine. Once on highway it's smooth sailing, interventions generally come down to other people doing the wrong thing, or if you're in the right lane and you need to slow for someone to merge.
 
 # Hardware
+1. [Comma 3x](https://comma.ai/shop/comma-3x) with OBD-II car harness (The one with USB-C connector)
 
-## Recommended
+## ASCM Bypass (For Volt Premier with Stock LKAS and **ACC**)
+In Volt with stock LKAS and ACC, radar and camera data will be sent to ASCM to process. ASCM needs to be bypassed to allow normal operation of OP. 
 
-1. [comma three devkit w/ OBD-II car harness](//comma.ai/shop/products/three)
-2. [ASCM wiring harness](//leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true)
+2. [ASCM wiring harness](//leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true) (DO NOT Buy if you have an LT or Premier WITHOUT ACC Radar)
 <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/578723742100881409/Volt_Wiring_Without_Giraffe.png" width="600">
 
-## Other ASCM Harness Methods
+### Other ASCM Bypass Harness Methods
 * Bypass ASCM and power the radar, choose one of:
     1. [GM giraffe](//zoneos.com/shop/) - $300-$500
     <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
     2. ASCM connector [Amazon](//www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](//www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](//www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
     3. 0.1" header [homebrew harness](//zoneos.com/volt/#manual-radar)
 
-## Harness Examples
+### DIY ASCM Harness Examples
 
 ASCM 14-pin stub
 
@@ -94,7 +104,7 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 
 **Original instructions from [Zoneos](//zoneos.com/volt/)**
 
-# Homemade OBD-II to OBD-C Harness
+### Homemade OBD-II to OBD-C Harness
   Map OBD-II to [OBD-C female (at comma device) schematic](//github.com/commaai/neo/blob/master/car_harness/OBD-C.sch.pdf)
 
 |   | OBD-II |   | OBD-C |
@@ -109,11 +119,13 @@ Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fus
 | 16 | 12V | VBUS | |
 | | | B8 | SBU2 1kΩ to GND |
 
-# CAN Error, OBD-C Connector Orientation
+# Troubleshooting
+
+## CAN Error, OBD-C Connector Orientation
 
 ODB-C cable orientation matters. If you receive a CAN Error, flip the OBD-C connector orientation 180º either at the male-to-male adapter or at the OBD-II car port.
 
-# Troubleshooting Open Pilot's Cruise Fault Warning on Volt (Brake Pedal Positioning)
+## Cruise Fault Warning on Volt (Brake Pedal Positioning)
 
 An [issue](//github.com/commaai/openpilot/issues/24223) where ACC brake-pressed is not the same as openpilot brake-pressed. This causes a cruise fault or controls mismatched warning when engaging, tapping the brakes, or hitting bumps.
 
@@ -127,9 +139,9 @@ A loose brake pedal affected by this issue could theoretically be a huge issue. 
 
 # Forks that Play Nice with GM Vehicles
 
-* [OPGM](//github.com/opgm/openpilot)
-* [Twilsonco Volt GM Fork](//github.com/twilsonco/openpilot)
-
+* [OPGM](//github.com/opgm/openpilot) (supports 3 and 3x)
+* [Twilsonco Volt GM Fork](//github.com/twilsonco/openpilot) (supports 3, some branches supports 3x)
+* [FrogPilot](//github.com/FrogAi/FrogPilot) (supports 3 and 3x)
 # Helpful Videos
 
 * [2017 Volt Install](//youtu.be/fCd1X99xnO00)

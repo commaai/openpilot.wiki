@@ -1,4 +1,4 @@
-Comma Connect is a website and webapp that is used as the user friendly portal to your Comma account. From here you can manage your prime subscription, view historic driving logs, and set navigation destinations (Requires Prime subscription).
+Comma Connect is a website and webapp that is used as the user friendly portal to your Comma account. From here you can manage your prime subscription, view historic driving logs, and set navigation destinations (Requires Prime subscription). Instead of typing in 'comma connect' everytime you want to set a destination you can install the website as a web app https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DAndroid&oco=0.
 
 When you go to https://connect.comma.ai/ for the first time you will be greeted with a login page. You can follow the steps to link your device.
 

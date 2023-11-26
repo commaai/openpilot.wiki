@@ -188,6 +188,7 @@ The pinout of the LKAS camera is shown below. We need to connect one CAN_H to an
 > [!Warning]  
 > PLEASE ensure the connections are ROBUST and INSULATED. Broken (H-H, L-L) or shorted (H<->L) CAN connection WILL cause you to LOSE CONTROL of the car (power-steering, accelerator, engine, traction control, gear shifting), and potentially DEADLY INJURY.
 
+I designed a 3D-printed case to protect the Molex connector [model](https://www.thingiverse.com/thing:6334652). Make one if you have a 3D printer.
 
 3. Plug the LKAS camera connector into the finished Bypass Plug, start the car, and confirm you can steer and move the car. OpenPilot should no longer complain Harness Relay Malfunction.
 The engine light might raise and that's expected because other modules had a brief lost of communication and stored a DTC into their memory.

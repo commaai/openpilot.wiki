@@ -6,7 +6,7 @@ If you want a more [traditional dashcam experience with reliability and accessib
 * Getting the video off the comma device in a suitable and digestible format is a bit of a pain.
 * The comma device does not record behind the vehicle. This is an option with another dashcam vendor.
 * [There currently isn't an option to record during parking mode](https://github.com/commaai/openpilot/issues/29912)
-* Audio is not recorded by the comma device. You might want to read out license plates or other details in the event of an incident that may not be visible in the video.
+* Audio is not recorded by the comma device. You might want to read out license plates or other details that may not be visible in the video in the event of an incident .
 * If you want to power your dashcam with the OBD port while the comma setup is using it, use a [splitter](https://www.amazon.com/dp/B071HP9JFJ).
 * To be frank, comma has many focuses and the dashcam aspect of the comma device is a line item. Dashcam-specific vendors focus solely on dashcam features and reliability in a highly competitive market.
 

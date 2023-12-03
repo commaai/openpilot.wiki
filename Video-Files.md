@@ -89,17 +89,15 @@ Access comma connect at https://connect.comma.ai/. Log in with the same account 
 
 Click on a route to view it. You will see a timeline.
 
-Click on the timeline to view the video. Drag on the timeline to contract the timeline to a specific time period. Press the X to re-expand the timeline away from a specific time period.
+Click on the timeline to view the video. Drag on the timeline to contract the timeline to a specific time period. Press the `<-` to re-expand the timeline away from a specific time period.
 
 ### op-replay-clipper
 
-If you're not interested in the raw files, you can cut and get high quality clips from this tool and its guidance:
+If you're not interested in the raw files for processing and archiving yourself, you can cut and get high quality clips from this tool and its guidance:
 
-https://replicate.com/nelsonjchen/op-replay-clipper
+https://github.com/nelsonjchen/op-replay-clipper#quick-usage
 
-Please make sure you read the README.
-
-If you are interested in the raw files, please continue to read.
+If you are interested in the raw files for processing yourself, please continue to read.
 
 ### Identifying the needed segments to retrieve
 

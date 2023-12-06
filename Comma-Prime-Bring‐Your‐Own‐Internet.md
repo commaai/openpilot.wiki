@@ -60,7 +60,7 @@ Note: Bell has a IMEI lock on all tablet plans. You can find your IMEI of your C
   * URLs
     * https://www.reddit.com/r/NoContract/comments/183u7jx/tmobiles_10_30gb_mi_hotspot_plan_hd_720p_600kbps/
   * Pricing
-    * $10/mo 30GB
+    * $10/mo 30GB and 600kbps afterwards, no fees. TAX INCLUDED!
   * Setup Notes
     * Just works
     * Confuses Reps/Stores, be wary.

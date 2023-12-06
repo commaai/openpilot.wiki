@@ -1,6 +1,6 @@
 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 🚧 
 
-WIP: **Still needs comma openpilot low data mode implemented for non-unlimited plans**
+WIP: **Still needs comma openpilot low data mode implemented for non-unlimited plans** e.g. https://github.com/commaai/openpilot/pull/30500
 
 WIP! Forks like Sunnypilot have an option to disable on-road uploads. Stock comma does not though they will accept/help develop changes to do so.
 
@@ -56,6 +56,14 @@ Note: Bell has a IMEI lock on all tablet plans. You can find your IMEI of your C
 
 ## Verified
 
+* T-Mobile
+  * URLs
+    * https://www.reddit.com/r/NoContract/comments/183u7jx/tmobiles_10_30gb_mi_hotspot_plan_hd_720p_600kbps/
+  * Pricing
+    * $10/mo 30GB
+  * Setup Notes
+    * Just works
+    * Confuses Reps/Stores, be wary.
 * Tello
   * URLs
     * https://tello.com/buy/custom_plans

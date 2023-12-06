@@ -40,7 +40,10 @@ This page keeps track of the bring your own SIM card options as experienced by t
 * Telus
   * Strange issue where forcing an APN via SSH is required to get the device to *not* try to use m2m.telus.iot as the APN. Unknown exact incantations. Reference: https://discord.com/channels/469524606043160576/1164776282689642567/1164795860467585044
 
-  * Telus has $0 for Unlimited data Tablet plan, works for my comma C3X. APN: sp.telus.com
+  * Tested working Telus plans for Comma 3X:
+    Unlimited 25 - Unlimited nationwide, talk and text, and endless data (25GB high speed)
+    CAN-US Peace of Mind Access - Tablet
+    APN: sp.telus.com
 
 ## Unverified
 

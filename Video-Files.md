@@ -52,7 +52,7 @@ This section is more of an expansion of the above bullet list.
 * Unlimited space in terms of MB/GB/etc. for all users. Primarily limited by time.
 * 3 days of route retention for non-Prime users. 1 year for Prime users.
 * 10 routes preservation limit for non-Prime users. More for Prime users.
-* Uploads of high resolution data to be retained must be manually initiated by the user. The data must also exist on the device before it can be uploaded. **Comma Prime users are not exempt from this as the clipping process queues up the segments to be uploaded on-demand.**
+* Uploads of high resolution data to be retained must be manually initiated by the user. The data must also exist on the device before it can be uploaded. 
 
 ## Comma Device
 

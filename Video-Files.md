@@ -1,6 +1,6 @@
 # Consider another device for serious "dashcam" purposes
 
-If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/).
+If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam (VIOFO A119 linked as an example)](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/).
 
 * Comma devices can lose and have lost up to a minute of footage in the event of a crash and power-cutout due to the way the comma device records video.
 * Getting the video off the comma device in a suitable and digestible format is a bit of a pain.

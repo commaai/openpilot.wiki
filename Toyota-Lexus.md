@@ -87,7 +87,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 
 
 
-TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $20) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
+TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 
 The absence of a model on this list doesn't mean that the vehicle is unaffected. It may mean it wasn't looked up yet.
 

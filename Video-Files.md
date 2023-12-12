@@ -10,7 +10,7 @@ If you want a more [traditional dashcam experience with reliability and accessib
 * If you want to power your dashcam with the OBD port while the comma setup is using it, use a [splitter](https://www.amazon.com/dp/B071HP9JFJ).
 * To be frank, comma has many focuses and the dashcam aspect of the comma device is a line item. Dashcam-specific vendors focus solely on dashcam features and reliability in a highly competitive market.
 
-For video, the comma device and infrastructure should be considered as a backup dashcam, an interface if you're too lazy to walk out to the car, and for the purposes of recording and sharing data for openpilot development.
+For video, the comma device and infrastructure should be considered as a backup dashcam, an interface if you're too lazy to walk out to the car, and for the purposes of recording and sharing data for openpilot development. This is a recommendation from many in the community.
 
 While Comma Prime does offer some features to make the comma device more suitable for dashcam purposes, it does not address many of the above issues.
 

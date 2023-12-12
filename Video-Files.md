@@ -254,13 +254,20 @@ https://github.com/mifi/lossless-cut is a free cool way to join/trim/cut videos 
 
 # Rendering with UI (Comma 3/3X + Comma Connect Required)
 
+
 https://user-images.githubusercontent.com/5363/219708673-4673f4ff-9b47-4c57-9be3-65f3ea703f3f.mp4
 
 Video files do not include the UI. You'll need to re-render the video with the UI.
 
-The primary platform for this is Replicate which is extremely cheap and pay as you go. Please see the README of the project for more information:
+It is possible to use comma's tooling to replay video and logs to an openpilot UI process and see a copy of the UI:
+
+https://github.com/commaai/openpilot/tree/master/tools/replay
+
+A community tool has repackaged and automated that process so it is easy to "replay" a clip and get a recording:
 
 https://github.com/nelsonjchen/op-replay-clipper/
+
+The primary platform for this is Replicate which is extremely cheap and pay as you go. Please see the README of the project for more information.
 
 # Rendering 360
 

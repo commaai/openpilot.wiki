@@ -37,6 +37,7 @@ username: comma
 password: comma 
 
 Become root user at the root directory:
-
+```
 sudo -i && cd ..
+```
 

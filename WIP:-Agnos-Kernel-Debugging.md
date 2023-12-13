@@ -35,3 +35,8 @@ press enter to wake up the UART connection and show the login prompt
 username: comma
 
 password: comma 
+
+Become root user at the root directory:
+
+sudo -i && cd ..
+

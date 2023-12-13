@@ -10,6 +10,8 @@ print the kernel logs to terminal:
 if /sys/fs/pstore doesn't have any files, do a warm reboot then there should be logs.
 `tail -n 5 /sys/fs/pstore/console-ramoops-0`
 
+you may consider /sys/fs/pstore/console-ramoops-0  to be the live message ring you see with dmesg, but snapshotted from the prior boot. doesn't work across cold boots (it's in RAM, hence the name) but it's a fast easy way to glance back at a kernel panic
+
 Connect to the device through a UART connection (slow):
 On host computer:
 `sudo apt install screen`

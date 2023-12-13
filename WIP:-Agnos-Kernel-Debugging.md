@@ -41,3 +41,8 @@ Become root user at the root directory:
 sudo -i && cd ..
 ```
 
+Kernel building menuconfig:
+after cloneing the agnos-builder repo and agnos-kernel-sdm845 you can edit the kernel options with:
+```
+agnos-builder/agnos-kernel-sdm845/out# make menuconfig
+```

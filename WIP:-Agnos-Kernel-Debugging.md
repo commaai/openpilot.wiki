@@ -47,7 +47,7 @@ after cloneing the agnos-builder repo and agnos-kernel-sdm845 you can edit the k
 agnos-builder/agnos-kernel-sdm845/out# make menuconfig
 ```
 then rebuild the kernal: `./build_kernel.sh`
-and then copy the boot.img file to /tmp on the comma device and run the command:
+and then copy the `output/boot.img` file to `/tmp` on the comma device and run the command:
 ```
 sudo dd if=/tmp/boot.img of=/dev/disk/by-partlabel/boot_a && sudo dd if=/tmp/boot.img of=/dev/disk/by-partlabel/boot_b && sudo reboot
 ```

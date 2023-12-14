@@ -122,7 +122,7 @@ Test your changes by installing your forked openpilot branch. On the C3 device, 
 
 `https://installer.comma.ai/<your github username>/<branch name>`
 
-Branch names with slashes will not work on 0.9.5 ex: bugfix/branch-name not work. But bugfix-branch-name will work.
+Branch names with slashes will not work on 0.9.5 `ex: bugfix/branch-name` will not work. However `bugfix-branch-name` will work.
 
 Once you've confirmed openpilot works, create a pull request to upstream your changes to the official openpilot code. Once your pull request has been merged, usually within a day or two, your car will be included in the next openpilot release and you'll be able to run the official code again.
 

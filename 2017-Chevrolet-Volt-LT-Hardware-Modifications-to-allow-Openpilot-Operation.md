@@ -12,7 +12,7 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 * Radar Grille: 84036277
 
 ### **Tools Required**
-* Torx Screw Drivers - 8 screws on the top and 6 on splash shield in two wheels
+* Torx #8 Screw Drivers - 8 screws on the top and 6 on splash shield in two wheels
 * 7mm socket and wrench - For 2x 7mm bolts on sides of bumper
 * Drills, drill bit, and Riveter  - for removing and installing 2 rivets holding upper grille to bumper
 ### **Introduction**

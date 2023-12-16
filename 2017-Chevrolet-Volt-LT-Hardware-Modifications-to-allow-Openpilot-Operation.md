@@ -11,10 +11,15 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 * OBDII Pins (2): J1962 Connector/Pins ([amazon.com](https://www.amazon.com/Fotag-Replacement-Sockets-Connector-Adapter/dp/B01ETRIDUI/ref=sr_1_20?crid=3A5WATSBP4WH4&keywords=J1962+connector&qid=1669511798&s=automotive&sprefix=j1962+connecto,automotive,296&sr=1-20))
 * Radar Grille: 84036277
 
+### **Tools Required**
+* Torx Screw Drivers - 8 screws on the top and 6 on splash shield in two wheels
+* 7mm socket and wrench - For 2x 7mm bolts on sides of bumper
+* Drills, drill bit, and Riveter  - for removing and installing 2 rivets holding upper grille to bumper
 ### **Introduction**
 
 ~~In order for OpenPilot to work, at this time you must have a radar.~~ (Vision-Only Longitudinal Control (VOACC) support in custom forks now makes radar optional). Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar-compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
 
+### Bumper Removal
 To install the radar the front bumper needs to be moved out of the way (only removing wheel-well and top bolts and tilting the bumper down). The LT grille also needs to be removed as it is not radar transparent. This is done by releasing a series of tabs that attach the silver grille to the black base plate.
 <br>
 <br>
@@ -22,25 +27,46 @@ To install the radar the front bumper needs to be moved out of the way (only rem
 <p align="center" width="100%">
     <img picture title="Left Wheelhouse Liner" src="https://user-images.githubusercontent.com/6963660/204149656-78469149-4df6-474d-a5fe-bb824f21fb97.png" width="700">
 </p>
+
+**There is a bolt inside the splash shield** holding bumper and the car together. To remove it, try to pull out front end of splash shield, then use a 7mm hex wrench to unscrew the 7mm bolt. The space is small and you might need to turn the wheel all the way to left or right.
 <br>
 <p align="center" width="100%">
     <img picture title="Right Wheelhouse Liner" src="https://user-images.githubusercontent.com/6963660/204149778-e8357203-797e-4804-ac32-e7c5bebc59ef.png" width="700">
 </p>
+There are two sets of plastic clips on left and right side of bumper holding it.
+After removing all 8 torx screws on the top, 6 torx screws on both splash shields, and 2 bolts inside splash shields, unclick the plastics clips on left and right. 
+
+Put one hand into the splash shield, try **push** the middle of bumper plastic towards outside while **pulling** sturdy part of the bumper using another hand. You probably need to apply a little more force before unclipping it, avoid bending single point of plastic too hard, otherwise it could cause permanent deformation/crack.
+
+You can also use wedge to unclip them.
+Carefully push a small nylon wedge between the fascia and the front fascia retainers. Insert a small flat-bladed tool into the fascia slot and depress the snaps one at a time and pull on the fascia at the same time to gradually remove the fascia from the front fascia retainers of the fender.
+
 <br>
 <p align="center" width="100%">
     <img picture title="Front Bumper Fascia Removal and Installation" src="https://user-images.githubusercontent.com/6963660/204149851-892b231f-0c58-4b0c-9e1c-2bdc7abaa288.png" width="700">
 </p>
+
+After two crisp unclicks, you can finally pull out the bumper. Pull out the bumper. The two ends of bumper (where the plastic clip end is) might get caught up during 
+
+As long as the bumper is pulled out far enough, it will fall to the ground due to gravity, and you should be all set. 
+
 <br>
 <p align="center" width="100%">
     <img picture title="Forward Range Radar Sensor Replacement" src="https://user-images.githubusercontent.com/6963660/204149924-b7b2e50b-7dfa-4165-97c5-032c90947507.png" width="700">
 </p>
+
+If you want to install ACC Grille, prepare to drill and install 2 rivets. Please use the proper eye protection when drilling and avoid metal chips from getting into other parts of the car.
 <br>
 <p align="center" width="100%">
     <img picture title="Front Upper Grille Replacement" src="https://user-images.githubusercontent.com/6963660/204149950-6b583ff3-b5d0-4239-bb62-f5990c2d6419.png" width="700">
 </p>
-<br>
 
-At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired. I used a tap-a-circuit at the drivers side fuse panel to power the radar. Here they are listed for your reference:
+1. Drill and remove the 2 rivets from the front bumper, next to 8 screws you removed at the beginning.
+2. Release the upper grille from the bumper grille tabs. Pull the grille from the backside of the bumper.
+3. Install new Rivets (Optional if you want to use two screws to mount your bumper)
+
+### Wiring
+At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired (CAT7 Ethernet cable works nicely). I used a tap-a-circuit at the drivers side fuse panel to power the radar. Here they are listed for your reference:
 * Pin 6 - 12V ignition power for radar
 * Pin 7 - Ground
 * Pins 3, 5, 11 - Tied together, connect to OBDII Pin 3
@@ -59,10 +85,25 @@ At this point we need to build a wire harness for the radar module since the LT 
     <img picture title="Tap-A-Fuse Location" src="https://user-images.githubusercontent.com/6963660/204150105-566210e2-92e9-4cc8-bee6-45d6df7b7ed9.jpeg" width="700">
 </p>
 <br>
-I chose to solder and heat shrink the wires from the connector to the harness I made, for something as sensitive as this and as exposed to weather that it is, I wanted very good connections. Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
+
+> [!Warning] 
+> Solder and heat shrink/insulate the wires from the connector to the harness you made. Radar is safety-critical and exposed to weather, you should ensure the wiring connection is robust.
+
+Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
 <br>
 <br>
 Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
+
+### Notes
+#### Radar Misalignment
+Radar could detect itself is misaligned if it's not on the right orientation/position. This will clear its alignment calibrations and cause it to through Radar Unlearned error. 
+
+Currently, radar needs **a car with ASCM module** to relearn alignment. 
+
+If you don't want to buy another radar, NEVER power up the radar without properly installing it to the front of the car
+
+
+
 
 # **Premier Steering Wheel Installation** _(For LT Only)_
 

@@ -31,7 +31,7 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
   * If the data doesn't exist on the device, such as being deleted from space pressure, it cannot be uploaded to comma connect.
   * You can download high bitrate video from comma connect that have manually uploaded.
   * "Routes" 3 days old are deleted unless you have Comma Prime, otherwise a year.
-  * You can preserve 10 "routes" to keep them from being deleted after the time limit. More than 10 routes can be preserved with Comma Prime.
+  * You can preserve 10 "routes" to keep them from being deleted after the time limit. 100 routes can be preserved with Comma Prime.
   * Setting up SSH/SFTP access to your comma device is not required to use comma connect.
 * comma Device
   * _Your_ device, a comma device that records data to its local storage and uploads it to comma connect.
@@ -51,7 +51,7 @@ This section is more of an expansion of the above bullet list.
 
 * Unlimited space in terms of MB/GB/etc. for all users. Primarily limited by time.
 * 3 days of route retention for non-Prime users. 1 year for Prime users.
-* 10 routes preservation limit for non-Prime users. More for Prime users.
+* 10 routes preservation limit for non-Prime users. 100 for Prime users.
 * Uploads of high resolution data to be retained must be manually initiated by the user. The data must also exist on the device before it can be uploaded. 
 
 ## Comma Device

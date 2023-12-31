@@ -70,6 +70,8 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 * 2022+ Tundra (Confirmed in https://github.com/commaai/openpilot/issues/27869#issuecomment-1504046497 )
 * (EUDM) 2022+ Aygo X (Speculated from Toyota Tech EU lookup)
+* 2022+ Lexus LS (Speculated from TechInfo lookup)
+* 2022+ Lexus LX (Speculated from TechInfo lookup)
 * 2023+ Sequoia (Speculated from Being a Tundra With a SUV Body)
 * 2023+ bz4x (Speculated from TechInfo lookup, also probably the same for sister rebranded Subaru Solterra)
 * 2023+ TMC/JP-made Corolla (Speculated from TechInfo lookup)
@@ -77,15 +79,16 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2024+ Toyota Corolla, All origins.
 * 2023+ Prius and Prius Prime (Speculated from TechInfo lookup)
 * 2023+ Lexus RX (Speculated from TechInfo lookup)
-* 2022+ Lexus LX (Speculated from TechInfo lookup)
 * 2023+ Aygo X (Euro tech info Lookup).
 * 2023+ Lexus ES (From anecdote in RP Discord's #toyota) [Disputed](https://discord.com/channels/660951518014341124/744908622013661204/1155212167927320616), [TechInfo has no signals of TSK, probably safe to say no TSK](https://discord.com/channels/469524606043160576/524327905937850394/1176367428054286450)
 * 2023+ Toyota Crown
+* 2023+ Lexus RZ (Speculated from TechInfo lookup)
 * 2024+ Grand Highlander ICE and Hybrid (Speculated from TechInfo lookup)
 * 2024+ Highlander ICE and Hybrid (Speculated from TechInfo lookup)
 * 2024+ Lexus TX (Speculated from TechInfo lookup)
-
-
+* 2024+ Lexus GX (Speculated from TechInfo lookup)
+* 2024+ Tacoma (Speculated from TechInfo lookup)
+* 2024+ Mirai (Speculated from TechInfo lookup)
 
 TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 

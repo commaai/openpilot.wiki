@@ -20,8 +20,9 @@ A set of iOS (and macOS) Shortcuts that let you quickly set the [OpenPilot navig
 
 1. Acquire a [JWT authentication](https://api.comma.ai/#authentication)🔗 token at [jwt.comma.ai](https://jwt.comma.ai)🔗, where you'll login using the same method you use at Comma Connect
 2. Go to [Comma Connect](https://connect.comma.ai)🔗 or [UserAdmin](https://useradmin.comma.ai)🔗 to get your Comma device dongle id (16 hex characters)
-3. Download and install the OpenPilot Siri Shortcuts using the links at [this GitHub repo](https://github.com/twilsonco/OpenPilotSiriShortcuts)🔗 (links not listed here to ensure they stay up to date)
+3. Download and install the OpenPilot Siri Shortcuts using the links at [RoutineHub.co](https://routinehub.co/shortcut/17677/)🔗 (links not listed here to ensure they stay up to date)
 4. Run shortcuts ii though v immediately to acquire permissions and enable hands-free use
+5. The shortcuts will check for updates when you use them, and you'll be prompted to update if newer versions are available.
 
 * **If Siri will not recognize the word "OpenPilot" when you speak, you can "teach" it the word by [adding a new contact called OpenPilot, and by specifying a phonetic name for it](https://www.tapsmart.com/tips-and-tricks/youre-saying-wrong-teach-siri-new-words-pronunciations/)**
 

@@ -66,6 +66,8 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|🔜|Need testers|
 |Lincoln|Navigator 2022-23|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|🔜|Need testers|
 
+**Note: Hybrid variants are not officially supported at this time due to an invalid checksum inside the ECU: [Issue](https://github.com/commaai/openpilot/issues/28124)**
+
 Newer model years within the same generation are usually compatible. Model refreshes may include a change in vehicle architecture (e.g. CAN -> CAN FD) and could mean adding support is not trivial.
 
 ## Footnotes

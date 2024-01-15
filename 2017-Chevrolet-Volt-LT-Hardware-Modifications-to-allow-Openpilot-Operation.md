@@ -5,16 +5,18 @@ Several people have successfully enabled Openpilot operation on 2017 LT Volts wi
 # **Radar Module Installation (Optional, for LT and LKAS-Only Premier without Stock ACC Radar)**
 
 ### **Parts Required**
-* Radar: 13395934
+* Radar: 13395934 (also 3x M6 1.0 thread nuts)
 * Connector: GM 19299773, or CET1259-2 ([connectorexperts.com](https://connectorexperts.com/i-31249334?q=radar))
 * Radar Connector Pins x8: 19300649
 * OBDII Pins (2): J1962 Connector/Pins ([amazon.com](https://www.amazon.com/Fotag-Replacement-Sockets-Connector-Adapter/dp/B01ETRIDUI/ref=sr_1_20?crid=3A5WATSBP4WH4&keywords=J1962+connector&qid=1669511798&s=automotive&sprefix=j1962+connecto,automotive,296&sr=1-20))
 * Radar Grille: 84036277
+* Tap-a-Fuse (Micro2) https://www.amazon.com/dp/B07ZV4LY54
 
 ### **Tools Required**
-* Torx #8 Screw Drivers - 8 screws on the top and 6 on splash shield in two wheels
-* 7mm socket and wrench - For 2x 7mm bolts on sides of bumper
-* Drills, drill bit, and Riveter  - for removing and installing 2 rivets holding upper grille to bumper
+* Torx #12 Screw Drivers - 8 screws on the top and 6 on splash shield in two wheels
+* 7mm socket and wrench - For 2x 7mm bolts on the two sides of bumper
+* Drills, drill bit, and 4mm rivet and riveters(or 2x 4mm or 8/32" (1/2" or 3/4" long) bolts and nuts)  - for removing and installing 2 rivets holding upper grille to bumper
+* (Optional) Wiper arm puller, some knife or sharp tool - To access hood release cable hole and punch a hole through hood release cable plug
 ### **Introduction**
 
 ~~In order for OpenPilot to work, at this time you must have a radar.~~ (Vision-Only Longitudinal Control (VOACC) support in custom forks now makes radar optional). Since the LT does not have Adaptive Cruise Control, it does not have a radar, which means you have to install one. The stock mounting location for the radar is on the LT Volt, but the LT grille is not radar-compatible and the wiring harness is not installed. If you do not have a replacement grille, the old silver grille can be removed, leaving only a black base plate with a cutout for the radar. I ran my setup like this for several months without issue before I found a Premier Grille.
@@ -55,6 +57,9 @@ As long as the bumper is pulled out far enough, it will fall to the ground due t
     <img picture title="Forward Range Radar Sensor Replacement" src="https://user-images.githubusercontent.com/6963660/204149924-b7b2e50b-7dfa-4165-97c5-032c90947507.png" width="700">
 </p>
 
+If you want to test the radar without ACC grille, you can separately remove the chrome-plated plastic panel from non-ACC grille. Non-ACC grille also has a cut in the middle, allowing radar to work if chrome-plastic part is removed.
+
+
 If you want to install ACC Grille, prepare to drill and install 2 rivets. Please use the proper eye protection when drilling and avoid metal chips from getting into other parts of the car.
 <br>
 <p align="center" width="100%">
@@ -62,8 +67,8 @@ If you want to install ACC Grille, prepare to drill and install 2 rivets. Please
 </p>
 
 1. Drill and remove the 2 rivets from the front bumper, next to 8 screws you removed at the beginning.
-2. Release the upper grille from the bumper grille tabs. Pull the grille from the backside of the bumper.
-3. Install new Rivets (Optional if you want to use two screws to mount your bumper)
+2. Release the upper grille from the bumper grille tabs. Pull the grille from the backside of the bumper. Many clips from the bumper hold two parts together, try not to break them. The limited operating space might make this more difficult. It might be easier if you have bumper removed entirely.
+3. Install 2x new 4mm Rivets (or 2x 4mm or 8/32 inch bolt (1/2" or 3/4" long) and nut (nylon anti-slip locked), use washers or wide head screw if possible)
 
 ### Wiring
 At this point we need to build a wire harness for the radar module since the LT Volt does not have this installed from the factory. I used 4 18 gauge wires because that’s what I had laying around, you could probably get away with using a smaller wire. I bundled the 4 wires together using electrical tape wrapped around the entire length of the harness (about 15 feet), you could use something else if desired (CAT7 Ethernet cable works nicely). I used a tap-a-circuit at the drivers side fuse panel to power the radar. Here they are listed for your reference:
@@ -87,12 +92,26 @@ At this point we need to build a wire harness for the radar module since the LT 
 <br>
 
 > [!Warning] 
-> Solder and heat shrink/insulate the wires from the connector to the harness you made. Radar is safety-critical and exposed to weather, you should ensure the wiring connection is robust.
+> Solder and heat shrink/insulate the wires from the connector to the harness you made. Radar is safety-critical and exposed to weather, you should ensure the wiring connection is robust. Use hot glue, heat shrink, or other means to weatherproof connections.
 
 Route the harness you made towards the drivers side following the factory harnesses, once up near the driver’s side corner of the engine compartment, find the hood release cable. In the driver’s side footwell you will see where it enters the engine compartment. I will say getting the wire into the cabin took a while for me, I ended up using a wire fish cable poked from inside the cabin to the engine compartment. It goes up and gets trapped in the vents under the windshield wipers. Then I attached the harness and pulled it into the cabin. This was by far the hardest part of this project.
+
+<img width="844" alt="Screenshot 2024-01-14 220555" src="https://github.com/commaai/openpilot/assets/23631323/a47180d7-85e9-439d-b2ce-08397773d446">
+
+3: hood release cable plug
+
+Routing through firewall is the hardest part of this project. First you need to remove the wiper arm using wiper arm puller tool, then remove the air inlet grille panels under it. You only need to remove the bolts on the left side.
+
+<img width="836" alt="Screenshot 2024-01-14 215812" src="https://github.com/commaai/openpilot/assets/23631323/0ebad99e-e703-496d-adb3-064b81f24229">
+
+
+Then you need to get wire through the hole of hood release cable. This cable has a rubber grommet that isolates cabin (inside firewall) and engine compartment (outside firewall). This keeps rainwater, engine smell, and noise away. The space available to use tools from the engine side is limited. 
+
+Punch a hole in the hood release cable rubber plug, then route the radar wiring through it. Try not to displace the rubber plug from the hole or break the plug.
+
 <br>
 <br>
-Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box in the dashboard. The ground wire will connect behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
+Once the wires are inside the cabin we will complete the electrical connections. The power wire will go up to the fuse box (Micro2 type) in the dashboard. The ground wire will connect to a chassis ground point (bolt and nut) behind the hood release cable (that panel must be removed). The two CANBUS wires will connect to the OBDII port. The stock OBDII port will not have wires in these locations (officially these pins are considered the object detection bus on a Premier Volt).
 
 ### Notes
 #### Radar Misalignment

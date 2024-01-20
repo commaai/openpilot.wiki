@@ -94,13 +94,7 @@ Drives
 - [Subaru A](https://github.com/commaai/neo/blob/master/car_harness/Subaru_A_Harness.sch.pdf)
 - [Subaru B](https://github.com/commaai/neo/blob/master/car_harness/Subaru_B_Harness.sch.pdf)
 - [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf)
-
-## Subaru D harness pinout
- - 2023+ Outback, Legacy and Ascent
-
-![2023_Subaru_Outback_harness](https://user-images.githubusercontent.com/148686/215840160-5fe97cde-a2b4-40a1-9165-f38902deb56d.png)
-
-- [Subaru D harness build info](https://github.com/commaai/openpilot/issues/26288)
+- [Subaru D](https://github.com/commaai/neo/blob/master/car_harness/Subaru_D_Harness.sch.pdf)
 
 ### Subaru A to Subaru B car harness conversion
 
@@ -110,3 +104,4 @@ Drives
 - 6 <> 10, Can0 Low with Can1 Low
 - 18 <> 22, Can1 High with Can2 High
 - 20 <> 24, Can1 Low with Can2 Low
+

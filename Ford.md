@@ -72,7 +72,7 @@ Newer model years within the same generation are usually compatible. Model refre
 
 ## Footnotes
 
-1. Requires additional hardware. See [CAN FD Vehicles](#can-fd-vehicles).
+1. Requires additional hardware when used with older devices. See [CAN FD Vehicles](#can-fd-vehicles).
 2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
 4. May require additional hardware, but this has not yet been confirmed. See [CAN FD Vehicles](#can-fd-vehicles).

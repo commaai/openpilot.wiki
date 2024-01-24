@@ -79,9 +79,9 @@ Newer model years within the same generation are usually compatible. Model refre
 
 #### CAN FD Vehicles
 
-These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot to be able to interact with a CAN FD bus.
+These vehicles with the Mobileye Q4 chip (BlueCruise platform) use CAN FD, which is a newer standard for modules in the car to communicate. A red panda is required for openpilot running on a Comma 3 to be able to interact with a CAN FD bus.
 
-The [CAN FD panda kit](//comma.ai/shop/can-fd-panda-kit) can be purchased from the comma shop. You can choose to include it with a purchase of the comma three and Ford Q4 harness.
+The [CAN FD panda kit](//comma.ai/shop/can-fd-panda-kit) can be purchased from the comma shop. You can choose to include it with a purchase of the comma three and Ford Q4 harness. Note that the Comma 3X has CAN FD support built-in, so a separate red panda is not required for CAN FD support.
 
 ## Is my car compatible?
 

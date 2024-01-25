@@ -9,6 +9,74 @@ https://discord.com/channels/1137853399715549214/1198495371261919382/11984953712
 Reformatted and Pasted here for Google Indexing.
 
 ---
+**Joint Model:**
+- Released: May 16th, 2022
+- Reverted 2 days later
+
+**Hugging Begone:** 
+- Released: May 24th, 2022
+- Summary: Better laneless
+
+**Rocket League:**
+- Released: June 15th, 2022
+- Acronym: RL
+- Summary: First trained in sim
+- Reverted 6 days later
+
+**Falcon Punch:**
+- Released: August 12th, 2022
+- Acronym: FP
+- Summary: Turn cutting improvements
+- Merged a few iterations from August 5th to August 12th
+
+**Nuclear Grade:**
+- Released: August 25th, 2022
+- Acronym: NG
+- Summary: Less memory, more accuracy
+
+**Rocket Launcher:** 
+- Released: October 6th, 2022
+- Summary: New lateral planner
+
+**Nuclear Grade Rocket Launcher:**
+- Released: October 7th, 2022
+- Summary: Faster Rocket Launcher model
+
+**DH:**
+- Released: October 15th, 2022
+- Summary: No klblock
+
+**Wide Transform:**
+- Released: October 21st, 2022
+
+**Long Noise:**
+- Released: October 26th, 2022
+
+**BAE:**
+- Released: October 31st, 2022
+- Summary: Headlight augmentation
+
+**Albert Einstein:**
+- Released: November 18th, 2022
+- Acronym: AE
+- Reverted 4 days later
+
+**Weight Decay:** 
+- Released: January 26th, 2023
+- Acronym: WD (Weight Decay)
+- Summary: Fixed weight decay logic
+
+**New Neural Pose:**
+- Released: Feb 9th, 2023
+- Summary: Improved height estimation
+
+**2023 Driving:**
+- Released: March 22nd, 2023
+- Summary: Trained on new dataset
+
+**Augmented Turn:**
+- Released: May 1st, 2023
+- Summary: Augmented turn desire pulses
 
 **Nicki Minaj:**
 - Released: May 22nd, 2023

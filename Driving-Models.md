@@ -1,12 +1,12 @@
-Newest models are on top.
+Models are machine learning made models that openpilot uses to control your car. They aren't perfect and sometimes there's hardcoded-logic to workaround issues in them in the codebase.
 
-Models are machine learning made models that openpilot uses to control your car. They aren't perfect and sometimes there's hardcoded-logic to workaround issues in them. 
+Models are given nicknames.
 
-List assembled by @FrogAi and other contributors. Source post on Frogpilot discord. 
+List assembled by @FrogAi and other contributors from various comma and community comments. Source post on Frogpilot discord. 
 
 https://discord.com/channels/1137853399715549214/1198495371261919382/1198495371261919382 
 
-Pasted here for Google Indexing.
+Reformatted and Pasted here for Google Indexing.
 
 ---
 

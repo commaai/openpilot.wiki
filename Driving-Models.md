@@ -138,3 +138,8 @@ Reformatted and Pasted here for Google Indexing.
 - Acronym: LA (Lateral Actions)
 - Summary: comma removed more lateral code and integrated it directly into the model. Comes with improved lateral control as well as left and right turns
 
+**Quarter Pounder Deluxe:**
+- Revealed: January 25th, 2024
+- Acronym: QPD (?)
+- https://github.com/commaai/openpilot/pull/31170
+- Summary: 

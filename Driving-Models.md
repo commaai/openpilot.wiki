@@ -142,4 +142,4 @@ Reformatted and Pasted here for Google Indexing.
 - Revealed: January 25th, 2024
 - Acronym: QPD (?)
 - https://github.com/commaai/openpilot/pull/31170
-- Summary: 
+- Summary: Driver model update

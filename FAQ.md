@@ -109,6 +109,9 @@ ffmpeg -I output.hevc -qscale:v 1 output.mpg
 ```
 Step by step guide for accessing video files [here](../wiki/Video-Files).
 
+### I get "Unrecognized car / dash cam mode" after installing Openpilot
+If your car is on the compatibility list, follow these steps to fingerprint your car: https://github.com/commaai/openpilot/wiki/Fingerprinting
+
 # comma three
 
 ### Why won't my comma three turn on?

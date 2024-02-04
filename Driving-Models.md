@@ -143,3 +143,9 @@ Reformatted and Pasted here for Google Indexing.
 - Acronym: QPD (?)
 - https://github.com/commaai/openpilot/pull/31170
 - Summary: Driver model update
+
+**Certified Herbalist:**
+- PR: February 3rd, 2024
+- Acronym: CH (?)
+- https://github.com/commaai/openpilot/pull/31294
+- Summary: Seems to take turns better, seems to perform better on less clear roads

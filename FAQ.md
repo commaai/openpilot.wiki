@@ -13,6 +13,7 @@ Table of Contents
      * [How to change to a specific release?](#how-to-change-to-a-specific-release)
      * [Where is my dashcam video footage stored? How can I stitch the segments together?](#where-is-my-dashcam-video-footage-stored-how-can-i-stitch-the-segments-together)
      * [When are my videos uploaded to the cloud?](#when-are-my-videos-uploaded-to-the-cloud)
+     * [I get "Unrecognized car / dash cam mode" after installing Openpilot](#i-get-unrecognized-car--dash-cam-mode-after-installing-openpilot)
    * [comma three](#comma-three)
      * [Why won't my comma three turn on?](#why-wont-my-comma-three-turn-on)
      * [What is a Dongle ID?](#what-is-a-dongle-id)

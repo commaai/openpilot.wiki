@@ -146,6 +146,6 @@ Reformatted and Pasted here for Google Indexing.
 
 **Certified Herbalist:**
 - PR: February 3rd, 2024
-- Acronym: CH (?)
+- Acronym: CH (Curvature History?)
 - https://github.com/commaai/openpilot/pull/31294
 - Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads

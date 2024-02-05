@@ -148,4 +148,4 @@ Reformatted and Pasted here for Google Indexing.
 - PR: February 3rd, 2024
 - Acronym: CH (?)
 - https://github.com/commaai/openpilot/pull/31294
-- Summary: Seems to take turns better, seems to perform better on less clear roads
+- Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads

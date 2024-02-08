@@ -50,7 +50,7 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Make|Model|Required Package|Harness|Supported?|Comment|
 |:---|:---|:---|:---|---|:---|
 |Ford|Bronco Sport 2021-23|Co-Pilot360 Assist+|Ford Q3|✅|
-|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|🔜|Needs testers|
+|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|🔜|In progress [#30762](https://github.com/commaai/openpilot/pull/30762)|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|✅|
 |Ford|Escape 2023-24|Co-Pilot360 Assist 2.0|Ford Q4|🔜|Needs testers|
 |Ford|Expedition 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|

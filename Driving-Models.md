@@ -6,7 +6,7 @@ List assembled by @FrogAi and other contributors from various comma and communit
 
 https://discord.com/channels/1137853399715549214/1198495371261919382/1198495371261919382 
 
-Reformatted and Pasted here for Google Indexing.
+Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.page/).
 
 ---
 **Joint Model:**
@@ -145,7 +145,9 @@ Reformatted and Pasted here for Google Indexing.
 - Summary: Driver model update
 
 **Certified Herbalist:**
-- PR: February 3rd, 2024
+- Merged: February 3rd, 2024
+- Reverted: February 8rd, 2024
 - Acronym: CH (Curvature History?)
-- https://github.com/commaai/openpilot/pull/31294
-- Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads
+- Merge: https://github.com/commaai/openpilot/pull/31294
+- Revert: https://github.com/commaai/openpilot/pull/31382
+- Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads. Reverted to due to report(s) of unwanted lane change/controls stoppage bug. 

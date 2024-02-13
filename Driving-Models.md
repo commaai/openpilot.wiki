@@ -145,9 +145,9 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Summary: Driver model update
 
 **Certified Herbalist:**
-- Merged: February 3rd, 2024
+- Released: February 3rd, 2024
 - Reverted: February 8rd, 2024
-- Version 2: February 13th, 2024
+- Version 2 PR'd: February 13th, 2024
 - Acronym: CH (Curvature History?)
 - Merge: https://github.com/commaai/openpilot/pull/31294
 - Revert: https://github.com/commaai/openpilot/pull/31382

@@ -152,4 +152,5 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Merge: https://github.com/commaai/openpilot/pull/31294
 - Revert: https://github.com/commaai/openpilot/pull/31382
 - Version 2: https://github.com/commaai/openpilot/pull/31425
+- Related PR that v2 was later rebased upon: https://github.com/commaai/openpilot/pull/31495 (Past versions of this model had iffy behavior without a padding fix)
 - Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads. Reverted to due to reports of unwanted lane change/controls stoppage bug. New version put out, fix success TBD.

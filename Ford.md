@@ -49,23 +49,25 @@ If you have a Ford which you think may be compatible, and you're interested in h
 
 |Make|Model|Required Package|Harness|Supported?|Comment|
 |:---|:---|:---|:---|---|:---|
-|Ford|Bronco Sport 2021-22|Co-Pilot360 Assist+|Ford Q3|✅|
-|Ford|Bronco Sport 2023-24|Co-Pilot360 Assist 2.0|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|🔜|Need testers|
-|Ford|Edge 2019-22|Co-Pilot360 Assist+|Ford Q3|🔜|In progress [#30762](https://github.com/commaai/openpilot/pull/30762)|
+|Ford|Bronco Sport 2021-24|Co-Pilot360 Assist+|Ford Q3|✅|
+|Ford|Edge 2019-24|Co-Pilot360 Assist+|Ford Q3|🔜|In progress [#30762](https://github.com/commaai/openpilot/pull/30762)|
 |Ford|Escape 2020-22|Co-Pilot360 Assist+|Ford Q3|✅|
 |Ford|Escape 2023-24|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
-|Ford|Expedition 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
-|Ford|Explorer 2020-23|Co-Pilot360 Assist+|Ford Q3|✅|
-|Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|`f150` branch|
-|Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
+|Ford|Expedition 2022-24|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
+|Ford|Explorer 2020-24|Co-Pilot360 Assist+|Ford Q3|✅|
+|Ford|F-150 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|Join the Discord|
+|Ford|F-150 Lightning 2022-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|Join the Discord|
 |Ford|Focus 2019-23[<sup><strong>[2]</strong></sup>](#footnotes)|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
-|Ford|Kuga 2019-23|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
-|Ford|Maverick 2022-23|Co-Pilot360 Assist|Ford Q3|✅|
-|Ford|Mustang Mach-E 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Needs testers|
-|Lincoln|Aviator 2020-21|Co-Pilot360 Plus|Ford Q3|✅|
-|Lincoln|Corsair 2022|Co-Pilot360 1.5 Plus|Ford Q3 (not confirmed)|🔜|Need testers|
-|Lincoln|Nautilus 2022|Co-Pilot360 1.0 Plus|Ford Q3 (not confirmed)|🔜|Need testers|
-|Lincoln|Navigator 2022-23|All|Ford Q4 (not confirmed)[<sup><strong>[4]</strong></sup>](#footnotes)|🔜|Need testers|
+|Ford|Kuga 2019-22|Driver Assistance Pack[<sup><strong>[3]</strong></sup>](#footnotes)|Ford Q3|✅|
+|Ford|Maverick 2022-24|Co-Pilot360 Assist|Ford Q3|✅|
+|Ford|Mustang Mach-E 2021-23|Co-Pilot360 Assist 2.0|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🧪|Needs testers|
+|Lincoln|Aviator 2020-24|Co-Pilot360 Plus|Ford Q3|✅|
+|Lincoln|Corsair 2020-22|Co-Pilot360 1.5 Plus|Ford Q3|🔜|Need testers|
+|Lincoln|Corsair 2023-24|?|Ford Q4|🔜|Need testers|
+|Lincoln|Nautilus 2019-23|?|Ford Q3|🔜|Need testers|
+|Lincoln|Nautilus 2024|?|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Need testers|
+|Lincoln|Navigator 2020-21|?|Ford Q3|🔜|Need testers|
+|Lincoln|Navigator 2022-24|?|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Need testers|
 
 **Note: Ford Q3 hybrid variants are not officially supported at this time due to an invalid checksum inside the ECU: [Issue](https://github.com/commaai/openpilot/issues/28124)**
 
@@ -76,7 +78,6 @@ Newer model years within the same generation are usually compatible. Model refre
 1. Requires additional hardware when used with older devices. See [CAN FD Vehicles](#can-fd-vehicles).
 2. Refers only to the fourth generation Focus (C519) available in Europe, China, Taiwan and Australasia.
 3. Requires Adaptive Cruise Control (with Lane Centering & Stop and Go on Automatic Transmission only).
-4. May require additional hardware, but this has not yet been confirmed. See [CAN FD Vehicles](#can-fd-vehicles).
 
 #### CAN FD Vehicles
 

@@ -1,6 +1,6 @@
 Models are machine learning made models that openpilot uses to control your car. They aren't perfect and sometimes there's hardcoded-logic to workaround issues in them in the codebase.
 
-Models are given nicknames.
+Models are given nicknames. Comma usually does not talk about them or what's new in them until after they make it (or fail to make it) into a release. 
 
 List assembled by @FrogAi and other contributors from various comma and community comments. Source post on Frogpilot discord. 
 

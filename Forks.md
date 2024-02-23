@@ -83,24 +83,16 @@ If you just want something to help you SSH into your device, check out [Utilitie
 
 ## Fork Directory
 
-### Known Bad/Unsafe Forks
+### Bad/Unsafe Forks
 
-⚠️ These are bad forks that do not meet comma safety guidelines and/or do not document that they will get you banned. You should not use them.
+⚠️ These are the features that do not meet comma safety guidelines. The features have potential impact and you may get banned if your device logs are uploaded to comma server. Fork maintainers have been modifying their codes. that means code can be changed at any time, so you should always confirm changes while using Forks.
 
-Installing them on your device may lead it to permanently never be able to upload to comma connect online services again.
-Some of these forks disable uploading to comma servers but they do it for ban evasion reasons.
+  * When put on your brake, lateral/longitudinal control must be disengaged.
+  * Disabling DM(Driver Monitoring) is not allowed.
+  * Modifying the values of steering limit in Panda code is prohibited.
 
-Do not confuse "not being bannable" with "being safe".
+  ※ Please don't fight about using a fork. It's free to use a fork, and the ban on devices is also up to the person who fully uses it. Fork owners are not enemies of each other. They are collaborative relationships that advances Openpilot.
 
-This list and reasons are not exhaustive.
-
-* ajouatom/apilot - Unsafe options that can lead to banning.
-  * Not to be confused with ntegan1's apilot.
-* arnepilot - brake does not disengage openpilot
-* neokii/npilot - dm disabling
-* OPKR - Re-engages gas after brake is let off is an option.
-  * Uploads disabled for ban evasion.
-* Spacepilot - lots of unsafe code, just everywhere.
 
 ### Forks
 

@@ -147,10 +147,15 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 **Certified Herbalist:**
 - Released: February 3rd, 2024
 - Reverted: February 8rd, 2024
-- Version 2 PR'd: February 13th, 2024
-- Acronym: CH (Curvature History?)
+- Version 2 Released: February 19th, 2024
+- Acronym: CH (Curvature History)
 - Merge: https://github.com/commaai/openpilot/pull/31294
 - Revert: https://github.com/commaai/openpilot/pull/31382
 - Version 2: https://github.com/commaai/openpilot/pull/31425
 - Related PR that v2 was later rebased upon: https://github.com/commaai/openpilot/pull/31495 (Past versions of this model had iffy behavior without a padding fix)
-- Summary: Uses previous commanded curvature as an input. So it should be a little more smooth and accurate.  Seems to take turns better, seems to perform better on less clear roads. Reverted to due to reports of unwanted lane change/controls stoppage bug. New version put out, fix success TBD.
+- Summary: "[it uses] previous commanded curvature as an input. So it should be a little more smooth and accurate." - @haraschax ; Seems to take turns better, seems to perform better on less clear roads. Reverted to due to reports of unwanted lane change/controls stoppage bug. New version seems to be better, but still performs unintended lane changes to a lesser extent.
+
+**Certified Herbalist [?] [?]:**
+- Revealed: February 25th, 2024
+- Acronym: CHLR (Curvature History XXXXX)
+- Summary: 

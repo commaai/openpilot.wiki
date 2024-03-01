@@ -140,7 +140,7 @@ Now that you have this, setup/get the software needed to download the files.
 
 ##### Openpilot Toolkit
 
-![image](https://camo.githubusercontent.com/b4b5277e40b8a6e0542b6487549ea76565457943a1016183cd153e10dcef4026/68747470733a2f2f692e696d6775722e636f6d2f474147353237512e706e67)
+![image](https://i.imgur.com/GAG527Q.png)
 
 This is a GUI tool for Windows and Android that can download segments from the device. It can also download the entire route. It can also download the entire route and convert it to a more consumable format. It can also walk you through the process of setting up SSH/SFTP access to your device.
 

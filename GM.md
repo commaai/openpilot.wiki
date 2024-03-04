@@ -80,7 +80,7 @@ No steering under 6 MPH is barely noticeable unless you do a lot of gridlock tra
 In Volt with stock LKAS and ACC, radar and camera data will be sent to ASCM to process. ASCM needs to be bypassed to allow normal operation of OP. 
 
 2. [ASCM wiring harness](//leepauldinginc.square.site/product/gm-volt-harness-for-open-pilot/20?cs=true) (DO NOT Buy if you have an LT or Premier WITHOUT ACC Radar)
-<br><img src="https://cdn.discordapp.com/attachments/524611823090008065/578723742100881409/Volt_Wiring_Without_Giraffe.png" width="600">
+<br><img src="https://127003977.cdn6.editmysite.com/uploads/1/2/7/0/127003977/s803498971386427909_p20_i6_w1440.jpeg?width=2400&optimize=medium" width="600">
 
 ### Other ASCM Bypass Harness Methods
 * Bypass ASCM and power the radar, choose one of:

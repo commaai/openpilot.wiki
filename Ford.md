@@ -69,8 +69,6 @@ If you have a Ford which you think may be compatible, and you're interested in h
 |Lincoln|Navigator 2020-21|?|Ford Q3|🔜|Untested|
 |Lincoln|Navigator 2022-24|?|Ford Q4[<sup><strong>[1]</strong></sup>](#footnotes)|🔜|Untested|
 
-**Note: Ford Q3 hybrid variants are not officially supported at this time due to an invalid checksum inside the ECU: [Issue](https://github.com/commaai/openpilot/issues/28124)**
-
 Newer model years within the same generation are usually compatible. Model refreshes may include a change in vehicle architecture (e.g. CAN -> CAN FD) and could mean adding support is not trivial.
 
 ## Footnotes

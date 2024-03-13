@@ -155,9 +155,16 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Related PR that v2 was later rebased upon: https://github.com/commaai/openpilot/pull/31495 (Past versions of this model had iffy behavior without a padding fix)
 - Summary: "[it uses] previous commanded curvature as an input. So it should be a little more smooth and accurate." - @haraschax ; Seems to take turns better, seems to perform better on less clear roads. Reverted to due to reports of unwanted lane change/controls stoppage bug. New version seems to be better, but still performs unintended lane changes to a lesser extent.
 
-**Recertified Herbalist Model:**
+**Recertified Herbalist:**
 - Revealed: February 25th, 2024
 - PR'd: February 27th, 2024
+- Merged: March 1st, 2024
 - https://github.com/commaai/openpilot/pull/31616
 - Acronym: CHLR (Curvature History XXXXX)
+- Summary: Meant to solve regressions in the CH model, and was better but still seems to do some unexpected things like unintended lane changes.
+
+**DA:**
+- Revealed: March 13th, 2024
+- https://github.com/commaai/openpilot/tree/da-driving
+- Acronym: DA (???)
 - Summary: 

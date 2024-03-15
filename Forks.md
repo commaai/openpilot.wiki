@@ -85,7 +85,7 @@ If you just want something to help you SSH into your device, check out [Utilitie
 
 ### Bad/Unsafe Forks
 
-⚠️ These are the features that do not meet comma safety guidelines. The features may get banned if your device logs are uploaded to the comma server. Fork maintainers may modify their code at any time, so you should always confirm changes while using forks.
+⚠️ These are the features that do not meet comma safety guidelines. The features may get you banned if your device logs are uploaded to the comma server. Fork maintainers may modify their code at any time, so you should always confirm changes while using forks.
 
   * When put on your brake, lateral/longitudinal control must be disengaged.
   * Disabling DM(Driver Monitoring) is not allowed.

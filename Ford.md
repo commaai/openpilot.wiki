@@ -144,7 +144,6 @@ CADS, CCM | Collision Avoidance Detection System / Cruise Control Module | Radar
 CTA | Cross Traffic Alert |
 DAS | Driver Alertness System |
 DLC | Data Link Connector | OBD-II port
-FCIM | Front Controls Interface Module | SYNC Surround (Climate, Hazards, 360 Cam, Hill Descent)
 FDA | Forward Distance Alert | Follow distance warning if you are too close to the vehicle in front. Also known as Forward Alert (FA)
 GWM | Gateway Module | Forwards messages between various CAN buses, provides OBD-II port diagnostic bus
 HUD | Head Up Display | Used for the Collision Warning and Pre-Collision Assist

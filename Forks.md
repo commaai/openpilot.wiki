@@ -1,4 +1,4 @@
-**comma does not validate custom forks for safety. Install them at your own risk.**
+**comma does not validate custom forks for safety. Install them at your own risk. This page is managed by the community. There is no guarantee from anybody that even the safe forks here are safe or even the bad forks are unsafe.**
 
 *[Unsafe forks will get your device banned from comma connect server services permanently.](#bad-forks)*
 

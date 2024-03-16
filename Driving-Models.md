@@ -163,8 +163,10 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Acronym: CHLR (Curvature History XXXXX)
 - Summary: Meant to solve regressions in the CH model, and was better but still seems to do some unexpected things like unintended lane changes.
 
-**DA:**
+**Duck Amigo:**
 - Revealed: March 13th, 2024
 - https://github.com/commaai/openpilot/tree/da-driving
+- PR'd: March 16th, 2024
+- https://github.com/commaai/openpilot/pull/31883
 - Acronym: DA (???)
-- Summary: 
+- Summary: TBD

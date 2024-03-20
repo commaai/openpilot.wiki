@@ -166,6 +166,13 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 **Duck Amigo:**
 - Revealed: March 13th, 2024
 - PR'd: March 16th, 2024
+- Merged: March 18th, 2024
 - https://github.com/commaai/openpilot/pull/31883
 - Acronym: DA (???)
 - Summary: Seems more confident in turns and curves, experimental long also seems a little more consistent and snappy.  Some still report unintended lane changes on certain vehicles.
+
+**Radar Tracks:**
+- PR'd: March 19th, 2024
+- https://github.com/commaai/openpilot/pull/31930
+- Acronym: RT (Radar Tracks?)
+- Summary: Moves radar tracks and processing into the model

@@ -165,8 +165,7 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 
 **Duck Amigo:**
 - Revealed: March 13th, 2024
-- https://github.com/commaai/openpilot/tree/da-driving
 - PR'd: March 16th, 2024
 - https://github.com/commaai/openpilot/pull/31883
 - Acronym: DA (???)
-- Summary: TBD
+- Summary: Seems more confident in turns and curves, experimental long also seems a little more consistent and snappy.  Some still report unintended lane changes on certain vehicles.

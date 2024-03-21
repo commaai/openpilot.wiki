@@ -1,4 +1,8 @@
+> [!NOTE]
+> This Wiki is community maintained, not by comma, and should not be considered "word of comma" either.
+
 ## Popular Pages
+
 - [Installing Comma Device](//github.com/commaai/openpilot/wiki/Installation-Guides)
 - [Installing OpenPilot](//github.com/commaai/openpilot/wiki/Installing-openpilot)
 - [FAQ](//github.com/commaai/openpilot/wiki/FAQ) and [General Terms](//github.com/commaai/openpilot/wiki/General-Terms)

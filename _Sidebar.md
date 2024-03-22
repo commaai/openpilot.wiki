@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> [This Wiki is community maintained, not by comma, and should not be considered "word of comma" either.](https://discord.com/channels/469524606043160576/819046761287909446/1218332740475420844)
+> [This wiki is **community maintained** and not by comma. The wiki should not be considered "word of comma" either.](https://discord.com/channels/469524606043160576/819046761287909446/1218332740475420844)
 
 ## Popular Pages
 

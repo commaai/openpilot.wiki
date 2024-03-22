@@ -2,7 +2,7 @@
 
 If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam (VIOFO A119 linked as an example)](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/).
 
-* Comma devices can lose and have lost up to a minute of footage in the event of a crash and power-cutout due to the way the comma device and openpilot records video. Traditional dashcams handle power-cutouts properly.
+* Comma devices can lose and have lost up to a minute of footage in the event of a crash and power-cutout due to the way the comma device and openpilot records video. Traditional dashcams should handle power-cutouts properly, which you can and should easily test. 
 * Getting the video off the comma device in a suitable and redistributable/supported format is a bit of a pain. You are at the right page to learn how to do that, but it's obviously a pain. You can plug a traditional dashcam's SD card into a SD card reader and some dashcams can also be themselves SD card readers when plugged into a computer via USB and expose the data over USB mass storage.
 * The comma device does not record behind the vehicle. Recoding inside the vehicle is not the same as behind the vehicle. This is an [option](https://www.amazon.com/dp/B07CT6JPYW/) with another dashcam vendor. 
 * [There currently isn't an option to record during parking mode](https://github.com/commaai/openpilot/issues/29912). There is no currently maintained software for this. 

@@ -5,28 +5,31 @@
 Table of Contents
 =================
 
-   * [Supported Toyota/Lexus Vehicles](#supported-toyotalexus-vehicles)
-      * [Toyota Camry Support](#toyota-camry-support)
-      * [2021+ Toyota ECU Security Key Support (new `STEERING_LKA` + More)](#2021-toyota-ecu-security-key-support-new-steering_lka--more)
-   * [Toyota/Lexus Terms](#toyotalexus-terms)
-      * [Toyota Safety Sense (TSS) Versions](#toyota-safety-sense-tss-versions)
-      * [Terms and Abbreviations](#terms-and-abbreviations)
-   * [openpilot Capabilities](#openpilot-capabilities)
-      * [Lateral Control](#lateral-control)
-         * [Torque](#torque)
-         * [Steering Sensor](#steering-sensor)
-         * [openpilot Replaces LDA LTA](#openpilot-replaces-lda-lta)
-      * [Longitudinal Control](#longitudinal-control)
-         * [TSS2 Vehicles](#tss2-vehicles)
-         * [TSSP Vehicles](#tssp-vehicles)
-         * [Stock vs openpilot Longitudinal Control Differences](#stock-vs-openpilot-longitudinal-control-differences)
-   * [Community Features](#community-features)
-      * [comma pedal](#comma-pedal)
-      * [SDSU (SmartDSU/SmartenedDSU)](#sdsu-smartdsusmarteneddsu)
-      * [Zorro Steering Sensor (ZSS)](#zorro-steering-sensor-zss)
-      * [Manual Transmission (6MT)](#manual-transmission-6MT)
-   * [Common Toyota/Lexus Questions:](#common-toyotalexus-questions)
-      * [How can I find out what version of Toyota Safety Sense (TSS) or other features my car has?](#how-can-i-find-out-what-version-of-toyota-safety-sense-tss-or-other-features-my-car-has)
+- [Table of Contents](#table-of-contents)
+- [Supported Toyota/Lexus Vehicles](#supported-toyotalexus-vehicles)
+  - [Toyota Camry Support](#toyota-camry-support)
+  - [2021+ Toyota ECU Security Key Support (new `STEERING_LKA` + More)](#2021-toyota-ecu-security-key-support-new-steering_lka--more)
+- [Toyota/Lexus Terms](#toyotalexus-terms)
+  - [Toyota Safety Sense (TSS) Versions](#toyota-safety-sense-tss-versions)
+  - [Terms and Abbreviations](#terms-and-abbreviations)
+- [openpilot Capabilities](#openpilot-capabilities)
+  - [Lateral Control](#lateral-control)
+    - [Torque](#torque)
+    - [Steering Sensor](#steering-sensor)
+    - [openpilot Replaces LDA LTA](#openpilot-replaces-lda-lta)
+  - [Longitudinal Control](#longitudinal-control)
+    - [TSS2 Vehicles](#tss2-vehicles)
+    - [TSSP Vehicles](#tssp-vehicles)
+    - [Stock vs openpilot Longitudinal Control Differences](#stock-vs-openpilot-longitudinal-control-differences)
+- [Community Features](#community-features)
+  - [comma pedal](#comma-pedal)
+  - [SDSU (SmartDSU/SmartenedDSU)](#sdsu-smartdsusmarteneddsu)
+  - [Zorro Steering Sensor (ZSS)](#zorro-steering-sensor-zss)
+  - [Manual Transmission (6MT)](#manual-transmission-6mt)
+- [Common Toyota/Lexus Questions:](#common-toyotalexus-questions)
+  - [How can I find out what version of Toyota Safety Sense (TSS) or other features my car has?](#how-can-i-find-out-what-version-of-toyota-safety-sense-tss-or-other-features-my-car-has)
+  - [How do I remove the camera cover in my car?](#how-do-i-remove-the-camera-cover-in-my-car)
+- [Links:](#links)
 
 # Supported Toyota/Lexus Vehicles
 
@@ -53,7 +56,7 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 [![Latest comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
 
 
-There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an unknown "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently unknown and OP is unable to control latitude.
+There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently mostly not fully known and there are issues with OP.
 
 Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
 
@@ -65,7 +68,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)
   * Not applicable to Thailand or Brazil.
 * (EUDM/JDM/MXDM) 2021+ Yaris Cross Hybrid
-* (EUDM/JDM/MXDM) 2020+ Yaris Hybrid 
+* (EUDM/JDM/MXDM) 2020+ Yaris Hybrid
 * 2022+ Lexus NX (Speculated from TechInfo lookup)
 * 2022+ Tundra (Confirmed in https://github.com/commaai/openpilot/issues/27869#issuecomment-1504046497 )
 * (EUDM) 2022+ Aygo X (Speculated from Toyota Tech EU lookup)

@@ -188,7 +188,7 @@ Join the [Discord](//discord.comma.ai) and check out the pinned messages in the 
 
 # Discord Help
 
-comma.ai is a very open company.  Their developers spend a lot of time on the Discord Server working with users and collaborating with other community developers.  This is awesome.  <u>But please don't abuse this.</u>  Asking questions that have already be answered is a waste of everyone's time.  Wasting developer time, means slower improvements for us all.
+comma.ai is a very open company.  Their developers spend a lot of time on the Discord Server working with users and collaborating with other community developers.  This is awesome.  <u>But please don't abuse this.</u>  Asking questions that have already been answered is a waste of everyone's time.  Wasting developer time means slower improvements for us all.
 
 ### Before Asking a Question
 Please follow the instructions on the #Guidelines channel, specifically:

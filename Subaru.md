@@ -45,7 +45,7 @@ Additional community supported models are available in custom fork at https://gi
 | Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open, needs better Cruise_Activated signal |
 | Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
 | Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
-| Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | New Subaru E harness required |
+| Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
 
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community
@@ -96,7 +96,6 @@ Drives
 - [Subaru B](https://github.com/commaai/neo/blob/master/car_harness/Subaru_B_Harness.sch.pdf)
 - [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/Subaru_C_Harness.sch.pdf)
 - [Subaru D](https://github.com/commaai/neo/blob/master/car_harness/Subaru_D_Harness.sch.pdf)
-- Subaru E Not yet developed [Photo](https://discord.com/channels/469524606043160576/525718620517564446/1220064550074843216) [Pinout](https://discordapp.com/channels/469524606043160576/525718620517564446/1220206072489578586)
 
 ### Subaru A to Subaru B car harness conversion
 

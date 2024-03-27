@@ -27,7 +27,7 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
 * [comma Connect](https://connect.comma.ai/)
   * comma's online cloud for accessing your comma device's data including a polished UI for viewing, uploading, and downloading files.
   * Only official comma.ai devices can upload to comma connect.
-  * Low bitrate preview quality video is automatically uploaded to comma connect.
+  * Low bitrate preview quality video is automatically uploaded to comma connect on Wi-Fi. On cellular, it'll only auto-upload segments that are currently viewed in connect.
   * High bitrate video is uploaded to comma connect when you press the "Upload Video" button for each video segment/minute you are looking at or pressing "Upload All Files" when looking at a series of segments/minutes.
   * If the data doesn't exist on the device, such as being deleted from space pressure, it cannot be uploaded to comma connect.
   * You can download high bitrate video from comma connect that have manually uploaded.

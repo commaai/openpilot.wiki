@@ -176,9 +176,9 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 ## Creating Fingerprint 1.0 (deprecated)
 
-1. Turn off car, connect panda to car (normally via giraffe or car harness) and connect panda to comma device running openpilot. Note that if you have a C2 or C3 device, the panda is built-in and you do not need to purchase one separately.
+1. Turn off car and connect your C2/C3/C3X to the car.
 
-2. If you have the car harness, disable openpilot in UI settings so that your car is using the stock system. If you have a giraffe, set the switches so that the stock system is enabled. For this procedure you want to collect the messages sent by the stock system, not openpilot.
+2. Disable openpilot in UI settings so that your car is using the stock system.
 
 3. Run these commands in 2 separate sessions (SSH into comma device, run "tmux a" and press "\` + c" to create new sessions)...
 in first session run:
@@ -196,7 +196,9 @@ in second session run (one line):
 6. \<CTRL\> + C to break out of the process.
 
 7. Copy the DBC messages obtained in step 4 into the "FINGERPRINTS" section of
-    `/data/openpilot/selfdrive/car/<car make>/values.py`
+    `/data/openpilot/selfdrive/car/<car make>/fingerprints.py`
 Create new sub-section for car or overwrite pre-existing fingerprint of similar car.
+
+7. If this is a brand new car port, you will also need to update `/data/openpilot/selfdrive/car/<car make>/values.py`.
 
 8. Turn off car's ignition, then reboot comma device.

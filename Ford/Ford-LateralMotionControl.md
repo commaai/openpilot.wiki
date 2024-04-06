@@ -85,7 +85,7 @@ the last car.
 
 ## Useful links
 
-- Analysis of stock route by jyoung8607: //github.com/commaai/openpilot/pull/23331#issuecomment-1015277920
+- Analysis of stock route by jyoung8607: [//github.com/commaai/openpilot/pull/23331#issuecomment-1015277920](//github.com/commaai/openpilot/pull/23331#issuecomment-1015277920)
   - Jason came to the conclusion that we should use curvature/curvature rate, although I think this
     would work fine for the highway, I don't think it would be able to handle turns
 

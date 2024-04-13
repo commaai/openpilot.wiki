@@ -107,10 +107,12 @@ The latest openpilot revisions come from the main repository: https://github.com
 If you want to test out your own modified code, create a fork of the main repo and clone that one (branches should still be the same)
 
 ### 1. [SSH](../wiki/SSH) into your comma2/EON
-`cd /data/`\
-`mv openpilot/ openpilot.backup`\
-`git clone https://github.com/commaai/openpilot.git`\
-`cd openpilot`
+```sh
+cd /data/
+mv openpilot/ openpilot.backup
+git clone https://github.com/commaai/openpilot.git
+cd openpilot
+```
 
 ### 2. Checkout your desired branch
 * `release2` - latest official release with compiled binary. Does not need to be built on the device

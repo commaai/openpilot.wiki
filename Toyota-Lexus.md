@@ -91,6 +91,7 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2024+ Lexus GX (Speculated from TechInfo lookup)
 * 2024+ Tacoma (Speculated from TechInfo lookup)
 * 2024+ Mirai (Speculated from TechInfo lookup)
+* 2024+ Camry (Speculated from TechInfo lookup)
 
 TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 

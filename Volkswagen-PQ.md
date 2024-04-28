@@ -36,6 +36,8 @@ EEPROM of the racks can be accessed over OBD. Rack can be flashed to different R
 
 **Edit January 2022**: There is a new [steering rack firmware mod](https://blog.willemmelching.nl/carhacking/2022/01/02/vw-part1/) by Willem Melching (at the time comma employee) which removes both the timebomb and minimal steering speed issues. The delay with no steering after timebomb was shortened from 1 s to 0.01 s (effectively no delay) and the minimum steering speed set to 0 kmh. The blog demonstrated the mod for rack 1K0909144E with firmware 2501 but firmware 3501 was reported to work too. Willem wrote a [VW PQ35 EPS (firmware) flasher](//github.com/pd0wm/pq-flasher).
 
+**Edit April 2024: Many more recent PQ vehicles like the B7 Passat and Tiguan come with a 5N1 steering rack manufactured not by ZF but APA-BS. For OP purposes, stay away from those cars/racks! They throw an error if no J578 camera is present and there is no known hack to disable the time bomb.
+
 ## Longitudinal Control (gas+brakes)
 
 ### Gas

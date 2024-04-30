@@ -44,7 +44,11 @@ Table of Contents
 
 Use the search functionality of the [comma.ai community Discord](https://discord.comma.ai) and of [this GitHub Repository](https://github.com/commaai/openpilot/) to confirm the strange behavior you noticed was already reported or not. Either way, continue to collect a segment ID for a comment, reply, or a new report of when this bug occured.
 
-To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. Go to [#start-here](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
+To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. The segment ID is something like `50330d02g131d4393/000000cf--ef79431a8f/24`.
+
+If your feedback is about the driver monitoring, go to [#driver-monitoring-feedback](//discord.comma.ai) and paste/share the segment ID with a description of the driver monitoring issue.
+
+If your feedback is about the driving behavior, go to [#start-here](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
 
 ![image](https://user-images.githubusercontent.com/5363/223794321-d38eb23e-4447-4ad0-b022-54c32a71f735.png)
 

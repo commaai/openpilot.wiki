@@ -35,10 +35,10 @@ On the remaining wires, crimp on the 1376109-1 terminals. To determine what slot
 # Installation
 We need to remove the shroud for our camera and wire in our comma. Here’s a video on removing the shroud for a 11th gen honda accord- https://www.youtube.com/watch?v=YIDVAiqLUbE.
 
-The hardest part to remove is the first black cover. Here's a picture of the tabs. I pull down on the left half, insert a screwdriver (you should probably use a nylon car trim removal tool) and turn it right in the middle to pop the first tab, then I pull out the 2nd largest one by hand.
+The hardest part to remove is the first black cover. Here's a picture of the tabs. I pull down on the left half, insert a screwdriver (you should probably use a nylon car trim removal tool) and turn it right in the middle to pop the first tab, then I pull the right half outwards to the passenger side of the car, sliding the cover out by hand.
 ![20240427_174803](https://github.com/commaai/openpilot/assets/166699995/cf6a285a-fbbe-48f4-b3a0-a418bbd81c94)
 
-Here's where I put my screwdriver to remove the last cover. Note the airbag light is attached so don't pull the cover off hard without disconnecting the wire first.
+Here's where I put my screwdriver to pry down the last grey cover. Note the airbag light is attached so don't pull the cover fully off without disconnecting the wire first. You will need to pop two tabs, one on the left and one on the right. In the second picture you can see the two yellow tabs, which is where you will line up your removal tool.
 ![20240427_172452](https://github.com/commaai/openpilot/assets/166699995/519d90ad-ab4a-4f04-8c7f-8401d26c9562)
 ![20240427_172510](https://github.com/commaai/openpilot/assets/166699995/52df31f6-f12e-4e99-9ee2-d22010e5fb6f)
 

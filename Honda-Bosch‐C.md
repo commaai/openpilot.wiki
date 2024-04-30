@@ -17,3 +17,51 @@ If you are new, below is a picture of what we are physically trying to do- we ba
 | Dev Harness                |                  | $200           | https://www.comma.ai/shop/car-harness If you are clueless, you can just buy the dev harness.  ---  If you want to potentially save money you can order just the harness box https://www.comma.ai/shop/harness-box and build your own harness connector if you have 26 AWG wire (comma uses 26 AWG, I used 24 AWG), and order the molex connector (501646-2600 https://mou.sr/44sT9oM) + terminals (501647-1000 https://mou.sr/3xQaVG3) and make your own connector. You are saving money by not using the OBD port and that hardware. The OBD connection will allow your comma to go to sleep when you turn off your car rather than full powering off, so next time you turn on the car it'll wake up as opposed to doing a full boot. There's tradeoffs here in terms of battery drain. In my experience the comma boots pretty quickly and I prefer no OBD connection. The comma should automatically go to a deeper sleep after a set time period on its own.                             |
 | Wire strippers             |                  | $3-$15         | The dev harness uses 26 AWG but you don’t need strippers that are exactly 26 AWG, so long as you can get the sheath off without damaging the wire you should be good. A lot of pliers have an edge you can wire strip with though they arent as easy to use.  I personally use v notch wire strippers and set the stop screw at the correct diameter https://www.harborfreight.com/electrical/electrician-s-tools/wire-strippers-crimpers/5-in-v-notch-wire-stripper-59713.html  If you are stripping a lot of wires, the auto tensioning wire strippers are nice. Sometimes they nick some strands. I made my own harness with 24 AWG as a note https://www.harborfreight.com/electrical/electrician-s-tools/wire-strippers-crimpers/pistol-grip-self-adjusting-wire-stripper-and-cutter-59729.html                                                                                                                                                       |
 | Crimper                    |                  | $20            | For a proper connection you should use a real crimper to get the metals to basically cold weld together, otherwise you might have a loose connection. I ordered https://www.amazon.com/dp/B08DLHKKPH off of amazon, to be determined if they are good. Again the comma uses 26 AWG wire. Some people have used pliers, I can’t officially recommend regular old pliers like needle nose pliers but they might do the job. If you have a tool library look there so you don’t have to buy a tool to do a job once and never again.                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Optional - trim removal tools | | $5 | I used a screwdriver, if you aren't careful you can scratch your camera shroud https://www.harborfreight.com/trim-and-molding-tool-set-5-piece-64126.html
+
+
+# Wiring diagram
+Wiring is in the diagram below - TODO is to update the diagram with the new connector. For now please ignore the top right 5016461200 connector  - you do not have that connector and it shouldn’t make sense to you as we do not have access to comma’s adapter boards- the original prototypes did weird stuff basically converting a 12 pin connector to a 16 pin connector and crossing a bunch of the pins. 
+
+You should first add the GT25H-2024SCF terminals to the wires that will be wired up the GT25-16DS-HU/R. Then put those wires in the connector and lock them in with the little retainer tab on the connector. Insert the folded side of the crimp facing inwards into the middle of the connector like this video https://www.youtube.com/shorts/EgmIeZp_uYE. 
+
+On the remaining wires, crimp on the 1376109-1 terminals. To determine what slot in the 1376106-1 connector we should place these, compare the (already wired) GT25-16DS-HU/R and (currently unwired) 1376106-1 to each other. Look at the colors and mirror what would happen if the same color wire on the GT25 went through to the 1376106-1 and wire in the terminals. Following the logic from the first diagram in this document, you are basically intercepting the signal from the car (The car has it’s own GT25-16DS-HU/R connector inside it), to the comma’s new 1376106-1 connector, to the comma 3x via the dev harness, to your comma’s new GT25-16DS-HU/R via the dev harness, and back to the car via your new GT25-16DS-HU/R attached to the comma. 
+![bosch c wiring sch](https://github.com/commaai/openpilot/assets/166699995/a96800a3-e096-4423-927a-68845dfc3eac)
+
+![20240422_165714](https://github.com/commaai/openpilot/assets/166699995/2083bcae-61ca-4ef0-b848-999133d0cc06)
+![20240422_165628](https://github.com/commaai/openpilot/assets/166699995/a3152197-1aa7-40e7-bbd7-97f8913752b5)
+
+
+# Installation
+We need to remove the shroud for our camera and wire in our comma. Here’s a video on removing the shroud for a 11th gen honda accord- https://www.youtube.com/watch?v=YIDVAiqLUbE.
+
+The hardest part to remove is the first black cover. Here's a picture of the tabs. I pull down on the left half, insert a screwdriver (you should probably use a nylon car trim removal tool) and turn it right in the middle to pop the first tab, then I pull out the 2nd largest one by hand.
+![20240427_174803](https://github.com/commaai/openpilot/assets/166699995/cf6a285a-fbbe-48f4-b3a0-a418bbd81c94)
+
+Here's where I put my screwdriver to remove the last cover. Note the airbag light is attached so don't pull the cover off hard without disconnecting the wire first.
+![20240427_172452](https://github.com/commaai/openpilot/assets/166699995/519d90ad-ab4a-4f04-8c7f-8401d26c9562)
+![20240427_172510](https://github.com/commaai/openpilot/assets/166699995/52df31f6-f12e-4e99-9ee2-d22010e5fb6f)
+
+
+
+Once your shroud is off here is the comma guide. https://www.youtube.com/watch?v=FV7_Su4xbzs
+
+Note- you actually don’t need the rj45 cable/to use your OBD port. Using your OBD port ensures the comma goes into sleep mode and can turn back on quickly after turning off your car as the OBD is essentially always on. Relying on no rj45 means your comma needs to do a full boot basically each time you want to use it. There’s tradeoffs here- one might drain your battery, the other might be annoying. It’s your preference.
+
+Here’s a sample picture of the harness connected to the car. The car’s connector is at the very top and you need to reach above the heat sink and between the visor to unclip the connector. It will need to be unclipped then pulled out. The heat sink may be hot if you were just driving so be careful. Do not run the comma with the exposed wires dangling as you risk shorting them. 
+![20240422_180229](https://github.com/commaai/openpilot/assets/166699995/d40b8d95-8e89-48de-bf52-42975f069a0c)
+
+The longest step is waiting for the mount to cure. Comma recommends 2 days. Here’s a chart from 3m on strength to cure time.  https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/full-story/?storyid=b3996cbd-9954-455f-8e72-88e452ca38c0#
+
+Once the mount is cured, plug in everything and supply the URL for installation. You must have a stable wifi connection- without a stable connection and stable power supply your comma might keep rebooting.
+
+Current branch for 2023 Honda Accord: installer.comma.ai/vanillagorillaa/23_accord
+Current branch for 2023 Pilot : installer.comma.ai/vanillagorillaa/Pilot_2023
+
+# Thanks to the community
+* Babyhamsta - Rush ordering parts, building the new prototype, and being the first to get OP running on their 11th gen honda accord
+* Kevmaninc - Providing info to reverse engineer and improve the bosch c harness
+* Vanillagorillaa - Got open pilot working for this generation of bosch c honda cars https://github.com/commaai/opendbc/pull/999
+* Foodbandlt - Technical knowledge and support on how to build this harness/debug issues
+* Natez - Wizardry in discovering a 1376106-1 connects to a GT25-16DS-HU/R which allows us to make this harness without soldering
+* Tomn - this guide

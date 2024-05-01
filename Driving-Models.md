@@ -176,3 +176,10 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - https://github.com/commaai/openpilot/pull/31930
 - Acronym: RT (Radar Tracks?)
 - Summary: Moves radar tracks and processing into the model
+
+**North Dakota**
+- PR'd: April 28th, 2024
+- Merged: April 29th, 2024
+- https://github.com/commaai/openpilot/pull/32309
+- Acronym: ND (This conflicts with New Dehli!), ND 2?
+- Summary: New vision model

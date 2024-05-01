@@ -1,6 +1,6 @@
 Models are machine learning made models that openpilot uses to control your car. They aren't perfect and sometimes there's hardcoded-logic to workaround issues in them in the codebase.
 
-Models are given nicknames. Comma usually does not talk about them or what's new in them until after they make it (or fail to make it) into a release. 
+Models are given nicknames. Comma usually does not talk about them or what's new in them until after they make it (or fail to make it) into a release. Those explanations are in their blog at https://blog.comma.ai.
 
 List assembled by @FrogAi and other contributors from various comma and community comments. Source post on Frogpilot discord. 
 
@@ -182,4 +182,4 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Merged: April 29th, 2024
 - https://github.com/commaai/openpilot/pull/32309
 - Acronym: ND (This conflicts with New Dehli!), ND 2?
-- Summary: New vision model
+- Summary: New vision model? (No: https://discord.com/channels/469524606043160576/616456819027607567/1235265057697300641)

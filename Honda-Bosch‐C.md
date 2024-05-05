@@ -1,6 +1,8 @@
 # Introduction
 Why does this guide exist? On the most recent generation of Honda cars that came out in ~2023 and beyond like the 11th gen accord (2023+), 4th gen Honda Pilot (2023+), 6th gen Honda CR-V (2023+), there is a new harness needed to connect the comma to the car and code changes that are not necessarily in mainline which are needed to support these newer Hondas. It seems the comma team is working on a new revision of the whole harness setup so getting the Bosch-C harness into the public shop is not a high priority as of Q1 2024. As the Bosch-C harness is not sold in the comma shop we can create one by modifying the developer harness currently available in the comma shop. Once the harness is built, in order to run OpenPilot you should just need to install a fork. 
 
+I'm not sure if this is allowed but tomn8104 on discord is selling his old bosch-c connector as he made several while experimenting and creating this guide if you are interested in not having to go through all of this to make your own.
+
 If you are new, below is a picture of what we are physically trying to do- we basically want to intercept the car’s signal, feed it to the comma, the comma will do some computations, and feed a new signal back to the car giving us advanced steering assist.
 
 ![simple beginner explanation drawio](https://github.com/commaai/openpilot/assets/166699995/5a41411f-26db-47c7-b0ca-7b1e1608a67c)

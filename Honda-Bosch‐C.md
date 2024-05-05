@@ -35,7 +35,7 @@ On the remaining wires, crimp on the 1376109-1 terminals. To determine what slot
 
 
 # Installation
-We need to remove the shroud for our camera and wire in our comma. Here’s a video on removing the shroud for a 11th gen honda accord- https://www.youtube.com/watch?v=YIDVAiqLUbE.
+We need to remove the shroud for our camera and wire in our comma. Here's a video pulling apart the shroud and talking about replacing the connector for an already installed comma https://www.youtube.com/watch?v=Csj02NEtpkY A text and image explanation follows.
 
 The hardest part to remove is the first black cover. Here's a picture of the tabs. I pull down on the left half, insert a screwdriver (you should probably use a nylon car trim removal tool) and turn it right in the middle to pop the first tab, then I pull the right half outwards to the passenger side of the car, sliding the cover out by hand.
 ![20240427_174803](https://github.com/commaai/openpilot/assets/166699995/cf6a285a-fbbe-48f4-b3a0-a418bbd81c94)
@@ -68,6 +68,7 @@ The longest step is waiting for the mount to cure. Comma recommends 2 days. Here
 Once the mount is cured, plug in everything and supply the URL for installation. You must have a stable wifi connection- without a stable connection and stable power supply your comma might keep rebooting.
 
 Current branch for 2023 Honda Accord: installer.comma.ai/vanillagorillaa/23_accord
+
 Current branch for 2023 Pilot : installer.comma.ai/vanillagorillaa/Pilot_2023
 
 # Thanks to the community

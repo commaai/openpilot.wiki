@@ -53,6 +53,16 @@ Note- you actually don’t need the rj45 cable/to use your OBD port. Using your 
 Here’s a sample picture of the harness connected to the car. The car’s connector is at the very top and you need to reach above the heat sink and between the visor to unclip the connector. It will need to be unclipped then pulled out. The heat sink may be hot if you were just driving so be careful. Do not run the comma with the exposed wires dangling as you risk shorting them. 
 ![20240422_180229](https://github.com/commaai/openpilot/assets/166699995/d40b8d95-8e89-48de-bf52-42975f069a0c)
 
+You may be able to tuck your harness into the headliner, it's a tight fit, I created a second harness with short wires to the white receptable and longer to the GT plug which allowed it to fit into the pocket. I tesa taped the box and connectors to prevent rattling. The OBD-c cable can be tucked along the left side where the rear view mirror connector is guided and fed out the black two part shroud at the bottom. Optionally you can drill a hole in the back of the shroud to go directly to the comma without having to loop back
+
+![20240504_122737](https://github.com/commaai/openpilot/assets/166699995/d0cdd025-06e8-4526-9788-551fa2aa295a)
+
+![20240504_122843](https://github.com/commaai/openpilot/assets/166699995/ebe89686-23bf-4ac5-b0f0-cf0f4550457f)
+
+
+![20240504_124339](https://github.com/commaai/openpilot/assets/166699995/75a6e022-f428-43da-99fb-3ccd3611536c)
+
+
 The longest step is waiting for the mount to cure. Comma recommends 2 days. Here’s a chart from 3m on strength to cure time.  https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/full-story/?storyid=b3996cbd-9954-455f-8e72-88e452ca38c0#
 
 Once the mount is cured, plug in everything and supply the URL for installation. You must have a stable wifi connection- without a stable connection and stable power supply your comma might keep rebooting.

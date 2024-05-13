@@ -65,7 +65,7 @@ So far, we've mentioned two processes: **controlsd** and **boardd**. This sectio
 - **ubloxd**: converts raw GPS messages into real-time GPS data
 - **locationd**: combines inputs from sensors, GPS, and model into real-time estimates for movement and position
 - **modeld**: transforms camera images into estimates for movement, future position, and the location of other vehicles
-- **plannerd**: [TODO](#)
+- **plannerd**: plans the vehicle's longitudinal movements based on collected sensor data and model outputs
 - **controlsd**: combines a wide range of inputs to produce car-specific messages for a desired future state
 - **paramsd**: learns and updates parameters related to the vehicle's steering and stiffness factors, based on sensor data and vehicle state observations.
 - **thermald**: monitors the vitals of the hardware running openpilot

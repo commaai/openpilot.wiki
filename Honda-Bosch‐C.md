@@ -65,7 +65,7 @@ You may be able to tuck your harness into the headliner, it's a tight fit, I cre
 
 The longest step is waiting for the mount to cure. Comma recommends 2 days. Here’s a chart from 3m on strength to cure time.  https://www.3m.com/3M/en_US/bonding-and-assembly-us/resources/full-story/?storyid=b3996cbd-9954-455f-8e72-88e452ca38c0#
 
-Once the mount is cured, plug in everything and supply the URL for installation. You must have a stable wifi connection- without a stable connection and stable power supply your comma might keep rebooting.
+Once the mount is cured, plug in everything and supply the URL for installation. You must have a stable wifi connection- without a stable connection and stable power supply your comma might keep rebooting. If your connection and power is stable but the comma is still rebooting, you may need to install stock openpilot first (openpilot.comma.ai) before installing the branch, especially if you have a new Comma3X and have never done so before.
 
 Current branch for 2023 Honda Accord: installer.comma.ai/vanillagorillaa/23_accord
 

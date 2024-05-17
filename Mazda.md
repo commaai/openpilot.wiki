@@ -34,8 +34,8 @@ Lane-Keep Assist System | LAS | Mazda LKAS
 
 # Supported models
 Official Community Supported Models
-* 2021+ CX-9
-* 2022+ CX-5
+* 2021+ CX-9 (good torque, steer down to 28mph)
+* 2022+ CX-5  (best torque, steer down to zero)
 
 Community Supported Models with Limitation
 * 2017-2020 CX-9 (2019 and 2020 models have twice the torque compared to earlier years)
@@ -53,7 +53,7 @@ Note: Some earlier year models 2016-2017 models that are equipped with LKAS are 
 Mazda LKAS is not available on low speeds. In particular, LKAS is not available until the car drives above 32mph/52kph. LKAS gets disabled when the speed goes below 28mpg/45kph. When OP is engaged but stock LKAS is not available, OP continues to be engaged but will not steer and will display a warning about steering being unavailable.
 
 ### Torque
-CX-9 2019-2021 offer the best torque among Mazda cars. They offer twice the torque compared to other models/years allowing them to make tighter turns even on city streets. For other cars the available steering torque is adequate for most highway driving conditions. City driving requires driver intervention on sharp turns.
+CX-9 2019-2023 and CX-5 22+ offer the best torque among Mazda cars. They offer twice the torque compared to other models/years allowing them to make tighter turns even on city streets. For other cars the available steering torque is adequate for most highway driving conditions. City driving requires driver intervention on sharp turns.
 
 ### Minimum Speeds
 

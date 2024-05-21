@@ -25,7 +25,7 @@ On newer code...
 #### Internal/Most Pandas
 
 ```sh
-./recover.sh
+./recover.py
 ```
 
 #### On older code...
@@ -70,8 +70,6 @@ If your comma three's internal panda needs to be reflashed, and the other method
 
 To fix the internal panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
 
-Note: Not for comma 3X
-
 ```sh
 echo 124 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio124/direction
@@ -84,7 +82,7 @@ echo 1 > /sys/class/gpio/gpio134/value
 echo 0 > /sys/class/gpio/gpio124/value
 ```
 
-With these done you should see "STM Device in DFU mode" or something similar when you run `lsusb`. If you do you should be able to run the recover.sh script in the panda folder. It may still be held in DFU after the flash, in which case run the following to get it out of DFU.
+With these done you should see "STM Device in DFU mode" or something similar when you run `lsusb` on C3. Then you should be able to run the recover.py script in the panda folder. It may still be held in DFU after the flash, in which case run the following to get it out of DFU.
 
 ```sh
 

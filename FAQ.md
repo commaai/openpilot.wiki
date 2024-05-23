@@ -46,7 +46,7 @@ Use the search functionality of the [comma.ai community Discord](https://discord
 
 To do that, find and scrub to the segment [(what's a segment?)](//api.comma.ai/#definitions) of interest of your drive in [comma connect](//connect.comma.ai), then click `More Info` and copy the segment ID to your clipboard by clicking on it. The segment ID is something like `50330d02g131d4393/000000cf--ef79431a8f/24`.
 
-If your feedback is about the driver monitoring, go to [#driver-monitoring-feedback](//discord.comma.ai) and paste/share the segment ID with a description of the driver monitoring issue.
+If your feedback is about the driver monitoring, go to [#driver-monitoring-feedback](//discord.comma.ai) and paste/share the segment ID with a description of the driver monitoring issue. This is more effective if you have driver video recording turned on in the settings. If not, turn it on now, and when it happens again, and report that incident.
 
 If your feedback is about the driving behavior, go to [#start-here](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
 

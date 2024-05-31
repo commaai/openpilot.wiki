@@ -31,11 +31,11 @@ Look for the smooth Chevy logo on the grill, which is transparent to radar. Car 
 
 <img src="https://user-images.githubusercontent.com/42746943/138180827-c339ad21-14f3-4ef5-af95-ced5faeccce0.jpg" width="400">
 
-<img src="https://media.discordapp.net/attachments/524611823090008065/572962897202774029/Cf8RfUjUkAEfliS.png" width="400">
+<img src="https://github.com/commaai/openpilot/assets/76917194/2abbc437-766d-4cdf-a778-8e088b08b69f" width="400">
 
 Volt ASCM is the trunk, on the driver's side, behind the storage cabinet:
 
-<img src="https://media.discordapp.net/attachments/642826052544233491/653393851813199883/20191208_163317.jpg" width="400">
+<img src="https://github.com/commaai/openpilot/assets/76917194/d2844230-d1d9-4707-896e-2c09d290af75" width="400">
 
 ## Unofficial Vehicles
 ### Any GM vehicle 2016+
@@ -85,7 +85,7 @@ In Volt with stock LKAS and ACC, radar and camera data will be sent to ASCM to p
 ### Other ASCM Bypass Harness Methods
 * Bypass ASCM and power the radar, choose one of:
     1. [GM giraffe](//zoneos.com/shop/) - $300-$500
-    <br><img src="https://cdn.discordapp.com/attachments/524611823090008065/715799632176742440/20200210_231051.jpg" width="300">
+    <br><img src="https://github.com/commaai/openpilot/assets/76917194/b5f39ae7-ad4c-42fa-8b19-44103cfe3477" width="300">
     2. ASCM connector [Amazon](//www.amazon.com/gp/product/B000UF24KE/) / [Amazon alt](//www.amazon.com/dp/B01MULGCTM/) - $7-10 + Cam molex connector [digikey](//www.digikey.com/product-detail/en/molex-llc/0348250124/WM10326-ND/4504599) - $10
     3. 0.1" header [homebrew harness](//zoneos.com/volt/#manual-radar)
 
@@ -93,13 +93,13 @@ In Volt with stock LKAS and ACC, radar and camera data will be sent to ASCM to p
 
 ASCM 14-pin stub
 
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016754509480056/20200529_1250562.jpg" width="300">
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016757436973056/20200529_1251122.jpg" width="300">
-<img src="https://cdn.discordapp.com/attachments/631935882756358174/716016758405988402/20200529_1251432.jpg" width="300">
+<img src="https://github.com/commaai/openpilot/assets/76917194/da255583-5742-446e-8283-e19683c555ff" width="300">
+<img src="https://github.com/commaai/openpilot/assets/76917194/9856af43-879c-4b40-8a47-77e2b8c85854" width="300">
+<img src="https://github.com/commaai/openpilot/assets/76917194/0d9e5df4-41e6-4e2e-b9ba-d865846e9993" width="300">
 
 Camera stub
 
-<img src="https://cdn.discordapp.com/attachments/643098390363766798/650085947395801102/20190928_134009.jpg" width="400">
+<img src="https://github.com/commaai/openpilot/assets/76917194/f5e7dc7a-7699-418d-9282-84eeb3c7f4b1" width="400">
 
 Connect switched +12V (e.g. ignition on, rearview mirror connector or driver fusebox) to pin 9 (radar power) of cam connector. This will turn on the front radar when the car is powered on.
 

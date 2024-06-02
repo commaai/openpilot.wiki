@@ -40,6 +40,9 @@ Comma's URL Installer is easier but SSH may be a fallback if that doesn't work.
 
 Factory Reset can also be done through "Uninstall openpilot" in Settings but `master-ci` is definitely not perfect, contains bleeding edge software, and the UI is more likely to break including access to the "Uninstall openpilot" button. The preferred instructions above ensure the reader has visited Recovery in case the new software does not boot.
 
+> [!NOTE]  
+> If `master-ci` fails to boot, reset the device, and try `nightly` instead with "installer.comma.ai/commaai/nightly". `nightly` is a pre-built version of `master-ci` that has been checked to see if it boots.
+
 Additionally, you may encounter a "No Panda" Error. Please see the "[Panda Flashing](https://github.com/commaai/openpilot/wiki/panda-Flashing)" page for details on addressing that.
 
 ### SSH

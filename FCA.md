@@ -17,8 +17,8 @@ Fiat Chrysler of America | FCA | You'll see this term a lot.  It just groups Ram
 ### 2019+ Jeep Grand Cherokee (all trims including SRT, Trackhawk) * minimum steer speed 39 mph
 ### 2017-2018 Chrysler Pacifica (all trims and powertrains)
 ### 2019+ Chrysler Pacifica (all trims and powertrains) * minimum steer speed 39 mph
-### 2019+ Jeep Cherokee (KL) (all trims) * minimum steer speed 32 mph
-To add openpilot to one of the above vehicles, a comma two (c2) or newer is required, and FCA Harness.  The official openpilot releases from comma work with the above vehicles except the Jeep Charokee (KL) which is supported by a community-maintained fork.
+### 2019+ Jeep Cherokee (KL) (all trims) * minimum steer speed 32 mph (Confirmed in 2019 model with ACC and LaneSense)
+To add openpilot to one of the above vehicles, a comma two (c2) or newer is required, and FCA Harness.  The official openpilot releases from comma work with the above vehicles except the Jeep Cherokee (KL) which is supported by a community-maintained fork.
 
 # openpilot Capabilities
 
@@ -31,6 +31,8 @@ Control over the steering wheel.
 ### Minimum Speeds
 
 Chrysler Pacifica and Jeep Grand Cherokee models years 2017-2018 can steer down to 9 mph.
+
+Jeep Cherokee model year 2019 can steer down to 32 mph.
 
 Model years 2019 and later can start steering once reaching 39 mph, and then steer down to approximately 30 mph.
 
@@ -53,4 +55,4 @@ Ram models with the radar behind the mirror may be openpilot longitudinal suppor
 
 These vehicles work with openpilot via a fork maintained by Discord member, Tunder.  Those interested should contact Tunder directly, as the fork is highly experimental and in active development.  It can be found, and forked, from https://github.com/Tundergit/waifupilot.git, branch: 200-devel.  *** This implementation does NOT conform to safety standards enforced by comma.  Use of this fork is entirely at your own risk, and nobody but you is responsible for anything that happens as a result of the use of any documents or software linked on this page.
 
-Owners of the above vehicles will need a comma two (c2) and Dev Harness, outfitted with the connectors found in this document: https://1drv.ms/b/s!AhlEjIwibjKfiZoczAAEKfpPBOIE-w?e=SjJmJQ
+Owners of the above vehicles will need a comma two (c2) or newer and Dev Harness, outfitted with the connectors found in this document: https://1drv.ms/b/s!AhlEjIwibjKfiZoczAAEKfpPBOIE-w?e=SjJmJQ

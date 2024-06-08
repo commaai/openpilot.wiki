@@ -17,8 +17,8 @@ Fiat Chrysler of America | FCA | You'll see this term a lot.  It just groups Ram
 ### 2019+ Jeep Grand Cherokee (all trims including SRT, Trackhawk) * minimum steer speed 39 mph
 ### 2017-2018 Chrysler Pacifica (all trims and powertrains)
 ### 2019+ Chrysler Pacifica (all trims and powertrains) * minimum steer speed 39 mph
-### 2019+ Jeep Cherokee (KL) (all trims) * minimum steer speed 39 mph
-To add openpilot to one of the above vehicles, a comma two (c2) is required, and FCA Harness.  The official openpilot releases from comma work with the above vehicles.
+### 2019+ Jeep Cherokee (KL) (all trims) * minimum steer speed 32 mph
+To add openpilot to one of the above vehicles, a comma two (c2) or newer is required, and FCA Harness.  The official openpilot releases from comma work with the above vehicles except the Jeep Charokee (KL) which is supported by a community-maintained fork.
 
 # openpilot Capabilities
 

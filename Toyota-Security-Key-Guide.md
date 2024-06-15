@@ -17,5 +17,6 @@ INSTRUCTIONS STATUS: WIP 🚧
 3. Then when it asks you to enter a URL for "Custom Software", enter `https://installer.comma.ai/pd0wm/rav4-prime`
 
 4. Get SSH setup on the device: 
-   * Mac: https://github.com/commaai/openpilot/wiki/SSH#option-2mac---pre-installed-openssh-client-on-macos
+   * Before you start (Both): https://github.com/commaai/openpilot/wiki/SSH#before-you-start
+   * macOS: https://github.com/commaai/openpilot/wiki/SSH#option-2mac---pre-installed-openssh-client-on-macos
    * Windows: https://github.com/commaai/openpilot/wiki/SSH#option-2---pre-installed-openssh-client-on-windows-10-and-up

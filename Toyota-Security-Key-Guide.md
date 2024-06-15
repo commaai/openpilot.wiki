@@ -15,3 +15,7 @@ INSTRUCTIONS STATUS: WIP 🚧
 2. Then once you get your Comma powered up, you'll connect it to your Wi-Fi network.
 
 3. Then when it asks you to enter a URL for "Custom Software", enter `https://installer.comma.ai/pd0wm/rav4-prime`
+
+4. Get SSH setup on the device: 
+   * Mac: https://github.com/commaai/openpilot/wiki/SSH#option-2mac---pre-installed-openssh-client-on-macos
+   * Windows: https://github.com/commaai/openpilot/wiki/SSH#option-2---pre-installed-openssh-client-on-windows-10-and-up

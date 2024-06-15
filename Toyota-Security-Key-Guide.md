@@ -21,7 +21,7 @@ INSTRUCTIONS STATUS: WIP 🚧
    * macOS: https://github.com/commaai/openpilot/wiki/SSH#option-2mac---pre-installed-openssh-client-on-macos
    * Windows: https://github.com/commaai/openpilot/wiki/SSH#option-2---pre-installed-openssh-client-on-windows-10-and-up
 
-5. **Download Willem's secoc GitHub folder**:
+5. Download Willem's secoc GitHub folder:
     - SSH back into your Comma device:
       ```sh
       ssh comma@"your Comma IP"
@@ -31,17 +31,17 @@ INSTRUCTIONS STATUS: WIP 🚧
       git clone https://github.com/I-CAN-hack/secoc
       ```
 
-6. **Kill openpilot**:
+6. Kill openpilot:
     - Enter the following command:
       ```sh
       pkill -f openpilot
       ```
     - The Comma should display just the splash screen with the Comma logo.
 
-7. **Put the car into "Ignition on" mode**:
+7. Put the car into "Ignition on" mode:
     - Press the "Power" button twice WITHOUT pressing the brake pedal.
 
-8. **Run the `extract_keys.py` script**:
+8. Run the `extract_keys.py` script:
     - Navigate to the secoc directory:
       ```sh
       cd secoc
@@ -51,7 +51,7 @@ INSTRUCTIONS STATUS: WIP 🚧
       ./extract_keys.py
       ```
 
-9. **Edit the script if you get an "Unexpected application version!" error**:
+9. Edit the script if you get an "Unexpected application version!" error:
     - Open the script for editing:
       ```sh
       nano -l /data/openpilot/secoc/extract_keys.py
@@ -72,13 +72,13 @@ INSTRUCTIONS STATUS: WIP 🚧
       ./extract_keys.py
       ```
 
-10. **Manually add the key to params (if needed)**:
+10. Manually add the key to params (if needed):
     - Use the following command to manually change the keys:
       ```sh
       echo -n "your key here" > /data/params/d/SecOCKey
       ```
 
-11. **Fingerprinting (if the car is not recognized)**:
+11. Fingerprinting (if the car is not recognized):
     - Follow the guide on fingerprinting:
       https://github.com/commaai/openpilot/wiki/Fingerprinting
     - Locate the necessary ECU codes.
@@ -112,7 +112,7 @@ INSTRUCTIONS STATUS: WIP 🚧
         ],
       ```
 
-12. **Reboot the device**:
+12. Reboot the device:
     - Enter the reboot command:
       ```sh
       sudo reboot

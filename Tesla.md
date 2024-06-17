@@ -11,4 +11,4 @@ If you want more information, join the #tesla channel on [discord!](//discord.co
 
 Although it's not upstream, there's a community of people getting openpilot to run on Tesla Model S/X [here](//tinkla.us/index.php/Welcome_to_Tinkla!)
 
-If you want more information, join the [Tinkla discord!](//discord.comma.ai)
+If you want more information, join the [Tinkla discord!](//discord.gg/2TSaaFjjuN)

@@ -5,9 +5,10 @@ In the meantime [Loetkolbens fork](https://github.com/lukasloetkolben/openpilot/
 
 The harnesses for all Model 3/Y except HW4 will be available again in july 2024.
 
+If you want more information, join the #tesla channel on [discord!](//discord.comma.ai)
 
 # Tesla S/X Support
 
 Although it's not upstream, there's a community of people getting openpilot to run on Tesla Model S/X [here](//tinkla.us/index.php/Welcome_to_Tinkla!)
 
-If you want more information, join the #tesla channel on [discord!](//discord.comma.ai)
+If you want more information, join the [Tinkla discord!](//discord.comma.ai)

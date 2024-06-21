@@ -7,6 +7,7 @@ If you want a more [traditional dashcam experience with reliability and accessib
 * The comma device does not record behind the vehicle. Recording inside the vehicle is not the same as behind the vehicle. This is an [option](https://www.amazon.com/dp/B07CT6JPYW/) with another dashcam vendor. 
 * [There currently isn't an option to record during parking mode](https://github.com/commaai/openpilot/issues/29912). There is no currently maintained software for this. There is plenty of working parking mode recording functionality with traditional dashcam options with their hardwire kits.
 * Audio is not recorded by the comma device. You might want to read out license plates or other details that may not be visible in the video in the event of an incident.
+* Getting the speed out of footage or data in the comma ecosystem is non-trivial. Dedicated dashcams offer the ability to burn in speeds into the footage with a simple menu setting.
 * If you want to power your dashcam with the OBD port while the comma setup is using it, use a [splitter](https://www.amazon.com/dp/B071HP9JFJ) or a [specific hardwire kit](https://www.amazon.com/VIOFO-A129-Hardwire-Enables-Parking/dp/B07JQ1JYPJ).
 * In comparison to the C3X, you can have more than 128GB of storage for the dashcam. There aren't developed instructions for expandable storage on the C3X via external storage.
 * Uninstalling comma openpilot or a custom fork will wipe all data including previously recorded video. This may be surprising.

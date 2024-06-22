@@ -26,7 +26,7 @@ INSTRUCTIONS STATUS: WIP 🚧
 5. Download Willem's secoc GitHub folder:
     - SSH back into your Comma device:
       ```sh
-      ssh comma@"your Comma IP"
+      ssh comma@"your Comma IP" enter comma for the login
       ```
     - Clone the repository:
       ```sh
@@ -41,7 +41,7 @@ INSTRUCTIONS STATUS: WIP 🚧
     - The Comma should display just the splash screen with the Comma logo.
 
 7. Put the car into "Ignition on" mode:
-    - Press the "Power" button twice WITHOUT pressing the brake pedal.
+    - Slow press the "Power" button twice WITHOUT pressing the brake pedal.
 
 8. Run the `extract_keys.py` script:
     - Navigate to the secoc directory:

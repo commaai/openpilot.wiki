@@ -4,7 +4,7 @@ Based off of share-and-enjoy's and Rez's guide on Discord.
 
 The instructions can change and are volatile. Please report and discuss any issues in the #toyota-security channel on the comma.ai Discord. The invite to that discord is at https://discord.comma.ai. Once joined, make sure to answer any prompts you see in the Discord to gain full access. Once that is answered, this link will work to get you to #toyota-security: https://discord.com/channels/469524606043160576/905950538816978974 
 
-Additionally, you may be interested in the latest news history: https://github.com/commaai/openpilot/discussions/19932
+Additionally, you may be interested in the latest news and history, so see this discussion: https://github.com/commaai/openpilot/discussions/19932
 
 INSTRUCTIONS STATUS: WIP 🚧
 

@@ -112,6 +112,8 @@ Choose the following platforms in order of ease of use and setup:
   * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you want something more surgical, look at the product and device IDs above and google `WebUSB Chrome Linux`. If you are not familiar with Linux, you may want to try the repository option instead.
   * You can confirm fastboot by running `lsusb` and seeing if it has similar product and vendor IDs to the above.
 
+With all these setups, try to have good internet on the device or workstation doing the flashing. 
+
 Once you have the workstation setup, simply visit the web flasher and follow the instructions. Sometimes it may fail, and you may need to try again. Try to not disturb your C3/C3X and workstation while this is all happening.
 
 ### [AGNOS Repository](https://github.com/commaai/agnos)

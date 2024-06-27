@@ -1,8 +1,8 @@
-This is a document of addenums to https://flash.comma.ai and https://github.com/commaai/agnos, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
+This is a document of addenums to https://flash.comma.ai, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
 
 This post is currently being developed in Discord in this thread: https://discord.com/channels/469524606043160576/1138960979384881212 . If something here doesn't work, hit up that thread. 
 
-These additional instructions are very much a work in progress. They may eventually be merged into the documentations of the web flasher and the repository. The addendums are here because people are running into this situation, need help now, and might not be able to wait.
+These additional instructions are very much a work in progress. They may eventually be merged into the documentations of the web flasher. The addendums are here because people are running into this situation, need help now, and might not be able to wait.
 
 Open Pull requests: https://github.com/commaai/flash/pulls
 
@@ -45,7 +45,6 @@ Port 2 is underneath a rubber stopper below Port 1. Pull it out. Your fingers ma
 
 The quick summary is that the instructions above put your device in "fastboot" mode. If you have a problem with the OS, or even if the screen is not working, you can still flash it.
 
-The web flasher is great as it's easy to use and works on all platforms. However, it is inherently a more opaque tech stack, can error out and need multiple attempts, and may not work in all situations. The non-web flasher or AGNOS repository option is a quite a bit more involved for setup and installation has a longer track record, but is quite down the list for the painful setup and installation issue; also, the AGNOS flasher's historical track record is quickly being overtaken by the web flasher's record.
 
 Workstation/Platform recommendations are in order of ease of use, setup, and observed reliability with the best being on top:
 
@@ -53,9 +52,6 @@ Workstation/Platform recommendations are in order of ease of use, setup, and obs
 * [Web Flasher](https://flash.comma.ai) + **Decent** Android Phone with 6GB+ of RAM, 8GB+ RAM recommended.
 * [Web Flasher](https://flash.comma.ai) + ChromeOS
 * [Web Flasher](https://flash.comma.ai) + Windows
-* [AGNOS Repository](https://github.com/commaai/agnos) + Mac
-* [AGNOS Repository](https://github.com/commaai/agnos) + Linux
-* [AGNOS Repository](https://github.com/commaai/agnos) + Windows
 * [Web Flasher](https://flash.comma.ai) + Linux
 
 ### Cable Choices
@@ -109,29 +105,24 @@ Choose the following platforms in order of ease of use and setup:
       * ![image](https://github.com/commaai/openpilot/assets/5363/87759297-8e20-4344-81ea-82fc68af9910)
       * This is one way to visually confirm it is plugged in correctly if the screen is broken.
 * Linux
-  * There may be permission issues. It's extremely hard to describe universal and necessary steps to fix this. You may want to try running your web browser as `root` to get around this. If you want something more surgical, look at the product and device IDs above and google `WebUSB Chrome Linux`. If you are not familiar with Linux, you may want to try the repository option instead.
+  * Setup permissions
+
+    ```
+    sudo tee /etc/udev/rules.d/50-c3-flash.rules <<EOF
+    # Comma 3
+    SUBSYSTEMS=="usb", ATTRS{idVendor}=="18D1", ATTRS{idProduct}=="d00d", GROUP="plugdev", MODE="0666"
+    EOF
+    sudo udevadm control --reload-rules
+    sudo usermod -a -G plugdev $USER
+    ```
+
+    You may need to logout and in for this to take effect.
+
   * You can confirm fastboot by running `lsusb` and seeing if it has similar product and vendor IDs to the above.
 
 With all these setups, try to have good internet on the device or workstation doing the flashing. 
 
 Once you have the workstation setup, simply visit the web flasher and follow the instructions. Sometimes it may fail, and you may need to try again. Try to not disturb your C3/C3X and workstation while this is all happening.
-
-### [AGNOS Repository](https://github.com/commaai/agnos)
-
-This option requires running commands in a terminal. It is more involved, but it is a good alternative if the web flasher doesn't work. It also has existed longer than the web flasher. 
-
-The requirement for your computer to see the device in "fastboot" mode is still present. See the Web Flasher instructions above as a reference on how to make sure that is the case.
-
-You are to copy _all_ of the files of the repository down to a folder. Here's a link to make it simple:
-
-https://github.com/commaai/agnos/archive/refs/heads/master.zip
-
-Python does not come pre-installed on any of the platforms. You will need to install it. Install any of the offerings from https://python.org for your platform. If Linux, install it from your package manager.
-
-For all platforms, running `python download.py` is a usable instruction to run the script.
-
-You can run the shell scripts with `./flash.sh` on Linux and Mac. On Windows, you can do `.\flash.ps1` in PowerShell (You may have an error saying you can't run unsigned scripts; Google that and fix it).
-
 
 ## Misc Notes
 

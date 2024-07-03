@@ -116,6 +116,12 @@ INSTRUCTIONS STATUS: WIP 🚧
         ],
       ```
 
+12. Disable updates
+
+    ```sh
+    echo -en "1" > /data/params/d/DisableUpdates
+    ```
+
 12. Reboot the device:
     - Enter the reboot command:
       ```sh

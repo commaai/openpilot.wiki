@@ -51,12 +51,11 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 ## 2021+ Toyota ECU Security Key Support (new `STEERING_LKA` + More)
 
-[![](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DNumberOfBountyContributors)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=NumberOfBountyContributors)
-[![Current Bounty Amount](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw%26cellRange%3DTotalBountyAmount&label=Current%20Bounty%20Amount)](https://docs.google.com/spreadsheets/d/1MKS78_utvbAe74Xv7zszgEnn6JrtBgpgYlVOfoIvLEw/edit#gid=0&range=TotalBountyAmount)
-[![Latest comma Vote Count for Toyota Security ($100 ea.)](https://shields.io/endpoint?url=https%3A%2F%2Fcellshield.info%2Fgs%3FspreadSheetId%3D1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM%26cellRange%3DB1&label=Latest%20Comma%20Vote%20Count%20for%20Toyota%20Security%20(%24100%20ea.))](https://docs.google.com/spreadsheets/d/1GOeN2ph9JLvOlwStZso988YPT-lILl7yZqFW8UPCFZM/edit#gid=0&range=B1)
+There is a  `STEERING_LKA`-ish message and more in some new Toyotas that currently has an "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is somewhat known for certain vehicles but requires a key that is unique to each vehicle to be extracted or smuggled out of the vehicle.
 
+Not all vehicles are able to have their keys extracted.
 
-There is a new `STEERING_LKA` message and more in some new Toyotas that currently has an "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is currently mostly not fully known and there are issues with OP.
+The latest news and history on this is here: https://github.com/commaai/openpilot/discussions/19932
 
 Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
 
@@ -92,18 +91,11 @@ Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera wh
 * 2024+ Tacoma (Speculated from TechInfo lookup)
 * 2024+ Mirai (Speculated from TechInfo lookup)
 * 2024+ Camry (Speculated from TechInfo lookup)
+* And so on.... as any refreshes or new models after 2024 will have ECU Security Key so this list will more or less be just a list of all new Toyotas after 2024.
 
-TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum $25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
+TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum ~$25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
 
 The absence of a model on this list doesn't mean that the vehicle is unaffected. It may mean it wasn't looked up yet.
-
-Follow the discussion below for more info such as a timeline of events so far, or visit the Discord and search "ECU Security":
-
-https://github.com/commaai/openpilot/discussions/19932
-
-There is also an open bounty for support. comma.ai is also crowdfunding a suitable vehicle and compensation. Please see the discussion above and the linked spreadsheets in there for more information:
-
-Note: Some may also refer to this as "TSS2.1" before it was later discovered that there are vehicles with TSS2.5 that do not have ECU Security Key such as the 2021 Toyota Camry and the 2021 Toyota Highlander later. "TSS2.1" was a misnomer in retrospect. All to say, a reasonable guess is that ECU Security Key may be rolled out to more models including revisions of or future TSS2.5 models.
 
 # Toyota/Lexus Terms
 

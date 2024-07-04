@@ -64,7 +64,7 @@ Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork th
 
 In your openpilot fork, browse to `selfdrive/car/<car make>`.
 
-In your `fingerprints.py` file, add the firmware in this format. Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x. (If your vehicle is already listed, you can simply copy/paste the ECU firmware under the correct ECU type; the hex code will already be there)
+In your `fingerprints.py` file, add the firmware in this format. 
 
 ```python
   CAR.MODEL: {
@@ -74,6 +74,10 @@ In your `fingerprints.py` file, add the firmware in this format. Use a [decimal 
     ],
   },
 ```
+
+Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x. 
+
+If your vehicle is already listed, you can simply copy/paste the ECU firmware under the correct ECU type; the hex code will already be there. Otherwise, you'll need to add it to `selfdrive/car/<car make>/values.py` as well.
 
 Here is a filled out example for the Toyota Corolla in the case as if we wanted to add engine firmware from the example. 1792 in hex is 0x700. Add the necessary firmware to the corresponding list under the ECU type, address in hex, and subaddress if present entry.
 

@@ -183,3 +183,17 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - https://github.com/commaai/openpilot/pull/32309
 - Acronym: ND (This conflicts with New Dehli!), ND 2?
 - Summary: New vision model? (No: https://discord.com/channels/469524606043160576/616456819027607567/1235265057697300641)
+
+**Notre Dame**
+- PR'd: July 1st, 2024
+- Merged: July 1st, 2024
+- https://github.com/commaai/openpilot/pull/32884
+- Acronym: ND3
+- Summary: New vision model (more info?)
+
+**Secret Good Openpilot**
+- PR's: No PR yet (September maybe)
+- Merged: (October maybe)
+- https://github.com/commaai/openpilot/tree/secretgoodopenpilot20hz
+- Acronym: SGO
+- Summary: Entirely simulator trained model. Next generation model.

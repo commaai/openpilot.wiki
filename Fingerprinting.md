@@ -64,9 +64,18 @@ Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork th
 
 In your openpilot fork, browse to `selfdrive/car/<car make>`.
 
-Check if you car is already listed in `selfdrive/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry.
+Check if you car is already listed in `selfdrive/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry. This is an example:
 
-TODO: Add a template like below.
+```python
+class CAR(Platforms):
+  # Hyundai
+  HYUNDAI_AZERA_6TH_GEN = HyundaiPlatformConfig(
+    [HyundaiCarDocs("Hyundai Azera 2022", "All", car_parts=CarParts.common([CarHarness.hyundai_k]))],
+    CarSpecs(mass=1600, wheelbase=2.885, steerRatio=14.5),
+  )
+```
+
+These specs can also be found by searching these terms in the captured data during your drive.
 
 In your `selfdrive/car/<car make>/fingerprints.py` file, add the firmware in this format. 
 

@@ -64,7 +64,11 @@ Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork th
 
 In your openpilot fork, browse to `selfdrive/car/<car make>`.
 
-In your `fingerprints.py` file, add the firmware in this format. 
+Check if you car is already listed in `selfdrive/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry.
+
+TODO: Add a template like below.
+
+In your `selfdrive/car/<car make>/fingerprints.py` file, add the firmware in this format. 
 
 ```python
   CAR.MODEL: {

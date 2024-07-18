@@ -42,8 +42,10 @@ INSTRUCTIONS STATUS: WIP 🚧
       ```
     - The Comma should display just the splash screen with the Comma logo.
 
-7. Put the car into "Ignition on" mode:
+7. Put the car into "Ignition on" mode but with "Not Ready to Drive":
     - Slow press the "Power" button twice WITHOUT pressing the brake pedal.
+    - ![PXL_20240718_234619671 MP](https://github.com/user-attachments/assets/4970e82e-e7df-471f-9896-ba532509793d)
+
 
 8. Run the `extract_keys.py` script:
     - Navigate to the secoc directory:

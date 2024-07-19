@@ -284,6 +284,10 @@ Example:
 
 https://www.youtube.com/watch?v=dbObmLBRzc4
 
+You can also reframe 360 videos too. See https://github.com/nelsonjchen/op-replay-clipper/?tab=readme-ov-file#reframing-360-and-360-forward-upon-wide-to-a-normal-video
+
+https://github.com/user-attachments/assets/bf55df68-843a-4a76-ab91-7d2d8760f151
+
 # Comma Two Errata
 
 The comma two isn't really supported but here's some errata for it on how it differs from modern comma three and up devices.

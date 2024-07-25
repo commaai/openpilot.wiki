@@ -53,7 +53,7 @@ WIP models support is incomplete and untested
 
 # Not supported models
 - BRZ - does not have LKAS
-- Solterra - LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support
+- Solterra - LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support. There is some indication that the signing key can be dumped from the ECU on earlier model year Solterras. Solterra is using Toyota B harness from comma.ai shop.
 
 # openpilot capabilities
 

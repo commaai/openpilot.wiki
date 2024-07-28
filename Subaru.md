@@ -27,7 +27,8 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |    B    |
 
 Supported models are available in upstream openpilot https://github.com/commaai/openpilot
-Supported models list https://github.com/commaai/openpilot/blob/master/docs/CARS.md
+
+Openpilot supported vehicles list https://comma.ai/vehicles#subaru
 
 ## Pre-global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Harness |
@@ -38,7 +39,7 @@ Supported models list https://github.com/commaai/openpilot/blob/master/docs/CARS
 | Subaru    | Outback 2015-19               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | WRX 2016-2018                 | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 
-Additional community supported models are available in custom fork at https://github.com/martinl/openpilot
+Additional community supported models are available in custom forks at https://github.com/martinl/openpilot and 
 
 # Work in progress
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Comments |

@@ -20,6 +20,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | ----------| ------------------------------| ------------------| -----------------| -------------------| -------------| --------|
 | Subaru    | Ascent 2019-21                | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Crosstrek 2018-23             | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
+| Subaru    | XV 2018-23                    | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Forester 2019-21              | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Impreza 2017-22               | EyeSight          | Stock            | 0mph               | 0mph         |    A    |
 | Subaru    | Legacy 2020-22                | EyeSight          | Stock            | 0mph               | 0mph         |    B    |

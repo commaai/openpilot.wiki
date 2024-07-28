@@ -26,6 +26,7 @@ Pre-Global Platform | Pre-Global | Refers to models with ES predating Global Pla
 | Subaru    | Outback 2020-22               | EyeSight          | Stock            | 0mph               | 0mph         |    B    |
 
 Supported models are available in upstream openpilot https://github.com/commaai/openpilot
+Supported models list https://github.com/commaai/openpilot/blob/master/docs/CARS.md
 
 ## Pre-global
 | Make      | Model (US Market Reference)   | Supported Package | ACC              | No ACC accel below | No ALC below | Harness |
@@ -44,8 +45,15 @@ Additional community supported models are available in custom fork at https://gi
 | Subaru    | Crosstrek 2020 Hybrid         | EyeSight          | Stock            | 0mph               | 0mph         | Subaru B harness, ACC disengage on gas press does not work |
 | Subaru    | Forester 2020 Hybrid          | EyeSight          | Stock            | 0mph               | 0mph         | upstream PR open, needs better Cruise_Activated signal |
 | Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
-| Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
-| Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | New Subaru D harness required |
+| Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | Subaru D harness required |
+| Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | Subaru D harness required |
+| Subaru    | Solterra 2023                 | Toyota TSS 3.0    | TBD              | TBD                | TBD          | Toyota B harness |
+
+Subaru Solterra / Toyota BZ4x notes
+
+- LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. 
+- [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support. 
+- [openpilot discussion thread](https://github.com/commaai/openpilot/discussions/19932) There is some indication that the signing key can be dumped from the ECU on earlier model year Solterras.
 
 WIP models support is incomplete and untested
 - current state https://github.com/martinl/openpilot/tree/subaru-community
@@ -53,7 +61,6 @@ WIP models support is incomplete and untested
 
 # Not supported models
 - BRZ - does not have LKAS
-- Solterra - LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support. There is some indication that the signing key can be dumped from the ECU on earlier model year Solterras. Solterra is using Toyota B harness from comma.ai shop.
 
 # openpilot capabilities
 

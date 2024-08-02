@@ -38,7 +38,7 @@ Volt ASCM is the trunk, on the driver's side, behind the storage cabinet:
 <img src="https://github.com/commaai/openpilot/assets/76917194/d2844230-d1d9-4707-896e-2c09d290af75" width="400">
 
 ## Unofficial Vehicles
-### Any GM vehicle 2016+
+### Any GM vehicle 2016+, but before Global B (Encrypted Can Bus)
 Need to have front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
 
 ### Volt '16, '17, and '18 without Adaptive Cruise Control
@@ -53,6 +53,8 @@ There are also a few hardware modification necessary or optional depending on yo
 
 [Hardware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
 
+### Cars with a ASCM and a SDGM
+These cars are usually from 2019 to when the platform switched to Global B and have a front radar. A [SDGM Harness](https://github.com/garrettpall/GMSDGMConnector/tree/main) is needed to connect to the comma and is located behind the OBD port.
 
 ### Bolt
 See the [openpilot Bolt wiki](//github.com/commaai/openpilot/wiki/Chevy-Bolt).
@@ -67,7 +69,7 @@ On Volt '17, initial engage with openpilot must be at a speed above 18 mph. Some
 
 On Volt '18, initial engage starts at 1 mph. Auto-resume is not supported, so you need to either press RES button on control pad or the gas pedal to resume. Auto-resume using a comma pedal is currently WIP.
 
-On Volt '19, control over steering may be accomplished with the Bolt harness sold in the Comma shop (instead of the OBD-II and ASCM harness combo listed below). As mentioned above, limited longitudinal control may be added using a comma pedal.
+On Volt '19, control over steering may be accomplished with the [SDGM Harness](https://github.com/garrettpall/GMSDGMConnector/tree/main) (instead of the OBD-II and ASCM harness combo listed below).
 
 ### General experience
 

@@ -49,12 +49,13 @@ Additional community supported models are available in custom forks at https://g
 | Subaru    | Forester 2022                 | EyeSight          | Stock            | 0mph               | 0mph         | Subaru C harness, needs better Cruise_Activated signal |
 | Subaru    | Outback 2023                  | EyeSight          | TBD              | TBD                | TBD          | Subaru D harness required |
 | Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | Subaru D harness required |
-| Subaru    | Solterra 2023                 | Toyota TSS 3.0    | TBD              | TBD                | TBD          | Toyota B harness |
+| Subaru    | Solterra 2023                 | Toyota TSS 3.0    | TBD              | TBD                | TBD          | Toyota B harness, CAN FD |
 
 Subaru Solterra / Toyota BZ4x notes
 
-- LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures. 
-- [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support. 
+- Required hardware: C3 + Red panda or C3X with built-in CAN-FD support and Toyota B harness
+- LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures.
+- [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support.
 - [openpilot discussion thread](https://github.com/commaai/openpilot/discussions/19932) There is some indication that the signing key can be dumped from the ECU on earlier model year Solterras.
 
 WIP models support is incomplete and untested

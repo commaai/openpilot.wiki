@@ -53,7 +53,7 @@ Additional community supported models are available in custom forks at https://g
 
 Subaru Solterra / Toyota BZ4x notes
 
-- Required hardware: C3 + Red panda or C3X with built-in CAN-FD support and Toyota B harness
+- Required hardware to start the car port: C3 + Red panda or C3X with built-in CAN-FD support and Toyota B harness
 - LKAS is using Toyota Camera ECU with [AUTOSAR SecOC](https://www.autosar.org/fileadmin/standards/R20-11/FO/AUTOSAR_PRS_SecOcProtocol.pdf) digital signatures.
 - [Buy a vote](https://comma.ai/shop#toyota-security) to indicate your interest for adding support.
 - [openpilot discussion thread](https://github.com/commaai/openpilot/discussions/19932) There is some indication that the signing key can be dumped from the ECU on earlier model year Solterras.

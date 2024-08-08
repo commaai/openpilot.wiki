@@ -50,12 +50,16 @@ Note: Some earlier year models 2016-2017 models that are equipped with LKAS are 
 
 ## Lateral Control
 
-Mazda LKAS is not available on low speeds. In particular, LKAS is not available until the car drives above 32mph/52kph. LKAS gets disabled when the speed goes below 28mpg/45kph. When OP is engaged but stock LKAS is not available, OP continues to be engaged but will not steer and will display a warning about steering being unavailable.
+For the CX-9, Mazda LKAS is not available on low speeds. In particular, LKAS is not available until the car drives above 32mph/52kph. LKAS gets disabled when the speed goes below 28mpg/45kph. When OP is engaged but stock LKAS is not available, OP continues to be engaged but will not steer and will display a warning about steering being unavailable.
+
+22+ CX-5 is able to steer down to zero.
 
 ### Torque
 CX-9 2019-2023 and CX-5 22+ offer the best torque among Mazda cars. They offer twice the torque compared to other models/years allowing them to make tighter turns even on city streets. For other cars the available steering torque is adequate for most highway driving conditions. City driving requires driver intervention on sharp turns.
 
 ### Minimum Speeds
+
+The following applies to CX-9, but **NOT** 22+ CX-5. The CX-5 is able to steer down to zero.
 
 * LKAS is allowed when the car drives above 32mph
 * LKAS is not allowed when the speed dips below 28mph

@@ -82,7 +82,7 @@ Per minute:
 
 If the screen is tapped while driving, and the bookmark icon in the bottom left is touched (it's like an upside-down 🔰), the current segment will be bookmarked.
 
-The last 5 bookmarked segments are stored on the device and are not deleted when space pressure occurs. As more segments are bookmarked, the oldest bookmarked segment is deleted.
+The last 5 bookmarked segments and two segments before each of those are stored on the device and are not deleted when space pressure occurs. As more segments are bookmarked, the oldest bookmarked segment and previous two are deleted.
 
 # Getting Video
 

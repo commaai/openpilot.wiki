@@ -66,7 +66,7 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 
 (You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
 
-### Put panda into DFU using SOM gpio pins (C3/C3X):
+### Put panda into DFU using SOM gpio pins (internal panda only - C3/C3X):
 
 If your comma three's internal panda needs to be reflashed, and the other methods above do not work, attempt the following:
 

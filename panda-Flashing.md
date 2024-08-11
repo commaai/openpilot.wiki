@@ -66,11 +66,17 @@ You can disconnect your C2 or C3 from your car and instead plug it into an appro
 
 (You'll need to ensure the power source is sufficient and being delivered through a USB-A to USB-C adapter. High power USB-C to USB-C *will not work*.)
 
-### Level 9000 recovery (GPIO)
+### Put panda into DFU using SOM gpio pins (C3/C3X):
 
 If your comma three's internal panda needs to be reflashed, and the other methods above do not work, attempt the following:
 
-To fix the internal panda, run the following lines one at a time when connected to the device via SSH. You can ignore any output about the device resource being busy.
+```
+./panda/tests/reflash_internal_panda.py
+```
+
+Or manually:
+
+_You can ignore any output about the device resource being busy._
 
 ```sh
 echo 124 > /sys/class/gpio/export
@@ -94,5 +100,8 @@ echo 0 > /sys/class/gpio/gpio134/value
 
 echo 0 > /sys/class/gpio/gpio124/value
 ```
+
+### Last resort
+Power down the C3/C3X for 5 minutes. After reboot panda should be recovered.
 
 https://github.com/commaai/panda

@@ -101,7 +101,7 @@ echo 0 > /sys/class/gpio/gpio134/value
 echo 0 > /sys/class/gpio/gpio124/value
 ```
 
-### Last resort
+#### internal panda - last resort
 Power down the C3/C3X for 5 minutes. After reboot panda should be recovered.
 
 https://github.com/commaai/panda

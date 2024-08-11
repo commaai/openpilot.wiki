@@ -24,6 +24,8 @@ On newer code...
 
 #### Internal/Most Pandas
 
+Kill OP first (`tmux a` and `Ctrl+C`)
+
 ```sh
 ./recover.py
 ```

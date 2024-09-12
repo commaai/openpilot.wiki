@@ -1,14 +1,14 @@
 # Consider another device for serious "dashcam" purposes
 
-If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam (VIOFO A119 linked as an example)](https://www.amazon.com/VIOFO-2560x1440P-140-Degree-Included-Detection/dp/B07SRQH4R7/).
+If you want a more [traditional dashcam experience with reliability and accessibility in mind, consider a traditional dashcam (VIOFO A229 linked as an example)](https://www.amazon.com/VIOFO-A229-Plus-STARVIS-Ultra-Precise/dp/B0CKX14L34).
 
 * Comma devices can lose and have lost up to a minute of footage in the event of a crash and power-cutout due to the way the comma device and openpilot records video. Traditional dashcams should handle power-cutouts properly, which you can and should easily test. 
 * Getting the video off the comma device in a suitable and redistributable/supported format is a bit of a pain. You are at the right page to learn how to do that, but it's obviously a pain. You can plug a traditional dashcam's SD card into a SD card reader and some dashcams can also be themselves SD card readers when plugged into a computer via USB and expose the data over USB mass storage.
-* The comma device does not record behind the vehicle. Recording inside the vehicle is not the same as behind the vehicle. This is an [option](https://www.amazon.com/dp/B07CT6JPYW/) with another dashcam vendor. 
+* The comma device does not record behind the vehicle. Recording inside the vehicle is not the same as behind the vehicle. This is an [option](https://www.amazon.com/VIOFO-A229-Plus-STARVIS-Ultra-Precise/dp/B0CKX14L34) with another dashcam vendor. 
 * [There currently isn't an option to record during parking mode](https://github.com/commaai/openpilot/issues/29912). There is no currently maintained software for this. There is plenty of working parking mode recording functionality with traditional dashcam options with their hardwire kits.
 * Audio is not recorded by the comma device. You might want to verbally read out license plates or other details that may not be clearly visible in the video in the event of an incident.
 * Getting the speed out of footage or data in the comma ecosystem is non-trivial. Dedicated dashcams offer the ability to burn in speeds into the footage with a simple menu setting.
-* If you want to power your dashcam with the OBD port while the comma setup is using it, use a [splitter](https://www.amazon.com/dp/B071HP9JFJ) or a [specific hardwire kit](https://www.amazon.com/VIOFO-A129-Hardwire-Enables-Parking/dp/B07JQ1JYPJ).
+* If you want to power your dashcam with the OBD port while the comma setup is using it, use a [splitter](https://www.amazon.com/dp/B071HP9JFJ) or a [specific hardwire kit](https://www.amazon.com/VIOFO-Hardwire-Voltage-Protection-Parking/dp/B09MRVP2PX/).
 * In comparison to the C3X, you can have more than 128GB of storage for the dashcam. There aren't developed instructions for expandable storage on the C3X via external storage.
 * Uninstalling comma openpilot or a custom fork will wipe all data including previously recorded video. This may be surprising.
 * To be frank, comma has many focuses and the dashcam aspect of the comma device is a line item. Dashcam-specific vendors focus solely on dashcam features and reliability in a highly competitive market.

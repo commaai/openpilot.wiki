@@ -51,51 +51,7 @@ This limitation does not apply to Camry models with Full-Speed Range Dynamic Rad
 
 ## 2021+ Toyota ECU Security Key Support (new `STEERING_LKA` + More)
 
-There is a  `STEERING_LKA`-ish message and more in some new Toyotas that currently has an "authentication code" scheme appended to the end. The algorithm and security system for this "authentication code" is somewhat known for certain vehicles but requires a key that is unique to each vehicle to be extracted or smuggled out of the vehicle.
-
-Not all vehicles are able to have their keys extracted.
-
-The latest news and history on this is here: https://github.com/commaai/openpilot/discussions/19932
-
-Known vehicles with Toyota ECU Security Key on the Forward Recognition Camera which OP does not currently support:
-
-* 2021+ RAV4 Prime
-  * Known as RAV4 PHEV in non-North American markets
-* 2021+ Venza
-* 2021+ Sienna
-* (EUDM/JDM/MXDM) 2021+ Yaris GR
-* (USDM) 2022+ Corolla Cross (Speculated from TechInfo lookup)
-  * Not applicable to Thailand or Brazil.
-* (EUDM/JDM/MXDM) 2021+ Yaris Cross Hybrid
-* (EUDM/JDM/MXDM) 2020+ Yaris Hybrid
-* 2022+ Lexus NX (Speculated from TechInfo lookup)
-* 2022+ Tundra (Confirmed in https://github.com/commaai/openpilot/issues/27869#issuecomment-1504046497 )
-* (EUDM) 2022+ Aygo X (Speculated from Toyota Tech EU lookup)
-* 2022+ Lexus LS (Speculated from TechInfo lookup)
-* 2022+ Lexus LX (Speculated from TechInfo lookup)
-* 2023+ Sequoia (Speculated from Being a Tundra With a SUV Body)
-* 2023+ bz4x (Speculated from TechInfo lookup, also probably the same for sister rebranded Subaru Solterra)
-* 2023+ TMC/JP-made Corolla (Speculated from TechInfo lookup)
-  * It is also unknown what form, if any amount of TSK there is on US-made 2023 Corollas. Maybe they just don't do the pairing thing but hardcode a key. No one knows.
-* 2024+ Toyota Corolla, All origins.
-* 2023+ Prius and Prius Prime (Speculated from TechInfo lookup)
-* 2023+ Lexus RX (Speculated from TechInfo lookup)
-* 2023+ Aygo X (Euro tech info Lookup).
-* 2023+ Lexus ES (From anecdote in RP Discord's #toyota) [Disputed](https://discord.com/channels/660951518014341124/744908622013661204/1155212167927320616), [TechInfo has no signals of TSK, probably safe to say no TSK](https://discord.com/channels/469524606043160576/524327905937850394/1176367428054286450)
-* 2023+ Toyota Crown
-* 2023+ Lexus RZ (Speculated from TechInfo lookup)
-* 2024+ Grand Highlander ICE and Hybrid (Speculated from TechInfo lookup)
-* 2024+ Highlander ICE and Hybrid (Speculated from TechInfo lookup)
-* 2024+ Lexus TX (Speculated from TechInfo lookup)
-* 2024+ Lexus GX (Speculated from TechInfo lookup)
-* 2024+ Tacoma (Speculated from TechInfo lookup)
-* 2024+ Mirai (Speculated from TechInfo lookup)
-* 2024+ Camry (Speculated from TechInfo lookup)
-* And so on.... as any refreshes or new models after 2024 will have ECU Security Key so this list will more or less be just a list of all new Toyotas after 2024.
-
-TechInfo lookup is looking at Toyota's Techinfo site (payment required, minimum ~$25) and seeing if replacing the "Object recognition camera" / "Forward recognition camera" requires an ECU Security Key update. https://discord.com/channels/469524606043160576/524327905937850394/894262224552624228
-
-The absence of a model on this list doesn't mean that the vehicle is unaffected. It may mean it wasn't looked up yet.
+Please see https://github.com/optskug/docs
 
 # Toyota/Lexus Terms
 

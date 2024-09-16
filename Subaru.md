@@ -117,7 +117,7 @@ Drives
 - 18 <> 22, Can1 High with Can2 High
 - 20 <> 24, Can1 Low with Can2 Low
 
-# Subaru model years and techinfo references
+# Subaru model years and techinfo details
 
 | Model           | Market      | Techinfo service manual ID | EPS part no  | Eyesight part no  | Harness connector part no |
 | ----------------| ------------| ---------------------------| -------------| ------------------| ------------------------- |

@@ -117,9 +117,26 @@ Drives
 - 18 <> 22, Can1 High with Can2 High
 - 20 <> 24, Can1 Low with Can2 Low
 
-# Subaru model years and techinfo details
+# Techinfo details
 
-| Model   | MY      | Market | Techinfo service manual ID | EPS part no  | Eyesight part no  | Harness connector part no |
-| --------| --------| -------| ---------------------------| -------------| ------------------| ------------------------- |
-| Impreza | MY2011  | EUDM   | G1100GE                    |              |                   |                           |
-| Impreza | MY2012  | EUDM   | G1120GE                    |              |                   |                           |
+| Model      | MY    | Market | Service manuals   | Parts catalogs   | EPS part no       | Eyesight part no   | Eyesight connector part no |
+| -----------| ------| -------| ------------------| --------| -----------------| ------------------| ------------------ |
+| Impreza    | 2011  | Euro5  | G1100GE           |                  |                   |                    |
+| Impreza/XV | 2012  | Euro5  | G1120GE           |                  |                   |                           |
+| Impreza/XV | 2013  | Euro5  | G1140GE           | P1140XGE P1140WGE P1140SGE |                   |                           |
+| Impreza/XV | 2014  | Euro5  | G1175GE           | P1170XGE                 |                   |                           |
+| Impreza/XV | 2015  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2016  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2017  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2018  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2019  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2020  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2021  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2022  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2023  | Euro5  |                   |                  |                   |                           |
+| Impreza/XV | 2024  | Euro5  |                   |                  |                   |                           |
+
+
+| Impreza | MY2012  | Euro5  |                            |              |                   |                           |
+| Impreza | MY2012  | Euro5  |                            |              |                   |                           |
+| Impreza | MY2012  | Euro5  |                            |              |                   |                           |

@@ -120,6 +120,6 @@ Drives
 # Subaru model years and techinfo details
 
 | Model   | MY      | Market | Techinfo service manual ID | EPS part no  | Eyesight part no  | Harness connector part no |
-| ------------------| -------| ---------------------------| -------------| ------------------| ------------------------- |
+| --------| --------| -------| ---------------------------| -------------| ------------------| ------------------------- |
 | Impreza | MY2011  | EUDM   | G1100GE                    |              |                   |                           |
 | Impreza | MY2012  | EUDM   | G1120GE                    |              |                   |                           |

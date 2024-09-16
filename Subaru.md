@@ -135,8 +135,3 @@ Drives
 | Impreza/XV | 2022  | Euro5  |                   |                  |                   |                           |
 | Impreza/XV | 2023  | Euro5  |                   |                  |                   |                           |
 | Impreza/XV | 2024  | Euro5  |                   |                  |                   |                           |
-
-
-| Impreza | MY2012  | Euro5  |                            |              |                   |                           |
-| Impreza | MY2012  | Euro5  |                            |              |                   |                           |
-| Impreza | MY2012  | Euro5  |                            |              |                   |                           |

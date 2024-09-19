@@ -98,7 +98,7 @@ The first retrofits to consider if wanting to go to 2015-2017 assist systems:
 * A 2017 ABS pump (For the MK60EC1 abs it requires H46 flashed to CC Firmware)
 
 After this retrofits you can go ahead and retrofit:
-* 5Q0 Side assist with Rear Traffic Alert
+* 5Q0 or 2Q0 Side assist with Rear Traffic Alert
 * 3Q0 Lane assist with Sign Assist and High Beam Assist
 * 7N0 Adaptive Cruise Control
 * Park Assist 3.0
@@ -107,7 +107,7 @@ It's also possible to not retrofit some one those newer MQB assists but the Pass
 * 3AA Adaptive Cruise Control
 * 3AA Lane Assist with Sign Assist and High Beam Assist
 * 3AA Side Assist
-* Park Assist 1.5 and with a supported ABS Park Assist 2.0
+* Park Assist 1.5 and with a supported ABS Park Assist 2.0 and Park Assist 2.5
 
 # Code
 
@@ -148,7 +148,7 @@ Example: gateway pin6, vehicle pin6, and panda pin 14 should all be wired togeth
 
 # Diverse notes
 
-Extended CAN is defined for PQ since the very beginning and is still used in today’s PQ verhicles (Caddy, Sharan, Alhambra). MQB and PQ have completely different CAN messaging schemes which can’t be mixed. But there do exist units that can be coded (VCDS) to either PQ or MQB (e.g. 3Q0 camera, 5Q0 side assist radar, many PLA units, ...) The manufacturer simply programmed both messaging schemes (PQ or MQB) selectable. Thus, the same part number can be used on either platform. That’s probably why people talk about a PQ-MQB-mix which is technically very wrong. Either the unit is in PQ mode or in MQB mode. (by carlos_ddd)
+Extended CAN is defined for PQ since the very beginning and is still used in today’s PQ vehicles (Caddy, Sharan, Alhambra). MQB and PQ have completely different CAN messaging schemes which can’t be mixed. But there do exist units that can be coded (VCDS) to either PQ or MQB (e.g. 3Q0 camera, 5Q0 side assist radar, many PLA units, ...) The manufacturer simply programmed both messaging schemes (PQ or MQB) selectable. Thus, the same part number can be used on either platform. That’s probably why people talk about a PQ-MQB-mix which is technically very wrong. Either the unit is in PQ mode or in MQB mode. (by carlos_ddd)
 
 When you are driving a PQ car, you cannot use the factory provided software on your EON or other device. Instead of the "master" branch you need to use a different branch. use PQ-legacy if you dont have a pedal. If you are using the J533-Harness you need the extcan variation.
 If you have a pedal and a supported ABS and you feel adventurous, you can use a non-legacy branch.

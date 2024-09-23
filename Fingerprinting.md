@@ -12,9 +12,13 @@ Current methods use vehicle ECU firmware logging. openpilot will fingerprint the
 
 If openpilot detects a firmware version not previously logged, it will need to be added to the codebase.
 
-### Check and try `master-ci` first
+### Check and try unstable versions of openpilot first
 
-[You should run and check if the latest, unstable, cutting edge, and developer `master-ci` branch of openpilot **already has your fingerprint**](//github.com/commaai/openpilot/wiki/Update-Modify-openpilot#how-to-switch-to-master-ci-non-developers). If it works, **you won't need to do much of this guide**, the next stable release of openpilot will likely successfully identify your vehicle, and you should consider going back to stable release of openpilot when the new version of the stable release is released. If this still doesn't identify your vehicle, keep going through the page.
+1. Uninstall `openpilot`, if it's installed. Do this though the settings or rapidly tapping the device on boot and choosing to reset.
+2. When it asks for `openpilot` or `Custom Software`, choose `Custom Software`.
+3. Use `installer.comma.ai/commaai/nightly` for the URL.
+
+If it works, **you won't need to do much of this guide**, the next stable release of openpilot will likely successfully identify your vehicle, and you should consider going back to stable release of openpilot when the new version of the stable release is released. If this still doesn't identify your vehicle, keep going through the page.
 
 ### "Check Connections" is not the same as "Car Unrecognized"
 

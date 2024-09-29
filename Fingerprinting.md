@@ -66,9 +66,9 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner). Please make sure your repository name is "openpilot" which is default, don't change it.
 
-In your openpilot fork, browse to `selfdrive/car/<car make>`.
+In your openpilot fork, browse to `opendbc_repo/opendbc/car/<car make>`.
 
-Check if you car is already listed in `selfdrive/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry. This is an example:
+Check if you car is already listed in `opendbc_repo/opendbc/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry. This is an example:
 
 ```python
 class CAR(Platforms):
@@ -81,7 +81,7 @@ class CAR(Platforms):
 
 These specs can also be found by searching these terms in the captured data during your drive.
 
-In your `selfdrive/car/<car make>/fingerprints.py` file, add the firmware in this format. 
+In your `opendbc_repo/opendbc/car/<car make>/fingerprints.py` file, add the firmware in this format. 
 
 ```python
   CAR.MODEL: {
@@ -94,7 +94,7 @@ In your `selfdrive/car/<car make>/fingerprints.py` file, add the firmware in thi
 
 Use a [decimal to hex converter](//www.rapidtables.com/convert/number/decimal-to-hex.html) to get the correct string to place after 0x. 
 
-If your vehicle is already listed, you can simply copy/paste the ECU firmware under the correct ECU type; the hex code will already be there. Otherwise, you'll need to add it to `selfdrive/car/<car make>/values.py` as well.
+If your vehicle is already listed, you can simply copy/paste the ECU firmware under the correct ECU type; the hex code will already be there. Otherwise, you'll need to add it to `opendbc_repo/opendbc/car/<car make>/values.py` as well.
 
 Here is a filled out example for the Toyota Corolla in the case as if we wanted to add engine firmware from the example. 1792 in hex is 0x700. Add the necessary firmware to the corresponding list under the ECU type, address in hex, and subaddress if present entry.
 
@@ -175,15 +175,15 @@ tmux a
 5. This will present a command-prompt in the new tmux window. Run the following:
 
 ```sh
-cd /data/openpilot/selfdrive/boardd
+cd /data/openpilot/selfdrive/pandad
 pkill ./manager.py
-./boardd
+./pandad
 ```
 
 6. In another connection/session/window:
 
 ```sh
-cd /data/openpilot/selfdrive/car/
+cd /data/openpilot/selfdrive/debug/car/
 python fw_versions.py
 ```
 
@@ -205,7 +205,7 @@ Fingerprint 1.0 updates on makes where Fingerprint 2.0 are supported will not be
 
 3. Run these commands in 2 separate sessions (SSH into comma device, run "tmux a" and press "\` + c" to create new sessions)...
 in first session run:
-    `/data/openpilot/selfdrive/boardd/boardd`
+    `/data/openpilot/selfdrive/pandad/pandad`
 in second session run (one line):
     `PYTHONPATH=/data/openpilot PREPAREONLY=1 /data/openpilot/selfdrive/debug/get_fingerprint.py`
 
@@ -219,9 +219,9 @@ in second session run (one line):
 6. \<CTRL\> + C to break out of the process.
 
 7. Copy the DBC messages obtained in step 4 into the "FINGERPRINTS" section of
-    `/data/openpilot/selfdrive/car/<car make>/fingerprints.py`
+    `/data/openpilot/opendbc_repo/opendbc/car/<car make>/fingerprints.py`
 Create new sub-section for car or overwrite pre-existing fingerprint of similar car.
 
-7. If this is a brand new car port, you will also need to update `/data/openpilot/selfdrive/car/<car make>/values.py`.
+7. If this is a brand new car port, you will also need to update `/data/openpilot/opendbc_repo/opendbc/car/<car make>/values.py`.
 
 8. Turn off car's ignition, then reboot comma device.

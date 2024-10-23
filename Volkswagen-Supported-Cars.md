@@ -52,7 +52,6 @@ If you have one of these vehicles, and you're an advanced user with the skills t
 Not yet tested or supported, but based on the information we have to date, they should be supportable. All [MQBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_Evo_(2019)) vehicles now use CAN-FD (an upgrade from traditional CAN) so they will require a comma 3x or three with an additional Red Panda for CAN-FD support. Contact jyoung8607 on Discord if you have one of these vehicles, for next steps on what to purchase and how to move forward with testing.
 
 * Audi A3 Mk4, 2020–present
-* Audi Q6, 2022–present
 * SEAT León Mk4, 2020–present
 * Škoda Octavia Mk4, 2020–present
 * Volkswagen Caddy Mk4, 2020–present

@@ -1,4 +1,7 @@
-This is a document of addenums to https://flash.comma.ai, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
+> [!WARNING]  
+> Much of this content was targeted at an older version of flash.comma.ai which used fastboot. The new flash.comma.ai does not. Be aware of this and please feel free to edit the wiki and rip and replace outdated sections.
+
+This is a document of addendums to https://flash.comma.ai, which are tools to reflash C3s and C3Xs that have weird issues or can't start the screen.
 
 This post is currently being developed in Discord in this thread: https://discord.com/channels/469524606043160576/1138960979384881212 . If something here doesn't work, hit up that thread. 
 

@@ -7,6 +7,7 @@ This is a document of addendums to https://flash.comma.ai, which are tools to re
 
 If you can, try to get these tips into https://github.com/commaai/flash/pulls . If they're not accepted, feel free to leave the tips/notices here.
 
-* Windows has been having serious problems. Try booting Ubuntu.
+* Windows has been having serious problems. Try booting and flashing from Ubuntu.
 * Some people have needed to install Ubuntu to get things working.
 * Try flashing from Android
+* https://github.com/commaai/agnos-builder/blob/master/flash_all.sh is an Ubuntu-based environment alternative to the browser-based https://flash.comma.ai flasher.

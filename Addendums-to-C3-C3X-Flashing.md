@@ -13,4 +13,4 @@ If you can, try to get these tips into https://github.com/commaai/flash/pulls . 
 * https://github.com/commaai/agnos-builder/blob/master/flash_all.sh is an Ubuntu-based environment alternative to the browser-based https://flash.comma.ai flasher.
 
 > [!NOTE]  
-> It would be very good if someone validated and wrote down instructions that work for an Ubuntu-based LiveUSB environment flash from a PC with only 8GB of RAM. 
+> It would be very good if someone validated and wrote down instructions that work for an Ubuntu-based LiveUSB environment flash from a PC with only 8GB of RAM. While https://flash.comma.ai is convenient, it has had mysterious failures.

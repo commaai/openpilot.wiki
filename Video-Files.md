@@ -39,6 +39,7 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
 * comma Device
   * _Your_ device, a comma device that records data to its local storage and uploads it to comma connect.
   * Old data is deleted when the device runs out of space, not by time limits like in comma connect.
+  * This means you can access data that doesn't show up on connect if it's on your device.
   * You can access your device's data via SSH and SFTP outside of comma connect.
   * You can download your own data over and store it however you want.
   * Tools such as Openpilot Toolkit for Windows/Android can assist with this.

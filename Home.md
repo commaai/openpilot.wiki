@@ -19,6 +19,7 @@ Find out specific vehicle limitations and modifications that members of the comm
 * [Ford / Lincoln](../wiki/Ford)
 * [Honda / Acura](../wiki/Honda-Acura)
 * [Hyundai / Kia / Genesis](../wiki/Hyundai-Kia-Genesis)
+* [Rivian](../wiki/Rivian)
 * [Mazda](../wiki/Mazda)
 * [Nissan](../wiki/Nissan)
 * [Subaru](../wiki/Subaru)

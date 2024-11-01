@@ -1,0 +1,1 @@
+Placeholder for #rivian channel to fill in the details on bounties and harness details

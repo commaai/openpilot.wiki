@@ -1,7 +1,3 @@
-![SSH into comma two](https://user-images.githubusercontent.com/37757984/82586797-0496cc00-9b4d-11ea-9e98-48d193cf38ff.jpg)
-
-[◄ Home](//github.com/commaai/openpilot/wiki)
-
 **NOTE**: 🚧 openpilot 0.8.3 mandates usage of keys from a personal GitHub account and changes the SSH port from 8022 to 22.
 
 # Before You Start
@@ -87,7 +83,7 @@ Windows 10 and up already comes with a SSH client and has everything you need to
 6. Go to `Settings [⚙️ icon] > Network [ > Advanced, if C3] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step to pull down and refresh the authorized SSH keys data on the device from GitHub.
-7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
+7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. Newer OP has it under `Settings [⚙️ icon] > Developer`. It should be green.
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)
@@ -118,7 +114,7 @@ macOS already comes with a SSH client and has everything you need to SSH into an
 6. Go to `Settings [⚙️ icon] > Network [ > Advanced, if C3] > SSH Keys` and press **Add**. Enter your GitHub username and press "⏎". You should see the SSH Keys option change to include your GitHub username with the **Add** button changed to **Remove**.
    * If a GitHub username is already there, press **Remove** to make **Add** reappear.
    * If you change or add new SSH keys on GitHub, you should repeat this step to pull down and refresh the authorized SSH keys data on the device from GitHub.
-7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. It should be green.
+7. Make sure `Settings [⚙️ icon] > Network [ > Advanced, if C3] > Enable SSH` is enabled. Newer OP has it under `Settings [⚙️ icon] > Developer`. It should be green.
 8. Run the command `ssh comma@555.555.555.555` after replacing `555.555.555.555` with the IP address you discovered in the settings earlier. You should see a blue-ish prompt with "/data/openpilot" which confirms you are connected.
    * If you get an "authenticity of host cannot be determined message", answer `yes`.
    * [Older device/OS and "port 22: Connection Refused"?](#port-22-connection-refused)

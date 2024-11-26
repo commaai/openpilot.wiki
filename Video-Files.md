@@ -85,6 +85,8 @@ If the screen is tapped while driving, and the bookmark icon in the bottom left 
 
 The last 5 bookmarked segments and two segments before each of those are stored on the device and are not deleted when space pressure occurs. As more segments are bookmarked, the oldest bookmarked segment and previous two are deleted.
 
+Bookmarked segments show up as yellow markers in comma connect.
+
 # Getting Video
 
 Finally, let's get to the meat of the matter. How do you get video off the device?

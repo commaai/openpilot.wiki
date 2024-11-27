@@ -13,7 +13,7 @@ If you want a more [traditional dashcam experience with reliability and accessib
 * Uninstalling comma openpilot or a custom fork will wipe all data including previously recorded video. This may be surprising.
 * To be frank, comma has many focuses and the dashcam aspect of the comma device is a line item. Dashcam-specific vendors focus solely on dashcam features and reliability in a highly competitive market.
 
-For video, the comma device and infrastructure should be considered as a backup dashcam, an interface if you're too lazy to walk out to the car, and for the purposes of recording and sharing data for openpilot development. This section is a summary of recommendations from many in the community.
+For video, the comma device and infrastructure should be considered as a backup dashcam, an interface if you're too lazy to walk out to the car, and for the purposes of recording and sharing data for openpilot development. This section is a summary of recommendations from many in the community and to be clear, this isn't "word of comma".
 
 While Comma Prime and even some custom forks offer some features to make the comma device slightly more suitable for dashcam purposes, they do not address many of the serious issues above. Installing a traditional dashcam alongside your comma device is highly recommended.
 

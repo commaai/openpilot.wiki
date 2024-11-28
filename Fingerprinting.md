@@ -8,7 +8,7 @@
 
 A fingerprint is the method openpilot uses to determine which vehicle it is connected to and adjust its behavior accordingly. 
 
-Current methods use vehicle ECU firmware logging. openpilot will fingerprint the vehicle on each start up. 
+Current methods use vehicle ECU firmware logging. openpilot will shotgun a few firmware version retrieval schemes and use the returned firmware versions to identify and fingerprint the vehicle on each start up. 
 
 If openpilot detects a firmware version not previously logged, it will need to be added to the codebase.
 

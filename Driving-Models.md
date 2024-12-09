@@ -169,7 +169,7 @@ Reformatted and Pasted here for Google Indexing (via https://github-wiki-see.pag
 - Merged: March 18th, 2024
 - https://github.com/commaai/openpilot/pull/31883
 - Acronym: DA (???)
-- Summary: Seems more confident in turns and curves, experimental long also seems a little more consistent and snappy.  Some still report unintended lane changes on certain vehicles.
+- Summary: Seems more confident in turns and curves, experimental long also seems a little more consistent and snappy.  Some still report unintended lane changes on certain vehicles. Last model to support navigate on openpilot
 
 **Radar Tracks:**
 - PR'd: March 19th, 2024

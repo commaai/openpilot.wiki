@@ -47,7 +47,8 @@ Let's clarify the terms/tooling/infrastructure around and what they are in relat
 
 # Retention
 
-⚠️ It is important that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you. 
+> [!WARNING]
+> ⚠️ It is important that you try to collect, upload, and preserve data as soon as possible after an incident. Time and space will be working against you. 
 
 This section is more of an expansion of the above bullet list.
 

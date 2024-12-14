@@ -3,7 +3,7 @@
 [Upstream Support](https://github.com/commaai/openpilot/pull/32331) is a work in progress.
 In the meantime [Loetkolben's fork](https://github.com/lukasloetkolben/openpilot/tree/3Y) works great.
 
-The harnesses for all Model 3/Y are available from [Loetkolben's eBay store](https://www.ebay.com/sch/i.html?sid=xnor.tech).
+Harnesses are available from [Loetkolben's eBay store](https://www.ebay.com/sch/i.html?sid=xnor.tech) (all Model 3/Y) or [Mr. One's store](https://oneclone.net/product/tesla-model-y-3-hw3-development-harness-lhd/) (HW3 only).
 
 If you want more information, join the #tesla channel on [discord!](//discord.comma.ai)
 

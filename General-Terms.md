@@ -75,6 +75,12 @@ Electric Power Steering | EPS | Uses an electric motor to assist the driver of a
 On-Board Diagnostics Connector | OBD-II, OBD-II port | OBD systems give the vehicle owner or repair technician access to the status of the various vehicle sub-systems. The comma power v2 uses this port to provide constant power to the comma two as well as access the diagnostic bus for FW query.
 Full Self Driving | FSD |
 
+# technical terms
+Term | Abbreviation | Definition
+--- | --- | ---
+Proportional–integral–derivative | [PID](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller) | A proportional–integral–derivative controller (PID controller or three-term controller) is a [feedback](https://en.wikipedia.org/wiki/Feedback)-based [control loop](https://en.wikipedia.org/wiki/Control_loop) mechanism commonly used to manage machines and processes that require continuous control and automatic adjustment.
+Incremental Non-Linear Dynamic Inversion | INDI | Incremental Nonlinear Dynamic Inversion (INDI) is a sensor-based control method that uses a small amount of model information to achieve high performance.
+
 # discord terms
 Term | Abbreviation | Definition
 --- | --- | ---

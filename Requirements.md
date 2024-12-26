@@ -1,15 +1,11 @@
-# Hardware/software requirements
-openpilot cannot run on every device and operating system. If you want to tweak openpilot code or help with by contributing pull requests you will need to have a device you can run it on. The latest version of openpilot can run on a comma two device, or on a computer running Ubuntu 20.04 (older versions will probably work, but all of development is currently done on 20.04 so it should probably be used), or MacOS (10.15 is the one we use for testing, other may or may not work)
+# System Requirements
 
-If you want to run the actual model on the computer you will also need a GPU with openCL support. Nvidia is used for development and is known to work.
+openpilot is developed and tested on **Ubuntu 24.04** with [modern hardware](#Hardware), which is the primary development target aside from the [supported embedded hardware](https://comma.ai/shop/comma-3x).
 
-If you have a comma two, you can connect to it from a computer running Windows.
+Most of openpilot should work natively on macOS. On Windows you can use WSL2 for a nearly native Ubuntu experience [with some exceptions](WSL). Running natively on any other system is not currently recommended and will likely require modifications.
 
-# Setup
-comma two already includes everything you need for development. For Ubuntu you'll need to clone openpilot and install some libraries. We wrote some scripts to make this easier.
-* First clone openpilot to your home directory(~)
-* Go into ~/openpilot/tools and run ./ubuntu_setup.sh . If it complains about pyenv follow the steps on the console.
-* Go up into ~/openpilot and run ./update_requirements.sh
-* If this was all successfull you should now have all of the needed libraries for development. The next 2 steps will check if everything works
-* Build in ~/openpilot by running `scons -j$(nproc)`
-* The build should pass without issues. Go to ~/openpilot/selfdrive/ui and run ./ui . You should now see openpilot UI running on your computer.
+If you want to run the actual model during development you will also need a GPU with openCL support. Nvidia is used for development and is known to work provided the [CUDA](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=WSL-Ubuntu&target_version=2.0&target_type=deb_network) and [CUDNN](https://developer.nvidia.com/cudnn-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=24.04&target_type=deb_local) drivers are installed prior to [setup](https://github.com/commaai/openpilot/tree/master/tools#native-setup-on-ubuntu-2404-and-macos).
+
+## Hardware
+
+Processors manufactured prior to 2018 are [unable to run the driving model](https://github.com/commaai/openpilot/issues/34313) without modification of the [Acados](https://docs.acados.org/) dependency.

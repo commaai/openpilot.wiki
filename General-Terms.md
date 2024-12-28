@@ -82,6 +82,7 @@ Proportional–integral–derivative | [PID](https://en.wikipedia.org/wiki/Propo
 Incremental Non-Linear Dynamic Inversion | INDI | Incremental Nonlinear Dynamic Inversion (INDI) is a sensor-based control method that uses a small amount of model information to achieve high performance.
 System on Module | SoM | Integrates the core components of an embedded processing system, such as processor, memory, and peripherals, in one PCB
 Feed-Forward | FF | Feedforward control uses measurement of a _disturbance input_ to control a _manipulated input_. This differs from feedback, which uses measurement of any output to control a manipulated input.
+Multilayer perceptron | MLP | modern [feedforward](https://en.wikipedia.org/wiki/Feedforward_neural_network) [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) consisting of fully connected neurons with nonlinear [activation functions](https://en.wikipedia.org/wiki/Activation_function), organized in layers, notable for being able to distinguish data that is not [linearly separable](https://en.wikipedia.org/wiki/Linear_separability).
 
 # discord terms
 Term | Abbreviation | Definition

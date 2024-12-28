@@ -80,6 +80,7 @@ Term | Abbreviation | Definition
 --- | --- | ---
 Proportional–integral–derivative | [PID](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller) | A proportional–integral–derivative controller (PID controller or three-term controller) is a [feedback](https://en.wikipedia.org/wiki/Feedback)-based [control loop](https://en.wikipedia.org/wiki/Control_loop) mechanism commonly used to manage machines and processes that require continuous control and automatic adjustment.
 Incremental Non-Linear Dynamic Inversion | INDI | Incremental Nonlinear Dynamic Inversion (INDI) is a sensor-based control method that uses a small amount of model information to achieve high performance.
+System on Module | SoM | Integrates the core components of an embedded processing system, such as processor, memory, and peripherals, in one PCB
 
 # discord terms
 Term | Abbreviation | Definition

@@ -50,7 +50,7 @@ Video of getting the segment ID from [comma connect](https://connect.comma.ai):
 
 <img height="400" alt="image" src="https://user-images.githubusercontent.com/5363/205464650-bec551fa-3320-4b3a-bdc6-63bea3cdb055.gif">
 
-If your feedback is about the driver monitoring, go to [#driver-monitoring-feedback](//discord.comma.ai) and paste/share the segment ID with a description of the driver monitoring issue. This is more effective if you have driver video recording turned on in the settings. If not, turn it on now, and when it happens again, and report that incident.
+If your feedback is about the driver monitoring, make sure to include the segment ID with a description of the driver monitoring issue. This is more effective if you have driver video recording turned on in the settings. If not, turn it on now, and when it happens again, and report that incident.
 
 If your feedback is about the driving behavior, go to [#start-here](//discord.comma.ai) and paste/share the segment ID with a description of the issue. 
 

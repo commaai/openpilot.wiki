@@ -31,9 +31,8 @@ Radar-based adaptive cruise control is required; basic (non-adaptive) cruise con
 # Potential Future Support
 
 ## MEB
-The Volkswagen ID.3, ID.4 and other similar [MEB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MEB_platform) vehicles use a new network topology with a mix of Automotive Ethernet with SecOC and traditional CAN. A port has not yet been attempted. Based on information we have to date, it's likely we could get lateral (steering) control with a highly custom harness adapter, but longitudinal (acceleration/braking) control to replace stock ACC may not be possible because of designed-in security measures implemented by Volkswagen.
-
-If you have one of these vehicles, and you're an advanced user with the skills to build the necessary custom wiring harness with limited hints and guidance, contact jyoung8607 on Discord for next steps.
+OP has been confirmed working on a Cupra Born and VW ID5. There's currently no harness being sold yet and it's currently only running with [this fork](https://github.com/infiniteCable/openpilot/tree/cupra_born_k1). User Loetkolben is working on a harness to sell.
+CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
 
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
@@ -49,7 +48,7 @@ If you have one of these vehicles, and you're an advanced user with the skills t
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Not yet tested or supported, but based on the information we have to date, they should be supportable. All [MQBevo](https://en.wikipedia.org/wiki/Volkswagen_Group_MQB_platform#MQB_Evo_(2019)) vehicles now use CAN-FD (an upgrade from traditional CAN) so they will require a comma 3x or three with an additional Red Panda for CAN-FD support. Contact jyoung8607 on Discord if you have one of these vehicles, for next steps on what to purchase and how to move forward with testing.
+Confirmed working. [this camera harness](https://www.ebay.com/itm/395985881172?itmmeta=01JH8HV3BFBA1J56FDXD3G4DV2&hash=item5c32990854:g:qXAAAOSwVQBmynz1) from user Loetkolben is needed. No upstream support yet, so running a fork is required.
 
 * Audi A3 Mk4, 2020–present
 * SEAT León Mk4, 2020–present

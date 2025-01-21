@@ -14,5 +14,6 @@
   - [Tuning](//github.com/commaai/openpilot/wiki/Tuning)
   - [Utilities for Developers](//github.com/commaai/openpilot/wiki/Utilities-for-developers)
   - [Experienced Developer Quick-Start](//github.com/commaai/openpilot/wiki/Experienced-Developer-Quick-Start)
+  - [Access Video Files](https://github.com/commaai/openpilot/wiki/Video-Files)
 
 [Join the Discord!](//discord.comma.ai/)

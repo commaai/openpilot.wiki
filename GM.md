@@ -1,45 +1,55 @@
 ![Chevy](https://user-images.githubusercontent.com/37757984/82255575-ba71d880-9909-11ea-9143-d4670684426e.jpg)
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
-
-# Terms
-## OpenPilot General Terms
-See [General-Terms](//github.com/commaai/openpilot/wiki/General-Terms).
-
-## GM Specific Terms
-Term | Abbreviation | Definition
---- | --- | ---
-Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
-Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
-Developmental Programming System | DPS | Software application that allows direct programming of vehicle modules without an online connection. This allows the possibility of custom programming not otherwise supported by GM.
-Diagnosis Trouble Code | DTC | DTC, General Motors OBD-II Trouble Codes
-Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
-Global Diagnostic System 2  | GDS2 | GM system for advanced diagnostics and firmware flashing
-GM Local Area Network | GMLAN | Single wire propriety interface present on the CAN connector in GM vehicles.
-Multiple Diagnostic Interface | MDI | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
-Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.
-Service Programming System | SPS | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
-Tech2 for Windows | Tech2Win | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
-Techline Information System | TIS2Web | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
-Vehicle Intelligence Platform | VIP | VIP, which has also been referred to as Global B, is a new electrical architecture that has a five-fold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.
-
 # Vehicle Requirements
+## Supported Vehicles
+Note that this table may not be complete. Please ask in Discord if anything is unclear, and we will update it.
 
-The GM RPO code for `CRUISE CONTROL AUTOMATIC, ADAPTIVE WITH STOP/GO` is `KSG`. Most GM 2016-2020 vehicles with ACC, LKA can be supported.
+| Make      | Model       | Trim                         | 2016  | 2017  | 2018  | 2019 | 2020 | 2021 | 2022 | 2023 |2024 |2025 |
+|-----------|-------------|------------------------------|-------|-------|-------|------|------|------|------|------| --- | --- |
+| Buick     | Envision    |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Buick     | Regal       | Essence                      |       | ASCM  | ASCM  | ASCM |      |      |      |      |     |     |
+| Buick     | Lacrosse    | w/ ACC                       |       | ASCM  | ASCM  | ASCM |      |      |      |      |     |     |
+| Cadillac  | CT4         |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Cadillac  | CT5         |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Cadillac  | CT6         | w/ LKAS                      |       | GM**  | GM**  |      |      |      |      |      |     |     |
+| Cadillac  | Escalade    | w/ ACC                       |       | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Cadillac  | XT4         | Driver Assist Package        |       |       |       |      |      |      |      | SDGM |     |     |
+| Cadillac  | XT5         | w/ LKAS                      |       |       | GM**  |      |      |      |      |      |     |     |
+| Chevrolet | Bolt        | w/ SuperCruise               |       |       |       |      |      |      |      |      |     |     |
+| Chevrolet | Bolt        | w/ ACC, w/o SuperCruise      |       |       |       |      |      |      | GM   | GM   |     |     |
+| Chevrolet | Bolt        | w/ LKAS                      |       | GM**  | GM**  | GM** | GM** | GM** | GM** | GM** |     |     |
+| Chevrolet | Corvette    |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Equinox     | w/ ACC                       |       |       |       | GM   | GM   | GM   | GM   |      |     |     |
+| Chevrolet | Equinox     | w/ LKAS                      |       |       |       | GM** | GM** | GM** | GM** |      |     |     |
+| Chevrolet | Malibu      | w/ ACC                       |       | GM    | GM    | GM   | GM   | GM   | GM   | GM   |     |     |
+| Chevrolet | Malibu      | w/ LKAS                      | GM**  | GM**  | GM**  | GM** | GM** | GM** | GM** | GM** |     |     |
+| Chevrolet | Silverado   | 1500 w/ ACC                  |       |       |       |      | GM   | GM   | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Silverado   | 2500                         |       |       |       |      | N/A‡ | N/A‡ | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Suburban    | w/ ACC                       | GM**  | GM**  | GM**  | GM** | GM** | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Suburban    | w/ LKAS                      | GM**  | GM**  | GM**  | GM** | GM** | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Tahoe       |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Chevrolet | Trailblazer | w/ ACC                       |       |       |       |      |      | GM   | GM   |      |     |     |
+| Chevrolet | Trailblazer | w/ LKAS                      |       |       |       |      |      | GM** | GM** |      |     |     |
+| Chevrolet | Traverse    | RS/Premier/High Country Trim |       |       |       |      |      |      | SDGM | SDGM |     |     |
+| Chevrolet | Volt        | w/ ACC                       |       | ASCM  | ASCM  | SDGM |      |      |      |      |     |     |
+| Chevrolet | Volt        | w/ LKAS                      | OBD** | OBD** | OBD** |      |      |      |      |      |     |     |
+| Holden    | Astra       | w/ ACC                       |       | ASCM  | ASCM  | ASCM |      |      |      |      |     |     |
+| GMC       | Acadia      | w/ ACC                       |       |       | GM    | GM   |      |      |      |      |     |     |
+| GMC       | Sierra      | 1500 w/ ACC                  |       |       |       |      | GM   | GM   |      |      |     |     |
+| GMC       | Yukon       | w/ LKAS and ACC              |       |       |       | GM   | GM   | N/A† | N/A† | N/A† |N/A† |N/A† |
 
-Look for the smooth Chevy logo on the grill, which is transparent to radar. Car dealers will often reuse external photos, so don't trust them. The left panel of the steering wheel will have a central button to adjust follow distance.
+- **: This vehicle is not supported on stock openpilot and requires a fork such as OPGM.
+- †: This vehicle is on GM's new Global B platform which has encrypted messaging. Currently there is no way around this.
+- ‡: This vehicle does not have electric power steering so openpilot cannot steer the car.
 
-<img src="https://user-images.githubusercontent.com/42746943/138180827-c339ad21-14f3-4ef5-af95-ced5faeccce0.jpg" width="400">
-
-<img src="https://github.com/commaai/openpilot/assets/76917194/2abbc437-766d-4cdf-a778-8e088b08b69f" width="400">
-
-Volt ASCM is the trunk, on the driver's side, behind the storage cabinet:
-
-<img src="https://github.com/commaai/openpilot/assets/76917194/d2844230-d1d9-4707-896e-2c09d290af75" width="400">
+## Harnesses
+- ASCM: This requires the OBD harness (sold by Comma) as well as a third-party harness known as the L&P harness. It can be purchased below. This hardware setup is deprecated and will be replaced at some point with a new all-in-one ASCM harness.
+- OBD: This requires the OBD harness (sold by Comma). **No** L&P harness required. These cars may also work with the standard GM harness.
 
 ## Unofficial Vehicles
 ### Any GM vehicle 2016+, but before Global B (Encrypted Can Bus)
-Need to have front camera and lane keeping. These will only control steering, not gas/brake. With a comma pedal, limited longitudinal control is possible by using Low gear to decelerate. To upstream these vehicles, find a CAN bus and command to control friction brakes!
+Need to have front camera and lane keeping. These will only control steering, not gas/brake. They will only work with custom forks, not with stock openpilot.
 
 ### Volt '16, '17, and '18 without Adaptive Cruise Control
 On Volt LT and Premier (No Radar and ACC), the car's firmware may be modified to enable full longitudinal control. Note that DIY firmware mods come at the risk of bricking your car.
@@ -53,7 +63,7 @@ There are also a few hardware modification necessary or optional depending on yo
 
 [Hardware modifications required for 2017 LT Volt Openpilot](https://github.com/commaai/openpilot/wiki/2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
 
-### Cars with a ASCM and a SDGM
+### Cars with an ASCM and a SDGM
 These cars are usually from 2019 to when the platform switched to Global B and have a front radar. A [SDGM Harness](https://github.com/garrettpall/GMSDGMConnector/tree/main) is needed to connect to the comma and is located behind the OBD port.
 
 ### Bolt
@@ -150,3 +160,24 @@ A loose brake pedal affected by this issue could theoretically be a huge issue. 
 * [2017 Volt Install](//youtu.be/fCd1X99xnO00)
 * [2018 Volt Install](//youtu.be/6QlZUncANQE)
 * [WatchJRGo Install and Demo Video](//youtu.be/Q-_Ai-KOPtg)
+
+## Terms
+## OpenPilot General Terms
+See [General-Terms](//github.com/commaai/openpilot/wiki/General-Terms).
+
+## GM Specific Terms
+Term | Abbreviation | Definition
+--- | --- | ---
+Active Safety Control Module | ASCM | Car computer/module that does sensor fusion from Radar and Camera to create ACC and LKA messages to PCM (powertrain control module). Typically located in the trunk.
+Calibration | n/a | Packaged adjustments to running parameters of firmware running on GM vehicles. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
+Developmental Programming System | DPS | Software application that allows direct programming of vehicle modules without an online connection. This allows the possibility of custom programming not otherwise supported by GM.
+Diagnosis Trouble Code | DTC | DTC, General Motors OBD-II Trouble Codes
+Firmware | FW | Base operating system for various devices throughout the vehicle. Updates available from SPS within [TIS2Web](//www.acdelcotds.com)
+Global Diagnostic System 2  | GDS2 | GM system for advanced diagnostics and firmware flashing
+GM Local Area Network | GMLAN | Single wire propriety interface present on the CAN connector in GM vehicles.
+Multiple Diagnostic Interface | MDI | GM service device connecting the vehicle to a computer. Lower price generics exist such as vxdiag.
+Serial Data Gateway Module | SDGM | Functions as a gateway to isolate the secure networks on the vehicle from unsecured networks. Isolating primary networks helps ensure advanced driver assistance systems and active safety features, such as enhanced collision avoidance, can all operate in conjunction with each other.
+Service Programming System | SPS | Firmware and calibrations within the TIS2Web application. Updates can be seen for vehicles by VIN without cost [here](//tis2web.service.gm.com/tis2web).
+Tech2 for Windows | Tech2Win | Emulated legacy diagnostic interfaces for Windows. Runs in an emulated terminal.
+Techline Information System | TIS2Web | [ACDelco site](//www.acdelcotds.com) providing diagnostics and firmware for cars on a subscription basis. Interacts with vehicle via GM MDI. Java webstart application.
+Vehicle Intelligence Platform | VIP | VIP, which has also been referred to as Global B, is a new electrical architecture that has a five-fold increase in system capacity and responsiveness over the current Global A system that can provide the required electrical bandwidth and data processing power to run advanced driver assistance systems (ADAS) and supports over-the-air updates for the vehicle’s operating system, infotainment and more. Cybersecurity is another key aspect of the Vehicle Intelligence Platform, protecting GM vehicles and their users from data hacking attempts and other cyberattacks.

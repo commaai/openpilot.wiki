@@ -14,7 +14,7 @@ If code is easier to read than English, `np.interp(20, [0., 5., 35.], [1.0, 1.5,
 
 When you are traveling `5` m/s, `1.5` is the value that openpilot uses, for `35` m/s, `2.0` is the corresponding value. Speeds in between the defined speeds in `xBP` are **linearly interpolated**, so if you're halfway between `5` and `35` m/s the output will be halfway between `1.5` and `2.0`.
 
-Use the [speed conversion table](speed-conversion-table) for quick conversions.
+Use the [speed conversion table](#speed-conversion-table) for quick conversions.
 
 # Lateral Tuning
 Tuning is done mainly in `tunes.py` OR `interface.py`. Tunes are in different places for different OEMs.

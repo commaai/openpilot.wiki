@@ -16,6 +16,8 @@ Note that this table may not be complete. Please ask in Discord if anything is u
 | Cadillac  | Escalade    | w/ ACC                       |       | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† |N/A† |N/A† |
 | Cadillac  | XT4         | Driver Assist Package        |       |       |       |      |      |      |      | SDGM |     |     |
 | Cadillac  | XT5         | w/ LKAS                      |       |       | GM**  |      |      |      |      |      |     |     |
+| Chevrolet | Blazer      | w/ ACC                       |       |       |       |      |      |      |      |      |     |     |
+| Chevrolet | Blazer EV   |                              |       |       |       |      |      |      |      |      |N/A† |N/A† |
 | Chevrolet | Bolt        | w/ SuperCruise               |       |       |       |      |      |      |      |      |     |     |
 | Chevrolet | Bolt        | w/ ACC, w/o SuperCruise      |       |       |       |      |      |      | GM   | GM   |     |     |
 | Chevrolet | Bolt        | w/ LKAS                      |       | GM**  | GM**  | GM** | GM** | GM** | GM** | GM** |     |     |

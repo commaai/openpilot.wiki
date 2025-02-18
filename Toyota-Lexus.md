@@ -137,7 +137,7 @@ Upgrades TSSP cars with a [better angle sensor](//github.com/zorrobyte/betterToy
 
 ## Manual Transmission (6MT)
 
-Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](//github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/selfdrive/car/toyota/carstate.py` from `2` to `False`, like in [this commit](//github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
+Although **not officially supported**, a very small change is required to get openpilot functioning with a Toyota manual transmission. All that is necessary (other than [fingerprinting](//github.com/commaai/openpilot/wiki/Fingerprinting)) is to change `LOW_SPEED_LOCKOUT` in `/data/openpilot/opendbc/car/toyota/carstate.py` from `2` to `False`, like in [this commit](//github.com/bscholer/openpilot/commit/aa9f513cd31fdc92104e4a75e9e851e4416a3c85).
 
 This [video](//youtu.be/ITxknEpp9R8) describes how it operates. TL;DR in gears > 1st, and at > ~18mph. Below that, everything disengages (unless using sunnypilot, only ACC disengages).
 

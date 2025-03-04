@@ -44,7 +44,9 @@ Allows Nidec Hondas without cruise control capable of Low-Speed Follow to gain s
 
 # Community-Supported Models
 
-The #honda-acura channel on [discord](//discord.com/channels/469524606043160576/469532500335656972) maintains a [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)  document with supported cars:
+The #honda-acura channel on [discord](//discord.com/channels/469524606043160576/469532500335656972) maintains a [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)  document with community supported cars.
+
+Comma.ai maintains a [compatibility list](//comma.ai/vehicles) of officially supported cars.
 
 
 ## Honda Clarity

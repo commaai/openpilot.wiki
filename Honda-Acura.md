@@ -68,4 +68,4 @@ Join the #topic-serial-steering channel on [discord](//discord.com/channels/4695
 
 ## Bosch C
 
-Honda has three ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years (see [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)).  Comma did not manufacture Bosch C harnesses until March 2025, so the community has been building harnesses and supporting software for these cars through v0.98.   Now that Comma is manufacturing the harnesses, the community is looking to upstream Comma official support with a target of v0.99.
+Honda has three Bosch ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years (see [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)).  Comma did not manufacture Bosch C harnesses until March 2025, so the community has been building harnesses and supporting software for these cars through v0.98.   Now that Comma is manufacturing the harnesses, the community is looking to upstream Comma official support with a target of v0.99.

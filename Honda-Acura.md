@@ -44,14 +44,14 @@ Allows Nidec Hondas without cruise control capable of Low-Speed Follow to gain s
 
 # Community-Supported Models
 
-The #honda-acura channel on [discord](//discord.comma.ai) maintains a [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)  document with supported cars:
+The #honda-acura channel on [discord](//discord.com/channels/469524606043160576/469532500335656972) maintains a [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)  document with supported cars:
 
 
 ## Honda Clarity
 
 The Clarity has one extra CAN bus at the camera connector. Due to this, it needs custom hardware and a custom fork to run.
 
-Join the #honda-acura channel on [discord](//discord.comma.ai) with questions.
+Join the #honda-acura channel on [discord](//discord.com/channels/469524606043160576/469532500335656972) with questions.
 
 ## Serial Steering
 
@@ -63,4 +63,4 @@ The current list of 'serial steering' cars:
 * 15-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
 * 15-20 Acura TLX (2021+ TLX uses the same Bosch harness with the same wiring pinout)
 
-Join the #topic-serial-steering channel on [discord](//discord.comma.ai) with questions.
+Join the #topic-serial-steering channel on [discord](//discord.com/channels/469524606043160576/788876060157673473) with questions.

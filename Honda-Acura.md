@@ -44,6 +44,9 @@ Allows Nidec Hondas without cruise control capable of Low-Speed Follow to gain s
 
 # Community-Supported Models
 
+The #honda-acura channel on [discord](//discord.comma.ai) maintains a [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)  document with supported cars:
+
+
 ## Honda Clarity
 
 The Clarity has one extra CAN bus at the camera connector. Due to this, it needs custom hardware and a custom fork to run.

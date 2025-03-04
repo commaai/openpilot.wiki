@@ -65,3 +65,7 @@ The current list of 'serial steering' cars:
 * 15-20 Acura TLX (2021+ TLX uses the same Bosch harness with the same wiring pinout)
 
 Join the #topic-serial-steering channel on [discord](//discord.com/channels/469524606043160576/788876060157673473) with questions.
+
+## Bosch C
+
+Honda has three ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years.  Comma did not manufacture Bosch C cables until March 2025, so the community has been building hardware and supporting software for these cables through v0.98.   Now that comma is manufacturing the cables, the community is looking to upstream official support with a target of v0.99.

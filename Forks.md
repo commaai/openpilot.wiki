@@ -43,6 +43,8 @@ Incomplete list of hardware compatibility:
 
 Fork installation options from a subjective easiest to harder:
 
+ℹ️ Since [2024](https://github.com/commaai/openpilot/pull/30681), you can install custom software easily by entering the fork maintainer's username and the branch name without prefixing it with an installer URL. For example, `commaai/nightly-dev` is equivalent to `https://installer.comma.ai/commaai/nightly-dev`.
+
 ### URL Installers
 
 These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's Fork Installer at https://installer.comma.ai.

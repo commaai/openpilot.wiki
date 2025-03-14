@@ -16,7 +16,7 @@ If openpilot detects a firmware version not previously logged, it will need to b
 
 1. Uninstall `openpilot`, if it's installed. Do this though the settings or rapidly tapping the device on boot and choosing to reset.
 2. When it asks for `openpilot` or `Custom Software`, choose `Custom Software`.
-3. Use `installer.comma.ai/commaai/nightly` for the URL.
+3. Use `installer.comma.ai/commaai/nightly-dev` for the URL.
 
 If it works, **you won't need to do much of this guide**, the next stable release of openpilot will likely successfully identify your vehicle, and you should consider going back to stable release of openpilot when the new version of the stable release is released. If this still doesn't identify your vehicle, keep going through the page.
 

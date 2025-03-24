@@ -14,6 +14,7 @@ Note that this table may not be complete. Please ask in Discord if anything is u
 | Cadillac  | CT5         |                              |       |       |       |      |      | N/A† | N/A† | N/A† |N/A† |N/A† |
 | Cadillac  | CT6         | w/ LKAS                      |       | GM**  | GM**  |      |      |      |      |      |     |     |
 | Cadillac  | Escalade    | w/ ACC                       |       | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† |N/A† |N/A† |
+| Cadillac  | Escalade ESV | w/ ACC                      | ASCM  | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† |N/A† |N/A† |
 | Cadillac  | XT4         | Driver Assist Package        |       |       |       |      |      |      |      | SDGM |     |     |
 | Cadillac  | XT5         | w/ LKAS                      |       |       | GM**  |      |      |      |      |      |     |     |
 | Chevrolet | Blazer      | w/ ACC                       |       |       |       |      |      |      |      |      |     |     |

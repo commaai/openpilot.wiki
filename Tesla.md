@@ -1,11 +1,18 @@
 [◄ Home](//github.com/commaai/openpilot/wiki)
-# Tesla 3/Y Support
-Official support should come in the next OP release.
-In the meantime [Loetkolben's fork](https://github.com/lukasloetkolben/openpilot/tree/tesla) works great. To install it, enter `https://smiskol.com/fork/lukasloetkolben/tesla` as a custom URL during setup.
-
-Harnesses are available from [Loetkolben's store](https://loetkolben.org/) (all HW3/4 Model 3/Y) or [Mr. One's store](https://oneclone.net/product/tesla-model-y-3-hw3-development-harness-lhd/) (HW3 LHD only).
 
 If you want more information, join the #tesla channel on [discord!](//discord.comma.ai)
+
+# Tesla 3/Y Support
+Official support should come in the next OP release.
+In the meantime, use [nightly-dev](https://github.com/commaai/openpilot/tree/nightly-dev). To install it, enter `https://smiskol.com/fork/commaai/nightly-dev` as a custom URL during setup.
+
+## HW3
+Harnesses are available from [comma](https://comma.ai/shop/car-harness), [Loetkolben's store](https://loetkolben.org) or [Mr. One's store](https://oneclone.net) (HW3 LHD only).
+
+Setup guide (c/o Loetkolben!): [click here](https://github.com/user-attachments/files/19727487/Tesla_Model_3-Y_Installation_Guide.pdf)
+
+## HW4
+Harnesses are available from [Loetkolben's store](https://loetkolben.org/).
 
 # Tesla S/X Support
 

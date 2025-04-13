@@ -7,7 +7,7 @@ Official support should come in the next OP release.
 In the meantime, use [nightly-dev](https://github.com/commaai/openpilot/tree/nightly-dev). To install it, enter `https://smiskol.com/fork/commaai/nightly-dev` as a custom URL during setup.
 
 ## HW3
-Harnesses are available from [comma](https://comma.ai/shop/car-harness), [Loetkolben's store](https://loetkolben.org) or [Mr. One's store](https://oneclone.net) (HW3 LHD only).
+Harnesses are available from [comma](https://comma.ai/shop/car-harness), [Loetkolben's store](https://loetkolben.org), or [Mr. One's store](https://oneclone.net) (HW3 LHD only).
 
 Setup guide (c/o Loetkolben!): [click here](https://github.com/user-attachments/files/19727487/Tesla_Model_3-Y_Installation_Guide.pdf)
 

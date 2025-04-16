@@ -16,112 +16,112 @@ You can find this connector plugged into your Lane-Keep camera which is located 
 
 
 This connector has unique notches on the top corners and is symmetrical.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_A_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_A_Harness.pdf) 
 
 ---
 ![Hyundai B](https://user-images.githubusercontent.com/37757984/85791442-aed2b800-b6e6-11ea-8d26-29b8c1b238ac.png)
 
 This connector has unique notches evenly in from the sides. It has the same connector as Hyundai C, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_B_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_B_Harness.pdf) 
 
 ---
 ![Hyundai C](https://user-images.githubusercontent.com/37757984/85791443-aed2b800-b6e6-11ea-97ed-0d3cb5bbf092.png)
 
 This connector has unique notches evenly in from the sides. It has the same connector as Hyundai B, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_C_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_C_Harness.pdf) 
 
 ---
 ![Hyundai D](https://user-images.githubusercontent.com/37757984/85791444-af6b4e80-b6e6-11ea-8ba5-0d3210a6dce1.png)
 
 This connector has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai I, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_D_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_D_Harness.pdf) 
 
 ---
 ![Hyundai E](https://user-images.githubusercontent.com/37757984/85791446-af6b4e80-b6e6-11ea-8877-74177385f578.png)
 
 This connector has unique notches being flush with the sides of the connector. It has the same connector as Hyundai F, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_E_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_E_Harness.pdf) 
 
 ---
 ![Hyundai F](https://user-images.githubusercontent.com/37757984/85791448-b003e500-b6e6-11ea-893e-1da6bdec383c.png)
 
 This connector has unique notches being flush with the sides of the connector. It has the same connector as Hyundai E, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_F_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_F_Harness.pdf) 
 
 ---
 ![Hyundai G](https://user-images.githubusercontent.com/37757984/85791451-b003e500-b6e6-11ea-9e21-d5707aea2920.png)
 
 This connector has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai H, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_G_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_G_Harness.pdf) 
 
 ---
 ![Hyundai H](https://user-images.githubusercontent.com/37757984/85791452-b003e500-b6e6-11ea-87b0-6ea821a1f668.png)
 
 This connector has unique notches with the right notch being flush with the right of the connector, while the left notch is inward. It has the same connector as Hyundai G, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_H_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_H_Harness.pdf) 
 
 ---
 ![Hyundai I](https://user-images.githubusercontent.com/37757984/85791454-b09c7b80-b6e6-11ea-959d-30ce905041f1.png)
 
 This connector has unique notches with the left notch being flush with the left of the connector, while the right notch is inward. It has the same connector as Hyundai D, but the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_I_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_I_Harness.pdf) 
 
 ---
 ![Hyundai J](https://user-images.githubusercontent.com/37757984/85791455-b09c7b80-b6e6-11ea-9507-7c8c6b3076f6.png)
 
 This connector has unique wings that protrude from the top of the connector. It is the same connector housing as a Toyota harness, although the wiring is different.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_J_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_J_Harness.pdf) 
 
 ---
 ![Hyundai K](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)
 
 This connector has unique notches on the top corners and is asymmetrical. It is the mirror image of Hyundai L.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_K_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_K_Harness.pdf) 
 
 ---
 ![Hyundai L](https://user-images.githubusercontent.com/37757984/141010005-4fa6ae87-e2cf-4615-a2b5-ade09e378a52.png)
 
 This connector has unique notches on the top corners and is asymmetrical. It is the mirror image of Hyundai K.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_L_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_L_Harness.pdf) 
 
 ---
 ![Hyundai M](https://user-images.githubusercontent.com/37757984/141010033-83afec10-d5cb-432f-9c95-059803be5bd9.png)
 
 This connector has unique notches on the top corners and is symmetrical.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_M_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_M_Harness.pdf) 
 
 ---
 ![Hyundai N](https://user-images.githubusercontent.com/31773928/153964807-08c86a6f-a583-4b40-b378-a12d7a897ed0.png)
 
 This connector has unique notches on the top corners and is symmetrical.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_N_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_N_Harness.pdf) 
 
 ---
 ![Hyundai O](https://user-images.githubusercontent.com/31773928/157323556-0519b583-2c9a-4b57-b686-7a0dfa7c6e45.png)
 
 This connector has unique notches on the top corners and is symmetrical.
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_O_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_O_Harness.pdf) 
 
 ---
 ![Hyundai P](https://user-images.githubusercontent.com/31773928/174400720-3143ab58-114c-4c36-89d0-2e0c4a14b5f7.png)
 
 
 This harness is currently only used for the Kia EV6 (HDA2 only)
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_P_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_P_Harness.pdf) 
 
 ---
 ![Hyundai Q](https://user-images.githubusercontent.com/31773928/197909179-b9db852a-58eb-4698-9288-5c61a0e85dd9.png)
 
 
 This harness is currently only used for the Hyundai IONIQ 5
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_Q_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_Q_Harness.pdf) 
 
 ---
 ![Hyundai R](https://github.com/commaai/openpilot/assets/31773928/bbc5adf3-0665-476e-92f3-de791eeac820)
 
 
 This harness is currently only used for the 2023 Palisade/Telluride HDA2 and Kona EV 2nd Gen HDA2
-Wiring diagram found [here](https://github.com/commaai/neo/blob/master/car_harness/v3/Hyundai_R_Harness.pdf) 
+Wiring diagram found [here](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_R_Harness.pdf) 
 
 ---
 

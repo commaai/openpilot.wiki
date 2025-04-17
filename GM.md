@@ -4,7 +4,8 @@
 # Vehicle Requirements
 ## Supported Vehicles
 Note that this table may not be complete. Please ask in Discord if anything is unclear, and we will update it.
-Node: ALL 2024+ GM EVs are using Global B; Therefore, they're unsupported. (N/A†)
+ALL 2024+ GM EVs are using Global B; Therefore, they're unsupported. (N/A†)
+
 
 | Make      | Model       | Trim                         | 2016  | 2017  | 2018  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |-----------|-------------|------------------------------|-------|-------|-------|------|------|------|------|------|------|------|

@@ -1,6 +1,15 @@
 <html>
 <body>
-<!--StartFragment--><p data-pm-slice="1 3 []"><span><strong>Background</strong></span></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><p><span><strong>LatAccelFactor (lateral acceleration factor)</strong></span><span> simply measures how easily the vehicle responds to a steering command:</span></p><ul data-spread="false"><li><p><span><strong>Higher latAccelFactor</strong></span><span> = Rivian turns more quickly with less steering effort.</span></p></li><li><p><span><strong>Lower latAccelFactor</strong></span><span> = Rivian requires more steering input to achieve the same amount of turning.</span></p></li></ul><p><span>Tire choice, vehicle wheelbase, wheel size, and sidewall stiffness significantly impact latAccelFactor, even when the EPS (Electric Power Steering) system hardware is identical.</span></p>
+<!--StartFragment--><p data-pm-slice="1 3 []"><span><strong>Background</strong></span></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><h3>How it Works, in Plain Terms</h3>
+
+<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>.</p>
+
+<p><strong>latAccelFactor</strong> tells us how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
+
+<ul>
+  <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. Openpilot needs <em>less</em> effort to achieve a sharp turn.</li>
+  <li><strong>Low latAccelFactor</strong>: The car responds slowly. Openpilot must apply <em>more</em> effore to produce the same turning effect.</li>
+</ul>
 <h2>How Tire Choice Affects LatAccelFactor</h2>
 
 <table>

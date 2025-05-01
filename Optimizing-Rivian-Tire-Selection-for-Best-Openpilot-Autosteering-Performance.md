@@ -7,8 +7,8 @@
 <p><strong>latAccelFactor</strong> tells us how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
 
 <ul>
-  <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. Openpilot needs <em>less</em> effort to achieve a sharp turn.</li>
-  <li><strong>Low latAccelFactor</strong>: The car responds slowly. Openpilot must apply <em>more</em> effore to produce the same turning effect.</li>
+  <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. The EPS (Electronic Power Steering) needs to apply <em>less</em> force to achieve a sharp turn.</li>
+  <li><strong>Low latAccelFactor</strong>: The car responds slowly. The EPS must apply <em>more</em> force to produce the same turning effect.</li>
 </ul>
 <h2>How Tire Choice Affects LatAccelFactor</h2>
 

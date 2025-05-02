@@ -41,7 +41,7 @@ Community Supported Models with Limitation
 * 2017-2020 CX-9 (2019 and 2020 models have twice the torque compared to earlier years)
 * 2017-2021 Mazda 6, and CX-5
 * 2017-2018 Mazda 3
-* * 2019 Mazda 3 / CX-30 and newer use a new driver assistance system and is not yet supported, comma connector is not correct
+* * 2019 Mazda 3 / CX-30 and newer use a new driver assistance system and is not yet supported, comma connector is not correct but the community has developed a working harness (see below to make your own).
 * 2017-2020 CX-3 (needs confirmation)
 
 Note: Some earlier year models 2016-2017 models that are equipped with LKAS are known to work with the Community fork but may require a different connector than the Mazda development connector sold at comma shop.
@@ -83,6 +83,12 @@ Harness wiring:
   ![Mazda harness](https://github.com/commaai/openpilot/assets/83676301/8770dac4-89dc-4ccb-896a-0f016ac5f9fe)
   
   Note: Power is supplied to the Comma device via the OBD port from the [Comma Power](https://www.comma.ai/shop/comma-power) and [RJ45 cable](https://www.comma.ai/shop/rj-45-cable).
+
+Mazda 3, CX-30, CX-50 wiring harness (2019 - 2023):
+
+![image](https://github.com/user-attachments/assets/6879c721-b504-47ae-8342-f0de072699d6)
+
+
 ## Steering Lockout Mitigation
 * [Steering Cover](//www.amazon.com/gp/product/B07465843H/)
 * [Weight](//www.amazon.com/gp/product/B071WP8HGP/)

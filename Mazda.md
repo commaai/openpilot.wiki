@@ -70,14 +70,13 @@ Longitudinal control is not supported by OP with Mazda. OP relies on the stock M
 
 
 # Custom solutions:
-Note: [Mazda harness is available at comma shop](https://www.comma.ai/shop/car-harness). Look for "Mazda Harness" when you select a vehicle if your exact Mazda model is not listed.
  
 ## Harness Connector parts:
-* [OP connector](//www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)
+* [Classic OP connector](//www.digikey.com/product-detail/en/molex/5016462600/WM6066-ND/1787767)
 * [Camera side](//www.digikey.com/product-detail/en/molex/0348240124/WM10324-ND/4504597)
 * [Car Side](//www.digikey.com/product-detail/en/molex/0348250124/WM10326-ND/4504599)
 * [car connector crimps](//www.digikey.com/product-detail/en/molex/5600230421/WM8745CT-ND/3178491)
-* [OP connector crimps](//www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
+* [Classic OP connector crimps](//www.digikey.com/product-detail/en/molex/5016471000/WM6057CT-ND/1787797)
 
 Harness wiring:
   

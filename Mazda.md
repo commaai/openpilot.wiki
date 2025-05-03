@@ -42,7 +42,7 @@ Community Supported Models with Limitation
 * 2017-2021 Mazda 6, and CX-5
 * 2017-2018 Mazda 3
 * 2017-2020 CX-3 (needs confirmation)
-* 2019-2023 Mazda 3 / CX-30 / CX-50 and newer use a new driver assistance system and is not yet supported, comma connector is not correct but the community has developed a working harness (see below to make your own).
+* 2019-2023 Mazda 3 / CX-30 / CX-50 and newer use a new driver assistance system and is not yet supported, comma connector is not correct but the community has created a developer harness (see below to make your own).
 * 2024+ Mazda 3 / CX-30 / CX-50 and newer is not yet supported and no harness is available at this time.
 
 

@@ -89,6 +89,8 @@ Harness wiring:
 Mazda 3, CX-30, CX-50 wiring harness (2019 - 2023):
 
 ![image](https://github.com/user-attachments/assets/6879c721-b504-47ae-8342-f0de072699d6)
+![image](https://github.com/user-attachments/assets/833c3a9d-bb6a-45c9-b751-d8799b8b2f8b)
+
 
 
 ## Steering Lockout Mitigation

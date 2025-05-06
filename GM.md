@@ -165,7 +165,7 @@ A loose brake pedal affected by this issue could theoretically be a huge issue. 
 * [OPGM](//github.com/opgm/openpilot) (supports 3 and 3x)
 * [Twilsonco Volt GM Fork](//github.com/twilsonco/openpilot) (supports 3, some branches supports 3x)
 * [FrogPilot](//github.com/FrogAi/FrogPilot) (supports 3 and 3x)
-* [SunnyPilot](//github.com/sunnypilot/sunnypilot)
+* [SunnyPilot](//github.com/sunnypilot/sunnypilot) (supports 3 and 3x)
 # Helpful Videos
 
 * [2017 Volt Install](//youtu.be/fCd1X99xnO00)

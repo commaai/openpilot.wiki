@@ -23,6 +23,7 @@ ALL 2024+ GM EVs are using Global B; Therefore, they're unsupported. (N/A†)
 | Cadillac  | Escalade ESV| w/ ACC                       | ASCM | ASCM | ASCM | ASCM | ASCM | N/A† | N/A† | N/A† | N/A† | N/A† |
 | Cadillac  | XT4         | Driver Assist Package        |      |      |      |      |      |      |      | SDGM |      |      |
 | Cadillac  | XT5         | w/ LKAS                      |      |      | GM** |      |      |      |      |      |      |      |
+| Cadillac  | XT6         |                              |      |      |      |      |      |      |      |      |      |      |
 | Chevrolet | Blazer      | w/ ACC                       |      |      |      |      |      |      |      |      |      |      |
 | Chevrolet | Blazer EV   |                              |      |      |      |      |      |      |      |      | N/A† | N/A† |
 | Chevrolet | Bolt        | w/ SuperCruise               |      |      |      |      |      |      |      |      |      |      |

@@ -7,44 +7,47 @@ Note that this table may not be complete. Please ask in Discord if anything is u
 ALL 2024+ GM EVs are using Global B; Therefore, they're unsupported. (N/A†)
 
 
-| Make      | Model       | Trim                         | 2016  | 2017  | 2018  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
-|-----------|-------------|------------------------------|-------|-------|-------|------|------|------|------|------|------|------|
-| Buick     | Envision    |                              |       |       |       |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Buick     | Regal       | Essence                      |       | ASCM  | ASCM  | ASCM |      |      |      |      |      |      |
-| Buick     | Lacrosse    | w/ ACC                       |       | ASCM  | ASCM  | ASCM |      |      |      |      |      |      |
-| Cadillac  | CT4         |                              |       |       |       |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Cadillac  | CT5         |                              |       |       |       |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Cadillac  | CT6         | w/ LKAS                      |       | GM**  | GM**  |      |      |      |      |      |      |      |
-| Cadillac  | Escalade    | w/ ACC                       |       | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Cadillac  | Escalade ESV| w/ ACC                       | ASCM  | ASCM  | ASCM  | ASCM | ASCM | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Cadillac  | XT4         | Driver Assist Package        |       |       |       |      |      |      |      | SDGM |      |      |
-| Cadillac  | XT5         | w/ LKAS                      |       |       | GM**  |      |      |      |      |      |      |      |
-| Chevrolet | Blazer      | w/ ACC                       |       |       |       |      |      |      |      |      |      |      |
-| Chevrolet | Blazer EV   |                              |       |       |       |      |      |      |      |      | N/A† | N/A† |
-| Chevrolet | Bolt        | w/ SuperCruise               |       |       |       |      |      |      |      |      |      |      |
-| Chevrolet | Bolt        | w/ ACC, w/o SuperCruise      |       |       |       |      |      |      | GM   | GM   |      |      |
-| Chevrolet | Bolt        | w/ LKAS                      |       | GM**  | GM**  | GM** | GM** | GM** | GM** | GM** |      |      |
-| Chevrolet | Corvette    |                              |       |       |       |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Equinox     | w/ ACC                       |       |       |       | GM   | GM   | GM   | GM   |      |      |      |
-| Chevrolet | Equinox     | w/ LKAS                      |       |       |       | GM** | GM** | GM** | GM** |      |      |      |
-| Chevrolet | Equinox EV  |                              |       |       |       |      |      |      |      |      | N/A† | N/A† |
-| Chevrolet | Malibu      | w/ ACC                       |       | GM    | GM    | GM   | GM   | GM   | GM   | GM   |      |      |
-| Chevrolet | Malibu      | w/ LKAS                      | GM**  | GM**  | GM**  | GM** | GM** | GM** | GM** | GM** |      |      |
-| Chevrolet | Silverado   | 1500 w/ ACC                  |       |       |       |      | GM   | GM   | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Silverado   | 2500                         |       |       |       |      | N/A‡ | N/A‡ | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Suburban    | w/ ACC                       | GM**  | GM**  | GM**  | GM** | GM** | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Suburban    | w/ LKAS                      | GM**  | GM**  | GM**  | GM** | GM** | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Tahoe       |                              |       |       |       |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
-| Chevrolet | Trailblazer | w/ ACC                       |       |       |       |      |      | GM   | GM   |      |      |      |
-| Chevrolet | Trailblazer | w/ LKAS                      |       |       |       |      |      | GM** | GM** |      |      |      |
-| Chevrolet | Traverse    | RS/Premier/High Country Trim |       |       |       |      |      |      | SDGM | SDGM |      |      |
-| Chevrolet | Volt        | w/ ACC                       |       | ASCM  | ASCM  | SDGM |      |      |      |      |      |      |
-| Chevrolet | Volt        | w/ LKAS                      | OBD** | OBD** | OBD** |      |      |      |      |      |      |      |
-| Holden    | Astra       | w/ ACC                       |       | ASCM  | ASCM  | ASCM |      |      |      |      |      |      |
-| GMC       | Acadia      | w/ ACC                       |       |       | GM    | GM   |      |      |      |      |      |      |
-| GMC       | Sierra      | 1500 w/ ACC                  |       |       |       |      | GM   | GM   |      |      |      |      |
-| GMC       | Yukon       | w/ LKAS and ACC              |       |       |       | GM   | GM   | N/A† | N/A† | N/A† | N/A† | N/A† |
-
+| Make      | Model       | Trim                         | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|-----------|-------------|------------------------------|------|------|------|------|------|------|------|------|------|------|
+| Buick     | Envision    |                              |      |      |      |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Buick     | Regal       | Essence                      |      | ASCM | ASCM | ASCM |      |      |      |      |      |      |
+| Buick     | Lacrosse    | w/ ACC                       |      | ASCM | ASCM | ASCM |      |      |      |      |      |      |
+| Cadillac  | ATS         |                              |      |      |      |      |  --  |  --  |  --  |  --  |  --  |  --  |
+| Cadillac  | ATS-V       |                              |      |      |      |      |  --  |  --  |  --  |  --  |  --  |  --  |
+| Cadillac  | CTS         |                              |      |      |      |      |  --  |  --  |  --  |  --  |  --  |  --  |
+| Cadillac  | CTS-V       |                              |      |      |      |      |  --  |  --  |  --  |  --  |  --  |  --  |
+| Cadillac  | CT4         |                              |  --  |  --  |  --  |  --  |      | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Cadillac  | CT5         |                              |  --  |  --  |  --  |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Cadillac  | CT6         | w/ LKAS                      |      | GM** | GM** |      |      |      |      |      |      |      |
+| Cadillac  | Escalade    | w/ ACC                       |      | ASCM | ASCM | ASCM | ASCM | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Cadillac  | Escalade ESV| w/ ACC                       | ASCM | ASCM | ASCM | ASCM | ASCM | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Cadillac  | XT4         | Driver Assist Package        |      |      |      |      |      |      |      | SDGM |      |      |
+| Cadillac  | XT5         | w/ LKAS                      |      |      | GM** |      |      |      |      |      |      |      |
+| Chevrolet | Blazer      | w/ ACC                       |      |      |      |      |      |      |      |      |      |      |
+| Chevrolet | Blazer EV   |                              |      |      |      |      |      |      |      |      | N/A† | N/A† |
+| Chevrolet | Bolt        | w/ SuperCruise               |      |      |      |      |      |      |      |      |      |      |
+| Chevrolet | Bolt        | w/ ACC, w/o SuperCruise      |      |      |      |      |      |      | GM   | GM   |      |      |
+| Chevrolet | Bolt        | w/ LKAS                      |      | GM** | GM** | GM** | GM** | GM** | GM** | GM** |      |      |
+| Chevrolet | Corvette    |                              |      |      |      |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Equinox     | w/ ACC                       |      |      |      | GM   | GM   | GM   | GM   |      |      |      |
+| Chevrolet | Equinox     | w/ LKAS                      |      |      |      | GM** | GM** | GM** | GM** |      |      |      |
+| Chevrolet | Equinox EV  |                              |      |      |      |      |      |      |      |      | N/A† | N/A† |
+| Chevrolet | Malibu      | w/ ACC                       |      | GM   | GM   | GM   | GM   | GM   | GM   | GM   |      |      |
+| Chevrolet | Malibu      | w/ LKAS                      | GM** | GM** | GM** | GM** | GM** | GM** | GM** | GM** |      |      |
+| Chevrolet | Silverado   | 1500 w/ ACC                  |      |      |      |      | GM   | GM   | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Silverado   | 2500                         |      |      |      |      | N/A‡ | N/A‡ | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Suburban    | w/ ACC                       | GM** | GM** | GM** | GM** | GM** | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Suburban    | w/ LKAS                      | GM** | GM** | GM** | GM** | GM** | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Tahoe       |                              |      |      |      |      |      | N/A† | N/A† | N/A† | N/A† | N/A† |
+| Chevrolet | Trailblazer | w/ ACC                       |      |      |      |      |      | GM   | GM   |      |      |      |
+| Chevrolet | Trailblazer | w/ LKAS                      |      |      |      |      |      | GM** | GM** |      |      |      |
+| Chevrolet | Traverse    | RS/Premier/High Country Trim |      |      |      |      |      |      | SDGM | SDGM |      |      |
+| Chevrolet | Volt        | w/ ACC                       |      | ASCM | ASCM | SDGM |      |      |      |      |      |      |
+| Chevrolet | Volt        | w/ LKAS                      | OBD**| OBD**| OBD* |      |      |      |      |      |      |      |
+| Holden    | Astra       | w/ ACC                       |      | ASCM | ASCM | ASCM |      |      |      |      |      |      |
+| GMC       | Acadia      | w/ ACC                       |      |      | GM   | GM   |      |      |      |      |      |      |
+| GMC       | Sierra      | 1500 w/ ACC                  |      |      |      |      | GM   | GM   |      |      |      |      |
+| GMC       | Yukon       | w/ LKAS and ACC              |      |      |      | GM   | GM   | N/A† | N/A† | N/A† | N/A† | N/A† |
 - **: This vehicle is not supported on stock openpilot and requires a fork such as OPGM.
 - †: This vehicle is on GM's new Global B platform which has encrypted messaging. Currently there is no way around this.
 - ‡: This vehicle does not have electric power steering so openpilot cannot steer the car.

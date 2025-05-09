@@ -1,8 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><p data-pm-slice="1 3 []"><span><strong>Background</strong></span></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><h3>How it Works, in Plain Terms</h3>
+<!--StartFragment--><p data-pm-slice="1 3 []"><h3>Background</h3></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><h3>How it Works, in Plain Terms</h3>
 
-<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>.</p>
+<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum).</p>
 
 <p><strong>latAccelFactor</strong> tells us how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
 
@@ -53,7 +53,7 @@
 <h3>✅ Tire Selection Prioritized for Openpilot Autosteering Performance</h3>
 
 <ol>
-  <li><strong>Look for EV-rated or E1 load-rated tires</strong> — These are <em>essential</em> for optimal Openpilot autosteering performance. Reinforced sidewalls handle EV weight and reduce flex, improving steering accuracy.</li>
+  <li><strong>Look for EV-rated or E1 load-rated tires</strong> — These are <em>essential</em> for optimal Openpilot autosteering performance and seem to be the factor that makes the most difference. Reinforced sidewalls handle EV weight and reduce flex, improving steering accuracy.</li>
   <li><strong>Select tires with firm sidewalls and strong load ratings</strong> — Less flex means better steering control for Openpilot during lateral maneuvers.</li>
   <li><strong>Prefer tires with low rolling resistance</strong> — Lower friction helps the vehicle respond more quickly to steering input.</li>
   <li><strong>Opt for larger wheel sizes (22&quot; preferred)</strong> — Bigger wheels reduce sidewall height, minimizing deflection and improving steering sharpness.</li>

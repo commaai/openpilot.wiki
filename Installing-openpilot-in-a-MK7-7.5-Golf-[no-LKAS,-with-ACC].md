@@ -77,4 +77,4 @@
 
 * If you encounter issues, ensure your cables are working properly.
 * Check if the Comma 3X is receiving CAN messages - the Comma device should show `Vehicle Online`.
-* Verify the status on [[Comma Dashboard](https://my.comma.ai/useradmin/)](https://my.comma.ai/useradmin/). 
+* Verify the status on [Comma Dashboard](https://my.comma.ai/useradmin/). 

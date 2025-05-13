@@ -21,6 +21,14 @@
   </thead>
   <tbody>
     <tr>
+      <td>Stiff or reinforced sidewalls (often EV-optimized tires)</td>
+      <td>Increases latAccelFactor</td>
+    </tr>
+    <tr>
+      <td>Soft, flexible sidewalls</td>
+      <td>Decreases latAccelFactor</td>
+    </tr>
+    <tr>
       <td>Street/Highway tires (H/T, Touring)</td>
       <td>Increases latAccelFactor (quicker steering response)</td>
     </tr>
@@ -39,14 +47,6 @@
     <tr>
       <td>Smaller wheels (20")</td>
       <td>Can slightly decrease latAccelFactor (more sidewall flex)</td>
-    </tr>
-    <tr>
-      <td>Stiff or reinforced sidewalls (often EV-optimized tires)</td>
-      <td>Increases latAccelFactor</td>
-    </tr>
-    <tr>
-      <td>Soft, flexible sidewalls</td>
-      <td>Decreases latAccelFactor</td>
     </tr>
   </tbody>
 </table>
@@ -112,7 +112,7 @@
   <thead>
     <tr>
       <th>R1S/R1T</th>
-      <th>P/N</th>
+      <th>EPS P/N</th>
       <th>Lat accel factor (m/s²)</th>
       <th>Wheel Diameter</th>
       <th>Tire</th>
@@ -120,31 +120,31 @@
     </tr>
   </thead>
   <tbody>
-    <tr><td>R1S</td><td>PT00001953-H</td><td>2.8</td><td>22</td><td>Continental TerrainContact HT</td><td>N</td></tr>
-    <tr><td>R1S</td><td>PT00001953-H</td><td>2.7</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr><td>R1S</td><td>PT00439050-D</td><td>2.7</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.7</td><td>20</td><td>Cooper Discoverer ATP II</td><td>Y</td></tr>
-    <tr><td>R1S</td><td>PT00439050-D</td><td>2.5</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.5</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-G</td><td>2.3</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>BFGoodrich AT T/A KO3</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>21</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr><td>R1S</td><td>PT00781638-B</td><td>2.2</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>2.1</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-G</td><td>2.0</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1S</td><td>PT00001953-H</td><td>2.0</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1S</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1S</td><td>PT00439050-D</td><td>1.9</td><td>22</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00781638-B</td><td>1.8</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1S</td><td>PT00001953-H</td><td>1.7</td><td>22</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>20</td><td>General Grabber HTS60</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-G</td><td>1.7</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
-    <tr><td>R1T</td><td>PT00439050-D</td><td>1.6</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00001953-H</td><td>2.8</td><td>22</td><td>Continental TerrainContact HT</td><td>N</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00001953-H</td><td>2.7</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.7</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.7</td><td>20</td><td>Cooper Discoverer ATP II</td><td>Y</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00439050-D</td><td>2.5</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.5</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-G</td><td>2.3</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>BFGoodrich AT T/A KO3</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>21</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00781638-B</td><td>2.2</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>2.1</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-G</td><td>2.0</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00001953-H</td><td>2.0</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.9</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00439050-D</td><td>1.9</td><td>22</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00781638-B</td><td>1.8</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00001953-H</td><td>1.7</td><td>22</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>20</td><td>General Grabber HTS60</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-G</td><td>1.7</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>1.6</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
   </tbody>
 </table>
 </div>

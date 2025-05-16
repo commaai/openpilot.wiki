@@ -77,25 +77,25 @@
       <td>Continental TerrainContact H/T</td>
       <td>Highway Terrain (All-Season)</td>
       <td>No</td>
-      <td>Excellent — High latAccelFactor (2.8 m/s² on R1S)</td>
+      <td>Excellent — 2.8 m/s² (R1S)</td>
     </tr>
     <tr>
       <td>Michelin Defender LTX M/S2</td>
       <td>All-Season</td>
       <td>Yes</td>
-      <td>Very Good — 2.3–2.7 m/s² (varies slightly by config)</td>
+      <td>Very Good — 2.3–2.7 m/s² (varies by config)</td>
     </tr>
     <tr>
       <td>Toyo Open Country AT III EV</td>
       <td>All-Terrain</td>
       <td>Yes</td>
-      <td>Strong — 2.7 m/s² (R1S), 2.2 m/s² (R1T)</td>
+      <td>Very Good — 2.2–2.7 m/s² (varies by config)</td>
     </tr>
     <tr>
       <td>Cooper Discoverer ATP II</td>
       <td>All-Terrain</td>
       <td>Yes</td>
-      <td>Good — 2.7 m/s² (R1T)</td>
+      <td>Very Good — 2.7 m/s² (R1T)</td>
     </tr>
     <tr>
       <td>BFGoodrich All-Terrain T/A KO3</td>

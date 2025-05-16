@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><p data-pm-slice="1 3 []"><h3>Background</h3></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><h3>How it Works, in Plain Terms</h3>
 
-<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum).</p>
+<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum) in order to adhere to ISO safety standards.</p>
 
 <p><strong>latAccelFactor</strong> tells us how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
 

@@ -28,9 +28,9 @@ Depending on the vehicle model, openpilot cannot steer the car at speeds below 3
 ## Longitudinal Control (Gas and Brakes)
 
 ### Honda Bosch
-With experimental mode enabled on a branch like [`devel`](https://github.com/commaai/openpilot/tree/devel) or [`master-ci`](https://github.com/commaai/openpilot/tree/master-ci), acceleration and braking can be controlled on Bosch ADAS-based vehicles. Using 0.9.1, this experience is rather jerky, and [this message](https://discord.com/channels/469524606043160576/469532500335656972/1045525064805777478) on the Discord provides some more details into the experience.
+With alpha longitudinal mode enabled on a branch like [`devel`](https://github.com/commaai/openpilot/tree/devel) or [`nightly-dev`](https://github.com/commaai/openpilot/tree/nightly-dev), acceleration and braking can be controlled on Bosch ADAS-based vehicles (excluding Bosch C). Using 0.9.8, this experience is rather jerky, and [this fork](https://discord.com/channels/469524606043160576/469532500335656972/1045525064805777478) on the Discord resolves the jerkiness.
 
-Release versions of openpilot don't yet control acceleration on Bosch ADAS-based vehicles. The radar accepts commands and visual information from the factory windshield-mounted camera assembly which then commands the vehicle's steering and acceleration accordingly. The factory Bosch radar does not output object data like other makes/models (including Honda Nidec).
+Release versions of openpilot don't yet control acceleration on Bosch ADAS-based vehicles. The radar accepts commands and visual information from the factory windshield-mounted camera assembly which then commands the vehicle's acceleration and braking accordingly. Openpilot controls steering.  The factory Bosch radar does not output object data like other makes/models (including Honda Nidec).
 
 ### Honda Nidec
 Depending on the model, openpilot will not support stop and go (titled "Low-Speed Follow" by Honda). openpilot does not have direct control over forward acceleration like other models, so it instead uses the factory built-in control system by commanding the desired vehicle speed. If improved acceleration or acceleration control is desired, the community-only supported comma pedal interceptor is required (see below. Not sold or built by comma.ai). openpilot, however, does have full braking control on these cars.
@@ -68,4 +68,4 @@ Join the #topic-serial-steering channel on [discord](//discord.com/channels/4695
 
 ## Bosch C
 
-Honda has three Bosch ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years (see [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)).  Comma did not manufacture Bosch C harnesses until March 2025, so the community has been building harnesses and supporting software for these cars through v0.98.   Now that Comma is manufacturing the harnesses, the community is looking to upstream Comma official support with a target of v0.99.
+Honda has three Bosch ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years (see [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)).  Comma did not manufacture Bosch C harnesses until March 2025, so the community has been building harnesses prior to March, and supporting software for these cars through v0.9.9.   Now that Comma is manufacturing the harnesses, the community is looking to upstream Comma official support with a target of v0.10.0.

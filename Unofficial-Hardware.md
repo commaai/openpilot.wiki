@@ -206,7 +206,7 @@ Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock 
 
 - Flashing Guide [here](https://eyezenheim.medium.com/how-to-install-openpilot-on-a-leeco-phone-by-noob-4e068fa0fe34)
 
-LeEco not connected to the internet fix [here](https://github.com/jyoung8607/neos-manual-install)
+- LeEco not connected to the internet fix [here](https://github.com/jyoung8607/neos-manual-install)
 
 ### Installation
 

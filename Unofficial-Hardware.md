@@ -80,7 +80,7 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 <details>
 <summary>Replace battery with Supercapacitors</summary>
 
-**This method is for the OnePlus 3T EON - not tested on LeEco**
+**This method is for the OnePlus 3T EON**
 Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.
 
 1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](//www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
@@ -103,6 +103,29 @@ Note: Supercapacitors require charging. But unlike with batteries, they will try
 ![BatteryBoard](https://user-images.githubusercontent.com/3239886/86186825-4d9c5180-baf7-11ea-9f64-7b79b6039a53.jpg)
 </details>
 
+
+**This method is for the LeEco LePro 3 EON**
+Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger.
+
+Caps Needed - 2x Maxwell PC10 
+
+1. Follow the [YouTube Video](https://www.youtube.com/watch?v=Au_gIYhe4k8) to heat up and separate the screen from the body. I highly recommend taking your time and following the steps to prevent LCD damage. Be extremely careful with the ribbon cable for the LCD as well.
+2. Remove the screen LCD and the mid-frame, keeping all the screws together. The only screws that I found were different were two black screws in the charging port side of the phone.
+3. Disconnect the LCD and then remove the mid frame after removing all the screws, to reveal the battery. Then disconnect the battery ribbon cable from the main board.
+4. If your battery is not swollen too much, you may be able to reach the tab to remove the double sided tape on the back of the battery. The YouTube video shows both of the two adhesive tabs being quite useful for removing the battery. In my case, the swelling was quite bad, so I took my device to a more “spark/fire safe” spot(outside, on concrete), and used the plastic prying tools, and worked my way around the battery’s edges. Eventually I was able to fully separate the battery from the device.
+5. Near the top of the battery is a slim and long board, that can be revealed by carefully peeling away the black plastic. Once fully uncovered, use a clipper to cut the two tabs between the battery and this board.
+6. Properly dispose of the remaining portion of the battery.
+7.  Solder wires and use heat shrink tubes to connect the capacitors as show in this image:
+![](https://cdn.discordapp.com/attachments/534139378772082749/901697700238618674/IMG_5721.jpg?ex=6841ce2c&is=68407cac&hm=056372eeb81cb7c54c16a988e03500277fe9b53debbad051465489cabb19506d&)
+8. Connect the remaining two wires to the battery board we saved. Ensure to look at the board for B- or B+, and solder the associated cord from the capacitors(note the + on the left of the capacitors). This is what mine looked like completed:
+![](https://cdn.discordapp.com/attachments/534139378772082749/901697805968613436/IMG_5722.jpg?ex=6841ce45&is=68407cc5&hm=0de179325e23beab2be1d24f7f37cc245ece83ec796bab24d88e9b6262745e6b&)
+9. Reconnect the battery ribbon cable to the main board and fit the capacitors and wiring inside the frame like so:
+![](https://cdn.discordapp.com/attachments/534139378772082749/901697928199036938/IMG_5723.jpg?ex=6841ce62&is=68407ce2&hm=93c15554916d799e4f92cfb1a5cd16e300048941c7c05410762e712f0b5b0d1b&)
+10. To prevent shorts, cover the battery board with klapton or electrical tape. Possibly also apply some to the capacitors to affix in place:
+![](https://cdn.discordapp.com/attachments/534139378772082749/901698025704013854/IMG_5725.jpg?ex=6841ce7a&is=68407cfa&hm=3478402abbebc8ca4dcdd48d631da5a25e9d45ff4ac8e813388590544c18b4c8&)
+11. Replace the mid-frame, and replace a few screws on different sides to hold the mid frame in place temporarily. Connect the LCD ribbon cable, and connect the device to power for a few minutes. Ensure the LED at the top of the phone illuminates when power is applied, and give it a few minutes to finish charging up the super capacitors. Mine charged for about 2 minutes, and boot looped twice before fully coming up. 
+12. If the previous step worked well, disconnect power and replace all the screws removed in the mid-frame(excluding any damaged/ irreplaceable from drilling them out)
+13. Place the LCD back in its place and use slight pressure to re-use the previous adhesive. Alternatively you can use 2mm 3M double sided tape. I found the EON case held the LCD in place well enough that I did not need the 2mm 3M double sided tape.
 ---
 
 # Software

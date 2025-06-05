@@ -204,7 +204,9 @@ Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock 
 
 #### Le Eco LePro 3
 
-- Guide [here](https://eyezenheim.medium.com/how-to-install-openpilot-on-a-leeco-phone-by-noob-4e068fa0fe34)
+- Flashing Guide [here](https://eyezenheim.medium.com/how-to-install-openpilot-on-a-leeco-phone-by-noob-4e068fa0fe34)
+
+LeEco not connected to the internet fix [here](https://github.com/jyoung8607/neos-manual-install)
 
 ### Installation
 
@@ -246,9 +248,6 @@ Flashing Notes from @Ari
 > Booted into android 8, enabled oem unlock and unlocked the bootloader again. After it finished booting into android, > I went back to the bootloader and flashed the system and boot images extracted from this OTA zip
 > https://commadist.azureedge.net/neosupdate/ota-signed-c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
 > Then I ran fastboot format userdata (because neos doesn't support encrypted data partition from Oxygen OS) and then I rebooted into neos and wifi was working again
-
-###LeEco not connected to the internet fix
-[here](https://github.com/jyoung8607/neos-manual-install)
 
 # Hardware Modifications/Additions
 

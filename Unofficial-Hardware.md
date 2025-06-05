@@ -38,10 +38,16 @@ Typically used for customizing an EON case or creating an EON device from scratc
 * Ramp @ch4se
   * https://www.thingiverse.com/thing:3014002
 
+# IR Filter-less Front Camera
+
+*LeEco LePro 3
+  * https://www.alibaba.com/product-detail/micro-ai-8MP-HD-high-definition_1600459313232.html
+
 # Replacement Batteries
 
 OnePlus 3T
 * https://www.ifixit.com/Store/Android/OnePlus-3-Replacement-Battery/IF330-017?o=2
+
 LeEco LePro 3
 * https://www.amazon.com/SOBOUR-Battery-Replacement-LeTV-Number/dp/B0C6GNMHLS/
 
@@ -198,7 +204,7 @@ Unlocking allows you to flash custom firmware. Necessary for NEOS. You can lock 
 
 #### Le Eco LePro 3
 
-- Fill me in.
+- Guide [here](https://eyezenheim.medium.com/how-to-install-openpilot-on-a-leeco-phone-by-noob-4e068fa0fe34)
 
 ### Installation
 
@@ -223,8 +229,7 @@ Success! With NEOS OS installed, you are ready to install openpilot.
   * https://medium.com/@kirk_40929/getting-comma-openpilot-running-on-a-used-phone-c72d609cb4d3
   * https://drive.google.com/file/d/1HCqYRi2cavgelM00v4bv-S8CnI0neyaI/view
 
-<details>
-  <summary>Flashing Steps and Troubleshooting</summary>
+Flashing Steps and Troubleshooting
 
 
 Flashing Notes from @Erich
@@ -242,11 +247,8 @@ Flashing Notes from @Ari
 > https://commadist.azureedge.net/neosupdate/ota-signed-c992abb59cbaf6588f51055db52db619061107851773fc8480acb8bb5d77a28f.zip
 > Then I ran fastboot format userdata (because neos doesn't support encrypted data partition from Oxygen OS) and then I rebooted into neos and wifi was working again
 
-</details>
-
-# Installation schematics
-
-![](http://justine-haupt.com/bolt/images/openpilot_BoltConfigurations.png)
+###LeEco not connected to the internet fix
+[here](https://github.com/jyoung8607/neos-manual-install)
 
 # Hardware Modifications/Additions
 

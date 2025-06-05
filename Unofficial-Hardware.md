@@ -40,7 +40,10 @@ Typically used for customizing an EON case or creating an EON device from scratc
 
 # Replacement Batteries
 
+OnePlus 3T
 * https://www.ifixit.com/Store/Android/OnePlus-3-Replacement-Battery/IF330-017?o=2
+LeEco LePro 3
+* https://www.amazon.com/SOBOUR-Battery-Replacement-LeTV-Number/dp/B0C6GNMHLS/
 
 # Batteryless
 The Lithium batteries in Eons cannot handle the heat of being left in an un-cooled windshield. They can expand and even explode if left in the summer heat. They also, of course, wear out.
@@ -61,9 +64,9 @@ The community has come up with two ways to deal with these issues.
 Supercapacitors and DC-to-DC converters can also handle the extreme heat of a car dashboard.
 
 
-# Replace battery with DC-to-DC converter
+## Replace battery with DC-to-DC converter
 
-## Buck Converter Installation
+### Buck Converter Installation
 
 _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting**_
 
@@ -75,9 +78,9 @@ _**Make sure to wrap the DC-to-DC converter in electric tape to prevent shorting
 
 [OnePlus3TNoBatteryWiring](https://user-images.githubusercontent.com/3239886/86073059-45cda600-ba40-11ea-906b-593ece92bd39.jpg)
 
-# Replace battery with Supercapacitors
+## Replace battery with Supercapacitors
 
-## **This method is for the OnePlus 3T EON**
+### **This method is for the OnePlus 3T EON**
 Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger. The OnePlus 3T seems to handle this situation well without modification.
 
 1. Purchase 2 supercapacitors at least 6 Farad and 2.7V. Here's a [link](//www.amazon.com/gp/product/B082B2NZLL/ref=ppx_yo_dt_b_asin_title_o05_s00?ie=UTF8&psc=1) I used.
@@ -100,7 +103,7 @@ Note: Supercapacitors require charging. But unlike with batteries, they will try
 [BatteryBoard](https://user-images.githubusercontent.com/3239886/86186825-4d9c5180-baf7-11ea-9f64-7b79b6039a53.jpg)
 
 
-## **This method is for the LeEco LePro 3 EON**
+### **This method is for the LeEco LePro 3 EON**
 Note: Supercapacitors require charging. But unlike with batteries, they will try to pull as much current as possible from the charging source. The more charged they are, the less current they will try to draw. This means that completely uncharged supercapacitors will look like a short-circuit to any monitoring electronics. However, once they're partially full, they'll be kinder to the charger.
 
 Caps Needed - 2x Maxwell PC10 

@@ -11,6 +11,7 @@ Before purchasing a harness for an unsupported vehicle, make sure you are purcha
 You can find this connector plugged into your Lane-Keep camera which is located near your rear-view mirror. You will need to pull back some trim to expose the camera. Once you do, unplug the connector and compare it to the types below.
 
 ### The harnesses are grouped by same notch types. One missing wire is fine.
+### The color of the connector may help when identifying harnesses.
 
 ![Wire Key](https://user-images.githubusercontent.com/37757984/85790184-a6797d80-b6e4-11ea-8a86-01b6511cd190.png)
 

@@ -54,7 +54,9 @@ ALL 2024+ GM EVs are using Global B; Therefore, they're unsupported. (N/A†)
 - ‡: This vehicle does not have electric power steering so openpilot cannot steer the car.
 
 ## Harnesses
-- ASCM: This requires the OBD harness (sold by Comma) as well as a third-party harness known as the L&P harness. It can be purchased below. This hardware setup is deprecated and will be replaced at some point with a new all-in-one ASCM harness.
+- ASCM(new): A new ASCM harness that is more like the standard openpilot installation developed by thinkpad4by3 [link to Discord](https://discord.com/channels/469524606043160576/524611823090008065/1290497960282558484), more details here [ASCM doc](https://docs.innoisle.com/beartech/ascm-harness), it no longer requires an additional OBD harness and can auto switch between stock and openpilot. 
+- SDGM: SDGM harness is for newer GM hardware setup that uses an ASCM but also have the OBD-II port filtered. Developed by garrettpall [link to Discord](https://discord.com/channels/469524606043160576/524611823090008065/1383742464359272509), more details here [SDGM doc](https://docs.innoisle.com/beartech/ascm-harness) and [SDGM github repo](https://github.com/garrettpall/GMSDGMConnector/tree/main)
+- ASCM(old): This requires the OBD harness (sold by Comma) as well as a third-party harness known as the L&P harness. It can be purchased below. This hardware setup is deprecated and will be replaced at some point with a new all-in-one ASCM harness.
 - OBD: This requires the OBD harness (sold by Comma). **No** L&P harness required. These cars may also work with the standard GM harness.
 
 ## Unofficial Vehicles

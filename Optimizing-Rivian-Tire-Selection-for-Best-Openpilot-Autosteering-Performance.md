@@ -56,10 +56,8 @@
   <li><strong>Look for EV-rated or E1 load-rated tires</strong> — These are <em>essential</em> for optimal Openpilot autosteering performance and seem to be the factor that makes the most difference. Reinforced sidewalls handle EV weight and reduce flex, improving steering accuracy.</li>
   <li><strong>Select tires with firm sidewalls and strong load ratings</strong> — Less flex means better steering control for Openpilot during lateral maneuvers.</li>
   <li><strong>Prefer tires with low rolling resistance</strong> — Lower friction helps the vehicle respond more quickly to steering input.</li>
-  <li><strong>Opt for larger wheel sizes (22&quot; preferred)</strong> — Bigger wheels reduce sidewall height, minimizing deflection and improving steering sharpness.</li>
-  <li><strong>Choose street-focused tires (Highway Terrain or Touring All-Season)</strong> — These provide more precise response than off-road or all-terrain options.</li>
 </ol>
-<div><hr></div><p><span><strong>Summary in Plain Terms:</strong></span></p><blockquote><p><span>If you want Openpilot on your Rivian to steer sharply and cleanly, pick smooth, tough street tires with big wheels and firm sidewalls. Look for EV or Touring tires and avoid chunky off-road ones.</span></p></blockquote><div><hr></div>
+<div><hr></div><p><span><strong>Summary in Plain Terms:</strong></span></p><blockquote><p><span>If you want Openpilot on your Rivian to steer sharply and cleanly, tough tires with firm sidewalls. Look for EV or E-rated tires that are specifically built to support the weight of Electric Vehicles.</span></p></blockquote><div><hr></div>
 <h2>Top Tire Recommendations for Openpilot Autosteering</h2>
 
 <table>

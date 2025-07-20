@@ -4,7 +4,7 @@
 
 <p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum) in order to adhere to ISO safety standards.</p>
 
-<p><strong>latAccelFactor</strong> tells us how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
+<p><strong>latAccelFactor</strong> gives us an estimate of how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
 
 <ul>
   <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. The EPS (Electronic Power Steering) needs to apply <em>less</em> force to achieve a sharp turn.</li>

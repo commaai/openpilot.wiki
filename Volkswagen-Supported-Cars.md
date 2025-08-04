@@ -67,17 +67,17 @@ CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
 
 Some (not all) vehicles based on the [MLB platform](https://en.wikipedia.org/wiki/Volkswagen_Group_MLB_platform) are supportable! However, the car port code isn't upstream yet. The work-in-progress may be tracked in [openpilot PR #27586](https://github.com/commaai/openpilot/pull/27586). We are currently looking for a volunteer who wants to work with us to support MLB on current comma hardware! Contact jyoung8607 on Discord if you have one of these vehicles, with Adaptive Cruise Control:
 
-Most likely supportable (MLB B):
+Supported (If EPS installed) (MLB B):
 * Audi A4/S4 (B8) (Typ 8K), 2007–2016 (verified)
 * Audi A5/S5 (Typ 8T/8F), 2007–2016 (verified)
 * Audi Q5 (Typ 8R), 2008–2017 (verified)
 * Porsche Macan (Type 95B), 2013–2024 (verified)
 
-**Note:** All facelift models should be compatible. Pre-facelift models might not be, as they require an electric power steering rack (EPS) to function. However, EPS can be retrofitted.
+**Note:** All facelift models from the list above should be compatible. Pre-facelift models might not be, as they require an electric power steering rack (EPS) to function. However, EPS can be retrofitted.
 
 Some late pre-facelift models were already equipped with EPS. If your car has Active Lane Assist (the system that actively steers you back into your lane), you can be certain it has EPS and is therefore compatible. If you're unsure, compatibility can be confirmed using diagnostic tools like [VCDS](https://www.ross-tech.com/)
 
-Most likely not supportable (MLB C/D)(separate Image Processing Control Unit J851 on FlexRay):
+Currently not supported (Flexray) (MLB C/D):
 * Audi A6 (C7) (Typ 4G), 2011–2018
 * Audi A7 (Typ 4G), 2010–2017
 * Audi A8 (D4) (Typ 4H), 2010–2017

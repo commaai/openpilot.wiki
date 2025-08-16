@@ -121,15 +121,17 @@
     <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00001953-H</td><td>2.7</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.7</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.7</td><td>20</td><td>Cooper Discoverer ATP II</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.6</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.6</td><td>20</td><td>Goodyear Territory AT RIV</td><td>Y</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00439050-D</td><td>2.5</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.5</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-G</td><td>2.3</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-G</td><td>2.4</td><td>22</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>BFGoodrich AT T/A KO3</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.3</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>20</td><td>Toyo Open Country AT III EV</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>21</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
-    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>2.1</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>2.1</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>  
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>2.1</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00781638-B</td><td>2.0</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-G</td><td>2.0</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1S</td><td>PT00001953-H</td><td>2.0</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
@@ -142,6 +144,7 @@
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>20</td><td>General Grabber HTS60</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-G</td><td>1.7</td><td>20</td><td>Factory Pirellis</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>1.7</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
+    <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>1.6</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>1.6</td><td>21</td><td>Factory Pirellis</td><td>N</td></tr>
   </tbody>
 </table>

@@ -66,7 +66,7 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner). Please make sure your repository name is "openpilot" which is default, don't change it.
 
-Go to the opendbc GitHub repo. Fork this repo too. 
+Go to the [opendbc](https://github.com/commaai/opendbc) GitHub repo. Fork this repo too. 
 
 Go to your openpilot fork, and edit /.gitmodules
 look for this section change 'openpilot' to your github username

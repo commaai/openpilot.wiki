@@ -66,7 +66,18 @@ If "`carFw`" is empty, please check your harness's CAT5 connection to the comma 
 
 Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork the repo (upper right hand corner). Please make sure your repository name is "openpilot" which is default, don't change it.
 
-In your openpilot fork, browse to `opendbc_repo/opendbc/car/<car make>`.
+Go to the opendbc GitHub repo. Fork this repo too. 
+
+Go to your openpilot fork, and edit /.gitmodules
+look for this section change 'openpilot' to your github username
+
+```
+[submodule "opendbc"]
+  path = opendbc_repo
+  url = ../../insertusernamehere/opendbc.git 
+```
+
+In your opendbc fork, browse to `opendbc_repo/opendbc/car/<car make>`.
 
 Check if you car is already listed in `opendbc_repo/opendbc/car/<car make>/values.py`. In `class CAR(Platforms)`, you'll find a series of models. If you can find it, great. Otherwise, you'll have to add a corresponding entry. This is an example:
 
@@ -141,7 +152,7 @@ Commit your change to your repo.
 
 Test your changes by installing your forked openpilot branch. On the C3 device, uninstall openpilot and reinstall with the following url with your GitHub username and branch name subsituted:
 
-`https://installer.comma.ai/<your github username>/<branch name>`
+`https://installer.comma.ai/<your github username>/<branch name>` (the default branch name is 'master')
 
 Tip: `https://` is not really required. You're welcome.
 

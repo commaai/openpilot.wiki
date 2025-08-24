@@ -61,11 +61,7 @@ There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not curre
 The current list of 'serial steering' cars:
 
 * 2016/2017 Accord
-* 15-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
+* 14-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
 * 15-20 Acura TLX (2021+ TLX uses the same Bosch harness with the same wiring pinout)
 
 Join the #topic-serial-steering channel on [discord](//discord.com/channels/469524606043160576/788876060157673473) with questions.
-
-## Bosch C
-
-Honda has three Bosch ADAS cables (Bosch A, B, and C).   Bosch C is used on most of the newest Honda model years (see [google sheets](//docs.google.com/spreadsheets/d/1cdgefTGSt72TOC9aMBSMg_TTjz1tKYDLsvGZKj6CR74/htmlview#gid=0)).  Comma did not manufacture Bosch C harnesses until March 2025, so the community has been building harnesses prior to March, and supporting software for these cars through v0.9.9.   Now that Comma is manufacturing the harnesses, the community is looking to upstream Comma official support with a target of v0.10.0.

@@ -48,7 +48,7 @@ Openpilot supported vehicles list https://comma.ai/vehicles#subaru
 | Subaru    | Crosstrek 2024                | EyeSight          | TBD              | TBD                | TBD          | Subaru D harness |
 | Subaru    | Solterra 2023                 | Toyota TSS 3.0    | TBD              | TBD                | TBD          | Toyota B harness, CAN FD |
 
-Pre-global and WIP models are upstreamed but dashcam only (https://github.com/commaai/opendbc/blob/ac6122e272e0dc040d5abf3bde6fca4e034a7ef7/opendbc/car/subaru/interface.py#L21)
+Pre-global and most WIP models are upstreamed but dashcam only (https://github.com/commaai/opendbc/blob/ac6122e272e0dc040d5abf3bde6fca4e034a7ef7/opendbc/car/subaru/interface.py#L21)
 
 Subaru Solterra / Toyota BZ4x notes
 

@@ -20,7 +20,7 @@ You can find this connector plugged into your Lane-Keep camera which is located 
 ![Hyundai M](https://user-images.githubusercontent.com/37757984/141010033-83afec10-d5cb-432f-9c95-059803be5bd9.png)
 non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_M_Harness.pdf) 
 
-HDA2 - Hyundai S does not exist yet, you'll need to flip Hyundai M in the meantime.
+HDA2 - **Hyundai S** does not exist yet, you'll need to flip Hyundai M in the meantime.
 
 
 ---
@@ -33,7 +33,7 @@ HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/
 ![Hyundai N](https://user-images.githubusercontent.com/31773928/153964807-08c86a6f-a583-4b40-b378-a12d7a897ed0.png)
 different wiring / non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_N_Harness.pdf) 
 
-different wiring / HDA2 - Hyundai T does not exist yet, you'll need to flip Hyundai N in the meantime.
+different wiring / HDA2 - **Hyundai T** does not exist yet, you'll need to flip Hyundai N in the meantime.
 
 
 ---

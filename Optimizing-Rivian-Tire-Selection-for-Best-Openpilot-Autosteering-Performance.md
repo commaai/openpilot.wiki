@@ -129,7 +129,7 @@
 </table>
 
 <div><hr></div><p><span><strong>Important Factors Beyond Tires:</strong></span></p><p><span><strong>Wheelbase Effects:</strong></span></p><ul data-spread="false"><li><p><span>The Rivian R1S has a shorter wheelbase (~121 inches) compared to the R1T (~135 inches).</span></p></li><li><p><span>A shorter wheelbase naturally allows the R1S to respond more quickly to steering commands, boosting latAccelFactor.</span></p></li><li><p><span>Even with identical tires and EPS hardware, the R1S will show a higher latAccelFactor compared to the R1T simply due to basic vehicle physics.</span></p></li></ul><p><span>This means some tire performance differences are not just about the tire itself but also about the underlying platform differences between the R1S and R1T.</span></p><p><span><strong>Clarifying Wheel Size Effects:</strong></span></p><ul data-spread="false"><li><p><span>Larger wheels (22") can help by slightly stiffening the sidewall and reducing flex, but the effect on latAccelFactor is generally small.</span></p></li><li><p><span>In practice, tire construction, sidewall stiffness, and friction characteristics have a much larger impact than wheel diameter alone.</span></p></li><li><p><span>For example, the Michelin Defender LTX M/S2 showed identical latAccelFactors on 20", 21", and 22" wheels on the R1T, demonstrating that a well-constructed tire can minimize the influence of wheel size on steering response.</span></p></li></ul><div><hr></div>
-<div><h3>Rivian Openpilot Steering Torque Study Results (5/9/2025)</h3>
+<div><h3>Rivian Openpilot Steering Torque Study Results (9/18/2025)</h3>
 <table style="color: white; font-family: Arial, sans-serif; font-size: 14px;">
   <thead>
     <tr>

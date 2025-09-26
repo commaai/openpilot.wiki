@@ -32,6 +32,9 @@
   <p>
     Because the system uses a single, universal maximum steering torque, you can’t raise that cap just for the low-<em>latAccelFactor</em> vehicles without risking that the high-<em>latAccelFactor</em> ones will exceed safety limits.
   </p>
+<p>
+  While the system does impose a universal torque ceiling, Rivian owners do have some degree of control over this limitation. By replacing their tires with models that provide a more favorable <em>latAccelFactor</em> (such as stiffer sidewalls or higher-performance compounds), drivers can effectively unlock more usable steering torque from the EPS. This tire choice can improve steering responsiveness within the same torque ceiling, reducing the underactuation experienced on less optimal setups.
+</p>
 <h2>How Tire Choice Affects LatAccelFactor</h2>
 
 <table>

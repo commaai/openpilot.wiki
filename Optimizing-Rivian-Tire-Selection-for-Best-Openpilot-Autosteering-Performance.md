@@ -10,6 +10,28 @@
   <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. The EPS (Electronic Power Steering) needs to apply <em>less</em> force to achieve a sharp turn.</li>
   <li><strong>Low latAccelFactor</strong>: The car responds slowly. The EPS must apply <em>more</em> force to produce the same turning effect.</li>
 </ul>
+<h3>Why a Uniform Torque Limit Is a Problem (Given Varying <em>latAccelFactor</em>)</h3>
+
+  <p>
+    The core of the issue is that Openpilot’s steering system is torque-based: it issues a torque command to the EPS (electric power steering) motor, and that torque is translated into a steering angle change, which then produces a lateral acceleration (m/s&sup2;). The relationship is mediated by the vehicle’s <em>latAccelFactor</em> &mdash; how much lateral acceleration results from a unit torque input.
+  </p>
+
+  <p>
+    Because <em>latAccelFactor</em> can vary widely between different vehicles (or even just different tire setups on the same vehicle), using a universal torque ceiling introduces a mismatch:
+  </p>
+
+  <ul>
+    <li>
+      <strong>High <em>latAccelFactor</em> setups:</strong> a moderate torque input already yields a large lateral acceleration. Such a vehicle may already be close to the safety ceiling (e.g., near 3.0&nbsp;m/s&sup2;) with the current torque settings.
+    </li>
+    <li>
+      <strong>Low <em>latAccelFactor</em> setups:</strong> the same torque input produces only modest lateral acceleration &mdash; the steering feels sluggish, even though the EPS motor has more margin to spare.
+    </li>
+  </ul>
+
+  <p>
+    Because the system uses a single, universal maximum steering torque, you can’t raise that cap just for the low-<em>latAccelFactor</em> vehicles without risking that the high-<em>latAccelFactor</em> ones will exceed safety limits.
+  </p>
 <h2>How Tire Choice Affects LatAccelFactor</h2>
 
 <table>

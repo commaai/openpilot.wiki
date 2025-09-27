@@ -13,7 +13,7 @@
 <h3>Why a Uniform Torque Limit Is a Problem (Given Varying <em>latAccelFactor</em>)</h3>
 
   <p>
-    The core of the issue is that the steering system Openpilot current uses for the Rivian is torque-based: it issues a torque command to the EPS (electric power steering) motor, and that torque is translated into a steering angle change, which then produces a lateral acceleration (m/s&sup2;). The relationship is mediated by the vehicle’s <em>latAccelFactor</em> &mdash; how much lateral acceleration results from a unit torque input.
+    The core of the issue is that the steering system Openpilot currently uses for the Rivian is torque-based: it issues a torque command to the EPS (electric power steering) motor, and that torque is translated into a steering angle change, which then produces a lateral acceleration (m/s&sup2;). The relationship is mediated by the vehicle’s <em>latAccelFactor</em> &mdash; how much lateral acceleration results from a unit torque input.
   </p>
 
   <p>

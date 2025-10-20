@@ -56,12 +56,11 @@ Join the #honda-acura channel on [discord](//discord.com/channels/46952460604316
 
 ## Serial Steering
 
-There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported due to using dedicated serial data lines for its steering control messages. These cars can work with openpilot using additional hardware and minor software modifications. A Community Maintained upstream is planned.
+There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported due to using dedicated serial data lines for its steering control messages. These cars can work with openpilot using additional hardware and minor software modifications. A Community Maintained upstream is available.
 
 The current list of 'serial steering' cars:
-
 * 2016/2017 Accord
-* 14-20 Acura MDX (2022+ MDX does not use serial steering and uses the same Bosch harness, but the wiring pinout is completely different)
-* 15-20 Acura TLX (2021+ TLX uses the same Bosch harness with the same wiring pinout)
+* 14-20 Acura MDX
+* 15-20 Acura TLX
 
 Join the #topic-serial-steering channel on [discord](//discord.com/channels/469524606043160576/788876060157673473) with questions.

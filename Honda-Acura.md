@@ -56,7 +56,7 @@ Join the #honda-acura channel on [discord](//discord.com/channels/46952460604316
 
 ## Serial Steering
 
-There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported due to using dedicated serial data lines for its steering control messages. These cars can work with openpilot using additional hardware and minor software modifications. A Community Maintained upstream is available.
+There are some Honda/Acura with Honda Sensing/AcuraWatch Plus that are not currently supported due to using dedicated serial data lines for its steering control messages. These cars can work with openpilot using additional hardware and minor software modifications. A Community Maintained fork is available.
 
 The current list of 'serial steering' cars:
 * 2016/2017 Accord

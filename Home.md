@@ -1,4 +1,4 @@
-![openpilot on the comma 3X](https://github.com/commaai/openpilot/assets/4038174/ad977b79-51bb-4b3c-9dca-deeb97bc9a7d)
+![openpilot on the comma four](https://github.com/user-attachments/assets/c637c776-483c-4b99-ab87-500d5c8a4526)
 
 # Quick Start
 * [Installing Physical Device](../wiki/Installation-Guides)

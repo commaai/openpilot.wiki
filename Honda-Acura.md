@@ -28,7 +28,7 @@ Depending on the vehicle model, openpilot cannot steer the car at speeds below 3
 ## Longitudinal Control (Gas and Brakes)
 
 ### Honda Bosch
-With alpha longitudinal mode enabled on the [`nightly-dev`](https://github.com/commaai/openpilot/tree/nightly-dev) branch, acceleration and braking can be controlled on Bosch ADAS-based vehicles (excluding Bosch C).  This experience can be rather jerky (0.8.9), although [community forks](https://github.com/commaai/openpilot/wiki/Honda-Acura#enhancements-to-steering-and-longitudinal-control) can resolve the jerkiness.
+With alpha longitudinal mode enabled on the [`nightly-dev`](https://github.com/commaai/openpilot/tree/nightly-dev) branch, acceleration and braking can be controlled on Bosch ADAS-based vehicles (excluding Bosch C).  This experience can be rather jerky (0.9.8), although [community forks](https://github.com/commaai/openpilot/wiki/Honda-Acura#enhancements-to-steering-and-longitudinal-control) can resolve the jerkiness.
 
 Release versions of openpilot don't yet control acceleration on Bosch ADAS-based vehicles. The radar accepts commands and visual information from the factory windshield-mounted camera assembly which then commands the vehicle's acceleration and braking accordingly. Openpilot controls steering.  The factory Bosch radar does not output object data like other makes/models (including Honda Nidec).
 

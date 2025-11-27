@@ -1,1 +1,1 @@
-Make driving chill. [Buy a comma 3X with a car harness today! Our new price is $999](https://www.comma.ai/shop/comma-3x)
+Make driving chill. [Buy a comma four with a car harness today! Our new price is $999](https://www.comma.ai/shop/comma-four)

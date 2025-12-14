@@ -101,10 +101,10 @@ Drives
 - [2018 Subaru Impreza City Drive Timelapse](//www.youtube.com/watch?v=LMCTiQE_Ado)
 
 ## Harness pinouts
-- [Subaru A](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_A_Harness.sch.pdf)
-- [Subaru B](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_B_Harness.sch.pdf)
-- [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_C_Harness.sch.pdf)
-- [Subaru D](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_D_Harness.sch.pdf)
+- [Subaru A](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_A_Harness.pdf)
+- [Subaru B](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_B_Harness.pdf)
+- [Subaru C](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_C_Harness.pdf)
+- [Subaru D](https://github.com/commaai/neo/blob/master/car_harness/v3/Subaru_D_Harness.pdf)
 - [Toyota B](https://github.com/commaai/neo/blob/master/car_harness/v3/Toyota_B_Harness.pdf)
 
 ### Subaru A to Subaru B car harness conversion

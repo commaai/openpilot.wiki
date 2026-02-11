@@ -53,7 +53,7 @@
    tmux kill-session -t comma
 
    # Navigates to the directory containing the VW MQB configuration script.
-   cd selfdrive/debug
+   cd selfdrive/debug/car
 
    # Executes the configuration script for VW MQB models, enabling OpenPilot support.
    ./vw_mqb_config.py enable

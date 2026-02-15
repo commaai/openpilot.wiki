@@ -2,18 +2,18 @@
 <body>
 <!--StartFragment--><p data-pm-slice="1 3 []"><h3>Background</h3></p><p><span>In the context of Openpilot autosteering on Rivian vehicles (R1S and R1T), achieving a high </span><span><em>latAccelFactor</em></span><span> is critical for precise and responsive control.</span></p><h3>How it Works, in Plain Terms</h3>
 
-<p>When Openpilot applies <strong>steering torque</strong> to the steering motor, the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum) in order to adhere to ISO safety standards.</p>
+<p>When Openpilot requests <strong>steering torque</strong> from the steering motor (EPS), the front wheels begin to turn, causing the vehicle to change direction. This change generates <strong>lateral acceleration</strong> — the sideways force you feel when cornering, measured in <em>m/s²</em>, on a scale of 0 m/s² (minimum) to 3 m/s² (maximum) in order to adhere to ISO safety standards.</p>
 
 <p><strong>latAccelFactor</strong> gives us an estimate of how much lateral acceleration results from a given amount of <strong>steering torque</strong>.</p>
 
 <ul>
-  <li><strong>High latAccelFactor</strong>: The car responds quickly to torque. The EPS (Electronic Power Steering) needs to apply <em>less</em> force to achieve a sharp turn.</li>
+  <li><strong>High latAccelFactor</strong>: The car responds easily to torque. The EPS (Electronic Power Steering) needs to apply <em>less</em> force to achieve a sharp turn.</li>
   <li><strong>Low latAccelFactor</strong>: The car responds slowly. The EPS must apply <em>more</em> force to produce the same turning effect.</li>
 </ul>
 <h3>Why a Uniform Torque Limit Is a Problem (Given Varying <em>latAccelFactor</em>)</h3>
 
   <p>
-    The core of the issue is that the steering system Openpilot currently uses for the Rivian is torque-based: it issues a torque command to the EPS (electric power steering) motor, and that torque is translated into a steering angle change, which then produces a lateral acceleration (m/s&sup2;). The relationship is mediated by the vehicle’s <em>latAccelFactor</em> &mdash; how much lateral acceleration results from a unit torque input.
+    The core of the issue is that the steering system Openpilot currently uses for the Rivian is torque-based: it issues a torque command to the EPS (electric power steering) motor, and that torque is translated into a steering angle change, which then produces a lateral acceleration (m/s&sup2;). The relationship is represented by the vehicle’s <em>latAccelFactor</em> &mdash; how much lateral acceleration results from a unit torque input.
   </p>
 
   <p>

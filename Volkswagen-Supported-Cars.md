@@ -28,11 +28,10 @@ Various workarounds are available in the community, most notably a [flash update
 
 Radar-based adaptive cruise control is required; basic (non-adaptive) cruise control is not sufficient. For vehicles without factory Lane Assist, on third-generation EPS it can be enabled using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/) in Adaptation Blocks.
 
-# Potential Future Support
+# Future Support
 
 ## MEB
-OP has been confirmed working on a Cupra Born and VW ID5. There's currently no harness being sold yet and it's currently only running with [this fork](https://github.com/infiniteCable/openpilot/tree/cupra_born_k1). User Loetkolben is working on a harness to sell.
-CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
+OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [Lukas](http://xnor.shop). The gateway harness is recommended for full OP long support without compromising AEB etc. Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MEB support is upstreamed.
 
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
@@ -48,8 +47,8 @@ CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Confirmed working. [This camera harness](https://xnor.shop/products/vw-mfk3-0-development-harness?_pos=1&_psq=mqba0&_ss=e&_v=1.0) from user Loetkolben is needed. No upstream support yet, so running a fork is required.
-CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
+Confirmed working great(more steering torque than OP can use) for many, but not all cars. [This](https://xnor.shop/products/vw-mfk3-0-development-harness) or [this](https://xnor.shop/products/vw-c-harness) harness from Lukas is needed. If you are unsure, remove the camera cover and look for the red latch of the C harness on the connector. If you are still not sure, take a picture of the connector going from the camera to the headliner(not to the mirror) and share it in the VW channel on Discord.
+Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MQBevo support is upstreamed.
 
 * Audi A3 Mk4, 2020–present
 * SEAT León Mk4, 2020–present

@@ -150,7 +150,7 @@ Ensure that every single ecu has its firmware in this file.
 
 Commit your change to your repo.
 
-After you add firmware to fingerprints.py, you need to relink your submodule opendbc_repo for the changes to take effect. You have to use Github command line to execute the linking script.
+After you add firmware to fingerprints.py, you need to relink your submodule opendbc_repo for the changes to take effect. You have to use Github command line to execute the linking script. For a Windows pc, you can download GIT at https://git-scm.com/install/windows.
 
 On whatever pc you are using, go to the GitHub command line and run the script (1 line at a time):
 

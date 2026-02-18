@@ -150,6 +150,19 @@ Ensure that every single ecu has its firmware in this file.
 
 Commit your change to your repo.
 
+After you add firmware to fingerprints.py, you need to relink your submodule opendbc_repo for the changes to take effect. You have to use Github command line to execute the linking script.
+
+On whatever pc you are using, go to the GitHub command line and run the script (1 line at a time):
+
+git clone --recurse-submodules https://github.com/<username>/openpilot.git
+cd openpilot
+git submodule deinit -f opendbc_repo
+git rm -f opendbc_repo
+rm -rf .git/modules/opendbc_repo
+git submodule add https://github.com/<username>/opendbc opendbc_repo
+git commit -m "repointing opendbc_repo"
+git push origin master
+
 Test your changes by installing your forked openpilot branch. On the C3 device, uninstall openpilot and reinstall with the following url with your GitHub username and branch name subsituted:
 
 `https://installer.comma.ai/<your github username>/<branch name>` (the default branch name is 'master')

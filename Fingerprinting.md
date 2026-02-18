@@ -152,14 +152,14 @@ Commit your change to your repo.
 
 After you add firmware to fingerprints.py, you need to relink your submodule opendbc_repo for the changes to take effect. You have to use Github command line to execute the linking script.
 
-On whatever pc you are using, go to the GitHub command line and run the script (1 line at a time, ignore *):
+On whatever pc you are using, go to the GitHub command line and run the script (1 line at a time):
 
-* git clone --recurse-submodules https://github.com/<username>/openpilot.git
+* git clone --recurse-submodules https://github.com/username/openpilot.git
 * cd openpilot
 * git submodule deinit -f opendbc_repo
 * git rm -f opendbc_repo
 * rm -rf .git/modules/opendbc_repo
-* git submodule add https://github.com/<username>/opendbc opendbc_repo
+* git submodule add https://github.com/username/opendbc opendbc_repo
 * git commit -m "repointing opendbc_repo"
 * git push origin master
 

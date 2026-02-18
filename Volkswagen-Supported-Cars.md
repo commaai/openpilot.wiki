@@ -48,7 +48,7 @@ CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Confirmed working. [This camera harness](https://www.ebay.com/itm/395985881172?itmmeta=01JH8HV3BFBA1J56FDXD3G4DV2&hash=item5c32990854:g:qXAAAOSwVQBmynz1) from user Loetkolben is needed. No upstream support yet, so running a fork is required.
+Confirmed working. [This camera harness](https://xnor.shop/products/vw-mfk3-0-development-harness?_pos=1&_psq=mqba0&_ss=e&_v=1.0) from user Loetkolben is needed. No upstream support yet, so running a fork is required.
 CAN-FD is required. So either a C3X or a C3 with red Panda is needed.
 
 * Audi A3 Mk4, 2020–present

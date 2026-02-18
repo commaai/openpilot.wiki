@@ -163,6 +163,7 @@ git submodule add https://github.com/<username>/opendbc opendbc_repo
 git commit -m "repointing opendbc_repo"
 git push origin master
 
+
 Test your changes by installing your forked openpilot branch. On the C3 device, uninstall openpilot and reinstall with the following url with your GitHub username and branch name subsituted:
 
 `https://installer.comma.ai/<your github username>/<branch name>` (the default branch name is 'master')

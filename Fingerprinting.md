@@ -68,6 +68,9 @@ Go to the [openpilot](https://github.com/commaai/openpilot) GitHub repo. Fork th
 
 Go to the [opendbc](https://github.com/commaai/opendbc) GitHub repo. Fork this repo too. 
 
+💡 Tip: Want to see examples of successfully merged fingerprint PRs?  
+Browse [merged fingerprint PRs in opendbc](https://github.com/commaai/opendbc/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Amerged+label%3Afingerprint).
+
 Go to your openpilot fork, and edit /.gitmodules
 look for this section change 'openpilot' to your github username
 

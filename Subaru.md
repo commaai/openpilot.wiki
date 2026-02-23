@@ -44,7 +44,7 @@ The following models have been confirmed working using a forced fingerprint bran
 - Outback 2022 (Australian Model - Different to USDM Outback 2022. See below for AU's Harness)
 - Impreza 2025  
 - Ascent 2023,2025
-- Legacy 2022
+- Legacy 2022,2025(2 camera)
 - Does not work: Forester 2023 (Pre-global, but angle-based)
 
 Installer branch:

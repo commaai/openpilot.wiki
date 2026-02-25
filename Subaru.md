@@ -40,12 +40,15 @@ There is no indication that modern Subaru EyeSight systems are encrypted (Except
 The following models have been confirmed working using a forced fingerprint branch:
 
 - Crosstrek 2024–2025
-- Outback 2023–2025 (3 camera modules confirmed; 2 camera module unverified)
+- Outback 2023–2025 (3 camera modules confirmed; 2 camera module validated on 2024 Outback)
 - Outback 2022 (Australian Model - Different to USDM Outback 2022. See below for AU's Harness)
 - Impreza 2025  
 - Ascent 2023,2025
 - Legacy 2022,2025(2 camera)
-- Does not work: Forester 2023 (Pre-global, but angle-based)
+- Not supported, but forks have existed which worked for them:
+  - Does not work, but is possible: Forester 2023 (Pre-global, but angle-based)
+- Does not work, unconfirmed 2026 Crosstrek Hybrid
+  - https://discord.com/channels/469524606043160576/525718620517564446/1475538719204315422
 
 Installer branch:
 https://installer.comma.ai/jacobwaller/master

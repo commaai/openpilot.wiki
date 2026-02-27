@@ -2,24 +2,9 @@
 
 [◄ Home](//github.com/commaai/openpilot/wiki)
 
-# Overview
+# Setup Notes
 
-**Changing source code, using weighted lockout mitigation or changing EPS is all done at your own risk.**
-
-The Mazda community is strong, and most Mazda models are community supported with limitations. Out of the box, only CX-5 2022 and CX-9 2021 is officially supported. For all other models openpilot is only available in dashcam mode due to a steering lockout that occurs when driver does not touch the steering wheel for more than 5 seconds. Using Stock openpilot with Mazda models that have limitations requires source code changes, and always keeping your hands on the wheel or use of a weighted steering lockout mitigation or changing Electronic Power Steering motor (EPS) to 2021 CX-9 where compatible. Failure to overcome the steering lockout results in the car not responding to steer commands from openpilot.
-
-
-To change source code from dashcam only mode, change the line in `selfdrive/car/mazda/interface.py` [[here]](//github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L25)
-from:
-```
-ret.dashcamOnly = candidate not in [CAR.CX9_2021]
-```
-to
-```
-ret.dashcamOnly = False
-```
-
-If you don't want to make source code change, you can use Mazda community fork, see the link at the bottom of this page.
+The Mazda harness sold by Comma requires the use of the included [Comma Power](https://comma.ai/shop/comma-power).
 
 # Make-Specific Terms
 
@@ -33,7 +18,7 @@ Mazda Radar Cruise Control  | MRCC | Mazda Adaptive Cruise Control - ACC
 Lane-Keep Assist System | LAS | Mazda LKAS
 
 # Supported models
-Official Community Supported Models
+Officially Supported Models
 * 2021+ CX-9 (good torque, steer down to 28mph)
 * 2022+ CX-5  (best torque, steer down to zero)
 
@@ -45,6 +30,22 @@ Community Supported Models with Limitation
 * 2019-2023 Mazda 3 / CX-30 / CX-50 and newer use a new driver assistance system and is not yet supported, comma connector is not correct but the community has created a developer harness (see below to make your own).
 * 2024+ Mazda 3 / CX-30 / CX-50 and newer is not yet supported and no harness is available at this time.
 
+**Changing source code, using weighted lockout mitigation or changing EPS is all done at your own risk.**
+
+Out of the box, only CX-5 2022 and CX-9 2021 is officially supported. For all other models openpilot is only available in dashcam mode due to a steering lockout that occurs when driver does not touch the steering wheel for more than 5 seconds. Using Stock openpilot with Mazda models that have limitations requires source code changes, and always keeping your hands on the wheel or use of a weighted steering lockout mitigation or changing Electronic Power Steering motor (EPS) to 2021 CX-9 where compatible. Failure to overcome the steering lockout results in the car not responding to steer commands from openpilot.
+
+
+To change source code from dashcam only mode, change the line in `selfdrive/car/mazda/interface.py` [[here]](//github.com/commaai/openpilot/blob/master/selfdrive/car/mazda/interface.py#L25)
+from:
+```
+ret.dashcamOnly = candidate not in [CAR.CX9_2021]
+```
+to
+```
+ret.dashcamOnly = False
+```
+
+If you don't want to make source code change, you can use Mazda community fork, see the link at the bottom of this page.
 
 Note: Some earlier year models 2016-2017 models that are equipped with LKAS are known to work with the Community fork but may require a different connector than the Mazda development connector sold at comma shop.
 

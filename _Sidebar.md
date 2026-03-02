@@ -8,6 +8,8 @@
 - [Introduction](./Introduction-to-openpilot)
 - [Quick Start for Devs](./Experienced-Developer-Quick-Start)
 - [Requirements](./Requirements)
+- [FAQ](./FAQ)
+- [General Terms](./General-Terms)
 
 ## 🔧 Hardware & Devices
 ### Comma Devices
@@ -108,8 +110,6 @@
 - [Packaging a Release](./Packaging-a-Release)
 
 ## 📖 Reference
-- [General Terms](./General-Terms)
-- [FAQ](./FAQ)
 - [Intro Schematic (C2-C3)](./Intro-openpilot-schematic-|-C2----C3)
 - [Forks](./Forks)
 - [iOS Navigation Shortcuts](./iOS-OpenPilot-Navigation-Shortcuts)

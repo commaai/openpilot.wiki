@@ -1,120 +1,120 @@
 # openpilot Wiki
 
-- [Home](./Home.md)
+- [Home](./Home)
 
 ## 🚀 Getting Started
-- [Installation Guide](./Installation-Guides.md)
-- [Installing openpilot](./Installing-openpilot.md)
-- [Introduction](./Introduction-to-openpilot.md)
-- [Quick Start for Devs](./Experienced-Developer-Quick-Start.md)
-- [Requirements](./Requirements.md)
+- [Installation Guide](./Installation-Guides)
+- [Installing openpilot](./Installing-openpilot)
+- [Introduction](./Introduction-to-openpilot)
+- [Quick Start for Devs](./Experienced-Developer-Quick-Start)
+- [Requirements](./Requirements)
 
 ## 🔧 Hardware & Devices
 ### Comma Devices
-- [comma-three](./comma-three.md)
-- [comma-two](./comma-two.md)
-- [Comma Connect](./Comma-Connect.md)
-- [Comma Prime](./Comma-Prime-Bring‐Your‐Own‐Internet.md)
-- [Comma Pedal](./comma-pedal.mediawiki)
+- [comma-three](./comma-three)
+- [comma-two](./comma-two)
+- [Comma Connect](./Comma-Connect)
+- [Comma Prime](./Comma-Prime-Bring‐Your‐Own‐Internet)
+- [Comma Pedal](./comma-pedal)
 
 ### Hardware Setup
-- [Flash NEOS](./Flash-NEOS.md)
-- [Panda Flashing](./panda-Flashing.md)
-- [C3/C3X Flashing Addendums](./Addendums-to-C3-C3X-Flashing.md)
-- [Setup C3/C3X without Screen](./Setup-openpilot-on-a-C3-or-C3X-without-a-screen.md)
-- [Pixel 3 Install Guide](./Pixel-3-install-guide.md)
-- [Retired Hardware](./Retired-Hardware.md)
-- [Unofficial Hardware](./Unofficial-Hardware.md)
+- [Flash NEOS](./Flash-NEOS)
+- [Panda Flashing](./panda-Flashing)
+- [C3/C3X Flashing Addendums](./Addendums-to-C3-C3X-Flashing)
+- [Setup C3/C3X without Screen](./Setup-openpilot-on-a-C3-or-C3X-without-a-screen)
+- [Pixel 3 Install Guide](./Pixel-3-install-guide)
+- [Retired Hardware](./Retired-Hardware)
+- [Unofficial Hardware](./Unofficial-Hardware)
 
 ## 🚗 Vehicle Brands
 ### Chevrolet / Buick / GMC / Cadillac
-- [GM Overview](./GM.md)
-- [Chevy Bolt](./Chevy-Bolt.md)
-- [2017 Volt LT - Hardware](./2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation.md)
-- [2017 Volt LT - Firmware](./2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation.md)
+- [GM Overview](./GM)
+- [Chevy Bolt](./Chevy-Bolt)
+- [2017 Volt LT - Hardware](./2017-Chevrolet-Volt-LT-Hardware-Modifications-to-allow-Openpilot-Operation)
+- [2017 Volt LT - Firmware](./2017-Chevrolet-Volt-LT-Firmware-Modifications-to-allow-Openpilot-Operation)
 
 ### Chrysler / Jeep / Dodge
-- [FCA](./FCA.md)
+- [FCA](./FCA)
 
 ### Ford / Lincoln
-- [Ford Overview](./Ford.md)
-- [Ford Lateral Motion Control](./Ford/Ford-LateralMotionControl.md)
-- [Lincoln](./Lincoln.md)
+- [Ford Overview](./Ford)
+- [Ford Lateral Motion Control](./Ford/Ford-LateralMotionControl)
+- [Lincoln](./Lincoln)
 
 ### Honda / Acura
-- [Honda-Acura](./Honda-Acura.md)
-- [Honda Bosch C](./Honda-Bosch‐C.md)
+- [Honda-Acura](./Honda-Acura)
+- [Honda Bosch C](./Honda-Bosch‐C)
 
 ### Hyundai / Kia / Genesis
-- [Hyundai-Kia-Genesis](./Hyundai-Kia-Genesis.md)
-- [Harness Cable Compatible Chart](./Hyundai-Kia-Genesis-Harness-Cable-Compatible-Chart.md)
+- [Hyundai-Kia-Genesis](./Hyundai-Kia-Genesis)
+- [Harness Cable Compatible Chart](./Hyundai-Kia-Genesis-Harness-Cable-Compatible-Chart)
 
 ### Mazda
-- [Mazda](./Mazda.md)
+- [Mazda](./Mazda)
 
 ### Nissan
-- [Nissan](./Nissan.md)
+- [Nissan](./Nissan)
 
 ### Rivian
-- [Rivian](./Rivian.md)
-- [Optimize Tire Selection](./Optimizing-Rivian-Tire-Selection-for-Openpilot-Autosteering-Performance.md)
-- [Optimize Tire Selection (Best)](./Optimizing-Rivian-Tire-Selection-for-Best-Openpilot-Autosteering-Performance.md)
+- [Rivian](./Rivian)
+- [Optimize Tire Selection](./Optimizing-Rivian-Tire-Selection-for-Openpilot-Autosteering-Performance)
+- [Optimize Tire Selection (Best)](./Optimizing-Rivian-Tire-Selection-for-Best-Openpilot-Autosteering-Performance)
 
 ### Subaru
-- [Subaru](./Subaru.md)
+- [Subaru](./Subaru)
 
 ### Tesla
-- [Tesla](./Tesla.md)
+- [Tesla](./Tesla)
 
 ### Toyota / Lexus
-- [Toyota-Lexus](./Toyota-Lexus.md)
-- [Security Key Guide](./Toyota-Security-Key-Guide.md)
+- [Toyota-Lexus](./Toyota-Lexus)
+- [Security Key Guide](./Toyota-Security-Key-Guide)
 
 ### Volkswagen
-- [VW Overview](./Volkswagen.md)
-- [VW Supported Cars](./Volkswagen-Supported-Cars.md)
-- [VW PQ](./Volkswagen-PQ.md)
-- [VW-J533 (Gateway) Cable](./VW-J533-(Gateway)-Cable.md)
-- [MK7 7.5 Golf Installation](./Installing-openpilot-in-a-MK7-7.5-Golf-[no-LKAS,-with-ACC].md)
+- [VW Overview](./Volkswagen)
+- [VW Supported Cars](./Volkswagen-Supported-Cars)
+- [VW PQ](./Volkswagen-PQ)
+- [VW-J533 (Gateway) Cable](./VW-J533-(Gateway)-Cable)
+- [MK7 7.5 Golf Installation](./Installing-openpilot-in-a-MK7-7.5-Golf-[no-LKAS,-with-ACC])
 
 ### Volvo
-- [Volvo](./Volvo.md)
+- [Volvo](./Volvo)
 
 ## 📚 Development
-- [Development](./Development.md)
-- [Customizations](./openpilot-customizations.md)
-- [Update/Modify openpilot](./Update-Modify-openpilot.md)
-- [Tools](./openpilot-Tools.md)
-- [Fingerprinting](./Fingerprinting.md)
-- [Driving Models](./Driving-Models.md)
+- [Development](./Development)
+- [Customizations](./openpilot-customizations)
+- [Update/Modify openpilot](./Update-Modify-openpilot)
+- [Tools](./openpilot-Tools)
+- [Fingerprinting](./Fingerprinting)
+- [Driving Models](./Driving-Models)
 
 ## 🔧 Tuning & Diagnostics
-- [Tuning](./Tuning.md)
-- [Smart-DSU](./Smart-DSU.md)
-- [Zorro Steering Sensor](./Zorro-Steering-Sensor.md)
-- [Troubleshooting](./Troubleshooting.md)
+- [Tuning](./Tuning)
+- [Smart-DSU](./Smart-DSU)
+- [Zorro Steering Sensor](./Zorro-Steering-Sensor)
+- [Troubleshooting](./Troubleshooting)
 
 ## 🚀 Simulation & Testing
-- [CARLA](./CARLA.md)
-- [cabana](./cabana.md)
-- [Simulation](./Simulation.md)
-- [Video Files](./Video-Files.md)
+- [CARLA](./CARLA)
+- [cabana](./cabana)
+- [Simulation](./Simulation)
+- [Video Files](./Video-Files)
 
 ## 💻 Setup & Operations
-- [SSH](./SSH.md)
-- [VSCode over SSH (Comma-2)](./VSCode-development-environment-over-SSH-for-Comma-2.md)
-- [WSL](./WSL.md)
-- [Webcam](./Webcam.md)
-- [Packaging a Release](./Packaging-a-Release.md)
+- [SSH](./SSH)
+- [VSCode over SSH (Comma-2)](./VSCode-development-environment-over-SSH-for-Comma-2)
+- [WSL](./WSL)
+- [Webcam](./Webcam)
+- [Packaging a Release](./Packaging-a-Release)
 
 ## 📖 Reference
-- [General Terms](./General-Terms.md)
-- [FAQ](./FAQ.md)
-- [Intro Schematic (C2-C3)](./Intro-openpilot-schematic-|-C2----C3.md)
-- [Forks](./Forks.md)
-- [iOS Navigation Shortcuts](./iOS-OpenPilot-Navigation-Shortcuts.md)
-- [故障排除](./故障排除.md)
+- [General Terms](./General-Terms)
+- [FAQ](./FAQ)
+- [Intro Schematic (C2-C3)](./Intro-openpilot-schematic-|-C2----C3)
+- [Forks](./Forks)
+- [iOS Navigation Shortcuts](./iOS-OpenPilot-Navigation-Shortcuts)
+- [故障排除](./故障排除)
 
 ## 🔬 Work In Progress
-- [Agnos Kernel Debugging](./WIP:-Agnos-Kernel-Debugging.md)
+- [Agnos Kernel Debugging](./WIP:-Agnos-Kernel-Debugging)
 

@@ -161,7 +161,7 @@
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00001953-H</td><td>2.1</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>  
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>2.1</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>21</td><td>Michelin LTX AT2</td><td>Y</td></tr>
-    <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.2</td><td>21</td><td>Nokian One HT</td><td>Y</td></tr>
+    <tr style="background-color: #d9ead3;"><td>R1S</td><td>PT00439050-D</td><td>2.2</td><td>22</td><td>Nokian One HT</td><td>Y</td></tr>
     <tr style="background-color: #d9ead3;"><td>R1T</td><td>PT00001953-H</td><td>2.2</td><td>21</td><td>Hankook iON</td><td>Y</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00781638-B</td><td>2.2</td><td>20</td><td>Goodyear Territory AT</td><td>N</td></tr>
     <tr style="background-color: #fce5cd;"><td>R1T</td><td>PT00439050-D</td><td>2.1</td><td>20</td><td>Michelin Defender LTX m/s2</td><td>N</td></tr>

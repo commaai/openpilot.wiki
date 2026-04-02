@@ -8,7 +8,7 @@
 
 ### 1. Prepare Your Car
 
-1. Ensure your car is compatible with OpenPilot. Although this guide was written for an MK7.5 Golf, the process is the same for any MQB platform vehicle.
+1. Ensure your car is compatible with OpenPilot. Although this guide was written for an MK7.5 Golf, the process is generally the same for any supported MQB platform vehicle.
 
 ### 2. Install the J533 Harness
 

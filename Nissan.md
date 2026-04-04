@@ -25,14 +25,14 @@ There are two known locations. Check your glovebox first as this is really easy 
 
 It is just above the glove box location once removed. The picture is taken with the camera pointed up into the cavity - not directly head on. To access the glovebox remove the screws, directly above and below the glovebox. You can then gently pull the glovebox out and access everything needed behind it.
 
-### Instrument Cluster
+### Instrument Cluster (including Leaf G cars built in Japan)
 To access the instrument cluster you can follow this video [youtu.be/gkA1WDu8cq0](//youtu.be/gkA1WDu8cq0). You do NOT need to disconnect the instrument cluster itself as shown in the video. Just put it to the side. The cable is long enough.
 
 The ADAS module is on the right side in the 40kWh Leaf as marked by the arrow. Pay extra attention as the adapters marked with the X also fit the Nissan leaf car harness provided by comma ai.
 
 ![image](https://razem.io/blog/20/12/19/openpilotNissanLeafICPart1/assets/leaf_ic_instruction.jpg)
 
-The Leaf may have an extra module behind the instrument cluster. If so, the ADAS module will be in the middle as shown below.
+The Leaf may have an extra module behind the instrument cluster. If so, the ADAS module will be in the middle as shown below. This photo, below, is a photo taken close up, with the instrument cluster removed.
 
 ![image](https://i.imgur.com/KTjMhBf.jpg)
 

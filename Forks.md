@@ -47,14 +47,13 @@ Fork installation options from a subjective easiest to harder:
 
 ### URL Installers
 
-These include Shane's Fork Installer at https://smiskol.com/fork/ and comma.ai's Fork Installer at https://installer.comma.ai.
+Comma.ai's Fork Installer at https://installer.comma.ai.
 
 URL installers dynamically generate an executable binary that is downloaded at the Custom Software URL installation step that installs a fork configured by you inside the URL.
 
   * Quick Usage: "Uninstall openpilot" in ⚙️ Settings and enter a custom URL of a URL Installer to install.
     * Example
       * Target Fork Repository: https://github.com/some_fork_maintainer_username/openpilot / Target Branch: some_git_branch_name
-      * Shane's Fork Installer: At installation where you choose "Custom Software (Advanced)", instead of `https://openpilot.comma.ai` enter `https://smiskol.com/fork/some_fork_maintainer_username/some_git_branch_name` for the installer link. Do you see where `some_fork_maintainer_username` and `some_git_branch_name` come from in making that installer link?
       * comma.ai's Fork Installer: At installation where you choose "Custom Software (Advanced)", instead of `https://openpilot.comma.ai` enter `https://installer.comma.ai/some_fork_maintainer_username/some_git_branch_name` for the installer link. Do you see where `some_fork_maintainer_username` and `some_git_branch_name` come from in making that installer link?
   * These assume the repository name is `openpilot` on GitHub but some forks have setup GitHub redirects to work around this hardcoded assumption.
   * No SSH, no terminal, no software, and no computer is needed.

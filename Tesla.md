@@ -34,9 +34,7 @@ Current Tesla support, hardware kits, and baseline community development are now
 - [Discord](https://discord.xnor.shop/)
 
 
----
-
-## Other Community Forks
+### Other Community Forks
 
 The following forks are based on the Tesla community work above (in no particular order):
 

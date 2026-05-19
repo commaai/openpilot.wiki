@@ -8,6 +8,10 @@ The Nissan harness needs to be plugged into the ADAS module (NOT the lane keep a
 
 Below are locations the community has found for their cars. Please note, if your car isn't below you will need to locate the ADAS module. Join others on [discord.comma.ai](//discord.comma.ai) in the #nissan channel to get tips and tricks. [Techinfo](//www.nissan-techinfo.com/) can help.
 
+
+## Altima 2019-2026
+1 known location of the ADAS module is behind the glove box.
+
 ## Leaf 2018-20
 
 There are two known locations. Check your glovebox first as this is really easy to access compared to the instrument cluster. Below are confirmed locations. Please keep it up to date.

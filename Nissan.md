@@ -10,7 +10,7 @@ Below are locations the community has found for their cars. Please note, if your
 
 
 ## Altima 2019-2026
-1 known location of the ADAS module is behind the glove box.
+A known location of the ADAS module is behind the glovebox, otherwise see Nissan Leaf Instrument Cluster.
 
 ## Leaf 2018-20
 

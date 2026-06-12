@@ -31,8 +31,7 @@ Fork to use: [IQ.Pilot](https://github.com/IQLvbs/openpilot)
 # Future Support
 
 ## MEB
-OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended until MEB support is upstreamed.
-
+OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended as MEB is not upstreamed.
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
 * Audi Q5 e-tron, 2021–present
@@ -48,7 +47,7 @@ OP has been confirmed working great(more steering torque than OP can use) on man
 
 ## MQBevo
 Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available from [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness). 
-Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended until MQBevo support is upstreamed.
+Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended as MQBevo is not upstreamed.
 
 * Audi A3 Mk4, 2020–present
 * SEAT León Mk4, 2020–present

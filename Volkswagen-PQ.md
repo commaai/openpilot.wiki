@@ -14,11 +14,11 @@ Openpilot works great on most Volkswagen PQ vehicles. The following models have 
 
 ## Requirements:
 
-J533 Harness from Comma Ai, Mr. One, or Konik
+J533 Harness from [Comma Ai](https://comma.ai/shop/car-harness), [Mr. One](https://oneclone.net/product/harness/), or [Konik](https://konik.ai/shop/j533-harness-for-mqb/)
 
-CANBus Gateway:
-7N0907530AN
-7N0907530BL
+CANBus Gateway (must support e-can):
+* 7N0907530AN
+* 7N0907530BL
 
 ABS:
 * MK60EC1 | H31 for ACC with Follow-to-Stop support (1K0907379|BJ|BL) (Important: **H31 ** MK60EC1 **cannot ** hold at a stop, only Follow to stop.)
@@ -32,8 +32,8 @@ Steering Rack (Gen3):
 (All can be patched to steer down to 0 km/h)
 
 ACC Radar (for Longitudinal control):
-7N0907561
-7E0907561
+* 7N0907561
+* 7E0907561
 
 
 ## Lateral Control:

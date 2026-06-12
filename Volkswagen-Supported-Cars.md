@@ -31,7 +31,7 @@ Radar-based adaptive cruise control is required; basic (non-adaptive) cruise con
 # Future Support
 
 ## MEB
-OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). The gateway harness is recommended for full OP long support without compromising AEB etc. Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MEB support is upstreamed.
+OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MEB support is upstreamed.
 
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
@@ -47,8 +47,8 @@ OP has been confirmed working great(more steering torque than OP can use) on man
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available here:  [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness).
-Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MQBevo support is upstreamed.
+Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available from [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness).
+Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended until MQBevo support is upstreamed.
 
 * Audi A3 Mk4, 2020–present
 * SEAT León Mk4, 2020–present

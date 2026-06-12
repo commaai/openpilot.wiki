@@ -26,10 +26,9 @@ ABS:
 * TRW450 for ACC with Follow-to-Stop support 
 
 Steering Rack (Gen3):
-* 1K0909144E (HCA steering down to 50 km/h, no steering 50-0) - SW2501
-* 1K0909144M (HCA steering down to 20 km/h, no steering 20-0) - SW3201
-* 1K0909144R (HCA steering down to 20 km/h, no steering 20-0) - SW3501
-(All can be patched to steer down to 0 km/h)
+* 1K0909144E - SW2501
+* 1K0909144M - SW3201
+* 1K0909144R - SW3501
 
 ACC Radar (for Longitudinal control):
 * 7N0907561

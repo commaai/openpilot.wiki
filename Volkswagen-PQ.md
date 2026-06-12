@@ -74,11 +74,11 @@ ACC was not factory fitted, can be retrofitted. [back in my day's retrofit](http
 All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-stop = braking till 0) and B7 had ACC with FtS. It is possible to retrofit B7 ACC to B6) [Kamold's Passat B6 retrofit](https://www.vwwatercooled.com.au/forums/f234/adaptive-cruise-retrofit-118949.html)) - you should not need to touch the brakes (discs+calipers).
 
 
-# OP Support
+## OP Support
 
 There are various openpilot forks tuned for particular PQ platforms, the best currently is [IQ.Pilot](https://github.com/IQLvbs/openpilot)
 
 
-# Note
+## Note
 
 When you are driving a PQ vehicle, you cannot use the factory provided software on your comma or other device. Instead of the "stock" branch you need to use a fork.

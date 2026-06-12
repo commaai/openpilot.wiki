@@ -26,12 +26,12 @@ Certain vehicles based on [PQ35/PQ46](https://en.wikipedia.org/wiki/Volkswagen_G
 
 Various workarounds are available in the community, most notably a [flash update](https://github.com/pd0wm/pq-flasher) for certain PQ EPS which effectively removes the time limit and reduces the minimum steering speed to zero. The flash update is not supported by comma and should be done by advanced users only, at their own risk.
 
-Radar-based adaptive cruise control is required; basic (non-adaptive) cruise control is not sufficient. For vehicles without factory Lane Assist, on third-generation EPS it can be enabled using a diagnostic tool like [Ross-Tech's VCDS](https://www.ross-tech.com/) in Adaptation Blocks.
+Fork to use: [IQ.Pilot](https://github.com/IQLvbs/openpilot) 
 
 # Future Support
 
 ## MEB
-OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MEB support is upstreamed.
+OP has been confirmed working great(more steering torque than OP can use) on many MEB cars. There are third party Harnesses available from [MrOne](https://oneclone.net/product/volkswagen-meb-harness-id-car/) or [Lukas](http://xnor.shop). Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended until MEB support is upstreamed.
 
 * Audi Q4 e-tron, 2021–present
 * Audi Q4 Sportback e-tron
@@ -47,7 +47,7 @@ OP has been confirmed working great(more steering torque than OP can use) on man
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available from [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness).
+Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available from [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness). 
 Currently [InfiniteCable2](https://github.com/infiniteCable2/openpilot/) or [IQ.Pilot](https://github.com/IQLvbs/openpilot) forks are recommended until MQBevo support is upstreamed.
 
 * Audi A3 Mk4, 2020–present
@@ -72,6 +72,8 @@ Supported (If EPS installed) (MLB B):
 * Audi Q5 (Typ 8R), 2008–2017 (verified)
 * Porsche Macan (Type 95B), 2013–2024 (verified)
 
+Fork to use: [IQ.Pilot](https://github.com/IQLvbs/openpilot) 
+
 **Note:** All facelift models from the list above should be compatible. Pre-facelift models might not be, as they require an electric power steering rack (EPS) to function. However, EPS can be retrofitted.
 
 Some late pre-facelift models were already equipped with EPS. If your car has Active Lane Assist (the system that actively steers you back into your lane), you can be certain it has EPS and is therefore compatible. If you're unsure, compatibility can be confirmed using diagnostic tools like [VCDS](https://www.ross-tech.com/)
@@ -91,6 +93,8 @@ Some community members are successfully driving them with lateral-only openpilot
 * Volkswagen up!
 * SEAT Mii
 * Škoda Citigo
+
+Fork to use: [IQ.Pilot](https://github.com/IQLvbs/openpilot) 
 
 # Not Supportable
 

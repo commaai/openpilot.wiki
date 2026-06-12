@@ -47,7 +47,7 @@ OP has been confirmed working great(more steering torque than OP can use) on man
 * Volkswagen ID. Buzz Cargo, 2022–present
 
 ## MQBevo
-Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available here:  [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness).If you are still not sure, take a picture of the connector going from the camera to the headliner(not to the mirror) and share it in the VW channel on Discord.
+Confirmed working great(more steering torque than OP can use) for many, but not all cars. There are third party harnesses available here:  [MrOne](https://oneclone.net/?s=mqbevo&post_type=product) or [Lukas](https://xnor.shop/products/vw-mfk3-0-development-harness).
 Currently [this fork](https://github.com/infiniteCable2/openpilot/) is recommended until MQBevo support is upstreamed.
 
 * Audi A3 Mk4, 2020–present

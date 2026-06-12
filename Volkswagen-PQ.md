@@ -43,8 +43,6 @@ When steering via HCA then after 6 minutes (360 sec) the steering will fail for 
 
 PQ has access to HCA mode 2 commonly called "HCA7" because it uses status 7 instead of status 5. HCA7 does not have a re-centering force and delivers significantly better torque than HCA5 because of that.
 
-Park Lane Assist (PLA) uses Angle Based Steering instead of torque and provides extremely good rotational force and can do full lock-to-lock steering, but it requires a custom module to be installed. It's the best available lateral control for Volkswagen PQ (and MQB!).
-
 SW2xxx steers down to 50 km/h stock, and SW3xxx steers down to 20 km/h stock, but both can be patched to steer to 0 km/h
 
 If your car is not fitted with factory LKAS, you will need to enable the HCA messaging receiving feature in your steering rack by editing its coding using VCDS or a similar tool like OBDeleven (this may be in adaptation on some cars such as 1K0909144M). If your rack (address 44 in VCDS) supports coding it is at byte 0, bit 4 (set it to 1). In case you need to do it via Adaptation, Select "Lane Assist" in Channel 06 from the dropdown in VCDS and set it to "1" to set it to enabled.

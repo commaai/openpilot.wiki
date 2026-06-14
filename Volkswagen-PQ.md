@@ -16,7 +16,7 @@ Openpilot works great on most Volkswagen PQ vehicles. The following models have 
 
 J533 Harness from [Comma Ai](https://comma.ai/shop/car-harness), [Mr. One](https://oneclone.net/product/harness/), or [Konik](https://konik.ai/shop/j533-harness-for-mqb/)
 
-CANBus Gateway (must support e-can):
+CANBus Gateway (must support Extended CAN):
 * 7N0907530AE
 * 7N0907530AJ
 * 7N0907530AN

@@ -17,14 +17,20 @@ Openpilot works great on most Volkswagen PQ vehicles. The following models have 
 J533 Harness from [Comma Ai](https://comma.ai/shop/car-harness), [Mr. One](https://oneclone.net/product/harness/), or [Konik](https://konik.ai/shop/j533-harness-for-mqb/)
 
 CANBus Gateway (must support e-can):
+* 7N0907530AE
+* 7N0907530AJ
 * 7N0907530AN
+* 7N0907530AS
 * 7N0907530BC
+* 7N0907530BG
 * 7N0907530BL
+* 7N0907530BQ
+* 7N0907530BR
 
 ABS:
-* MK60EC1 | H31 for ACC with Follow-to-Stop support (1K0907379|BJ|BL) (Important: **H31 ** MK60EC1 **cannot ** hold at a stop, only Follow to stop.)
-* MK60EC1 | H46 for ACC with Follow-to-Stop support, ECD/EPB, RTA, and PLA 3.0 support (1K0907379|CC|BS)
-* TRW450 for ACC with Follow-to-Stop support 
+* 1K0907379|BJ|BL - MK60EC1 | H31 for ACC with Follow-to-Stop support
+* 1K0907379|CC|BS - MK60EC1 | H46 for ACC with Follow-to-Stop support or Stop & Go support
+* 5N0614109 - TRW450 for ACC with Follow-to-Stop support 
 
 Steering Rack (Gen3):
 * 1K0909144E - SW2501
@@ -75,8 +81,3 @@ All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-sto
 ## OP Support
 
 There are various openpilot forks tuned for particular PQ platforms, the best currently is [IQ.Pilot](https://github.com/IQLvbs/openpilot)
-
-
-## Note
-
-When you are driving a PQ vehicle, you cannot use the factory provided software on your comma or other device. Instead of the "stock" branch you need to use a fork.

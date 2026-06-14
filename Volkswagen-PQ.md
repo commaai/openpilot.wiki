@@ -3,13 +3,13 @@
 This wiki is about the Volkswagen PQ platform (excluding PQ12). For MQB vehicles see: [Volkswagen page](//github.com/commaai/openpilot/wiki/Volkswagen)
 
 Openpilot works great on most Volkswagen PQ vehicles. The following models have been successfully tested:
-* VW Golf Mk6 
+* VW Golf MK6 
 * VW Golf Estate MK6 | Jetta Sportwagen MK6
 * VW Passat B6/B7
-* VW CC B6/B7 
-* Sharan Mk2 7N2 
-* Caddy 1.6 TDI 
-* NMS Passat 
+* VW CC (PQ)
+* Sharan MK2 7N2 
+* Caddy 1.6 TDI (PQ)
+* NMS Passat
 * Audi A3 8P
 
 ## Requirements:
@@ -74,7 +74,7 @@ ACC was not factory fitted, can be retrofitted. [back in my day's retrofit](http
 
 
 #### Passat B6/B7
-All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-stop = braking till 0) and B7 had ACC with FtS. It is possible to retrofit B7 ACC to B6. [Kamold's Passat B6 retrofit](https://www.vwwatercooled.com.au/forums/f234/adaptive-cruise-retrofit-118949.html)
+On B6 there was ACC but without FtS (follow-to-stop = braking till 0) and B7 had ACC with FtS. It is possible to retrofit B7 ACC to B6. [Kamold's Passat B6 retrofit](https://www.vwwatercooled.com.au/forums/f234/adaptive-cruise-retrofit-118949.html)
 
 
 ## OP Support

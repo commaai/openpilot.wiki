@@ -9,56 +9,28 @@
 See the [Volkswagen supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) page for more info on currently supported Volkswagen family vehicles, vehicles we hope and plan to support in the future, and vehicles we have reason to believe can't be supported.
 
 ### What if my vehicle doesn't have Lane Assist?
-On many vehicles, you can still use openpilot with a [gateway J533 harness](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) after making a config change with a diagnostic tool. See the [Volkswagen supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) page for more info on which cars this applies to.
+On many vehicles, you can still use openpilot with a [gateway J533 harness](https://comma.ai/shop/car-harness) after making a config change with a diagnostic tool. See the [Volkswagen supported Cars](//github.com/commaai/openpilot/wiki/Volkswagen-Supported-Cars) page for more info on which cars this applies to.
 
 ### What if my vehicle doesn't have Adaptive Cruise Control?
 
-At this time, cars without radar-based Adaptive Cruise Control aren't officially supported. Please note you might have a radar for FCW/AEB only that doesn't support Adaptive Cruise Control. Long-term, we hope to provide openpilot longitudinal control of these cars, but there is no specific timeline.
+At this time, cars without radar-based Adaptive Cruise Control aren't officially supported. Please note you might have a radar for FCW/AEB only that doesn't have Adaptive Cruise Control activated.
 
 # Integration into VAG MQB vehicles
-Purchasing the comma two (c2) or comma three (c3) is the easiest way to get started. Most VAG cars use the [J533](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) harness nowadays which connects at the gateway in the drivers footwell. This is mandatory for cars without LKAS and if you want OP to control the speed (OP long) in the future. The harness comes with the relay box 'harness box' that you will need as well. The cheaper connector is only usable with an existing relay.
-There are a few MQB-A0 cars which don't have a gateway and have to use the camera harness. This will take up your OBD2 port as well and will not allow longitudinal control through openpilot in the future.
+Most VAG cars use the [J533 Harness](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) which connects at the gateway in the drivers footwell. This is mandatory for cars without LKAS.
+There are a few MQB-A0 cars which don't have a gateway and have to use the [camera harness](https://comma.ai/shop/car-harness). This will take up your OBD2 port as well.
 
 For installation of the J533 harness, follow the instructions on the [J533](https://github.com/commaai/openpilot/wiki/VW-J533-(Gateway)-Cable) page.
 
 
 
 ### If your car only has Adaptive Cruise Control (ACC)
-You must recode the steering rack and instrument cluster to make the car believe it has LKAS using either a built in OP script or VCDS/Carista/OBDEleven/Carscanner/VCP (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](//www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS). Module 17 coding is optional.
+You must recode the steering rack and instrument cluster to make the car believe it has LKAS using either a built in OP script or VCDS/Carista/OBDEleven/VCP/VCTool (this allows lateral control via CAN messages to the steering rack). Modify control module 17 (instruments) and module 44 (steering assist). See this [video](//www.youtube.com/watch?v=XSzJU31zXuE) for instructions (VCDS). Module 17 coding is optional.
 
 [step by step guide for installing openpilot in a MK7 Golf](//github.com/commaai/openpilot/wiki/Installing-openpilot-in-a-2016-golf-%5Bno-LKAS,-with-ACC%5D)
 
 ### If your car has neither ACC nor LKAS
 
-This has not been explored very much yet. Theoretically, you could retrofit ACC ([example guide](//mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC. It may also be possible just to do the coding of other parts for ACC (according to mqb.pl article) without the physical radar. However, this has not been tried and it is possible that an ACC fault will arise from the missing radar and other parts (engine, brakes) it would stop responding to ACC commands.
-
-# Software
-
-#### Unrecognized Vehicle ####
-
-If your car isn't recognized and enters dashcam mode, you probably only have to add your [Fingerprint](//github.com/commaai/openpilot/wiki/Fingerprinting).
-Be sure to open a pull request, or, share your data in the [comma.ai Discord](//discord.comma.ai) Volkswagen channel and it will be taken care of.
-
-
-
-
-
-### grey panda/white panda and OnePlus Eons aren't supported on newer releases: Install the Community Port (X-Archive-Release2 - openpilot 0.7.9)
-To run the Community port, you MUST [install stock openpilot](//github.com/commaai/openpilot/wiki/Installing-openpilot#install-openpilot) first.
-
-> Newer C2 ship with NEOS 15+. You must have NEOS 14 for the Community port to work.
-
-> To downgrade and install 0.7.9 use the following command via SSH:
-`cd /data && rm -rf openpilot && git clone -b x-archive-release2 https://github.com/jyoung8607/openpilot && cd /data/openpilot/installer/updater && rm update.json && wget https://cdn.discordapp.com/attachments/538741329799413760/774123747257876480/update.json && reboot`
-
-
-[To change the fork etc. you may need SSH access. Be sure to read this wiki and enable SSH on your device.](//github.com/commaai/openpilot/wiki/SSH)
-
-On the community port you may have to set your **integration location** manually:
-
-`echo -n "gateway" > /data/params/d/ForceNetworkLocation`
-or
-`echo -n "camera" > /data/params/d/ForceNetworkLocation`
+You could retrofit ACC ([example guide](//mqb.pl/en/adaptive-cruise-control-retrofit-acc-on-mqb/)) and then continue as if your car only has ACC.
 
 # openpilot Capabilities
 
@@ -111,6 +83,3 @@ Edgy | Edgy | First to make OP long work in VW PQ (2005-2014)
 * [Tutorial – Retrofiting Lane Assist | Sign Assist | Light Assist – 5Q0980653](//mqb.pl/en/tutorial-retrofiting-lane-assist-sign-assist-light-assist-5q0980653/)
 * Vehicles on the PQ platform (2005-2014) should check out the [Volkswagen PQ](//github.com/commaai/openpilot/wiki/Volkswagen-PQ) page.
 
-# Known issues / FAQ
-
--Radar/Vision Fusion for OP long control: Unlike some other cars, MQB cars don't give much raw Radar data. Because of this the radar fusion won't be as easy. Once OP long control is as reliable as stock radar based ACC it can be used with the J533 harness.

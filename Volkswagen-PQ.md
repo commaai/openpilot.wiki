@@ -55,7 +55,6 @@ SW2xxx steers down to 50 km/h stock, and SW3xxx steers down to 20 km/h stock, bu
 If your car is not fitted with factory LKAS, you will need to enable the HCA messaging receiving feature in your steering rack by editing its coding using VCDS or a similar tool like OBDeleven (this may be in adaptation on some cars such as 1K0909144M). If your rack (address 44 in VCDS) supports coding it is at byte 0, bit 4 (set it to 1). In case you need to do it via Adaptation, Select "Lane Assist" in Channel 06 from the dropdown in VCDS and set it to "1" to set it to enabled.
 
 EEPROM of the racks can be accessed over OBD. All 1K0 steering racks can be flashed to different ROM (partial FW updates only though). Any SW2XXX can be flashed to R SW3501. 
-Recent Vehicles that use the PQ platform like the B7 Passat and Tiguan come with a 5N1 steering rack manufactured by APA-BS. For openpilot purposes, stay away from those cars/racks! These steering racks throw an error if no J759 LKAS camera is present and HCA is received, and there is no known way to disable the time bomb.
 
 ## Longitudinal Control:
 
@@ -81,3 +80,7 @@ All B6+B7 had EPB by default. On B6 there was ACC but without F2S (follow-to-sto
 ## OP Support
 
 There are various openpilot forks tuned for particular PQ platforms, the best currently is [IQ.Pilot](https://github.com/IQLvbs/openpilot)
+
+## Notes
+
+B7 Passat and Tiguan come with a 5N1 steering rack manufactured by APA-BS. These steering racks throw an error if no J759 LKAS camera is present and HCA is received, and there is no known way to disable the time bomb.

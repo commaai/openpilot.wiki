@@ -18,6 +18,7 @@ J533 Harness from [Comma Ai](https://comma.ai/shop/car-harness), [Mr. One](https
 
 CANBus Gateway (must support e-can):
 * 7N0907530AN
+* 7N0907530BC
 * 7N0907530BL
 
 ABS:

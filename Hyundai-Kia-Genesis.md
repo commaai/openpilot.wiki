@@ -13,82 +13,82 @@ You can find this connector plugged into your Lane-Keep camera which is located 
 ### The harnesses are grouped by same notch types. One missing wire is fine.
 ### The color of the connector may help when identifying harnesses.
 
-![Wire Key](https://user-images.githubusercontent.com/37757984/85790184-a6797d80-b6e4-11ea-8a86-01b6511cd190.png)
-
+![Wire Key](https://github.com/user-attachments/assets/ae0a2a65-14e5-4d46-94a5-e056ef79b88d)
 
 ---
-![Hyundai M](https://user-images.githubusercontent.com/37757984/141010033-83afec10-d5cb-432f-9c95-059803be5bd9.png)
+![Hyundai M](https://github.com/user-attachments/assets/6f38feb4-d5f3-4a3f-b477-a93e6537c6df)
+
 non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_M_Harness.pdf) 
 
 HDA2 - **Hyundai S** does not exist yet, you'll need to flip Hyundai M in the meantime.
 
 
 ---
-![Hyundai A](https://user-images.githubusercontent.com/37757984/141009503-a3d70383-5eb6-49bf-8507-d5c3afe5151b.png)
+![Hyundai A](https://github.com/user-attachments/assets/4a1768ba-2b47-48b4-946b-56e427b215e7)
 non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_A_Harness.pdf) 
 
-![Hyundai R](https://github.com/commaai/openpilot/assets/31773928/bbc5adf3-0665-476e-92f3-de791eeac820)
+![Hyundai R](https://github.com/user-attachments/assets/022fd318-55ba-4487-90be-ba48e0ba574b)
 HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_R_Harness.pdf) 
 
-![Hyundai N](https://user-images.githubusercontent.com/31773928/153964807-08c86a6f-a583-4b40-b378-a12d7a897ed0.png)
+![Hyundai N](https://github.com/user-attachments/assets/b4d4e15e-19e3-4735-be45-641c9b88b340)
 different wiring / non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_N_Harness.pdf) 
 
 different wiring / HDA2 - **Hyundai T** does not exist yet, you'll need to flip Hyundai N in the meantime.
 
 
 ---
-![Hyundai K](https://user-images.githubusercontent.com/37757984/141009905-4e046b55-5a01-4b7b-ac9e-61afa7e09e00.png)
+![Hyundai K](https://github.com/user-attachments/assets/c888bdf4-13c1-42ea-b46f-d3ea00ea224a)
 non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_K_Harness.pdf) 
 
-![Hyundai Q](https://user-images.githubusercontent.com/31773928/197909179-b9db852a-58eb-4698-9288-5c61a0e85dd9.png)
+![Hyundai Q](https://github.com/user-attachments/assets/ee94183a-105f-4d41-879a-cb0744fa6c1c)
 HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_Q_Harness.pdf) 
 
-![Hyundai O](https://user-images.githubusercontent.com/31773928/157323556-0519b583-2c9a-4b57-b686-7a0dfa7c6e45.png)
+![Hyundai O](https://github.com/user-attachments/assets/77e1b57c-52bf-40e7-bd9b-cacecd5cf1ed)
 different wiring / non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_O_Harness.pdf) 
 
 
 ---
-![Hyundai L](https://user-images.githubusercontent.com/37757984/141010005-4fa6ae87-e2cf-4615-a2b5-ade09e378a52.png)
+![Hyundai L](https://github.com/user-attachments/assets/c3394c8b-4613-4ed2-a1ae-8ab176566ea4)
 non-HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_L_Harness.pdf) 
 
-![Hyundai P](https://user-images.githubusercontent.com/31773928/174400720-3143ab58-114c-4c36-89d0-2e0c4a14b5f7.png)
+![Hyundai P](https://github.com/user-attachments/assets/484bd87e-36b3-4157-acf9-e399aaab563e)
 HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_P_Harness.pdf) 
 
 
 ---
-![Hyundai B](https://user-images.githubusercontent.com/37757984/85791442-aed2b800-b6e6-11ea-8d26-29b8c1b238ac.png)
+![Hyundai B](https://github.com/user-attachments/assets/3595955c-13b1-4656-9ee1-194118bcb81c)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_B_Harness.pdf) 
 
-![Hyundai C](https://user-images.githubusercontent.com/37757984/85791443-aed2b800-b6e6-11ea-97ed-0d3cb5bbf092.png)
+![Hyundai C](https://github.com/user-attachments/assets/0eb2c619-6d48-4b97-bfd7-94be2830450b)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_C_Harness.pdf) 
 
 
 ---
-![Hyundai E](https://user-images.githubusercontent.com/37757984/85791446-af6b4e80-b6e6-11ea-8877-74177385f578.png)
+![Hyundai E](https://github.com/user-attachments/assets/790b47c4-7763-4e59-a373-9a76d6dc2c47)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_E_Harness.pdf) 
 
-![Hyundai F](https://user-images.githubusercontent.com/37757984/85791448-b003e500-b6e6-11ea-893e-1da6bdec383c.png)
+![Hyundai F](https://github.com/user-attachments/assets/1cc1f323-c2f8-4d5f-aa0c-4cd06353b129)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_F_Harness.pdf) 
 
 
 ---
-![Hyundai I](https://user-images.githubusercontent.com/37757984/85791454-b09c7b80-b6e6-11ea-959d-30ce905041f1.png)
+![Hyundai I](https://github.com/user-attachments/assets/933c082a-d745-4912-a13a-ee83d04a957c)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_I_Harness.pdf) 
 
-![Hyundai D](https://user-images.githubusercontent.com/37757984/85791444-af6b4e80-b6e6-11ea-8ba5-0d3210a6dce1.png)
+![Hyundai D](https://github.com/user-attachments/assets/233f24a9-2bbd-4b81-92f2-22f742922085)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_D_Harness.pdf) 
 
 
 ---
-![Hyundai G](https://user-images.githubusercontent.com/37757984/85791451-b003e500-b6e6-11ea-9e21-d5707aea2920.png)
+![Hyundai G](https://github.com/user-attachments/assets/ab970c65-b8e7-4791-b0a4-220e8a322aca)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_G_Harness.pdf) 
 
-![Hyundai H](https://user-images.githubusercontent.com/37757984/85791452-b003e500-b6e6-11ea-87b0-6ea821a1f668.png)
+![Hyundai H](https://github.com/user-attachments/assets/2562cf92-f11a-4839-9b61-dbfc378873f9)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_H_Harness.pdf) 
 
 
 ---
-![Hyundai J](https://user-images.githubusercontent.com/37757984/85791455-b09c7b80-b6e6-11ea-9507-7c8c6b3076f6.png)
+![Hyundai J](https://github.com/user-attachments/assets/20f59af0-8130-4f10-a5b1-76bea2629c5b)
 Same connector housing as a Toyota harness, but different wiring.
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_J_Harness.pdf) 
 

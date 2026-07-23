@@ -12,6 +12,9 @@ Below are locations the community has found for their cars. Please note, if your
 ## Altima 2019-2026
 A known location of the ADAS module is behind the glovebox on the right side, otherwise see Nissan Leaf Instrument Cluster.
 
+<img src="https://cdn.discordapp.com/attachments/1424084061051158568/1529509123794669758/IMG_8809.jpg?ex=6a62daa0&is=6a618920&hm=a17194e28039ed5ef703e7bce94e2cb01110d499b06a8330834ea211028e775a" width="500">
+Altima 2024 (US version)
+
 ## Leaf 2018-20
 
 There are two known locations. Check your glovebox first as this is really easy to access compared to the instrument cluster. Below are confirmed locations. Please keep it up to date.

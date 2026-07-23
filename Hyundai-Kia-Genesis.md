@@ -59,31 +59,31 @@ HDA2 - [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/
 ![Hyundai B](https://github.com/user-attachments/assets/3595955c-13b1-4656-9ee1-194118bcb81c)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_B_Harness.pdf) 
 
-![Hyundai C](https://github.com/user-attachments/assets/0eb2c619-6d48-4b97-bfd7-94be2830450b)
+![Hyundai C](https://github.com/user-attachments/assets/0b17c46b-f422-474d-a86f-54591cba090e)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_C_Harness.pdf) 
 
 
 ---
-![Hyundai E](https://github.com/user-attachments/assets/790b47c4-7763-4e59-a373-9a76d6dc2c47)
+![Hyundai E](https://github.com/user-attachments/assets/265b897f-ccfd-4eb7-9bc4-7248cd666689)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_E_Harness.pdf) 
 
-![Hyundai F](https://github.com/user-attachments/assets/1cc1f323-c2f8-4d5f-aa0c-4cd06353b129)
+![Hyundai F](https://github.com/user-attachments/assets/4950ba48-6c1c-4fd8-a977-9a908e20a843)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_F_Harness.pdf) 
 
 
 ---
-![Hyundai I](https://github.com/user-attachments/assets/933c082a-d745-4912-a13a-ee83d04a957c)
+![Hyundai I](https://github.com/user-attachments/assets/3d03e3f4-aea8-4c86-a947-e84307f1626e)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_I_Harness.pdf) 
 
-![Hyundai D](https://github.com/user-attachments/assets/233f24a9-2bbd-4b81-92f2-22f742922085)
+![Hyundai D](https://github.com/user-attachments/assets/f3150c2b-220c-4f42-a14f-951de5733256)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_D_Harness.pdf) 
 
 
 ---
-![Hyundai G](https://github.com/user-attachments/assets/ab970c65-b8e7-4791-b0a4-220e8a322aca)
+![Hyundai G](https://github.com/user-attachments/assets/8af54cb0-6c65-4805-b4c6-675cf06acc4e)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_G_Harness.pdf) 
 
-![Hyundai H](https://github.com/user-attachments/assets/2562cf92-f11a-4839-9b61-dbfc378873f9)
+![Hyundai H](https://github.com/user-attachments/assets/915e1741-31c8-470c-85c3-7a21c97b0177)
 [wiring diagram](https://github.com/commaai/hardware/blob/master/harness/v3/Hyundai_H_Harness.pdf) 
 
 
